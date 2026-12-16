@@ -7,11 +7,14 @@
 - [Không viết ẩu](khong-viet-au.md) — thứ chưa có (màn hình, người xem, quy trình) không viết như đã có; nói rõ ai, ở đâu, phải làm mới
 - [Compact ở 55%](compact-50.md) — ngưỡng compact duy nhất 55 %; ghi bộ nhớ ngay khi có quyết định; cấu hình trong ~/.claude/settings.json
 - [Quy tắc theo luồng](quy-tac-luong.md) — Sync, chuỗi tự động, specs, Phân tích, nhà thầu, NCC trên web; vì sao Thảo Nguyên bị loại kỹ thuật
-- [Gợi ý cấu hình](config-suggest.md) — xếp hạng, xuất xứ / thương hiệu / nơi SX, đánh giá thông số, ứng viên, nguồn datasheet hãng
-- [Gợi ý cấu hình: bộ phận](config-suggest-bo-phan.md) — đầu phát theo datasheet hãng, BĐK + mô-đun, mã động cơ trùng, tần số, số pha
-- [Chuẩn hoá datasheet](chuan-hoa-datasheet.md) — bản chuẩn spec_std: trường, luật đọc, nguồn, kiểm trùng / sai, Gợi ý đọc bản chuẩn
+- [Gợi ý cấu hình](config-suggest.md) — luồng, xếp hạng, đánh giá thông số, ứng viên, việc Khoa bảo bỏ
+- [Gợi ý cấu hình: xuất xứ](config-suggest-xuat-xu.md) — G7 / G20 / EU / OECD, thương hiệu ↔ nơi sản xuất, đồng bộ thương hiệu, HSMT nêu đích danh hãng
+- [Gợi ý cấu hình: bộ phận](config-suggest-bo-phan.md) — đầu phát theo datasheet hãng, điều tốc, điện áp, BĐK + mô-đun, mã động cơ trùng, tần số, số pha
+- [Chuẩn hoá datasheet](chuan-hoa-datasheet.md) — bản chuẩn spec_std: kiến trúc, trường, luật đọc, nhiên liệu, Gợi ý đọc bản chuẩn
+- [Nguồn datasheet hãng](nguon-datasheet-hang.md) — thứ tự nguồn, trang hãng / đại lý được dùng, Firecrawl, Perkins, Deep Sea, giá trị một nguồn
+- [Số sai của nguồn](so-sai-nguon.md) — định nghĩa trùng / sai, dropspec / fixspec + ngưỡng NCC, vai trò tờ hãng, tab nghi sai
 - [Chuẩn hoá BĐK](chuan-hoa-bdk.md) — bảo vệ / cảnh báo BĐK, màn Thông số BĐK, chấm yêu cầu BĐK; mọi quyết định 02–07/12
-- [Supplier DB](supplier-db.md) — không bịa + verify, quy tắc thu thập, luật số đông + gán hãng, số sai nguồn, prime/standby, loại trừ NCC
+- [Supplier DB](supplier-db.md) — không bịa + verify, quy tắc thu thập, luật số đông + gán hãng, prime/standby, loại trừ NCC, cào lại
 - [Giá gợi ý](bidprice-suggest.md) — chọn gói tương tự, báo giá / giá vốn, số liệu thị trường, điều đã thử không hiệu quả
 - [Vận hành bot](bot-ops.md) — sửa genbid-hsmt xong Backup + PR + restart task; chỉ bật/tắt qua tác vụ; thử ở genbid-test; API key
 - [Bot dự phòng Vercel Sandbox](vercel-sandbox.md) — chạy theo nhu cầu khi máy Windows tắt; được mở sandbox đọc log không hỏi (01/12)

@@ -1,6 +1,6 @@
 // node --test suppliers/catalogue-saonon.test.mjs — saonon (catalogue-tiep, 16/12/2026): 8 tờ series 2019 tiếng Anh (n5001–5008) đọc từ
 // chữ đã lưu bằng mục `sections` của catalog-text.mjs (`keep`, `side`, `drop`); bản tiếng Trung / Nga dùng để soát chéo, cột nước làm mát
-// không ghi (các bản in khác số), bảng 2023 n2001–2078 giữ nguyên.
+// không ghi (các bản in khác số), bảng 2023 n2001–2078: xem catalogue-saonon-2023.test.mjs (68 bảng thay bằng n5009).
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -25,8 +25,9 @@ test("saonon: bảng lưu = bộ đọc đọc lại chữ PDF đã lưu; bảng
     assert.deepEqual(S.specTables.filter((t) => t.n === n).map((t) => [t.title, t.header, t.rows]), tables.map((t) => [t.title, t.header, t.rows]));
     assert.ok(S.sources.find((s) => s.n === n).url.endsWith(`/${FILES[n].file}.pdf`));
   }
-  assert.deepEqual(N.map((n) => S.specTables.filter((t) => t.n === n).reduce((a, t) => a + t.rows.length, 0)), [36, 57, 22, 23, 67, 21, 37, 37]);
-  assert.equal(S.specTables.filter((t) => t.n >= 2001 && t.n <= 2078).length, 78);
+  assert.deepEqual(N.map((n) => S.specTables.filter((t) => t.n === n).reduce((a, t) => a + t.rows.length, 0)), [36, 57, 45, 23, 67, 21, 37, 37]);
+  // bảng 2023 cũ: 68 bảng được catalogue 2023 đọc lại (n5009, catalogue-saonon-2023.test.mjs) thay; 10 bảng dòng tách còn lại
+  assert.equal(S.specTables.filter((t) => t.n >= 2001 && t.n <= 2078).length, 10);
 });
 
 test("saonon: bản ghi theo đúng ô (model trần, công suất, động cơ, đầu phát, tiêu hao, kích thước / khối lượng hai bản, bồn, dầu)", () => {
@@ -45,12 +46,22 @@ test("saonon: bản ghi theo đúng ô (model trần, công suất, động cơ,
   assert.equal(recs.filter((o) => o.n >= 5001 && !o.genset).length, 0);
 });
 
-test("saonon: dòng bỏ có lý do (các bản in khác số, S…CC, dòng \"/\", ô nhãn, dòng tách)", () => {
+test("saonon: dòng bỏ có lý do (các bản in khác số, dòng \"/\", ô nhãn, dòng tách)", () => {
   const d = read(5003).dropped;
   assert.match(d.find((x) => x.line.startsWith("| S65HC | S65HCS | 63 |")).why, /^các bản in khác số: bản Nga/);
-  assert.match(d.find((x) => x.line.startsWith("| S250CC | S250CCS |")).why, /S…CC/);
+  assert.equal(d.some((x) => /S…CC/.test(x.why)), false);
   assert.equal(recs.some((o) => o.genset === "S65HC" && o.n >= 5001), false);
   assert.match(read(5004).dropped.find((x) => x.line.startsWith("| Shanghai | S1500SSM |")).why, /17 ô/);
   assert.match(read(5005).dropped.find((x) => x.line.startsWith("| S200YC |")).why, /41\.\.5/);
   assert.match(read(5001).dropped.find((x) => x.line.startsWith("| S90AC |")).why, /1500×830×1250/);
+});
+
+test("saonon: tên tổ máy \"S…CC\" (CCEC 50 Hz, catalogue-tiep-2 C3) là tổ máy, không là dung tích", () => {
+  const cc = recs.filter((o) => o.n === 5003 && /^S\d+CC$/.test(o.genset || ""));
+  assert.equal(cc.filter((o) => o.kind === "engine").length, 23);
+  const [a] = cc.filter((o) => o.genset === "S250CC" && o.kind === "engine");
+  assert.deepEqual([a.model, a.other, a.freq, a.power], ["NT855-GA", "UCDI274J", 50, { standby: { kVA: 250, kW: 200 }, prime: { kVA: 225, kW: 180 } }]);
+  // bộ đọc chung: chỉ "S" + 2–4 số + "CC" cả ô; số + cc vẫn là dung tích, mẫu khác (YCM200CC, SP344CC) như cũ
+  assert.equal(C.isCode("S250CC"), true);
+  for (const x of ["250CC", "250 cc", "OHV 208cc", "YCM200CC", "SP344CC", "S2CC", "s250cc"]) assert.equal(C.isCode(x), false, x);
 });

@@ -98,9 +98,14 @@
   // The make may be written before it ("DEUTZ TCD 24V12", cgm-italia n101 750DZ; tidyModel then drops it) and the code may be
   // "TCD 24V12" (two figures, V, two figures) instead of four figures (sua-nho-luot-7).
   const DEUTZ_CODE = /^(?:DEUTZ\s)?(?:BF\d?M|TCD)\s?(?:\d{4}|\d{2}V\d{2})(?:\s[A-Z0-9]{1,3}){0,3}$/i;
-  // Doosan DP054CC / DP086CC / DP222CC (the trailing "CC" is part of the code, not a displacement in cc): the one exception to the "<digit>CC" rule of `isCode`.
+  // Doosan DP054CC / DP086CC / DP222CC (the trailing "CC" is part of the code, not a displacement in cc): an exception to the "<digit>CC" rule of `isCode`.
   // cgm-italia n1001 writes "DP222 CC" with a space (buoc-3-p2).
   const DOOSAN_DP = /^DP\d{3}\s?CC$/i;
+  // saonon's Cummins CCEC gensets "S250CC" … "S1650CC" (tờ 2019 n5003, catalogue-tiep-2 C3, Khoa 16/12/2026 "theo đề xuất"): the
+  // second exception, as narrow — one capital S joined to 2–4 digits and capital "CC", the whole cell. Before it the "250CC" read as
+  // a displacement and the row gave a record with no genset. NOT widened to other letters joined to digits + CC (yongcai-elecmama
+  // "YCM200CC", Doosan "SP344CC", "D8000CC"): those cells change records of other suppliers, a question of their own.
+  const SAONON_CC = /^S\d{2,4}CC$/;
   const DOOSAN_P = /^P\d{3}(?:TI|LE)\b/i; // Doosan engines that look like an alternator's P-frame ALT_CODE
   // Doosan P-engines the suppliers write with another ending ("P086T1-1", "P126T1-11", "P086TA", "P086LA", "P158FE", "P222FE"): the same
   // rule as DOOSAN_P (one alternator-shaped code of the row, under an engine title, nothing else taken as the engine), an explicit
@@ -757,7 +762,7 @@
     if (/[\u3000-\u9fff\uff00-\uffef]/.test(s) || /^\d+(\.\d+)?\s*k(w|va)\s*\/\s*\d/i.test(s)) return false;
     if (/\d\s*[*×xX]\s*\d+\s*[*×xX]\s*\d/.test(s)) return false;
     if (/^\d+(\.\d+)?\s*[*×xX]\s*\d+/.test(s)) return false;
-    if (/^[\d.,~\-–/\s]+(hz|rpm|r\/min|v|vac|kv|l|ltr|kg|kgs|mm|kw|kva|kwe|db|dba|a|%|cc|ml|g\/kwh|g\/kw\.h|l\/h|l\/jam|hp|ps|nm|°c|h|hrs?)$/i.test(s) || (/\d\s?cc$/i.test(s) && !DOOSAN_DP.test(s))) return false;
+    if (/^[\d.,~\-–/\s]+(hz|rpm|r\/min|v|vac|kv|l|ltr|kg|kgs|mm|kw|kva|kwe|db|dba|a|%|cc|ml|g\/kwh|g\/kw\.h|l\/h|l\/jam|hp|ps|nm|°c|h|hrs?)$/i.test(s) || (/\d\s?cc$/i.test(s) && !DOOSAN_DP.test(s) && !SAONON_CC.test(s))) return false;
     // A standard / class / emission word in front ("GB/T 2820", "BS 5514", "IP23", "Tier 3") is not a model; the same letters
     // joined by "-" to a letter are a maker's own model prefix ("GB-P10" gb-power, "BS-YT94" tesla-fujian, "BS-H2000iS" bison;
     // 45-ncc-0-model, 13/12/2026: no standard of cn/ is written "GB-<letter>" / "BS-<letter>"). A standard written with "-" in place
@@ -13123,6 +13128,49 @@
             ["standby", 12, 1800, "60 Hz Potenza stand-by kWm (valore netto)"], ["prime", 15, 1800, "60 Hz Potenza principale kWm (valore netto)"]]) {
             if (/^\d+$/.test(c[i]) && /^\d+$/.test(c[i + 2])) list.push({ model, rating, rpm, kW: Number(c[i]), raw: c[i], label, line });
           }
+        }
+      }
+      if (list.every((x) => x.rating !== "standby" || !list.some((y) => y.model === x.model && y.rating === "prime" && y.rpm === x.rpm && y.kW > x.kW))) putPower(put, list);
+    } },
+    // ---- fpt-r24 (Khoa 16/12/2026; test `fpt-r24.test.mjs`). Dòng ghép từ chữ poppler -bbox theo tung độ, đã soát ảnh trang.
+    // FPT R24 G-Drive Data Sheet (n1002), bảng POWER NODES: mỗi dải hàng hai mã xếp chồng (…A01 trên, …A02 dưới) và MỘT dòng số ở giữa
+    // (ô gộp theo chiều dọc trên ảnh trang) → dòng mã | dòng 19 ô số | dòng mã: số cho cả hai mã. 19 ô = 50 Hz stand-by kWm kWe kVA |
+    // prime kWm kWe kVA | 60 Hz như vậy | hiệu suất | "≤ | g/kWh" × 3. Phần SPECIFICATIONS ghi cho cả nền R24 (một dung tích, một
+    // bố trí, một bore × stroke) → gán mọi mã của bảng. Tỉ số nén / kích thước / khối lượng ghi theo "NA 20kVA" / "TC 30/40 kVA",
+    // không theo mã → không đọc (ghép mã ↔ NA / TC là suy ra).
+    { head: /^\| Engine Model \| 50 Hz \/ 1,500 rpm \| 60 Hz \/ 1,800 rpm \| Typical Generator eff\. \| Fuel Consumption/, read(t, put) {
+      const rows = t.rows || [], isCode = (c) => c.length === 1 && /^R24M[A-Z]{3}\d{2}\.\d{2}A\d{2}$/.test(c[0]), list = [], models = [];
+      rows.forEach((line, i) => {
+        const c = cellsOf(line);
+        if (c.length !== 19 || !c.slice(0, 12).every((v) => /^\d+$/.test(v)) || !/^\d+%$/.test(c[12])) return;
+        const a = cellsOf(rows[i - 1] || ""), b = cellsOf(rows[i + 1] || "");
+        if (!isCode(a) || !isCode(b)) return;
+        for (const model of [a[0], b[0]]) {
+          models.push(model);
+          for (const [rating, j, rpm, label] of [["standby", 0, 1500, "50 Hz / 1,500 rpm Stand-by Power kWm (net)"], ["prime", 3, 1500, "50 Hz / 1,500 rpm Prime Power kWm (net)"],
+            ["standby", 6, 1800, "60 Hz / 1,800 rpm Stand-by Power kWm (net)"], ["prime", 9, 1800, "60 Hz / 1,800 rpm Prime Power kWm (net)"]])
+            list.push({ model, rating, rpm, kW: Number(c[j]), raw: c[j], label, line });
+        }
+      });
+      for (const m of models) putLabels(t, put, m, [["disp", "Displacement [L]", /^Displacement \[L\] (\d+\.\d+)$/], ["cyl", "Number of cylinders / valves", /^Number of cylinders \/ valves (\d+ in line) \/ \d+ per cyl\.$/],
+        ["bore", "Bore x Stroke [mm]", /^Bore x Stroke \[mm\] (\d+ x \d+)$/]]);
+      if (list.every((x) => x.rating !== "standby" || !list.some((y) => y.model === x.model && y.rating === "prime" && y.rpm === x.rpm && y.kW > x.kW))) putPower(put, list);
+    } },
+    // FPT Unregulated G-Drive line-up bản 10/2026 (n1003; bản cũ cùng tên tệp là n2001: chữ -layout, hôm nay không bộ đọc nào ra số): 18 ô = tên dòng máy | model |
+    // dung tích (l) | bố trí / nạp khí | phun | 50 Hz stand-by kWm kWe kVA | prime kWm kWe kVA | 60 Hz như vậy | hiệu suất. Chú thích ¹
+    // (TA-Luft) cạnh tên dòng máy là chữ nhỏ, đã tách thành dòng "| 1" riêng nên không nằm trong ô. "-" = không có số.
+    // `catalog: false`: đường bảng chung lấy ô "Engine Name" ("R24", "N45", "CURSOR 13") làm mã động cơ. Hệ quả: model chỉ có trong tờ
+    // này (C13ETNP01.*) không vào danh mục nên `modelFacts` không có fact của chúng tới khi NCC nào ghi.
+    { head: /^\| Engine Name \| Engine Model \| Displacement Litres \| Cylinder Arrangement Air intake Exhaust System \|/, catalog: false, read(t, put) {
+      const list = [];
+      for (const line of t.rows || []) {
+        const c = cellsOf(line);
+        if (c.length !== 18 || !/^(R24|R38|NEF|CURSOR|C13)[A-Z0-9.]+$/.test(c[1]) || !/^\d+\.\d$/.test(c[2]) || !/^\d+L\//.test(c[3])) continue;
+        put(c[1], "cyl", "Cylinder Arrangement", c[3].split("/")[0], line);
+        put(c[1], "disp", "Displacement Litres", c[2], line);
+        for (const [rating, i, rpm, label] of [["standby", 5, 1500, "50 Hz / 1,500 rpm Stand-by Power kWm (net)"], ["prime", 8, 1500, "50 Hz / 1,500 rpm Prime Power kWm (net)"],
+          ["standby", 11, 1800, "60 Hz / 1,800 rpm Stand-by Power kWm (net)"], ["prime", 14, 1800, "60 Hz / 1,800 rpm Prime Power kWm (net)"]]) {
+          if (/^\d+$/.test(c[i]) && /^\d+$/.test(c[i + 2])) list.push({ model: c[1], rating, rpm, kW: Number(c[i]), raw: c[i], label, line });
         }
       }
       if (list.every((x) => x.rating !== "standby" || !list.some((y) => y.model === x.model && y.rating === "prime" && y.rpm === x.rpm && y.kW > x.kW))) putPower(put, list);
