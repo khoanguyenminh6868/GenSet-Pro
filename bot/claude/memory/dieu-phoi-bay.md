@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 06095eca-d5c4-4f42-83aa-ebb5625cbc0d
-  modified: 2026-12-16T02:26:21.743Z
+  modified: 2026-12-16T06:54:46.426Z
 ---
 
 Tách từ [[orchestrator-delegate-by-model]] ngày 07/12/2026 (phần em quan sát, không phải lời Khoa trừ chỗ ghi rõ). Bẫy git / merge chuỗi PR: [[git-workflow]].
@@ -59,5 +59,6 @@ Tách từ [[orchestrator-delegate-by-model]] ngày 07/12/2026 (phần em quan s
 - Bot Windows tắt mà không rõ ai tắt: thường là Khoa, KHÔNG tự bật.
 - `C:\Projects\GenSet Pro\CLAUDE.md` (ngoài repo) là bản chép do Install / Update-GenBidBot tạo; lệch tới lần update-bot kế (Khoa 30/11 bảo bỏ qua việc chép tay).
 - 16/12/2026: Khoa điều khiển qua Remote Control thì `start_session` KHÔNG mở được phiên máy (cwd khác) → dùng Agent nền (opus) ở phiên điều phối. Phiên cloud bị 403 trang hãng (tidepower.uk, fptindustrial.com, starlightgenset.com) → máy Windows tải PDF, điều phối tự xem ảnh trang để gỡ điều kiện soát.
+- Brief phiên con KHÔNG ghi dòng `Co-Authored-By` (PHIEN-CON.md: commit / PR không ghi tên model, không Co-Authored-By; chỉ dòng "🤖 Generated with" cuối PR body). 16/12/2026 điều phối ghi nhầm vào brief, agent làm theo brief.
 - Thư mục `wt-*` Windows hay từ chối xoá: `cd` về checkout chính trước, `git worktree prune` là đủ.
 - **Kiểm web đã đăng nhập (12/12/2026):** Claude in Chrome, Edge máy kayenxps = deviceId `1db5f880-90d1-4135-8fcb-d2ae98ddd085` (1272 px, ĐÃ đăng nhập); máy KhoaMiniPC = `bcf1ad30-3025-466f-a19e-ce74d27626d9` (chưa đăng nhập). Tên "Browser 1 / 2" đổi theo lượt, kayenxps ngắt thì lệnh tự nhảy sang máy này: `list_connected_browsers` trước mỗi đợt. Sửa giao diện xong phải lăn chuột và mở gói rồi quay về trên bản thật, vì test xanh vẫn lọt lỗi không cuộn được (#1505). Vừa merge dữ liệu thì tab Tổ máy báo "đang được đăng lại": chờ Supplier publish, không phải lỗi.
