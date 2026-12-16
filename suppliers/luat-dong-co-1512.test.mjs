@@ -192,3 +192,20 @@ test("nguồn chưa đọc: tờ tổ máy NCC khác, ô gộp có mã cách ch�
     assert.deepEqual(noInfoRelease(g.checks), []);
   } finally { fs.rmSync(d, { recursive: true, force: true }); }
 });
+
+// tran-bo-nho-1774 (16/12/2026): chỉ mục là MỘT Buffer nối bản ép của mọi tệp (ngăn "\n"): mã không khớp vắt qua hai tệp, tệp nhắc mã
+// nhiều lần đọc một lần, thứ tự tệp như duyệt thư mục.
+test("nguồn chưa đọc: chỉ mục Buffer không khớp vắt qua hai tệp, mỗi tệp một lần, đúng thứ tự", () => {
+  const d = fs.mkdtempSync(path.join(os.tmpdir(), "nguon-chua-doc-buf-"));
+  const put = (f, lines) => { fs.mkdirSync(path.dirname(path.join(d, f)), { recursive: true }); fs.writeFileSync(path.join(d, f), lines.join("\n")); };
+  try {
+    // "ABCD" ở cuối a/1.md + "1234" ở đầu a/2.md: nối không ngăn sẽ ra ABCD1234.
+    put("a/1.md", ["| Engine Model | XYZ ABCD"]);
+    put("a/2.md", ["1234 | Compression Ratio | 17:1"]);
+    put("b/1.md", ["| Engine Model | KL9-100", "| Compression Ratio | 16.5:1", "KL9-100 again", "KL9-100 | Compression Ratio | 16.5:1"]);
+    put("c/1.md", ["| Engine Model | KL9-100", "| Governor | Electronic"]);
+    assert.deepEqual(sourceTextInfo("ABCD1234", "compression", { sourcesDir: d }), []);
+    assert.deepEqual(sourceTextInfo("KL9-100", "compression", { sourcesDir: d }).map((h) => [h.file, h.line]), [["b/1.md", 2], ["b/1.md", 4]]);
+    assert.deepEqual(sourceTextInfo("KL9-100", "governor", { sourcesDir: d }).map((h) => [h.file, h.line]), [["c/1.md", 2]]);
+  } finally { fs.rmSync(d, { recursive: true, force: true }); }
+});
