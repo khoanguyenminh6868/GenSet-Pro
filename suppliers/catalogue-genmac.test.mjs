@@ -26,7 +26,7 @@ test("genmac: bảng lưu = bộ đọc đọc lại chữ PDF đã lưu; 97 b�
     assert.deepEqual(S.specTables.filter((t) => t.n === n).map((t) => [t.title, t.header, t.rows]), tables.map((t) => [t.title, t.header, t.rows]));
     assert.ok(decodeURIComponent(S.sources.find((s) => s.n === n).url).endsWith(`/${FILES[n]}.pdf`));
   }
-  assert.deepEqual([5001, 5002].map((n) => S.specTables.filter((t) => t.n === n).reduce((a, t) => a + t.rows.length, 0)), [260, 151]);
+  assert.deepEqual([5001, 5002].map((n) => S.specTables.filter((t) => t.n === n).reduce((a, t) => a + t.rows.length, 0)), [261, 151]);
   // genmac-tiep: 17 bảng cũ của máy ≥ 1000 kVA (nay đọc nhờ GM_THOUSANDS) bị thay nốt (8 bản mới chứa trọn + 9 bảng không ra bản
   // ghi mà productLines trỏ, số prime của productLines = PRP của dòng catalogue); 40 còn lại là máy bộ đọc bỏ vì lý do khác
   assert.equal(S.specTables.filter((t) => t.n >= 2003 && t.n < 5000).length, 40);
@@ -78,12 +78,19 @@ test("genmac GM_THOUSANDS (Khoa 16/12/2026): mỗi mục là dòng nguyên văn 
       // ô in theo thứ tự (n.a. trơn của dòng không "|"), rồi biến đổi cho phép, phải ra đúng dòng ghi
       let cells = src.flatMap((l) => (l.startsWith("|") ? l.replace(/^\|/, "").split("|").map((c) => c.trim()) : [l]));
       if (!/\d/.test(cells[0])) cells = [`${cells[0]} ${cells[1]}`, ...cells.slice(2)];
+      const glued = cells[0].match(/^(.*\D) (\d{1,3}\.\d{3})$/); // (5) model dính ô chấm nghìn: "PLATINUM G900DSS 1.000"
+      if (glued) cells = [glued[1], glued[2], ...cells.slice(1)];
       cells = cells.flatMap((c) => (/^(\d{1,3}(\.\d{3})?|\d{4}) (\d{1,3}(\.\d{3})?|[Dd]iesel)$/.test(c) ? c.split(" ") : [c])).map((c) => (TH.test(c) ? c.replace(".", "") : c));
       assert.equal(`| ${cells.join(" | ")}`, e[e.length - 1]);
       assert.ok(src.some((l) => /\b\d{1,3}\.\d{3}\b/.test(l)), "mục phải có ô chấm nghìn");
     }
   }
-  assert.equal(total, 40);
+  assert.equal(total, 41);
+  // soát #1798 C1: model dính ô LTP "1.000" → tách, đọc LTP 1000 / PRP 910 kVA, DP222CC 12 xi lanh 21927 cm3
+  const [g9] = recs.filter((o) => o.n >= 5001 && o.genset === "PLATINUM G900DSS");
+  assert.deepEqual([g9.model, g9.freq, g9.power, g9.makes.map((x) => x.name)], ["DP222CC", 50, { standby: { kVA: 1000 }, prime: { kVA: 910 } }, ["Doosan"]]);
+  assert.deepEqual(Object.fromEntries(g9.specs.map((x) => [x.key, x.value])), { speed: "1500", cyl: "12", weight: "6900", disp: "21927" });
+  assert.equal(recs.filter((o) => o.genset === "PLATINUM G900DSS").length, 1);
   // số đọc: ZEUS G1000PO LTP 1125 / PRP 1035 kVA; ZEUS RGU1101PO LTP 878 kW / 1098 kVA; ZEUS G2500BO không kg (n.a.)
   const one = (g) => recs.filter((o) => o.n >= 5001 && o.genset === g);
   assert.deepEqual(one("ZEUS G1000PO").map((o) => [o.model, o.power]), [["4008-TAG2A", { standby: { kVA: 1125 }, prime: { kVA: 1035 } }]]);
@@ -97,7 +104,7 @@ test("genmac cột cm3 (Khoa 16/12/2026): chỉ cặp động cơ + ô nguyên v
   const SN = globalThis.GenbidSpecNorm;
   const cm = (o) => { const c = String(o.line).replace(/^\|\s*/, "").split(" | "); return o.n === 5001 ? [c[3], c[6]] : [c[5], c[7]]; };
   const got = recs.filter((o) => o.n >= 5001 && o.specs.some((x) => x.key === "disp"));
-  assert.equal(got.length, 280);
+  assert.equal(got.length, 281);
   assert.equal(new Set(got.map((o) => `${o.n}|${cm(o).join(":")}`)).size, 139);
   for (const o of got) {
     const sp = o.specs.find((x) => x.key === "disp"), [eng, cell] = cm(o);

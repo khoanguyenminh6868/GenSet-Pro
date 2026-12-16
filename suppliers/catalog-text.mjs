@@ -385,9 +385,9 @@ const GM_MODEL = /^[A-Z]+(-[A-Z]+)? R?GU?\d+[A-Z]+(-[A-Z0-9]+)?\*?$/, GM_FUEL = 
 // tự trang: dòng model, dòng diesel, có khi dòng "n.a." của các ô kích thước / kg ngay dưới); phần tử cuối là dòng ghi vào bảng:
 // từng ô như in, chỉ (1) bỏ dấu chấm của ô "d.ddd", (2) tách ô gộp hai số ("1.002 1.253" = PRP kW + PRP kVA, "1500 diesel" =
 // RPM + nhiên liệu), (3) nối model gãy hai ô ("ZEUS | GU1001CO"), (4) đưa ô "n.a." của dòng ngay dưới vào cuối (không là số: không
-// đọc). Không nới `gmPow` / NUM chung: dòng khác có "d.ddd" vẫn bị bỏ. Chữ trang đổi (một dòng khác một ký tự) → mục không áp, dòng
+// đọc), (5) tách model khỏi ô chấm nghìn dính sau nó ("PLATINUM G900DSS 1.000", soát #1798 C1). Không nới `gmPow` / NUM chung: dòng khác có "d.ddd" vẫn bị bỏ. Chữ trang đổi (một dòng khác một ký tự) → mục không áp, dòng
 // bị bỏ như trước. Dòng vẫn qua mọi phép kiểm khác (dạng ô, số trong model khớp công suất: "GU13011CO" bị bỏ). Test
-// `catalogue-genmac.test.mjs` kiểm (1)–(4).
+// `catalogue-genmac.test.mjs` kiểm (1)–(5).
 export const GM_THOUSANDS = {
   "GENMAC_CG50Hz-Industrial": [
     ["| ZEUS G1000PO | 1.125 | 1.035 | 4008-TAG2A | 1500", "| diesel | 8 | 30560 | 400 | 3 | QTVA-7320 | 4900 | 2100 | 2300 | 8020", "| ZEUS G1000PO | 1125 | 1035 | 4008-TAG2A | 1500 | diesel | 8 | 30560 | 400 | 3 | QTVA-7320 | 4900 | 2100 | 2300 | 8020"],
@@ -418,6 +418,8 @@ export const GM_THOUSANDS = {
     ["| EXTREME G1250BS | 1.350 | 1.250 | 12M33G1400/5 | 1500", "| diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14000", "| EXTREME G1250BS | 1350 | 1250 | 12M33G1400/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14000"],
     ["| EXTREME G1500BS | 1.650 | 1.500 | 12M33G1650/5 | 1500", "| diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14500", "| EXTREME G1500BS | 1650 | 1500 | 12M33G1650/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14500"],
     ["| EXPERT G900DSO | 1.000 | 910 | DP222CC | 1500 diesel | 12 | 21927 | 900 | 7 | QTVA-7320 | 3640 | 1700 | 2440 | 5500", "| EXPERT G900DSO | 1000 | 910 | DP222CC | 1500 | diesel | 12 | 21927 | 900 | 7 | QTVA-7320 | 3640 | 1700 | 2440 | 5500"],
+    // (5) model dính ô chấm nghìn "PLATINUM G900DSS 1.000" (soát #1798 C1, Khoa duyệt 16/12/2026): tách model + LTP 1000
+    ["| PLATINUM G900DSS 1.000 | 910 | DP222CC | 1500", "| diesel | 12 | 21927 | 400 | 3 | QTVA-7320 | 5800 | 1940 | 2550 | 6900", "| PLATINUM G900DSS | 1000 | 910 | DP222CC | 1500 | diesel | 12 | 21927 | 400 | 3 | QTVA-7320 | 5800 | 1940 | 2550 | 6900"],
   ],
   "GENMAC_CG60Hz-Industrial": [
     ["| ZEUS RGU1101PO | 796 | 995 | 878 | 1.098 | 4008-TAG2", "| Diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2300 | 8000", "| ZEUS RGU1101PO | 796 | 995 | 878 | 1098 | 4008-TAG2 | Diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2300 | 8000"],
