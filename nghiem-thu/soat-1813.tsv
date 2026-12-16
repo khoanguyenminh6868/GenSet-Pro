@@ -1,0 +1,37 @@
+bên	loại	NCC	n	model	dòng	chữ
+main	FACT	woodward	1001	EASYGEN1400	67	| Power Supply | Excitation current D+ | 110 mA (12 V); 230 mA (24 V)
+nhánh	FACT	woodward	1001	EASYGEN1400	67	| Power Supply
+nhánh	FACT	woodward	1001	EASYGEN1400	68	| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power
+main	FACT	woodward	1001	EASYGEN1400	70	| (Reverse polarity protected) | Supply. | 1800)
+nhánh	FACT	woodward	1001	EASYGEN1400	70	| (Reverse polarity protected) | Supply.
+main	FACT	woodward	1001	EASYGEN1600	67	| Power Supply | Excitation current D+ | 110 mA (12 V); 230 mA (24 V)
+main	FACT	woodward	1001	EASYGEN1600	68	| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power | (easYgen-1600, -1700
+nhánh	FACT	woodward	1001	EASYGEN1600	67	| Excitation current D+ | 110 mA (12 V); 230 mA (24 V)
+nhánh	FACT	woodward	1001	EASYGEN1600	67	| Power Supply
+nhánh	FACT	woodward	1001	EASYGEN1600	68	| (easYgen-1600, -1700
+nhánh	FACT	woodward	1001	EASYGEN1600	68	| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power
+main	FACT	woodward	1001	EASYGEN1600	70	| (Reverse polarity protected) | Supply. | 1800)
+nhánh	FACT	woodward	1001	EASYGEN1600	70	| (Reverse polarity protected) | Supply.
+nhánh	FACT	woodward	1001	EASYGEN1600	70	| 1800)
+main	FACT	woodward	1001	EASYGEN1700	67	| Power Supply | Excitation current D+ | 110 mA (12 V); 230 mA (24 V)
+nhánh	FACT	woodward	1001	EASYGEN1700	67	| Excitation current D+ | 110 mA (12 V); 230 mA (24 V)
+nhánh	FACT	woodward	1001	EASYGEN1700	67	| Power Supply
+nhánh	FACT	woodward	1001	EASYGEN1700	68	| (easYgen-1600, -1700
+nhánh	FACT	woodward	1001	EASYGEN1700	68	| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power
+nhánh	FACT	woodward	1001	EASYGEN1700	69	| and | -
+main	FACT	woodward	1001	EASYGEN1700	70	| (Reverse polarity protected) | Supply. | 1800)
+nhánh	FACT	woodward	1001	EASYGEN1700	70	| (Reverse polarity protected) | Supply.
+nhánh	FACT	woodward	1001	EASYGEN1700	70	| 1800)
+main	FACT	woodward	1001	EASYGEN1800	67	| Power Supply | Excitation current D+ | 110 mA (12 V); 230 mA (24 V)
+nhánh	FACT	woodward	1001	EASYGEN1800	67	| Excitation current D+ | 110 mA (12 V); 230 mA (24 V)
+nhánh	FACT	woodward	1001	EASYGEN1800	67	| Power Supply
+nhánh	FACT	woodward	1001	EASYGEN1800	68	| (easYgen-1600, -1700
+nhánh	FACT	woodward	1001	EASYGEN1800	68	| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power
+nhánh	FACT	woodward	1001	EASYGEN1800	69	| and | -
+main	FACT	woodward	1001	EASYGEN1800	70	| (Reverse polarity protected) | Supply. | 1800)
+nhánh	FACT	woodward	1001	EASYGEN1800	70	| (Reverse polarity protected) | Supply.
+nhánh	FACT	woodward	1001	EASYGEN1800	70	| 1800)
+nhánh	dc_supply	woodward	1001	EASYGEN1400	68-70	{"fid":"dc_supply","value":"8.0 VDC to 35.0 VDC, Continuous Power Supply","raw":"| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power | (Reverse polarity protected) | Supply.","src":{"supplierId":"woodward","n":1001,"table":0,"row":68,"joinRow":70},"kw":"Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power Supply"}
+nhánh	dc_supply	woodward	1001	EASYGEN1600	68-70	{"fid":"dc_supply","value":"8.0 VDC to 35.0 VDC, Continuous Power Supply","raw":"| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power | (easYgen-1600, -1700 | (Reverse polarity protected) | Supply. | 1800)","src":{"supplierId":"woodward","n":1001,"table":0,"row":68,"joinRow":70},"kw":"Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power 
+nhánh	dc_supply	woodward	1001	EASYGEN1700	68-70	{"fid":"dc_supply","value":"8.0 VDC to 35.0 VDC, Continuous Power Supply","raw":"| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power | (easYgen-1600, -1700 | (Reverse polarity protected) | Supply. | 1800)","src":{"supplierId":"woodward","n":1001,"table":0,"row":68,"joinRow":70},"kw":"Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power 
+nhánh	dc_supply	woodward	1001	EASYGEN1800	68-70	{"fid":"dc_supply","value":"8.0 VDC to 35.0 VDC, Continuous Power Supply","raw":"| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power | (easYgen-1600, -1700 | (Reverse polarity protected) | Supply. | 1800)","src":{"supplierId":"woodward","n":1001,"table":0,"row":68,"joinRow":70},"kw":"Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power 
