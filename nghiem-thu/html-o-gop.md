@@ -6,7 +6,7 @@ rowspan / colspan — ô rowspan chép lại chữ ở mọi hàng nó phủ, co
 12 ô, C6190ZLC 39.13 nằm đúng cột dung tích. B (cnpcjichai) KHÔNG nạp ở phiên này: có giá trị mới (tỉ số nén 14.5:1 / 14:1
 của 22 model, 4 tổ máy 2400–3900GF…) nhưng có 12 ô khác số jichai.com cùng model → câu C1 chờ Khoa.
 
-**PR.** #PR_A (nháp, base main), nhánh `html-o-gop`, đầu nhánh `SHA_A`. Không có PR B.
+**PR.** #1818 (nháp, base main), nhánh `html-o-gop`, đầu nhánh `ef4340db202264e34c1fd9689d2775aca175ad3f` (rebase lên origin/main 9214a944). Không có PR B.
 
 **Số liệu chính.**
 - spec-diff MỌI NCC (gốc 2502a152 ↔ nhánh): 87.996 = 87.996 bản ghi, khác 65 — CHỈ jichai (7 bảng), chỉ cũ 0, chỉ mới 0,
@@ -16,10 +16,10 @@ của 22 model, 4 tổ máy 2400–3900GF…) nhưng có 12 ô khác số jichai
 - modelFacts (toàn bộ cn/, cùng mã, jichai cũ ↔ mới): fact jichai 38 → 218; mất HẲN 0 (7 fact disp "mất" chỉ vì chữ dòng
   đổi, cùng khoá + giá trị có lại ở dòng mới); thêm bore 59, cyl 59, disp 65, fuel 2, start 2. Giá trị sai đã sửa: 0 (main
   chưa từng đọc ô lệch của các dòng này — "tiêu hao = 39.13" là cách đọc của agy lô 5, không có trên main).
-- Bản chuẩn: QUALITY_STD_LINE
+- Bản chuẩn (spec-standard --out, toàn bộ 11.764 doc, jichai cũ ↔ mới, cùng mã): doc chỉ cũ 0 / chỉ mới 0, doc đổi 63 (đều engine jichai), giá trị MẤT 0 — 3 dòng "mất" ở engine:8190ZLC (bore_stroke 190×210, inline, 8 xi lanh) có lại y giá trị, chỉ thêm jichai vào ids + maker:true; thêm 389 (cyl / layout / bore 57, disp 56, speed 55, kWm 53, hp 52, start 2). 6 cặp doc+trường có 2 giá trị mới (A12V190ZLC1, G12V190ZLC1: trang có hai model khác nhau "G12V190ZLC1" 1000 kW 1450 rpm và "G12V190ZLC-1" 750 kW 1200 rpm, khoá chuẩn hoá bỏ gạch nên gộp một doc — luật khoá có sẵn, không do PR này; tương tự A12V190ZLC1 / -1). Danh sách: `nghiem-thu/html-o-gop-ban-chuan.tsv`.
 - verify 0 lỗi (439 bản ghi; one-source 236, 0 lỗi). Test mới `suppliers/html-o-gop.test.mjs` 10 / 10.
   Test liên quan (cao-lai-83, crawl, duong-kinh-hanh-trinh(-2), may-tau-phan-loai, mecca-specs, so-hang-tiep-c, tan-so-khoi-chua-chac, maker-pages, bang-ngang, spec-readers): pass hết (spec-readers fail 1 lần trong lô chạy chung do máy quá tải / timeout, chạy riêng 4 / 4).
-- quality --check: exit 1 "tank: thiếu enclosure 58% > mốc 54.6% + 2" — chạy cùng mã với jichai.json CŨ (bản main) ra y hệt → lỗi có sẵn trên main 2502a152, không do PR này (PR không đụng tank).
+- quality --check (sau rebase lên origin/main 9214a944, có #1810 ghi lại mốc bồn dầu): exit 0 "không chỉ số nào xấu đi quá ngưỡng". Trước rebase (gốc 2502a152) exit 1 "tank: thiếu enclosure" y hệt cả khi dùng jichai.json cũ → lỗi của main lúc đó, #1810 đã sửa.
 - Bộ đọc mới trên MỌI tệp HTML có trên máy (2.586 tệp ở genbid-work + trang tải lượt này): 606 có ô gộp, chữ đổi 499,
   `tablesOf` đổi 403; dòng ngoài bảng đổi 0. Ghép được với 43 tệp nguồn đã lưu (trang hãng nạp bằng `--html`): 217 dòng sẽ
   khác NẾU đọc lại (183 đang ở bảng `cn/`), PR này không đọc lại → câu C2.

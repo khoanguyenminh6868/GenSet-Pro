@@ -1,0 +1,393 @@
+loai	doc	truong	gia_tri
+THÊM	engine:12V2632	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"260 × 320"}
+THÊM	engine:12V2632	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"V"}
+THÊM	engine:12V2632	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":12}
+THÊM	engine:12V2632	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":204}
+THÊM	engine:12V2632	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":5673,"rating":null,"rpm":null}}
+THÊM	engine:12V2632	power_kwm	{"cond":{"hp":5673},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":4170,"rating":null,"rpm":null}}
+THÊM	engine:12V2632	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1000}
+THÊM	engine:6190ZLC1	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 210"}
+THÊM	engine:6190ZLC1	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:6190ZLC1	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:6190ZLC1	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":35.73}
+THÊM	engine:6190ZLC1	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":540,"rating":null,"rpm":null}}
+THÊM	engine:6190ZLC1	power_kwm	{"cond":{"hp":540},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":400,"rating":null,"rpm":null}}
+THÊM	engine:6190ZLC1	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1200}
+THÊM	engine:6190ZLC2	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 210"}
+THÊM	engine:6190ZLC2	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:6190ZLC2	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:6190ZLC2	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":35.73}
+THÊM	engine:6190ZLC2	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":450,"rating":null,"rpm":null}}
+THÊM	engine:6190ZLC2	power_kwm	{"cond":{"hp":450},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":330,"rating":null,"rpm":null}}
+THÊM	engine:6190ZLC2	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1000}
+THÊM	engine:6190ZLC3	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 210"}
+THÊM	engine:6190ZLC3	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:6190ZLC3	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:6190ZLC3	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":35.73}
+THÊM	engine:6190ZLC3	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":540,"rating":null,"rpm":null}}
+THÊM	engine:6190ZLC3	power_kwm	{"cond":{"hp":540},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":400,"rating":null,"rpm":null}}
+THÊM	engine:6190ZLC3	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1300}
+MẤT	engine:8190ZLC	bore_stroke	{"ids":["haifeng-taizhou","huatai-yangzhou","taihai-taizhou","vantek-jiangsu"],"suppliers":4,"unit":"mm","value":"190 × 210"}
+MẤT	engine:8190ZLC	cyl_layout	{"ids":["haifeng-taizhou","huatai-yangzhou","taihai-taizhou","vantek-jiangsu"],"suppliers":4,"value":"inline"}
+MẤT	engine:8190ZLC	cylinders	{"ids":["haifeng-taizhou","huatai-yangzhou","liangzi-yangzhou","taihai-taizhou","vantek-jiangsu"],"suppliers":5,"value":8}
+THÊM	engine:8190ZLC	bore_stroke	{"ids":["haifeng-taizhou","huatai-yangzhou","jichai","taihai-taizhou","vantek-jiangsu"],"maker":true,"suppliers":5,"unit":"mm","value":"190 × 210"}
+THÊM	engine:8190ZLC	cyl_layout	{"ids":["haifeng-taizhou","huatai-yangzhou","jichai","taihai-taizhou","vantek-jiangsu"],"maker":true,"suppliers":5,"value":"inline"}
+THÊM	engine:8190ZLC	cylinders	{"ids":["haifeng-taizhou","huatai-yangzhou","jichai","liangzi-yangzhou","taihai-taizhou","vantek-jiangsu"],"maker":true,"suppliers":6,"value":8}
+THÊM	engine:8190ZLC	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":47.63}
+THÊM	engine:8190ZLC	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":980,"rating":null,"rpm":null}}
+THÊM	engine:8190ZLC	power_kwm	{"cond":{"hp":980},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":720,"rating":null,"rpm":null}}
+THÊM	engine:8190ZLC	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1450}
+THÊM	engine:8190ZLC1	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 210"}
+THÊM	engine:8190ZLC1	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:8190ZLC1	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":8}
+THÊM	engine:8190ZLC1	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":47.63}
+THÊM	engine:8190ZLC1	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":816,"rating":null,"rpm":null}}
+THÊM	engine:8190ZLC1	power_kwm	{"cond":{"hp":816},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":600,"rating":null,"rpm":null}}
+THÊM	engine:8190ZLC1	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1200}
+THÊM	engine:8190ZLC2	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 210"}
+THÊM	engine:8190ZLC2	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:8190ZLC2	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":8}
+THÊM	engine:8190ZLC2	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":47.63}
+THÊM	engine:8190ZLC2	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":680,"rating":null,"rpm":null}}
+THÊM	engine:8190ZLC2	power_kwm	{"cond":{"hp":680},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":500,"rating":null,"rpm":null}}
+THÊM	engine:8190ZLC2	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1000}
+THÊM	engine:8190ZLC3	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 210"}
+THÊM	engine:8190ZLC3	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:8190ZLC3	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":8}
+THÊM	engine:8190ZLC3	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":47.63}
+THÊM	engine:8190ZLC3	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":884,"rating":null,"rpm":null}}
+THÊM	engine:8190ZLC3	power_kwm	{"cond":{"hp":884},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":650,"rating":null,"rpm":null}}
+THÊM	engine:8190ZLC3	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1300}
+THÊM	engine:8L2632	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"260 × 320"}
+THÊM	engine:8L2632	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:8L2632	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":8}
+THÊM	engine:8L2632	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":136}
+THÊM	engine:8L2632	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":3782,"rating":null,"rpm":null}}
+THÊM	engine:8L2632	power_kwm	{"cond":{"hp":3782},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":2780,"rating":null,"rpm":null}}
+THÊM	engine:8L2632	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1000}
+THÊM	engine:9L2632	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"260 × 320"}
+THÊM	engine:9L2632	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:9L2632	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":9}
+THÊM	engine:9L2632	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":153}
+THÊM	engine:9L2632	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":4259,"rating":null,"rpm":null}}
+THÊM	engine:9L2632	power_kwm	{"cond":{"hp":4259},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":3130,"rating":null,"rpm":null}}
+THÊM	engine:9L2632	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1000}
+THÊM	engine:A12V190ZLC1	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 215"}
+THÊM	engine:A12V190ZLC1	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"V"}
+THÊM	engine:A12V190ZLC1	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":12}
+THÊM	engine:A12V190ZLC1	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":73.15}
+THÊM	engine:A12V190ZLC1	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1225,"rating":null,"rpm":null}}
+THÊM	engine:A12V190ZLC1	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1470,"rating":null,"rpm":null}}
+THÊM	engine:A12V190ZLC1	power_kwm	{"cond":{"hp":1470},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":1080,"rating":null,"rpm":null}}
+THÊM	engine:A12V190ZLC1	power_kwm	{"cond":{"hp":1225},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":900,"rating":null,"rpm":null}}
+THÊM	engine:A12V190ZLC1	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1200}
+THÊM	engine:A12V190ZLC1	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1350}
+THÊM	engine:A12V190ZLC2	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 215"}
+THÊM	engine:A12V190ZLC2	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"V"}
+THÊM	engine:A12V190ZLC2	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":12}
+THÊM	engine:A12V190ZLC2	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":73.15}
+THÊM	engine:A12V190ZLC2	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1100,"rating":null,"rpm":null}}
+THÊM	engine:A12V190ZLC2	power_kwm	{"cond":{"hp":1100},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":810,"rating":null,"rpm":null}}
+THÊM	engine:A12V190ZLC2	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1000}
+THÊM	engine:AS6190ZLC2	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 275"}
+THÊM	engine:AS6190ZLC2	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:AS6190ZLC2	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:AS6190ZLC2	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":46.78}
+THÊM	engine:AS6190ZLC2	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1361,"rating":null,"rpm":null}}
+THÊM	engine:AS6190ZLC2	power_kwm	{"cond":{"hp":1361},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":1000,"rating":null,"rpm":null}}
+THÊM	engine:AS6190ZLC2	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1200}
+THÊM	engine:AS8190ZLC2	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 275"}
+THÊM	engine:AS8190ZLC2	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:AS8190ZLC2	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":8}
+THÊM	engine:AS8190ZLC2	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":62.38}
+THÊM	engine:AS8190ZLC2	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1796,"rating":null,"rpm":null}}
+THÊM	engine:AS8190ZLC2	power_kwm	{"cond":{"hp":1796},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":1320,"rating":null,"rpm":null}}
+THÊM	engine:AS8190ZLC2	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1200}
+THÊM	engine:B6190ZLC	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 210"}
+THÊM	engine:B6190ZLC	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:B6190ZLC	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:B6190ZLC	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":35.73}
+THÊM	engine:B6190ZLC	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":610,"rating":null,"rpm":null}}
+THÊM	engine:B6190ZLC	power_kwm	{"cond":{"hp":610},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":450,"rating":null,"rpm":null}}
+THÊM	engine:B6190ZLC	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1450}
+THÊM	engine:B6190ZLC1	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 210"}
+THÊM	engine:B6190ZLC1	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:B6190ZLC1	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:B6190ZLC1	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":35.73}
+THÊM	engine:B6190ZLC1	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":540,"rating":null,"rpm":null}}
+THÊM	engine:B6190ZLC1	power_kwm	{"cond":{"hp":540},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":400,"rating":null,"rpm":null}}
+THÊM	engine:B6190ZLC1	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1200}
+THÊM	engine:B6190ZLC2	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 210"}
+THÊM	engine:B6190ZLC2	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:B6190ZLC2	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:B6190ZLC2	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":35.73}
+THÊM	engine:B6190ZLC2	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":450,"rating":null,"rpm":null}}
+THÊM	engine:B6190ZLC2	power_kwm	{"cond":{"hp":450},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":330,"rating":null,"rpm":null}}
+THÊM	engine:B6190ZLC2	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1000}
+THÊM	engine:B6190ZLC3	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 210"}
+THÊM	engine:B6190ZLC3	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:B6190ZLC3	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:B6190ZLC3	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":35.73}
+THÊM	engine:B6190ZLC3	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":540,"rating":null,"rpm":null}}
+THÊM	engine:B6190ZLC3	power_kwm	{"cond":{"hp":540},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":400,"rating":null,"rpm":null}}
+THÊM	engine:B6190ZLC3	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1300}
+THÊM	engine:C6190ZLC	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 230"}
+THÊM	engine:C6190ZLC	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:C6190ZLC	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:C6190ZLC	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":39.13}
+THÊM	engine:C6190ZLC	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":748,"rating":null,"rpm":null}}
+THÊM	engine:C6190ZLC	power_kwm	{"cond":{"hp":748},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":550,"rating":null,"rpm":null}}
+THÊM	engine:C6190ZLC	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1350}
+THÊM	engine:C6190ZLC1	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 230"}
+THÊM	engine:C6190ZLC1	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:C6190ZLC1	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:C6190ZLC1	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":39.13}
+THÊM	engine:C6190ZLC1	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":667,"rating":null,"rpm":null}}
+THÊM	engine:C6190ZLC1	power_kwm	{"cond":{"hp":667},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":490,"rating":null,"rpm":null}}
+THÊM	engine:C6190ZLC1	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1200}
+THÊM	engine:C6190ZLC2	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 230"}
+THÊM	engine:C6190ZLC2	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:C6190ZLC2	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:C6190ZLC2	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":39.13}
+THÊM	engine:C6190ZLC2	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":544,"rating":null,"rpm":null}}
+THÊM	engine:C6190ZLC2	power_kwm	{"cond":{"hp":544},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":400,"rating":null,"rpm":null}}
+THÊM	engine:C6190ZLC2	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1000}
+THÊM	engine:C6190ZLC3	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 230"}
+THÊM	engine:C6190ZLC3	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:C6190ZLC3	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:C6190ZLC3	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":39.13}
+THÊM	engine:C6190ZLC3	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":721,"rating":null,"rpm":null}}
+THÊM	engine:C6190ZLC3	power_kwm	{"cond":{"hp":721},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":530,"rating":null,"rpm":null}}
+THÊM	engine:C6190ZLC3	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1300}
+THÊM	engine:C8190ZLC	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 230"}
+THÊM	engine:C8190ZLC	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:C8190ZLC	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":8}
+THÊM	engine:C8190ZLC	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":52.17}
+THÊM	engine:C8190ZLC	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":735,"rating":null,"rpm":null}}
+THÊM	engine:C8190ZLC	power_kwm	{"cond":{"hp":735},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":540,"rating":null,"rpm":null}}
+THÊM	engine:C8190ZLC	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1000}
+THÊM	engine:C8190ZLC1	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 230"}
+THÊM	engine:C8190ZLC1	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:C8190ZLC1	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":8}
+THÊM	engine:C8190ZLC1	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":52.17}
+THÊM	engine:C8190ZLC1	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":884,"rating":null,"rpm":null}}
+THÊM	engine:C8190ZLC1	power_kwm	{"cond":{"hp":884},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":650,"rating":null,"rpm":null}}
+THÊM	engine:C8190ZLC1	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1200}
+THÊM	engine:C8190ZLC2	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 230"}
+THÊM	engine:C8190ZLC2	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:C8190ZLC2	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":8}
+THÊM	engine:C8190ZLC2	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":52.17}
+THÊM	engine:C8190ZLC2	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":952,"rating":null,"rpm":null}}
+THÊM	engine:C8190ZLC2	power_kwm	{"cond":{"hp":952},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":700,"rating":null,"rpm":null}}
+THÊM	engine:C8190ZLC2	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1300}
+THÊM	engine:C8190ZLC3	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 230"}
+THÊM	engine:C8190ZLC3	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:C8190ZLC3	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":8}
+THÊM	engine:C8190ZLC3	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":52.17}
+THÊM	engine:C8190ZLC3	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1000,"rating":null,"rpm":null}}
+THÊM	engine:C8190ZLC3	power_kwm	{"cond":{"hp":1000},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":735,"rating":null,"rpm":null}}
+THÊM	engine:C8190ZLC3	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1350}
+THÊM	engine:G12V190ZLC1	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 210"}
+THÊM	engine:G12V190ZLC1	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"V"}
+THÊM	engine:G12V190ZLC1	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":12}
+THÊM	engine:G12V190ZLC1	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1020,"rating":null,"rpm":null}}
+THÊM	engine:G12V190ZLC1	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1360,"rating":null,"rpm":null}}
+THÊM	engine:G12V190ZLC1	power_kwm	{"cond":{"hp":1360},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":1000,"rating":null,"rpm":null}}
+THÊM	engine:G12V190ZLC1	power_kwm	{"cond":{"hp":1020},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":750,"rating":null,"rpm":null}}
+THÊM	engine:G12V190ZLC1	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1200}
+THÊM	engine:G12V190ZLC1	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1450}
+THÊM	engine:G12V190ZLC2	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 210"}
+THÊM	engine:G12V190ZLC2	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"V"}
+THÊM	engine:G12V190ZLC2	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":12}
+THÊM	engine:G12V190ZLC2	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":71.45}
+THÊM	engine:G12V190ZLC2	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":844,"rating":null,"rpm":null}}
+THÊM	engine:G12V190ZLC2	power_kwm	{"cond":{"hp":844},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":620,"rating":null,"rpm":null}}
+THÊM	engine:G12V190ZLC2	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1000}
+THÊM	engine:G12V190ZLC3	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 210"}
+THÊM	engine:G12V190ZLC3	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"V"}
+THÊM	engine:G12V190ZLC3	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":12}
+THÊM	engine:G12V190ZLC3	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":71.45}
+THÊM	engine:G12V190ZLC3	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1102,"rating":null,"rpm":null}}
+THÊM	engine:G12V190ZLC3	power_kwm	{"cond":{"hp":1102},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":810,"rating":null,"rpm":null}}
+THÊM	engine:G12V190ZLC3	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1300}
+THÊM	engine:G12V190ZLDT1	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 210"}
+THÊM	engine:G12V190ZLDT1	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"V"}
+THÊM	engine:G12V190ZLDT1	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":12}
+THÊM	engine:G12V190ZLDT1	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":71.5}
+THÊM	engine:G12V190ZLDT1	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1200}
+THÊM	engine:G12V190ZLDT1	starting	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"Electric start"}
+THÊM	engine:G6190ZLC	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 210"}
+THÊM	engine:G6190ZLC	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:G6190ZLC	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:G6190ZLC	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":735,"rating":null,"rpm":null}}
+THÊM	engine:G6190ZLC	power_kwm	{"cond":{"hp":735},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":540,"rating":null,"rpm":null}}
+THÊM	engine:G6190ZLC	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1450}
+THÊM	engine:G6190ZLC1	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 210"}
+THÊM	engine:G6190ZLC1	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:G6190ZLC1	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:G6190ZLC1	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":35.37}
+THÊM	engine:G6190ZLC1	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":612,"rating":null,"rpm":null}}
+THÊM	engine:G6190ZLC1	power_kwm	{"cond":{"hp":612},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":450,"rating":null,"rpm":null}}
+THÊM	engine:G6190ZLC1	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1200}
+THÊM	engine:G6190ZLC2	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 210"}
+THÊM	engine:G6190ZLC2	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:G6190ZLC2	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:G6190ZLC2	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":35.37}
+THÊM	engine:G6190ZLC2	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":517,"rating":null,"rpm":null}}
+THÊM	engine:G6190ZLC2	power_kwm	{"cond":{"hp":517},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":380,"rating":null,"rpm":null}}
+THÊM	engine:G6190ZLC2	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1000}
+THÊM	engine:G6190ZLC3	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 210"}
+THÊM	engine:G6190ZLC3	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:G6190ZLC3	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:G6190ZLC3	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":35.37}
+THÊM	engine:G6190ZLC3	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":653,"rating":null,"rpm":null}}
+THÊM	engine:G6190ZLC3	power_kwm	{"cond":{"hp":653},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":480,"rating":null,"rpm":null}}
+THÊM	engine:G6190ZLC3	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1300}
+THÊM	engine:H12V190ZLC	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 215"}
+THÊM	engine:H12V190ZLC	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"V"}
+THÊM	engine:H12V190ZLC	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":12}
+THÊM	engine:H12V190ZLC	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":2286,"rating":null,"rpm":null}}
+THÊM	engine:H12V190ZLC	power_kwm	{"cond":{"hp":2286},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":1680,"rating":null,"rpm":null}}
+THÊM	engine:H12V190ZLC	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1450}
+THÊM	engine:H12V190ZLC1	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 215"}
+THÊM	engine:H12V190ZLC1	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"V"}
+THÊM	engine:H12V190ZLC1	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":12}
+THÊM	engine:H12V190ZLC1	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":73.15}
+THÊM	engine:H12V190ZLC1	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1891,"rating":null,"rpm":null}}
+THÊM	engine:H12V190ZLC1	power_kwm	{"cond":{"hp":1891},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":1390,"rating":null,"rpm":null}}
+THÊM	engine:H12V190ZLC1	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1200}
+THÊM	engine:H12V190ZLC2	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 215"}
+THÊM	engine:H12V190ZLC2	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"V"}
+THÊM	engine:H12V190ZLC2	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":12}
+THÊM	engine:H12V190ZLC2	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":73.15}
+THÊM	engine:H12V190ZLC2	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1578,"rating":null,"rpm":null}}
+THÊM	engine:H12V190ZLC2	power_kwm	{"cond":{"hp":1578},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":1160,"rating":null,"rpm":null}}
+THÊM	engine:H12V190ZLC2	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1000}
+THÊM	engine:H12V190ZLC3	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 215"}
+THÊM	engine:H12V190ZLC3	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"V"}
+THÊM	engine:H12V190ZLC3	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":12}
+THÊM	engine:H12V190ZLC3	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":73.15}
+THÊM	engine:H12V190ZLC3	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":2041,"rating":null,"rpm":null}}
+THÊM	engine:H12V190ZLC3	power_kwm	{"cond":{"hp":2041},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":1500,"rating":null,"rpm":null}}
+THÊM	engine:H12V190ZLC3	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1300}
+THÊM	engine:H16V190ZLC	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 215"}
+THÊM	engine:H16V190ZLC	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"V"}
+THÊM	engine:H16V190ZLC	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":16}
+THÊM	engine:H16V190ZLC1	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 215"}
+THÊM	engine:H16V190ZLC1	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"V"}
+THÊM	engine:H16V190ZLC1	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":16}
+THÊM	engine:H16V190ZLC1	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":97.53}
+THÊM	engine:H16V190ZLC1	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":2476,"rating":null,"rpm":null}}
+THÊM	engine:H16V190ZLC1	power_kwm	{"cond":{"hp":2476},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":1820,"rating":null,"rpm":null}}
+THÊM	engine:H16V190ZLC1	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1200}
+THÊM	engine:H16V190ZLC2	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 215"}
+THÊM	engine:H16V190ZLC2	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"V"}
+THÊM	engine:H16V190ZLC2	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":16}
+THÊM	engine:H16V190ZLC2	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":97.53}
+THÊM	engine:H16V190ZLC2	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":2068,"rating":null,"rpm":null}}
+THÊM	engine:H16V190ZLC2	power_kwm	{"cond":{"hp":2068},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":1520,"rating":null,"rpm":null}}
+THÊM	engine:H16V190ZLC2	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1000}
+THÊM	engine:H16V190ZLC3	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 215"}
+THÊM	engine:H16V190ZLC3	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"V"}
+THÊM	engine:H16V190ZLC3	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":16}
+THÊM	engine:H16V190ZLC3	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":97.53}
+THÊM	engine:H16V190ZLC3	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":2694,"rating":null,"rpm":null}}
+THÊM	engine:H16V190ZLC3	power_kwm	{"cond":{"hp":2694},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":1980,"rating":null,"rpm":null}}
+THÊM	engine:H16V190ZLC3	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1300}
+THÊM	engine:H16V190ZLT1	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 215"}
+THÊM	engine:H16V190ZLT1	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"V"}
+THÊM	engine:H16V190ZLT1	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":16}
+THÊM	engine:H16V190ZLT1	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":97.53}
+THÊM	engine:H16V190ZLT1	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1200}
+THÊM	engine:H16V190ZLT1	starting	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"Gas/Electric start"}
+THÊM	engine:H8L190ZLC1	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 215"}
+THÊM	engine:H8L190ZLC1	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:H8L190ZLC1	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":8}
+THÊM	engine:H8L190ZLC1	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":48.77}
+THÊM	engine:H8L190ZLC1	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1129,"rating":null,"rpm":null}}
+THÊM	engine:H8L190ZLC1	power_kwm	{"cond":{"hp":1129},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":830,"rating":null,"rpm":null}}
+THÊM	engine:H8L190ZLC1	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1200}
+THÊM	engine:H8L190ZLC2	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 215"}
+THÊM	engine:H8L190ZLC2	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:H8L190ZLC2	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":8}
+THÊM	engine:H8L190ZLC2	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":48.77}
+THÊM	engine:H8L190ZLC2	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":952,"rating":null,"rpm":null}}
+THÊM	engine:H8L190ZLC2	power_kwm	{"cond":{"hp":952},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":700,"rating":null,"rpm":null}}
+THÊM	engine:H8L190ZLC2	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1000}
+THÊM	engine:H8L190ZLC3	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 215"}
+THÊM	engine:H8L190ZLC3	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:H8L190ZLC3	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":8}
+THÊM	engine:H8L190ZLC3	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":48.77}
+THÊM	engine:H8L190ZLC3	power_kwm	{"cond":{"hp":1245},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":900,"rating":null,"rpm":null}}
+THÊM	engine:H8L190ZLC3	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1300}
+THÊM	engine:L12V190ZLC1	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 255"}
+THÊM	engine:L12V190ZLC1	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"V"}
+THÊM	engine:L12V190ZLC1	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":12}
+THÊM	engine:L12V190ZLC2	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 255"}
+THÊM	engine:L12V190ZLC2	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"V"}
+THÊM	engine:L12V190ZLC2	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":12}
+THÊM	engine:L12V190ZLC2	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":86.72}
+THÊM	engine:L12V190ZLC2	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1361,"rating":null,"rpm":null}}
+THÊM	engine:L12V190ZLC2	power_kwm	{"cond":{"hp":1361},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":1000,"rating":null,"rpm":null}}
+THÊM	engine:L12V190ZLC2	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1000}
+THÊM	engine:L6190ZLC	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":43.38}
+THÊM	engine:L6190ZLC1	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 255"}
+THÊM	engine:L6190ZLC1	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:L6190ZLC1	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:L6190ZLC1	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":43.38}
+THÊM	engine:L6190ZLC1	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1020,"rating":null,"rpm":null}}
+THÊM	engine:L6190ZLC1	power_kwm	{"cond":{"hp":1020},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":750,"rating":null,"rpm":null}}
+THÊM	engine:L6190ZLC1	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1200}
+THÊM	engine:L6190ZLC2	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 255"}
+THÊM	engine:L6190ZLC2	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:L6190ZLC2	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:L6190ZLC2	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":43.38}
+THÊM	engine:L6190ZLC2	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":850,"rating":null,"rpm":null}}
+THÊM	engine:L6190ZLC2	power_kwm	{"cond":{"hp":850},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":625,"rating":null,"rpm":null}}
+THÊM	engine:L6190ZLC2	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1000}
+THÊM	engine:L8190ZLC1	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 255"}
+THÊM	engine:L8190ZLC1	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:L8190ZLC1	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":8}
+THÊM	engine:L8190ZLC1	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":57.84}
+THÊM	engine:L8190ZLC1	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1361,"rating":null,"rpm":null}}
+THÊM	engine:L8190ZLC1	power_kwm	{"cond":{"hp":1361},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":1000,"rating":null,"rpm":null}}
+THÊM	engine:L8190ZLC1	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1200}
+THÊM	engine:L8190ZLC2	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":57.84}
+THÊM	engine:S6190ZLC1	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 275"}
+THÊM	engine:S6190ZLC1	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:S6190ZLC1	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:S6190ZLC2	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 275"}
+THÊM	engine:S6190ZLC2	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:S6190ZLC2	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:S6190ZLC2	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":46.78}
+THÊM	engine:S6190ZLC2	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1020,"rating":null,"rpm":null}}
+THÊM	engine:S6190ZLC2	power_kwm	{"cond":{"hp":1020},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":750,"rating":null,"rpm":null}}
+THÊM	engine:S6190ZLC2	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1000}
+THÊM	engine:S6190ZLC4	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":46.78}
+THÊM	engine:S6190ZLC5	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 275"}
+THÊM	engine:S6190ZLC5	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:S6190ZLC5	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":6}
+THÊM	engine:S6190ZLC5	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":46.78}
+THÊM	engine:S6190ZLC5	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1122,"rating":null,"rpm":null}}
+THÊM	engine:S6190ZLC5	power_kwm	{"cond":{"hp":1122},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":825,"rating":null,"rpm":null}}
+THÊM	engine:S6190ZLC5	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1100}
+THÊM	engine:S6190ZLC7	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":46.78}
+THÊM	engine:S8190ZLC1	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 275"}
+THÊM	engine:S8190ZLC1	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:S8190ZLC1	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":8}
+THÊM	engine:S8190ZLC2	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 275"}
+THÊM	engine:S8190ZLC2	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:S8190ZLC2	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":8}
+THÊM	engine:S8190ZLC2	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":62.38}
+THÊM	engine:S8190ZLC2	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1361,"rating":null,"rpm":null}}
+THÊM	engine:S8190ZLC2	power_kwm	{"cond":{"hp":1361},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":1000,"rating":null,"rpm":null}}
+THÊM	engine:S8190ZLC2	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1000}
+THÊM	engine:S8190ZLC4	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":62.38}
+THÊM	engine:S8190ZLC5	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 275"}
+THÊM	engine:S8190ZLC5	cyl_layout	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"inline"}
+THÊM	engine:S8190ZLC5	cylinders	{"ids":["jichai"],"maker":true,"suppliers":1,"value":8}
+THÊM	engine:S8190ZLC5	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":62.38}
+THÊM	engine:S8190ZLC5	power_hp	{"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"hp","value":{"hp":1497,"rating":null,"rpm":null}}
+THÊM	engine:S8190ZLC5	power_kwm	{"cond":{"hp":1497},"ids":["jichai"],"maker":true,"missing":["speed"],"suppliers":1,"unit":"kW","value":{"kwm":1100,"rating":null,"rpm":null}}
+THÊM	engine:S8190ZLC5	speed	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"rpm","value":1100}
+THÊM	engine:S8190ZLC7	displacement	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"L","value":62.38}
