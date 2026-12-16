@@ -1,0 +1,5 @@
+- 2026-12-16 01:05 UTC — XONG việc easygen-2-dong (tách 2 dòng ghép hai cột tờ Woodward n1004, `dc_supply` easYgen-600 / 800 đủ câu).
+- PR nháp #1797, nhánh `claude/easygen-2-dong`, đầu nhánh 097e47d4, CI xanh (suppliers, server). Không merge.
+- Đo: chỉ 6 fact + 2 giá trị `dc_supply` của easYgen-600 / 800 đổi; bản chuẩn BĐK 154 doc không đổi; top 30 main ↔ nhánh giống từng byte.
+- Báo cáo: `nghiem-thu/easygen-2-dong.md`. Câu hỏi: `cau-hoi/easygen-2-dong.md` (C1 không chặn: tờ chị em n1001).
+- Không bị chặn việc nào; ảnh trang PDF không xem được trên cloud (woodward.com 403), thứ tự cột lấy từ tệp nguồn + tờ chị em.
