@@ -263,7 +263,7 @@ test("máy tính 1280: bộ lọc tab Động cơ 3 dòng, đủ mọi ô, khôn
   // thêm một dòng (phông DejaVu của CI: "Khởi động" xuống dòng 4) — giữ mức cũ tối đa 4 dòng. So tâm dọc của ô.
   const check = async (maxLines, exact) => {
     const boxes = await page.locator("#catBody .lkfilt > *").evaluateAll((xs) => xs.filter((x) => x.offsetParent).map((x) => { const r = x.getBoundingClientRect(); return { mid: Math.round(r.top + r.height / 2), left: r.left, right: r.right }; }));
-    expect(boxes.length).toBe(18); // ô tìm, hãng, thương hiệu, nơi SX, tổ máy cần, tần số, sắp xếp, tỉ số nén, công suất động cơ (loc-dong-co-cs), 8 ô chọn, dòng đếm; ô "Thông số" bỏ (dong-co-loc-gon)
+    expect(boxes.length).toBe(19); // ô Loại (may-tau-phan-loai C6), ô tìm, hãng, thương hiệu, nơi SX, tổ máy cần, tần số, sắp xếp, tỉ số nén, công suất động cơ (loc-dong-co-cs), 8 ô chọn, dòng đếm; ô "Thông số" bỏ (dong-co-loc-gon)
     const mids = boxes.map((b) => b.mid).sort((a, b) => a - b), n = mids.filter((m, i) => i === 0 || m - mids[i - 1] > 4).length;
     if (exact) expect(n).toBe(maxLines); else expect(n).toBeLessThanOrEqual(maxLines);
     const wrap = await page.locator("#catBody .lkfilt").boundingBox();
