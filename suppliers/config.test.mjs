@@ -110,11 +110,11 @@ test("suppliers: unknown ids are dropped, a row must be the supplier's own and n
   assert.equal(problems.length, 2);
 });
 
-test("at most 8 configurations (Khoa 2026-11-17) and 3 suppliers each are kept", () => {
-  const r = base(); r.configs = Array.from({ length: 12 }, (_, i) => ({ ...base().configs[0], rank: i + 1, suppliers: Array(5).fill({ supplierId: "s", n: 101, line: row.line }) }));
+test("at most 8 configurations (Khoa 2026-11-17) and 5 suppliers each (Khoa 2026-12-16, was 3) are kept", () => {
+  const r = base(); r.configs = Array.from({ length: 12 }, (_, i) => ({ ...base().configs[0], rank: i + 1, suppliers: Array(7).fill({ supplierId: "s", n: 101, line: row.line }) }));
   const { result } = check(r, { hsmtText: hsmt, suppliers: sup, readWeb });
   assert.equal(result.configs.length, 8);
-  assert.equal(result.configs[0].suppliers.length, 3);
+  assert.equal(result.configs[0].suppliers.length, 5);
 });
 
 test("internet finds become supplier records with renumbered, saved sources", () => {
