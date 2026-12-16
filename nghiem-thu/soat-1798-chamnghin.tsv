@@ -1,0 +1,41 @@
+n	dòng PDF (số dòng chữ)	dòng nguyên văn đầu	genset	động cơ	đọc ra	kW/kVA	kết quả
+5001	257	| ZEUS G1000PO | 1.125 | 1.035 | 4008-TAG2A | 1500	ZEUS G1000PO	4008-TAG2A	{"standby":{"kVA":1125},"prime":{"kVA":1035}}	LTP/PRP kVA 1.09	nguyên văn có trong chữ PDF
+5001	259	| ZEUS G1150PO | 1.250 | 1.130 | 4008-30TAG3 | 1500	ZEUS G1150PO	4008-30TAG3	{"standby":{"kVA":1250},"prime":{"kVA":1130}}	LTP/PRP kVA 1.11	nguyên văn có trong chữ PDF
+5001	261	| ZEUS G1260PO | 1.350 | 1.253 | 4012-46TWG2A | 1500	ZEUS G1260PO	4012-46TWG2A	{"standby":{"kVA":1350},"prime":{"kVA":1253}}	LTP/PRP kVA 1.08	nguyên văn có trong chữ PDF
+5001	263	| ZEUS G1500PO | 1.656 | 1.505 | 4012-46TAG2A | 1500	ZEUS G1500PO	4012-46TAG2A	{"standby":{"kVA":1656},"prime":{"kVA":1505}}	LTP/PRP kVA 1.10	nguyên văn có trong chữ PDF
+5001	265	| ZEUS G1700PO | 1.875 | 1.705 | 4012-46TAG3A | 1500	ZEUS G1700PO	4012-46TAG3A	{"standby":{"kVA":1875},"prime":{"kVA":1705}}	LTP/PRP kVA 1.10	nguyên văn có trong chữ PDF
+5001	267	| ZEUS G2000PO | 2.250 | 2.000 | 4016-61TRG2 | 1500	ZEUS G2000PO	4016-61TRG2	{"standby":{"kVA":2250},"prime":{"kVA":2000}}	LTP/PRP kVA 1.13	nguyên văn có trong chữ PDF
+5001	269	| ZEUS G2250PO | 2.500 | 2.250 | 4016-61TRG3 | 1500	ZEUS G2250PO	4016-61TRG3	{"standby":{"kVA":2500},"prime":{"kVA":2250}}	LTP/PRP kVA 1.11	nguyên văn có trong chữ PDF
+5001	358	| EXTREME G1000PS | 1.125 | 1.035 | 4008-TAG2A | 1500	EXTREME G1000PS	4008-TAG2A	{"standby":{"kVA":1125},"prime":{"kVA":1035}}	LTP/PRP kVA 1.09	nguyên văn có trong chữ PDF
+5001	360	| EXTREME G1150PS | 1.250 | 1.130 | 4008-30TAG3 | 1500	EXTREME G1150PS	4008-30TAG3	{"standby":{"kVA":1250},"prime":{"kVA":1130}}	LTP/PRP kVA 1.11	nguyên văn có trong chữ PDF
+5001	362	| EXTREME G1260PS | 1.350 | 1.253 | 4012-46TWG2A | 1500	EXTREME G1260PS	4012-46TWG2A	{"standby":{"kVA":1350},"prime":{"kVA":1253}}	LTP/PRP kVA 1.08	nguyên văn có trong chữ PDF
+5001	364	| EXTREME G1500PS | 1.656 | 1.505 | 4012-46TAG2A | 1500	EXTREME G1500PS	4012-46TAG2A	{"standby":{"kVA":1656},"prime":{"kVA":1505}}	LTP/PRP kVA 1.10	nguyên văn có trong chữ PDF
+5001	366	| EXTREME G1700PS | 1.875 | 1.705 | 4012-46TAG3A | 1500	EXTREME G1700PS	4012-46TAG3A	{"standby":{"kVA":1875},"prime":{"kVA":1705}}	LTP/PRP kVA 1.10	nguyên văn có trong chữ PDF
+5001	568	| ZEUS G1010CO | 1.100 | 1.000 | KTA38G14 | 1500 diesel | 12 | 37800 |	ZEUS G1010CO	KTA38G14	{"standby":{"kVA":1100},"prime":{"kVA":1000}}	LTP/PRP kVA 1.10	nguyên văn có trong chữ PDF
+5001	569	| ZEUS G1250CO | 1.350 | 1.260 | KTA50G3 | 1500 diesel | 16 | 50300 | 	ZEUS G1250CO	KTA50G3	{"standby":{"kVA":1350},"prime":{"kVA":1260}}	LTP/PRP kVA 1.07	nguyên văn có trong chữ PDF
+5001	590	| EXTREME G1010CS | 1.100 | 1.000 | KTA38G14 | 1500	EXTREME G1010CS	KTA38G14	{"standby":{"kVA":1100},"prime":{"kVA":1000}}	LTP/PRP kVA 1.10	nguyên văn có trong chữ PDF
+5001	592	| EXTREME G1250CS | 1.350 | 1.260 | KTA50G3 | 1500	EXTREME G1250CS	KTA50G3	{"standby":{"kVA":1350},"prime":{"kVA":1260}}	LTP/PRP kVA 1.07	nguyên văn có trong chữ PDF
+5001	1165	| ZEUS G1000BO | 1.100 | 1.000 | 12M26G1100/5 | 1500	ZEUS G1000BO	12M26G1100/5	{"standby":{"kVA":1100},"prime":{"kVA":1000}}	LTP/PRP kVA 1.10	nguyên văn có trong chữ PDF
+5001	1167	| ZEUS G1150BO | 1.250 | 1.150 | 12M33G1250/5 | 1500	ZEUS G1150BO	12M33G1250/5	{"standby":{"kVA":1250},"prime":{"kVA":1150}}	LTP/PRP kVA 1.09	nguyên văn có trong chữ PDF
+5001	1169	| ZEUS G1250BO | 1.350 | 1.250 | 12M33G1400/5 | 1500	ZEUS G1250BO	12M33G1400/5	{"standby":{"kVA":1350},"prime":{"kVA":1250}}	LTP/PRP kVA 1.08	nguyên văn có trong chữ PDF
+5001	1171	| ZEUS G1500BO | 1.650 | 1.500 | 12M33G1650/5 | 1500	ZEUS G1500BO	12M33G1650/5	{"standby":{"kVA":1650},"prime":{"kVA":1500}}	LTP/PRP kVA 1.10	nguyên văn có trong chữ PDF
+5001	1173	| ZEUS G1700BO | 1.900 | 1.750 | 16M33G1900/5 | 1500	ZEUS G1700BO	16M33G1900/5	{"standby":{"kVA":1900},"prime":{"kVA":1750}}	LTP/PRP kVA 1.09	nguyên văn có trong chữ PDF
+5001	1176	| ZEUS G2000BO | 2.250 | 2.080 | 20M33G2250/5 | 1500	ZEUS G2000BO	20M33G2250/5	{"standby":{"kVA":2250},"prime":{"kVA":2080}}	LTP/PRP kVA 1.08	nguyên văn có trong chữ PDF
+5001	1178	| ZEUS G2500BO | 2.750 | 2.500 | 12M55G2750/5 | 1500	ZEUS G2500BO	12M55G2750/5	{"standby":{"kVA":2750},"prime":{"kVA":2500}}	LTP/PRP kVA 1.10	nguyên văn có trong chữ PDF
+5001	1263	| PLATINUM G1000BS | 1.100 | 1.000 | 12M26G1100/5 | 1500	PLATINUM G1000BS	12M26G1100/5	{"standby":{"kVA":1100},"prime":{"kVA":1000}}	LTP/PRP kVA 1.10	nguyên văn có trong chữ PDF
+5001	1265	| EXTREME G1150BS | 1.250 | 1.150 | 12M33G1250/5 | 1500	EXTREME G1150BS	12M33G1250/5	{"standby":{"kVA":1250},"prime":{"kVA":1150}}	LTP/PRP kVA 1.09	nguyên văn có trong chữ PDF
+5001	1267	| EXTREME G1250BS | 1.350 | 1.250 | 12M33G1400/5 | 1500	EXTREME G1250BS	12M33G1400/5	{"standby":{"kVA":1350},"prime":{"kVA":1250}}	LTP/PRP kVA 1.08	nguyên văn có trong chữ PDF
+5001	1269	| EXTREME G1500BS | 1.650 | 1.500 | 12M33G1650/5 | 1500	EXTREME G1500BS	12M33G1650/5	{"standby":{"kVA":1650},"prime":{"kVA":1500}}	LTP/PRP kVA 1.10	nguyên văn có trong chữ PDF
+5001	1316	| EXPERT G900DSO | 1.000 | 910 | DP222CC | 1500 diesel | 12 | 21927 | 	EXPERT G900DSO	DP222CC	{"standby":{"kVA":1000},"prime":{"kVA":910}}	LTP/PRP kVA 1.10	nguyên văn có trong chữ PDF
+5002	262	| ZEUS RGU1101PO | 796 | 995 | 878 | 1.098 | 4008-TAG2	ZEUS RGU1101PO	4008-TAG2	{"prime":{"kW":796,"kVA":995},"standby":{"kW":878,"kVA":1098}}	PRP 0.80 LTP 0.80	nguyên văn có trong chữ PDF
+5002	264	| ZEUS RGU1301PO | 1.002 1.253 | 1.108 1.385 | 4012-46TWG2A	ZEUS RGU1301PO	4012-46TWG2A	{"prime":{"kW":1002,"kVA":1253},"standby":{"kW":1108,"kVA":1385}}	PRP 0.80 LTP 0.80	nguyên văn có trong chữ PDF
+5002	266	| ZEUS GU1601PO | 1.208 1.510 | 1.329 1.661 | 4012-46TAG2A	ZEUS GU1601PO	4012-46TAG2A	{"prime":{"kW":1208,"kVA":1510},"standby":{"kW":1329,"kVA":1661}}	PRP 0.80 LTP 0.80	nguyên văn có trong chữ PDF
+5002	367	| EXTREME GU1101PS | 796 | 995 | 878 | 1.098 | 4008-TAG2	EXTREME GU1101PS	4008-TAG2	{"prime":{"kW":796,"kVA":995},"standby":{"kW":878,"kVA":1098}}	PRP 0.80 LTP 0.80	nguyên văn có trong chữ PDF
+5002	369	| EXTREME RGU1301PS | 1.002 1.253 | 1.108 1.385 | 4012-46TWG2A	EXTREME RGU1301PS	4012-46TWG2A	{"prime":{"kW":1002,"kVA":1253},"standby":{"kW":1108,"kVA":1385}}	PRP 0.80 LTP 0.80	nguyên văn có trong chữ PDF
+5002	371	| EXTREME GU1601PS | 1.208 1.510 | 1.329 1.661 | 4012-46TAG2A	EXTREME GU1601PS	4012-46TAG2A	{"prime":{"kW":1208,"kVA":1510},"standby":{"kW":1329,"kVA":1661}}	PRP 0.80 LTP 0.80	nguyên văn có trong chữ PDF
+5002	682	| ZEUS | GU1001CO | 727 | 909 | 800 | 1.000 | QSK23G3	ZEUS GU1001CO	QSK23G3	{"prime":{"kW":727,"kVA":909},"standby":{"kW":800,"kVA":1000}}	PRP 0.80 LTP 0.80	nguyên văn có trong chữ PDF
+5002	684	| ZEUS | GU13011CO | 910 | 1.138 | 1.000 1.250 | KTA38G14	ZEUS GU13011CO		KHÔNG ĐỌC (model GU13011CO: số 13011 không khớp công suất, tác giả để bỏ)		nguyên văn có trong chữ PDF
+5002	686	| ZEUS | GU1601CO | 1.135 1.419 | 1.280 1.600 | KTA50G3	ZEUS GU1601CO	KTA50G3	{"prime":{"kW":1135,"kVA":1419},"standby":{"kW":1280,"kVA":1600}}	PRP 0.80 LTP 0.80	nguyên văn có trong chữ PDF
+5002	735	| EXTREME | GU1001CS | 727 | 909 | 800 | 1.000 | QSK23G3	EXTREME GU1001CS	QSK23G3	{"prime":{"kW":727,"kVA":909},"standby":{"kW":800,"kVA":1000}}	PRP 0.80 LTP 0.80	nguyên văn có trong chữ PDF
+5002	737	| EXTREME | GU1311CS | 910 | 1.138 | 1.000 1.250 | KTA38G14	EXTREME GU1311CS	KTA38G14	{"prime":{"kW":910,"kVA":1138},"standby":{"kW":1000,"kVA":1250}}	PRP 0.80 LTP 0.80	nguyên văn có trong chữ PDF
+5002	739	| EXTREME | GU1601CS | 1.135 1.419 | 1.280 1.600 | KTA50G3	EXTREME GU1601CS	KTA50G3	{"prime":{"kW":1135,"kVA":1419},"standby":{"kW":1280,"kVA":1600}}	PRP 0.80 LTP 0.80	nguyên văn có trong chữ PDF

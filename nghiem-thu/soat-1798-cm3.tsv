@@ -1,0 +1,140 @@
+n	động cơ	ô cm3	L	số bản ghi	loại căn cứ	căn cứ
+5001	403A-11G1	1131	1.131	2	số đông NCC khác	17 NCC khác cùng mã ghi số khớp (≤2%): agestar=1.131 ; fdk-energy=1.131 ; frs-shenyang=1.131 ; genlitec=1.131 ; green-power-generators=1.131 ; hanyang-weifang=1.131 | 5 NCC ghi khác: aoke-yangzhou=1.1 ; huipu-power=2.2 ; powerco-systems=1.1 ; rise-power=1.1 ; zhengchi-power=1.1
+5001	403A-15G1	1496	1.496	2	số đông NCC khác	24 NCC khác cùng mã ghi số khớp (≤2%): agestar=1.496 ; agg-power=1.496 ; aoke-yangzhou=1.5 ; cgm-italia=1.496 ; depco-power=1.496 ; fdk-energy=1.496 | 2 NCC ghi khác: hanyang-weifang=1.131 ; huipu-power=2.2
+5001	403A-15G2	1496	1.496	1	số đông NCC khác	29 NCC khác cùng mã ghi số khớp (≤2%): agestar=1.496 ; aoke-yangzhou=1.5 ; cgm-italia=1.496 ; depco-power=1.496 ; fdk-energy=1.496 ; genlitec=1.496 | 2 NCC ghi khác: hanyang-weifang=1.131 ; huipu-power=2.2
+5001	404A-22G1	2216	2.216	1	số đông NCC khác	30 NCC khác cùng mã ghi số khớp (≤2%): agestar=2.216 ; aoke-yangzhou=2.2 ; cgm-italia=2.216 ; comappower=2.216 ; depco-power=2.216 ; fdk-energy=2.216
+5001	1103A-33G	3300	3.3	2	số đông NCC khác	40 NCC khác cùng mã ghi số khớp (≤2%): agestar=3.3 ; aoke-yangzhou=3.3 ; cgm-italia=3.3 ; depco-power=3.3 ; fdk-energy=3.3 ; frs-shenyang=3.3
+5001	1103A-33TG1	3300	3.3	2	số đông NCC khác	46 NCC khác cùng mã ghi số khớp (≤2%): agestar=3.3 ; agg-power=3.3 ; aoke-yangzhou=3.3 ; cgm-italia=3.3 ; comappower=3.3 ; depco-power=3.3
+5001	1103A-33TG2	3300	3.3	3	số đông NCC khác	41 NCC khác cùng mã ghi số khớp (≤2%): agestar=3.3 ; agg-power=3.3 ; aoke-yangzhou=3.3 ; cgm-italia=3.3 ; depco-power=3.3 ; endress-stromerzeuger=3.3
+5001	1104A-44TG2	4400	4.4	3	số đông NCC khác	40 NCC khác cùng mã ghi số khớp (≤2%): agestar=4.4 ; agg-power=4.4 ; aoke-yangzhou=4.4 ; bdadl-shanghai=4.4 ; cgm-italia=4.41 ; depco-power=4.4
+5001	1104C-44TAG2	4400	4.4	3	số đông NCC khác	44 NCC khác cùng mã ghi số khớp (≤2%): agestar=4.41 ; agg-power=4.4 ; aoke-yangzhou=4.4 ; bdadl-shanghai=4.4 ; cgm-italia=4.41 ; comappower=4.41 | 1 NCC ghi khác: liangzi-yangzhou=12.6
+5001	1106A-70TG1	7010	7.01	2	số đông NCC khác	37 NCC khác cùng mã ghi số khớp (≤2%): agestar=7.01 ; agg-power=7.01 ; aoke-yangzhou=7.01 ; cgm-italia=7.01 ; depco-power=7.01 ; fdk-energy=7.01 | 3 NCC ghi khác: bdadl-shanghai=6.6 ; jinjia-power=5.65 ; liangzi-yangzhou=12.6
+5001	1106A-70TAG2	7010	7.01	2	số đông NCC khác	39 NCC khác cùng mã ghi số khớp (≤2%): agg-power=7.01 ; bdadl-shanghai=7.01 ; cgm-italia=7.01 ; depco-power=7.01 ; fdk-energy=7.01 ; frs-shenyang=7.01 | 2 NCC ghi khác: aoke-yangzhou=6.6 ; zhengchi-power=6.6
+5001	1106A-70TAG3	7010	7.01	2	số đông NCC khác	37 NCC khác cùng mã ghi số khớp (≤2%): agg-power=7.01 ; bdadl-shanghai=7.01 ; cgm-italia=7.01 ; depco-power=7.01 ; fdk-energy=7.01 ; frs-shenyang=7.01 | 2 NCC ghi khác: aoke-yangzhou=6.6 ; zhengchi-power=6.6
+5001	1106A-70TAG4	7010	7.01	2	số đông NCC khác	38 NCC khác cùng mã ghi số khớp (≤2%): agg-power=7.01 ; bdadl-shanghai=7.01 ; cgm-italia=7.01 ; comappower=7.01 ; fdk-energy=7.01 ; frs-shenyang=7.01 | 2 NCC ghi khác: aoke-yangzhou=9.7 ; zhengchi-power=9.7
+5001	1206A-E70TTAG3	7010	7.01	1	số đông NCC khác	22 NCC khác cùng mã ghi số khớp (≤2%): cgm-italia=7.01 ; depco-power=7.01 ; frs-shenyang=7.01 ; genlitec=7.01 ; gfe-power=7.01 ; green-power-generators=7.01
+5001	1506A-E88TAG5	8800	8.8	2	số đông NCC khác	28 NCC khác cùng mã ghi số khớp (≤2%): aoke-yangzhou=8.8 ; cgm-italia=8.8 ; comappower=8.8 ; depco-power=8.8 ; fdk-energy=8.8 ; fukangsi-yangzhou=8.8 | 1 NCC ghi khác: huipu-power=7.01
+5001	2206A-E13TAG2	12500	12.5	2	số đông NCC khác	10 NCC khác cùng mã ghi số khớp (≤2%): agestar=12.5 ; cgm-italia=12.5 ; gb-power=12.5 ; genlitec=12.5 ; legapower=12.5 ; mingbang-mbkl=12.5
+5001	2206A-E13TAG3	12500	12.5	2	số đông NCC khác	11 NCC khác cùng mã ghi số khớp (≤2%): agestar=12.5 ; cgm-italia=12.5 ; gb-power=12.5 ; genlitec=12.5 ; gfe-power=12.5 ; green-power-generators=12.5
+5001	2806A-E18TAG1A	18100	18.1	2	số đông NCC khác	13 NCC khác cùng mã ghi số khớp (≤2%): agestar=18.1 ; cgm-italia=18.1 ; gb-power=18.1 ; gfe-power=18.1 ; green-power-generators=18.13 ; jlmech-wuhan=18.1
+5001	2806A-E18TAG2	18130	18.13	2	số đông NCC khác	40 NCC khác cùng mã ghi số khớp (≤2%): agestar=18.1 ; aoke-yangzhou=18.1 ; bdadl-shanghai=18 ; cgm-italia=18.1 ; fdk-energy=18.13 ; frs-shenyang=18.13
+5001	4006-23TAG2A	22900	22.9	1	số đông NCC khác	39 NCC khác cùng mã ghi số khớp (≤2%): agestar=22.921 ; agg-power=22.92 ; aoke-yangzhou=22.9/22.92 ; bdadl-shanghai=23 ; depco-power=22.921 ; fdk-energy=22.92
+5001	4006-23TAG3A	22900	22.9	2	số đông NCC khác	43 NCC khác cùng mã ghi số khớp (≤2%): agestar=22.921 ; agg-power=22.92 ; aoke-yangzhou=22.9/22.92 ; bdadl-shanghai=23 ; cgm-italia=22.921 ; depco-power=22.921/22.92
+5001	4008-TAG2A	30560	30.56	2	số đông NCC khác	33 NCC khác cùng mã ghi số khớp (≤2%): agestar=30.561 ; aoke-yangzhou=30.561/30.6 ; bdadl-shanghai=30.56 ; cgm-italia=30.561 ; comappower=30.561 ; fukangsi-yangzhou=30.5/30.56
+5001	4012-46TWG2A	45840	45.84	2	số đông NCC khác	42 NCC khác cùng mã ghi số khớp (≤2%): agestar=45.842 ; aoke-yangzhou=45.842/45.8 ; bdadl-shanghai=45.84 ; cgm-italia=45.842 ; depco-power=45.842 ; fdk-energy=45.84
+5001	4012-46TAG2A	45840	45.84	2	số đông NCC khác	44 NCC khác cùng mã ghi số khớp (≤2%): agestar=45.842 ; agg-power=45.842 ; aoke-yangzhou=45.842/45.8 ; bdadl-shanghai=45.84 ; cgm-italia=45.842 ; depco-power=45.842
+5001	4012-46TAG3A	45840	45.84	2	số đông NCC khác	43 NCC khác cùng mã ghi số khớp (≤2%): agestar=45.842 ; agg-power=45.842 ; aoke-yangzhou=45.842/45.8 ; bdadl-shanghai=45.84 ; cgm-italia=45.842 ; depco-power=45.842
+5001	4016-61TRG2	61120	61.12	1	số đông NCC khác	11 NCC khác cùng mã ghi số khớp (≤2%): hanyang-weifang=61.123 ; jlmech-wuhan=61.1 ; kangwo-guangdong=61.1 ; mpmc-powertech=61.123 ; pauway-tianjin=61.123 ; powerco-systems=61.1
+5001	4016-61TRG3	61120	61.12	1	số đông NCC khác	42 NCC khác cùng mã ghi số khớp (≤2%): agestar=61.123 ; agg-power=61.123 ; aoke-yangzhou=61.123/61.2 ; bdadl-shanghai=61.12 ; cgm-italia=61.123 ; comappower=61.123
+5001	403A-15G2	1500	1.5	1	số đông NCC khác	29 NCC khác cùng mã ghi số khớp (≤2%): agestar=1.496 ; aoke-yangzhou=1.5 ; cgm-italia=1.496 ; depco-power=1.496 ; fdk-energy=1.496 ; genlitec=1.496 | 2 NCC ghi khác: hanyang-weifang=1.131 ; huipu-power=2.2
+5001	404A-22G1	2220	2.22	1	số đông NCC khác	30 NCC khác cùng mã ghi số khớp (≤2%): agestar=2.216 ; aoke-yangzhou=2.2 ; cgm-italia=2.216 ; comappower=2.216 ; depco-power=2.216 ; fdk-energy=2.216
+5001	NEF45AM2	4500	4.5	2	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive) + tecnogen=4.5
+5001	R38MSNS01.55A02	3760	3.76	2	số đông NCC khác	2 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=3.76 ; powerpack=3.76
+5001	NEF45SM1A	4500	4.5	4	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive) + tecnogen=4.5
+5001	R38MSNS01.66A02	3760	3.76	4	số đông NCC khác	2 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=3.76 ; powerpack=3.76
+5001	NEF45SM3	4500	4.5	2	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive) + tecnogen=4.5
+5001	NEF45TM3	4500	4.5	5	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive) + tecnogen=4.5
+5001	NEF67TM4	6700	6.7	4	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive) + tecnogen=6.7
+5001	NEF67TM7	6700	6.7	2	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive) + tecnogen=6.7
+5001	NEF67TE8P	6700	6.7	3	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive)
+5001	CURSOR87TE4	8700	8.7	2	số đông NCC khác	3 NCC khác cùng mã ghi số khớp (≤2%): depco-power=8.7 ; green-power-generators=8.7 ; tecnogen=8.7
+5001	CURSOR13TE2A	12900	12.9	2	số đông NCC khác	2 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=12.88 ; tecnogen=12.9
+5001	CURSOR13TE3A	12900	12.9	2	số đông NCC khác	2 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=12.88 ; tecnogen=12.9
+5001	CURSOR13TE7W	12900	12.9	2	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive) + green-power-generators=12.88
+5001	CURSOR16TE1W	15900	15.9	2	số đông NCC khác	2 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=15.9 ; tecnogen=15.9
+5001	KTA38G14	37800	37.8	2	số đông NCC khác	2 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=37.8 ; tecnogen=37.8
+5001	KTA50G3	50300	50.3	2	số đông NCC khác	43 NCC khác cùng mã ghi số khớp (≤2%): agestar=50.3 ; aoke-yangzhou=50.3 ; aosif=50.3/50 ; bdadl-shanghai=50 ; cgm-italia=50.3 ; comappower=50.3 | 1 NCC ghi khác: mingbang-mbkl=37.8
+5001	3029DFU20	2900	2.9	2	tờ hãng	john-deere-power/2001.md ("M 2.9L / 4.5L / 6.8L" cạnh mã)
+5001	3029TFU20	2900	2.9	2	tờ hãng	john-deere-power/2001.md ("M 2.9L / 4.5L / 6.8L" cạnh mã)
+5001	4045TFU20	4500	4.5	2	tờ hãng	john-deere-power/2001.md ("M 2.9L / 4.5L / 6.8L" cạnh mã)
+5001	4045HFU20	4500	4.5	4	tờ hãng	john-deere-power/2001.md ("M 2.9L / 4.5L / 6.8L" cạnh mã)
+5001	6068HFU20	6800	6.8	3	tờ hãng	john-deere-power/2001.md ("M 2.9L / 4.5L / 6.8L" cạnh mã)
+5001	BF4M2012C	4040	4.04	2	số đông NCC khác	4 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=4.038 ; kanpor-fuan=4.04 ; weiman-fujian=4.03 ; wintpower=4.03/4.04
+5001	BF4M1013EC	4764	4.764	2	số đông NCC khác	4 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=4.764 ; kanpor-fuan=4.764 ; weiman-fujian=4.764 ; wintpower=4.76
+5001	BF4M1013FC	4764	4.764	2	số đông NCC khác	11 NCC khác cùng mã ghi số khớp (≤2%): depco-power=4.76 ; genlitec=4.76 ; green-power-generators=4.764 ; kanpor-fuan=4.764 ; keypower=4.76 ; legapower=4.764/7.15
+5001	BF6M1013EC	7150	7.15	2	số đông NCC khác	5 NCC khác cùng mã ghi số khớp (≤2%): genlitec=7.15 ; green-power-generators=7.146 ; kanpor-fuan=7.146 ; weiman-fujian=7.146 ; wintpower=7.15
+5001	TAD1342GE-B	12780	12.78	1	số đông NCC khác	5 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=12.78 ; kangwo-guangdong=12.78 ; lees-power=12.78 ; tecnogen=12.78 ; tellhow-power=12.78 | 1 NCC ghi khác: bdadl-shanghai=12.1
+5001	TAD1343GE-B	12780	12.78	1	số đông NCC khác	5 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=12.78 ; kangwo-guangdong=12.78 ; lees-power=12.78 ; tecnogen=12.78 ; tellhow-power=12.78 | 1 NCC ghi khác: bdadl-shanghai=12.3
+5001	TAD1344GE-B	12780	12.78	1	số đông NCC khác	5 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=12.78 ; kangwo-guangdong=12.78 ; lees-power=12.78 ; tecnogen=12.78 ; tellhow-power=12.78 | 1 NCC ghi khác: bdadl-shanghai=12.1
+5001	TAD1345GE-B	12780	12.78	1	số đông NCC khác	5 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=12.78 ; kangwo-guangdong=12.78 ; lees-power=12.78 ; tecnogen=12.78 ; tellhow-power=12.78
+5001	TAD1642GE-B	16120	16.12	1	số đông NCC khác	5 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=16.12 ; kangwo-guangdong=16.12 ; lees-power=16.12 ; tecnogen=16.12 ; tellhow-power=16.12
+5001	TWD1644GE	16120	16.12	1	số đông NCC khác	7 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=16.12 ; kangwo-guangdong=16.12 ; keypower=16.12 ; lees-power=16.12 ; powerzoo=16.12 ; tecnogen=16.12
+5001	TWD1645GE	16120	16.12	1	số đông NCC khác	10 NCC khác cùng mã ghi số khớp (≤2%): bdadl-shanghai=16.12 ; frs-shenyang=16.12 ; green-power-generators=16.12 ; kangwo-guangdong=16.12 ; keypower=16.12 ; lees-power=16.12
+5001	TWD1744GE	17260	17.26	1	số đông NCC khác	4 NCC khác cùng mã ghi số khớp (≤2%): kaihua-genset=17.26 ; lees-power=17.26 ; tecnogen=17.26 ; tellhow-power=17.26
+5001	KDI1903M	1860	1.86	1	số đông NCC khác	2 NCC khác cùng mã ghi số khớp (≤2%): keypower=1.861 ; tecnogen=1.861
+5001	KDI2504M	2480	2.48	1	số đông NCC khác	2 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=2.482 ; tecnogen=2.482
+5001	4M06G4D0/S	2300	2.3	2	tờ hãng	baudouin/108.md "Total Displacement (L): 2.3" (trang 4M06) + green-power-generators=2.3
+5001	4M06G8D0/S	2300	2.3	4	tờ hãng	baudouin/108.md "Total Displacement (L): 2.3" (trang 4M06) + green-power-generators=2.3
+5001	4M06G10D0/S	2300	2.3	2	tờ hãng	baudouin/108.md "Total Displacement (L): 2.3" (trang 4M06) + green-power-generators=2.3
+5001	4M10G4D0/S	4090	4.09	4	tờ hãng	baudouin/1008.md "Displacement (L) | 4.1" (làm tròn 4,09) + green-power-generators=4.087
+5001	4M10G110/5	4090	4.09	2	số đông NCC khác	7 NCC khác cùng mã ghi số khớp (≤2%): depco-power=4.088 ; kaihua-genset=4.087 ; keypower=4.1 ; powerzoo=4.1 ; voltgent=4.087 ; waeta-fujian=4.08
+5001	6M11G2D0/S	6750	6.75	2	tờ hãng	baudouin/101.md & 111.md "Total Displacement (L): 6,75" + green-power-generators=6.75
+5001	6M11G4D0/S	6750	6.75	3	tờ hãng	baudouin/101.md & 111.md "Total Displacement (L): 6,75" + green-power-generators=6.75
+5001	6M16G220/5	9730	9.73	2	số đông NCC khác	7 NCC khác cùng mã ghi số khớp (≤2%): depco-power=9.726 ; kaihua-genset=9.726 ; keypower=9.726 ; koten-power=9.72 ; powerzoo=9.726 ; voltgent=9.726
+5001	6M16G250/5	9730	9.73	2	số đông NCC khác	5 NCC khác cùng mã ghi số khớp (≤2%): depco-power=9.726 ; keypower=9.726 ; powerzoo=9.726 ; voltgent=9.726 ; waeta-fujian=9.73
+5001	DP222CC	21927	21.927	1	số đông NCC khác	9 NCC khác cùng mã ghi số khớp (≤2%): aosif=21.9 ; depco-power=21.927 ; green-power-generators=21.927 ; lees-power=21.9/21.927 ; mecca-power=21.9 ; mpmc-powertech=21.927
+5001	DP158LC	14618	14.618	1	số đông NCC khác	14 NCC khác cùng mã ghi số khớp (≤2%): aoke-yangzhou=14.618 ; aosif=14.6/14.618 ; comappower=14.6 ; depco-power=14.618/14.62 ; haifeng-taizhou=14.618 ; jet-power=14.6
+5001	DP158LD	14618	14.618	1	số đông NCC khác	17 NCC khác cùng mã ghi số khớp (≤2%): aoke-yangzhou=14.618 ; aosif=14.6/14.618 ; depco-power=14.618/14.62 ; green-power-generators=14.618 ; haifeng-taizhou=14.618 ; jet-power=14.6
+5001	DP180LB	18273	18.273	1	số đông NCC khác	15 NCC khác cùng mã ghi số khớp (≤2%): aoke-yangzhou=18.237 ; depco-power=18.273/18.27 ; haifeng-taizhou=18.273 ; jet-power=18.3 ; jianghao-genset=18.3 ; lees-power=18.273
+5001	DP222LC	21927	21.927	1	số đông NCC khác	17 NCC khác cùng mã ghi số khớp (≤2%): aoke-yangzhou=21.927 ; aosif=21.9 ; comappower=21.9 ; depco-power=21.927 ; green-power-generators=21.927 ; haifeng-taizhou=21.927
+5001	1106D-E70TAG3	7010	7.01	1	số đông NCC khác	7 NCC khác cùng mã ghi số khớp (≤2%): hanyang-weifang=7 ; kangwo-guangdong=7.01 ; lees-power=7.01 ; legapower=7.01 ; pauway-tianjin=7.01 ; rise-power=7
+5001	NEF45SM1F	4500	4.5	3	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive) + tecnogen=4.5
+5001	NEF45TE1P	4500	4.5	3	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive)
+5001	NEF45TE2P	4500	4.5	2	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive)
+5001	NEF67TE1PV	6700	6.7	2	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive)
+5001	NEF67TE3PV	6700	6.7	2	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive)
+5001	CURSOR87TE1PV	8700	8.7	2	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive)
+5002	403A-15G1	1496	1.496	3	số đông NCC khác	24 NCC khác cùng mã ghi số khớp (≤2%): agestar=1.496 ; agg-power=1.496 ; aoke-yangzhou=1.5 ; cgm-italia=1.496 ; depco-power=1.496 ; fdk-energy=1.496 | 2 NCC ghi khác: hanyang-weifang=1.131 ; huipu-power=2.2
+5002	403A-15G2	1496	1.496	6	số đông NCC khác	29 NCC khác cùng mã ghi số khớp (≤2%): agestar=1.496 ; aoke-yangzhou=1.5 ; cgm-italia=1.496 ; depco-power=1.496 ; fdk-energy=1.496 ; genlitec=1.496 | 2 NCC ghi khác: hanyang-weifang=1.131 ; huipu-power=2.2
+5002	1103A-33G	3300	3.3	2	số đông NCC khác	40 NCC khác cùng mã ghi số khớp (≤2%): agestar=3.3 ; aoke-yangzhou=3.3 ; cgm-italia=3.3 ; depco-power=3.3 ; fdk-energy=3.3 ; frs-shenyang=3.3
+5002	1103A-33TG1	3300	3.3	2	số đông NCC khác	46 NCC khác cùng mã ghi số khớp (≤2%): agestar=3.3 ; agg-power=3.3 ; aoke-yangzhou=3.3 ; cgm-italia=3.3 ; comappower=3.3 ; depco-power=3.3
+5002	1103A-33TG2	3300	3.3	3	số đông NCC khác	41 NCC khác cùng mã ghi số khớp (≤2%): agestar=3.3 ; agg-power=3.3 ; aoke-yangzhou=3.3 ; cgm-italia=3.3 ; depco-power=3.3 ; endress-stromerzeuger=3.3
+5002	1104A-44TG2	4400	4.4	3	số đông NCC khác	40 NCC khác cùng mã ghi số khớp (≤2%): agestar=4.4 ; agg-power=4.4 ; aoke-yangzhou=4.4 ; bdadl-shanghai=4.4 ; cgm-italia=4.41 ; depco-power=4.4
+5002	1104C-44TAG2	4400	4.4	3	số đông NCC khác	44 NCC khác cùng mã ghi số khớp (≤2%): agestar=4.41 ; agg-power=4.4 ; aoke-yangzhou=4.4 ; bdadl-shanghai=4.4 ; cgm-italia=4.41 ; comappower=4.41 | 1 NCC ghi khác: liangzi-yangzhou=12.6
+5002	1106A-70TG1	7010	7.01	2	số đông NCC khác	37 NCC khác cùng mã ghi số khớp (≤2%): agestar=7.01 ; agg-power=7.01 ; aoke-yangzhou=7.01 ; cgm-italia=7.01 ; depco-power=7.01 ; fdk-energy=7.01 | 3 NCC ghi khác: bdadl-shanghai=6.6 ; jinjia-power=5.65 ; liangzi-yangzhou=12.6
+5002	1106A-70TAG2	7010	7.01	2	số đông NCC khác	39 NCC khác cùng mã ghi số khớp (≤2%): agg-power=7.01 ; bdadl-shanghai=7.01 ; cgm-italia=7.01 ; depco-power=7.01 ; fdk-energy=7.01 ; frs-shenyang=7.01 | 2 NCC ghi khác: aoke-yangzhou=6.6 ; zhengchi-power=6.6
+5002	1106A-70TAG3	7010	7.01	2	số đông NCC khác	37 NCC khác cùng mã ghi số khớp (≤2%): agg-power=7.01 ; bdadl-shanghai=7.01 ; cgm-italia=7.01 ; depco-power=7.01 ; fdk-energy=7.01 ; frs-shenyang=7.01 | 2 NCC ghi khác: aoke-yangzhou=6.6 ; zhengchi-power=6.6
+5002	1206A-E70TTAG3	7010	7.01	2	số đông NCC khác	22 NCC khác cùng mã ghi số khớp (≤2%): cgm-italia=7.01 ; depco-power=7.01 ; frs-shenyang=7.01 ; genlitec=7.01 ; gfe-power=7.01 ; green-power-generators=7.01
+5002	1506A-E88TAG5	8800	8.8	2	số đông NCC khác	28 NCC khác cùng mã ghi số khớp (≤2%): aoke-yangzhou=8.8 ; cgm-italia=8.8 ; comappower=8.8 ; depco-power=8.8 ; fdk-energy=8.8 ; fukangsi-yangzhou=8.8 | 1 NCC ghi khác: huipu-power=7.01
+5002	2206A-E13TAG2	12500	12.5	2	số đông NCC khác	10 NCC khác cùng mã ghi số khớp (≤2%): agestar=12.5 ; cgm-italia=12.5 ; gb-power=12.5 ; genlitec=12.5 ; legapower=12.5 ; mingbang-mbkl=12.5
+5002	2206D-E13TAG3	12500	12.5	2	số đông NCC khác	9 NCC khác cùng mã ghi số khớp (≤2%): hanyang-weifang=12.5 ; jianghao-genset=12.5 ; kaihua-genset=12.5 ; kangwo-guangdong=12.5 ; lees-power=12.5 ; mpmc-powertech=12.5
+5002	2506A-E15TAG1	15200	15.2	2	số đông NCC khác	7 NCC khác cùng mã ghi số khớp (≤2%): cgm-italia=15.2 ; genlitec=15.2 ; green-power-generators=15.2 ; legapower=15.2 ; powerco-systems=15.2 ; powerpack=15.2
+5002	2506C-E15TAG3	15200	15.2	2	số đông NCC khác	8 NCC khác cùng mã ghi số khớp (≤2%): genlitec=15.2 ; jianghao-genset=15.2 ; kaihua-genset=15.2 ; lees-power=15.2 ; legapower=15.2 ; mpmc-powertech=15.2
+5002	4006-23TAG2A	22920	22.92	2	số đông NCC khác	39 NCC khác cùng mã ghi số khớp (≤2%): agestar=22.921 ; agg-power=22.92 ; aoke-yangzhou=22.9/22.92 ; bdadl-shanghai=23 ; depco-power=22.921 ; fdk-energy=22.92
+5002	4006-23TAG3A	22920	22.92	2	số đông NCC khác	43 NCC khác cùng mã ghi số khớp (≤2%): agestar=22.921 ; agg-power=22.92 ; aoke-yangzhou=22.9/22.92 ; bdadl-shanghai=23 ; cgm-italia=22.921 ; depco-power=22.921/22.92
+5002	4008-TAG2	30560	30.56	2	số đông NCC khác	17 NCC khác cùng mã ghi số khớp (≤2%): fdk-energy=30.56 ; frs-shenyang=30.6 ; genlitec=30.6 ; jet-power=30.561 ; jianghao-genset=30.5 ; jlmech-wuhan=30.5
+5002	2506C-E15TAG4	15200	15.2	1	số đông NCC khác	5 NCC khác cùng mã ghi số khớp (≤2%): kaihua-genset=15.2 ; legapower=15.2 ; mpmc-powertech=15.2 ; voltgent=15.2 ; wintpower=15.2
+5002	4012-46TWG2A	45840	45.84	1	số đông NCC khác	42 NCC khác cùng mã ghi số khớp (≤2%): agestar=45.842 ; aoke-yangzhou=45.842/45.8 ; bdadl-shanghai=45.84 ; cgm-italia=45.842 ; depco-power=45.842 ; fdk-energy=45.84
+5002	4012-46TAG2A	45840	45.84	1	số đông NCC khác	44 NCC khác cùng mã ghi số khớp (≤2%): agestar=45.842 ; agg-power=45.842 ; aoke-yangzhou=45.842/45.8 ; bdadl-shanghai=45.84 ; cgm-italia=45.842 ; depco-power=45.842
+5002	NEF45SM1A	4500	4.5	3	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive) + tecnogen=4.5
+5002	NEF45SM3	4500	4.5	2	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive) + tecnogen=4.5
+5002	NEF45TM2A	4500	4.5	2	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive) + tecnogen=4.5
+5002	NEF45TM3	4500	4.5	2	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive) + tecnogen=4.5
+5002	NEF67SM1	6700	6.7	2	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive) + tecnogen=6.7
+5002	NEF67TM4	6700	6.7	2	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive) + tecnogen=6.7
+5002	NEF67TM7	6700	6.7	2	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive) + tecnogen=6.7
+5002	NEF67TE8P	6700	6.7	1	tờ hãng	fpt-industrial/1001.md (cột "Cilindrata in litri" của bảng G-Drive)
+5002	CURSOR87TE4	8700	8.7	2	số đông NCC khác	3 NCC khác cùng mã ghi số khớp (≤2%): depco-power=8.7 ; green-power-generators=8.7 ; tecnogen=8.7
+5002	CURSOR13TE2A	12900	12.9	2	số đông NCC khác	2 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=12.88 ; tecnogen=12.9
+5002	CURSOR13TE3A	12900	12.9	2	số đông NCC khác	2 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=12.88 ; tecnogen=12.9
+5002	CURSOR16TE1W	15900	15.9	2	số đông NCC khác	2 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=15.9 ; tecnogen=15.9
+5002	KTA50G3	50000	50	2	số đông NCC khác	43 NCC khác cùng mã ghi số khớp (≤2%): agestar=50.3 ; aoke-yangzhou=50.3 ; aosif=50.3/50 ; bdadl-shanghai=50 ; cgm-italia=50.3 ; comappower=50.3 | 1 NCC ghi khác: mingbang-mbkl=37.8
+5002	KTA38G14	37800	37.8	1	số đông NCC khác	2 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=37.8 ; tecnogen=37.8
+5002	3029DFU20	2900	2.9	2	tờ hãng	john-deere-power/2001.md ("M 2.9L / 4.5L / 6.8L" cạnh mã)
+5002	3029TFU20	2900	2.9	2	tờ hãng	john-deere-power/2001.md ("M 2.9L / 4.5L / 6.8L" cạnh mã)
+5002	3029HFU20	2900	2.9	2	tờ hãng	john-deere-power/2001.md ("M 2.9L / 4.5L / 6.8L" cạnh mã)
+5002	4045TFU20	4500	4.5	2	tờ hãng	john-deere-power/2001.md ("M 2.9L / 4.5L / 6.8L" cạnh mã)
+5002	4045HFU20	4500	4.5	2	tờ hãng	john-deere-power/2001.md ("M 2.9L / 4.5L / 6.8L" cạnh mã)
+5002	6068HFU20	6800	6.8	3	tờ hãng	john-deere-power/2001.md ("M 2.9L / 4.5L / 6.8L" cạnh mã)
+5002	BF4M2012C	4040	4.04	2	số đông NCC khác	4 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=4.038 ; kanpor-fuan=4.04 ; weiman-fujian=4.03 ; wintpower=4.03/4.04
+5002	BF4M1013EC	4760	4.76	2	số đông NCC khác	4 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=4.764 ; kanpor-fuan=4.764 ; weiman-fujian=4.764 ; wintpower=4.76
+5002	BF4M1013FC	4760	4.76	2	số đông NCC khác	11 NCC khác cùng mã ghi số khớp (≤2%): depco-power=4.76 ; genlitec=4.76 ; green-power-generators=4.764 ; kanpor-fuan=4.764 ; keypower=4.76 ; legapower=4.764/7.15
+5002	TAD1342GE	12780	12.78	1	số đông NCC khác	7 NCC khác cùng mã ghi số khớp (≤2%): aoke-yangzhou=12.78 ; huipu-power=12.78 ; kaihua-genset=12.78 ; keypower=12.78 ; lees-power=12.78 ; powerzoo=12.78
+5002	TAD1344GE	12780	12.78	1	số đông NCC khác	9 NCC khác cùng mã ghi số khớp (≤2%): aoke-yangzhou=12.78 ; fukangsi-yangzhou=12.78 ; huipu-power=12.78 ; kaihua-genset=12.78 ; keypower=12.78 ; lees-power=12.78 | 3 NCC ghi khác: bdadl-shanghai=12.13 ; huatai-yangzhou=12.13 ; liangzi-yangzhou=12.13
+5002	TAD1641GE	16120	16.12	1	số đông NCC khác	14 NCC khác cùng mã ghi số khớp (≤2%): aoke-yangzhou=16.12 ; bdadl-shanghai=16.12 ; fukangsi-yangzhou=16.12 ; huatai-yangzhou=16.12 ; huipu-power=16.12 ; kaihua-genset=16.12
+5002	TAD1642GE	16120	16.12	1	số đông NCC khác	14 NCC khác cùng mã ghi số khớp (≤2%): aoke-yangzhou=16.12 ; bdadl-shanghai=16.12 ; fukangsi-yangzhou=16.12 ; huatai-yangzhou=16.12 ; huipu-power=16.12 ; kaihua-genset=16.12
+5002	TWD1645GE	16120	16.12	1	số đông NCC khác	10 NCC khác cùng mã ghi số khớp (≤2%): bdadl-shanghai=16.12 ; frs-shenyang=16.12 ; green-power-generators=16.12 ; kangwo-guangdong=16.12 ; keypower=16.12 ; lees-power=16.12
+5002	KDW1404	1370	1.37	3	số đông NCC khác	2 NCC khác cùng mã ghi số khớp (≤2%): keypower=1.372 ; tecnogen=1.372
+5002	KDI1903M	1860	1.86	3	số đông NCC khác	2 NCC khác cùng mã ghi số khớp (≤2%): keypower=1.861 ; tecnogen=1.861
+5002	KDI2504M	2480	2.48	3	số đông NCC khác	2 NCC khác cùng mã ghi số khớp (≤2%): green-power-generators=2.482 ; tecnogen=2.482
+5002	KDI2504TM	2480	2.48	2	số đông NCC khác	2 NCC khác cùng mã ghi số khớp (≤2%): keypower=2.482 ; tecnogen=2.482

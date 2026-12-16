@@ -1,0 +1,81 @@
+lượt	dấu	dòng	điểm	giải thích
+IB2200004914#0	+	agg-fuzhou|DP054CB|||H188E6|188/150|170/136|DP054CB|HYUNDAI	main 153 nhánh 153	E: ranh top 30 (dòng cuối nhường / nhận chỗ trong cùng lượt)
+IB2200004914#0	-	genmac|6068HFU20|GAMMAG180JO200182	main 159 nhánh ∅	C: genmac ra do ô dung tích / xi lanh MỚI (luật HSMT áp lên số mới)
+IB2300077135#0	+	genmac|16M33G1900/5||ZEUSG1700BO|1900	main ∅ nhánh 340	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2300077135#0	-	voltgent|16M33G1900/5|||VB19005|1900|1520|1750|1400|BAUDOUIN|16M33G1900/5|[EN][RU][ES][PT]	main 340 nhánh 340	D: NCC khác cùng động cơ với dòng genmac mới, bị đẩy khỏi top 30 (trần mỗi động cơ / NCC)
+IB2300080302#0	+	genmac|12M26G1100/5||ZEUSG1000BO|1100	main ∅ nhánh 289	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2300080302#0	+	genmac|4008TAG2||ZEUSRGU1101PO|796	main ∅ nhánh 289	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2300080302#0	+	genmac|400830TAG3||ZEUSG1150PO|1250	main ∅ nhánh 276	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2300080302#0	+	genmac|KTA38G14||ZEUSG1010CO|1100	main ∅ nhánh 245	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2300080302#0	+	agg-power|KTA38G5||1000/800	main 199 nhánh 199	E: ranh top 30 (dòng cuối nhường / nhận chỗ trong cùng lượt)
+IB2300080302#0	+	green-power-generators|12M33G1250/5|||GP1260|A/B|GP1260SM/B	main 186 nhánh 186	D: NCC khác cùng động cơ vào top 30 khi dòng genmac cũ cùng động cơ ra
+IB2300080302#0	-	genmac|12M26G1100/5|ZEUSG1000BO1100100012M26G1100/51500DIESE	main 289 nhánh ∅	B: dòng bảng Tìm NCC cũ của cùng máy, bị thay bằng dòng catalogue
+IB2300080302#0	-	genmac|12M33G1250/5|ZEUSG1150BO1250115012M33G1250/51500DIESE	main 274 nhánh ∅	B: dòng bảng Tìm NCC cũ của cùng máy, bị thay bằng dòng catalogue
+IB2300080302#0	-	genesal-energy|400830TAG3||PRP/STP(KVA)1130/1250	main 236 nhánh 236	D: NCC khác cùng động cơ với dòng genmac mới, bị đẩy khỏi top 30 (trần mỗi động cơ / NCC)
+IB2300080302#0	-	green-power-generators|12M26G1100/5||GP1120A/B	main 199 nhánh 199	D: NCC khác cùng động cơ với dòng genmac mới, bị đẩy khỏi top 30 (trần mỗi động cơ / NCC)
+IB2300080302#0	-	cgm-italia|12M33G1250/5|||1150B||1150|920|1265|1012|12M33G1250/5|E|0|12|12708/948|0|B1700|10290|5000X2100X2600	main 184 nhánh 184	D: NCC khác cùng động cơ với dòng genmac mới, bị đẩy khỏi top 30 (trần mỗi động cơ / NCC)
+IB2300080302#0	-	tecnogen|KTA38G14|||CU1102TV|1100|1000|1260|1146|KTA38G14|E|12|37800|855|971|145|171,3|T|AUS7310|ACP7310|1100|	main 155 nhánh 155	D: NCC khác cùng động cơ với dòng genmac mới, bị đẩy khỏi top 30 (trần mỗi động cơ / NCC)
+IB2300230061#0	-	genmac|6068HFU20||GAMMAG150JO|170	main 170 nhánh ∅	C: genmac ra do ô dung tích / xi lanh MỚI (luật HSMT áp lên số mới)
+IB2300369012#0	+	genmac|12M26G1100/5||ZEUSG1000BO|1100	main ∅ nhánh 289	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2300369012#0	+	genmac|4008TAG2||ZEUSRGU1101PO|796	main ∅ nhánh 289	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2300369012#0	+	genmac|400830TAG3||ZEUSG1150PO|1250	main ∅ nhánh 276	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2300369012#0	+	genmac|KTA38G14||ZEUSG1010CO|1100	main ∅ nhánh 245	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2300369012#0	+	agg-power|KTA38G5||1000/800	main 199 nhánh 199	E: ranh top 30 (dòng cuối nhường / nhận chỗ trong cùng lượt)
+IB2300369012#0	+	green-power-generators|12M33G1250/5|||GP1260|A/B|GP1260SM/B	main 186 nhánh 186	D: NCC khác cùng động cơ vào top 30 khi dòng genmac cũ cùng động cơ ra
+IB2300369012#0	-	genmac|12M26G1100/5|ZEUSG1000BO1100100012M26G1100/51500DIESE	main 289 nhánh ∅	B: dòng bảng Tìm NCC cũ của cùng máy, bị thay bằng dòng catalogue
+IB2300369012#0	-	genmac|12M33G1250/5|ZEUSG1150BO1250115012M33G1250/51500DIESE	main 274 nhánh ∅	B: dòng bảng Tìm NCC cũ của cùng máy, bị thay bằng dòng catalogue
+IB2300369012#0	-	genesal-energy|400830TAG3||PRP/STP(KVA)1130/1250	main 236 nhánh 236	D: NCC khác cùng động cơ với dòng genmac mới, bị đẩy khỏi top 30 (trần mỗi động cơ / NCC)
+IB2300369012#0	-	green-power-generators|12M26G1100/5||GP1120A/B	main 199 nhánh 199	D: NCC khác cùng động cơ với dòng genmac mới, bị đẩy khỏi top 30 (trần mỗi động cơ / NCC)
+IB2300369012#0	-	cgm-italia|12M33G1250/5|||1150B||1150|920|1265|1012|12M33G1250/5|E|0|12|12708/948|0|B1700|10290|5000X2100X2600	main 184 nhánh 184	D: NCC khác cùng động cơ với dòng genmac mới, bị đẩy khỏi top 30 (trần mỗi động cơ / NCC)
+IB2300369012#0	-	tecnogen|KTA38G14|||CU1102TV|1100|1000|1260|1146|KTA38G14|E|12|37800|855|971|145|171,3|T|AUS7310|ACP7310|1100|	main 155 nhánh 155	D: NCC khác cùng động cơ với dòng genmac mới, bị đẩy khỏi top 30 (trần mỗi động cơ / NCC)
+IB2400208175#0	+	genmac|4008TAG2A||ZEUSG1000PO|1125	main ∅ nhánh 546	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2400208175#0	-	welland-power|4008TAG2A|TAL049E||53WP1100A01|1100|3|50|PERKINS|4008TAG2A|NONE|TROP|LEROYSOMER|TAL049E|VIEW	main 344 nhánh 344	D: NCC khác cùng động cơ với dòng genmac mới, bị đẩy khỏi top 30 (trần mỗi động cơ / NCC)
+IB2400362865#0	-	genmac|6068HFU20||GAMMAG150JO|170	main 159 nhánh ∅	C: genmac ra do ô dung tích / xi lanh MỚI (luật HSMT áp lên số mới)
+IB2400385050#0	+	genmac|12M55G2750/5||ZEUSG2500BO|2750	main ∅ nhánh 249	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2400385050#0	-	genmac|12M55G2750/5|ZEUSG2500BO2750250012M55G2750/51500DIESE	main 249 nhánh ∅	B: dòng bảng Tìm NCC cũ của cùng máy, bị thay bằng dòng catalogue
+IB2400446772#0	+	genmac|12M26G1100/5||ZEUSG1000BO|1100	main ∅ nhánh 229	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2400446772#0	+	genmac|4008TAG2A||ZEUSG1000PO|1125	main ∅ nhánh 226	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2400446772#0	+	genmac|400830TAG3||ZEUSG1150PO|1250	main ∅ nhánh 216	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2400446772#0	+	genmac|12M33G1250/5||ZEUSG1150BO|1250	main ∅ nhánh 214	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2400446772#0	-	genmac|12M26G1100/5|ZEUSG1000BO1100100012M26G1100/51500DIESE	main 229 nhánh ∅	B: dòng bảng Tìm NCC cũ của cùng máy, bị thay bằng dòng catalogue
+IB2400446772#0	-	genmac|12M33G1250/5|ZEUSG1150BO1250115012M33G1250/51500DIESE	main 214 nhánh ∅	B: dòng bảng Tìm NCC cũ của cùng máy, bị thay bằng dòng catalogue
+IB2400446772#0	-	aj-power|4008TAG2A|MA6014C1||AJ1100|50HZ|THREEPHASE|1500|10000|11000||4008TAG2A|MA6014C1|AJ1100PERKINS50HZ	main 179 nhánh 179	D: NCC khác cùng động cơ với dòng genmac mới, bị đẩy khỏi top 30 (trần mỗi động cơ / NCC)
+IB2400446772#0	-	agg-power|400830TAG2||1000/800	main 139 nhánh 139	E: ranh top 30 (dòng cuối nhường / nhận chỗ trong cùng lượt)
+IB2400493077#0	+	tecnogen|QSB5G3|||CU91TSX**|88|80|99|88|QSB5G3|E|4|4500|74|83|14,1|16|T|AUS7310|ACP7320|68|185|258|113|164|135	main 139 nhánh 139	E: ranh top 30 (dòng cuối nhường / nhận chỗ trong cùng lượt)
+IB2400493077#0	-	tecnogen|NEF45TE1F|||IV86TSX**|88|80|||NEF45TE1F|E|4|4500|725||129||T|AUS7310|ACP7320|68|185|258|113|164|1500	main 91 nhánh 91	E: ranh top 30 (dòng cuối nhường / nhận chỗ trong cùng lượt)
+IB2500017038#0	-	genmac|6068HFU20||GAMMAG200JO|220	main 173 nhánh ∅	C: genmac ra do ô dung tích / xi lanh MỚI (luật HSMT áp lên số mới)
+IB2500068145#0	+	genmac|401661TRG2||ZEUSG2000PO|2250	main ∅ nhánh 221	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2500068145#0	+	genmac|20M33G2250/5||ZEUSG2000BO|2250	main ∅ nhánh 217	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2500068145#0	-	genmac|401661TRG2|ZEUSG2000PO22502000	main 221 nhánh ∅	B: dòng bảng Tìm NCC cũ của cùng máy, bị thay bằng dòng catalogue
+IB2500068145#0	-	cgm-italia|S16RPTAA2|||2000MH||2000|1600|2200|1760|S16RPTAA2|E|0|16|22574/1684|319|0|B2500|14530|5800X2250X260	main 131 nhánh 131	E: ranh top 30 (dòng cuối nhường / nhận chỗ trong cùng lượt)
+IB2500249901#0	+	genmac|12M26G1100/5||ZEUSG1000BO|1100	main ∅ nhánh 349	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2500249901#0	+	genmac|12M33G1250/5||ZEUSG1150BO|1250	main ∅ nhánh 334	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2500249901#0	+	genmac|KTA38G14||ZEUSG1010CO|1100	main ∅ nhánh 245	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2500249901#0	-	genmac|12M26G1100/5|ZEUSG1000BO1100100012M26G1100/51500DIESE	main 349 nhánh ∅	B: dòng bảng Tìm NCC cũ của cùng máy, bị thay bằng dòng catalogue
+IB2500249901#0	-	genmac|12M33G1250/5|ZEUSG1150BO1250115012M33G1250/51500DIESE	main 334 nhánh ∅	B: dòng bảng Tìm NCC cũ của cùng máy, bị thay bằng dòng catalogue
+IB2500249901#1	+	genmac|20M33G2250/5||ZEUSG2000BO|2250	main ∅ nhánh 345	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2500249901#1	+	green-power-generators|QSK60G8||GP2500A/C	main 246 nhánh 246	E: ranh top 30 (dòng cuối nhường / nhận chỗ trong cùng lượt)
+IB2500249901#1	-	green-power-generators|20M33G2250/5|||GP2310|A/B|GP2310SM/B	main 256 nhánh 256	D: NCC khác cùng động cơ với dòng genmac mới, bị đẩy khỏi top 30 (trần mỗi động cơ / NCC)
+IB2500386455#0	+	geko-gemmingen|N45SM1F||ELEKTRLEISTUNG3~(KVA):60	main 95 nhánh 95	E: ranh top 30 (dòng cuối nhường / nhận chỗ trong cùng lượt)
+IB2500386455#0	-	genmac|3029HFU20||ALPHAG60JO|65	main 155 nhánh ∅	C: genmac ra do ô dung tích / xi lanh MỚI (luật HSMT áp lên số mới)
+IB2500400828#0	+	genmac|12M26G1100/5||ZEUSG1000BO|1100	main ∅ nhánh 229	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2500400828#0	+	elcos|12M26G1100/5||GEBD1120/1020SS1120125010201138BAUDOUIN12M26G1100/5W50°STAGE0E570X225X26293359006761600	main 227 nhánh 227	D: NCC khác cùng động cơ vào top 30 khi dòng genmac cũ cùng động cơ ra
+IB2500400828#0	+	genmac|400830TAG3||ZEUSG1150PO|1250	main ∅ nhánh 216	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2500400828#0	+	genmac|12M33G1250/5||ZEUSG1150BO|1250	main ∅ nhánh 214	A: dòng genmac chấm nghìn mới (≥1000 kVA)
+IB2500400828#0	-	genmac|12M26G1100/5|ZEUSG1000BO1100100012M26G1100/51500DIESE	main 229 nhánh ∅	B: dòng bảng Tìm NCC cũ của cùng máy, bị thay bằng dòng catalogue
+IB2500400828#0	-	powerco-systems|400830TAG3|||PCS1125P(PRIME)|400830TAG3|1125|900	main 216 nhánh 216	D: NCC khác cùng động cơ với dòng genmac mới, bị đẩy khỏi top 30 (trần mỗi động cơ / NCC)
+IB2500400828#0	-	elcos|12M33G1250/5||GEBD1250/1125SS12501125BAUDOUIN12M33G1250/5W50°STAGE0E650X240X2821144210006762000	main 216 nhánh 216	D: NCC khác cùng động cơ với dòng genmac mới, bị đẩy khỏi top 30 (trần mỗi động cơ / NCC)
+IB2500400828#0	-	genmac|12M33G1250/5|ZEUSG1150BO1250115012M33G1250/51500DIESE	main 214 nhánh ∅	B: dòng bảng Tìm NCC cũ của cùng máy, bị thay bằng dòng catalogue
+IB2500422009#0	đổi chỗ			F: chỉ đổi thứ tự (điểm dòng genmac đổi do ô cm3 / xi lanh mới)
+IB2500472394#0	+	tecnogen|3029TFU70|||JD36TSX*|34|30|||3029TFU70|M|3|2900|27||56||T|AUS7310|ACP7320|67|135|196|98|136|990	main 91 nhánh 91	E: ranh top 30 (dòng cuối nhường / nhận chỗ trong cùng lượt)
+IB2500472394#0	-	tecnogen|KDI2504TM|||KL33TSX|33|30|||KDI2504TM|M|4|2482|373||54||T|AUS7310|ACP7320|67|135|196|98|136|1020	main 131 nhánh 131	E: ranh top 30 (dòng cuối nhường / nhận chỗ trong cùng lượt)
+IB2500531255#1	đổi chỗ			F: chỉ đổi thứ tự (điểm dòng genmac đổi do ô cm3 / xi lanh mới)
+IB2600020985#0	+	genmac|NEF45SM1F||ALPHAG60IOE3|66	main 177 nhánh 177	A': genmac, máy có sẵn nhưng khoá dòng đổi
+IB2600020985#0	-	genmac|3029HFU20||ALPHAG60JO|65	main 155 nhánh ∅	C: genmac ra do ô dung tích / xi lanh MỚI (luật HSMT áp lên số mới)
+IB2600075436#0	đổi chỗ			F: chỉ đổi thứ tự (điểm dòng genmac đổi do ô cm3 / xi lanh mới)
+IB2600075436#1	-	genmac|6068HFU20||GAMMAG200JO|220	main 173 nhánh ∅	C: genmac ra do ô dung tích / xi lanh MỚI (luật HSMT áp lên số mới)
+IB2600092758#0	+	genmac|NEF45SM1F||ALPHAG60IOE3|66	main 177 nhánh 177	A': genmac, máy có sẵn nhưng khoá dòng đổi
+IB2600092758#0	-	genmac|3029HFU20||ALPHAG60JO|65	main 155 nhánh ∅	C: genmac ra do ô dung tích / xi lanh MỚI (luật HSMT áp lên số mới)
+IB2600112737#0	đổi chỗ			F: chỉ đổi thứ tự (điểm dòng genmac đổi do ô cm3 / xi lanh mới)
+IB2600112737#1	-	genmac|6068HFU20||GAMMAG200JO|220	main 173 nhánh ∅	C: genmac ra do ô dung tích / xi lanh MỚI (luật HSMT áp lên số mới)
+IB2600327799#1	-	genmac|6068HFU20||GAMMAG200JO|220	main 173 nhánh ∅	C: genmac ra do ô dung tích / xi lanh MỚI (luật HSMT áp lên số mới)
