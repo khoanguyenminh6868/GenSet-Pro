@@ -1,0 +1,7 @@
+- 2026-12-16 ~07:30 UTC: XONG việc C3 tecgen-to-sot (tờ một tổ máy tecgen-fujian vào modelFacts).
+- PR NHÁP #1814, nhánh `tecgen-to-sot`, đầu nhánh 979bc547409c2bb905115285937fe00264bea197 (base main 1b9a48616). Không merge.
+- Số chính: 465 tờ / 1.238 dòng nguồn; modelFacts mất 0, thêm 1.036 fact (× 2 với stdKeys); 49 mâu thuẫn tecgen giữ cả hai (cần xác nhận).
+- Kiểm: bản chuẩn 0 doc đổi, spec-diff 0 khác, test liên quan xanh trên máy; CI suppliers đang chạy lúc báo.
+- Chờ: điều phối đo top 30 trên cloud (PR đụng modelFacts).
+- Báo cáo: nghiem-thu/tecgen-to-sot.md (+ .tsv). Câu hỏi: cau-hoi/tecgen-to-sot.md (C1–C3, không chặn).
+- Worktree `wt-tecgen-1612` (nhánh) còn trên máy; xoá được khi PR xong (worktree gốc để đo đã xoá).

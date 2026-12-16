@@ -16,6 +16,7 @@
 - Test: `easygen-1600-dc.test.mjs` (mới, 4 ca) + 5 tệp liên quan chạy trên máy: 55 / 55 qua.
   - CI lượt 1 đỏ 1 ca: `spec-standard.test.mjs` "mọi raw … chứa nguyên văn". `raw` của mục ghép (CTL_VALUE_JOIN) gồm hai phần ở hai dòng không liền nhau, nên không là chuỗi liền trong bảng. Ca này có từ #1797 nhưng chưa lộ vì easYgen-600 / 800 không có doc bản chuẩn (không NCC nào chào).
   - Sửa: ca test nhận mục có `src.joinRow` khi phần đầu nằm nguyên văn trong dòng `src.row` và phần sau nằm nguyên văn trong dòng `src.joinRow`. `checkCtlFeatureValues` vẫn kiểm `raw` = `joinRaw` đúng từng ký tự.
+  - CI lượt 2 trên 923d4f051 XANH: suppliers pass (https://github.com/khoanguyenminh6868/GenSet-Pro/actions/runs/49739461640), server pass.
 - Câu hỏi: không có.
 
 ## Chi tiết
