@@ -1,0 +1,67 @@
+loai	ncc	thay_doi	kind	model	genset	n	dong_nguon	power	other
+ban_ghi	zichai	mat	engine	CCFJ600J-W600GF		107	| CCFJ600J-W600GF | 600 | 630 | 400 | 50	null	
+ban_ghi	zichai	mat	engine	CCFJ800J-W800GF		107	| CCFJ800J-W800GF | 750 | 800 | 400 | 50	null	
+ban_ghi	zichai	mat	engine	CCFJ900J-W900GF		107	| CCFJ900J-W900GF | 750 | 900 | 400 | 50	null	
+ban_ghi	zichai	mat	engine	CCFJ1000J-W1000GF		107	| CCFJ1000J-W1000GF | 750 | 1000 | 400 | 50	null	
+ban_ghi	zichai	mat	engine	CCFJ1200J-W1200GF		107	| CCFJ1200J-W1200GF | 750 | 1200 | 400 | 50	null	
+ban_ghi	zichai	mat	engine	CCFJ1300J-W1300GF		107	| CCFJ1300J-W1300GF | 750 | 1320 | 400 | 50	null	
+ban_ghi	zichai	mat	engine	1000GF		107	| 1000GF | 750 | 1000 | 400 | 50	null	
+ban_ghi	zichai	mat	engine	CCFJ600J-W600GF		107	| CCFJ600J-W600GF | 600 | 630 | 450 | 60	null	
+ban_ghi	zichai	mat	engine	CCFJ700J-W700GF		107	| CCFJ700J-W700GF | 720 | 710 | 450 | 60	null	
+ban_ghi	zichai	mat	engine	CCFJ800J-W800GF		107	| CCFJ800J-W800GF | 720 | 800 | 450 | 60	null	
+ban_ghi	zichai	mat	engine	CCFJ1000J-W1000GF		107	| CCFJ1000J-W1000GF | 720 | 1000 | 450 | 60	null	
+ban_ghi	zichai	mat	engine	CCFJ300J-W300GF		108	| CCFJ300J-W300GF | 1000 | 300 | 400 | 50	null	
+ban_ghi	zichai	mat	engine	CCFJ320J-W320GF		108	| CCFJ320J-W320GF | 1000 | 320 | 400 | 50	null	
+ban_ghi	zichai	mat	engine	400GF		108	| 400GF | 1000 | 400 | 400 | 50	null	
+ban_ghi	zichai	mat	engine	CCFJ280J-W280GF		108	| CCFJ280J-W280GF | 1200 | 280 | 450 | 60	null	
+ban_ghi	zichai	mat	engine	CCFJ320J-W320GF		108	| CCFJ320J-W320GF | 1200 | 320 | 450 | 60	null	
+ban_ghi	zichai	mat	engine	CCFJ400J-W400GF		108	| CCFJ400J-W400GF | 1200 | 400 | 450 | 60	null	
+ban_ghi	zichai	mat	engine	CCFJ500J-W500GF		108	| CCFJ500J-W500GF | 1500 | 500 | 400 | 50	null	
+ban_ghi	zichai	mat	engine	CCFJ350J-W350GF		108	| CCFJ350J-W350GF | 1000 | 350 | 400 | 50	null	
+ban_ghi	zichai	mat	engine	CCFJ300J-W300GF		109	| CCFJ300J-W300GF | 600 | 300 | 400 | 50	null	
+ban_ghi	zichai	mat	engine	CCFJ350J-W350GF		109	| CCFJ350J-W350GF | 750 | 450 | 400 | 50	null	
+ban_ghi	zichai	mat	engine	CCFJ400J-W400GF		109	| CCFJ400J-W400GF | 600 | 400 | 400 | 50	null	
+ban_ghi	zichai	mat	engine	CCFJ500J-W500GF		109	| CCFJ500J-W500GF | 750 | 500 | 400 | 50	null	
+ban_ghi	zichai	mat	engine	CCFJ600J-W600GF		109	| CCFJ600J-W600GF | 750 | 600 | 400 | 50	null	
+ban_ghi	zichai	mat	engine	CCFJ300J-W300GF		109	| CCFJ300J-W300GF | 600 | 300 | 450 | 60	null	
+ban_ghi	zichai	mat	engine	CCFJ350J-W350GF		109	| CCFJ350J-W350GF | 720 | 400 | 450 | 60	null	
+ban_ghi	zichai	mat	engine	CCFJ400J-W400GF		109	| CCFJ400J-W400GF | 600 | 400 | 450 | 60	null	
+ban_ghi	zichai	mat	engine	CCFJ450J-W450GF		109	| CCFJ450J-W450GF | 720 | 470 | 450 | 60	null	
+ban_ghi	zichai	mat	engine	CCFJ500J-W500GF		109	| CCFJ500J-W500GF | 720 | 500 | 450 | 60	null	
+ban_ghi	zichai	mat	engine	CCFJ550J-W550GF		109	| CCFJ550J-W550GF | 720 | 560 | 450 | 60	null	
+ban_ghi	zichai	mat	engine	CCFJ600J-W600GF		109	| CCFJ600J-W600GF | 720 | 600 | 450 | 60	null	
+ban_ghi	zichai	mat	engine	CCFJ700J-W700GF		109	| CCFJ700J-W700GF | 900 | 730 | 450 | 60	null	
+build_engines	zichai	mat	engines	CCFJ600J-W600GF					
+build_engines	zichai	mat	engines	CCFJ300J-W300GF					
+build_engines	zichai	mat	engines	CCFJ350J-W350GF					
+build_engines	zichai	mat	engines	CCFJ400J-W400GF					
+build_engines	zichai	mat	engines	CCFJ500J-W500GF					
+build_engines	zichai	mat	engines	CCFJ1000J-W1000GF					
+build_engines	zichai	mat	engines	CCFJ320J-W320GF					
+build_engines	zichai	mat	engines	CCFJ700J-W700GF					
+build_engines	zichai	mat	engines	CCFJ800J-W800GF					
+build_engines	zichai	mat	engines	1000GF					
+build_engines	zichai	mat	engines	400GF					
+build_engines	zichai	mat	engines	CCFJ1200J-W1200GF					
+build_engines	zichai	mat	engines	CCFJ1300J-W1300GF					
+build_engines	zichai	mat	engines	CCFJ280J-W280GF					
+build_engines	zichai	mat	engines	CCFJ450J-W450GF					
+build_engines	zichai	mat	engines	CCFJ550J-W550GF					
+build_engines	zichai	mat	engines	CCFJ900J-W900GF
+ban_chuan		mat	engine	engine-1000GF-c3ff8fd0.json					
+ban_chuan		mat	engine	engine-400GF-7ad27be6.json					
+ban_chuan		mat	engine	engine-CCFJ1000JW1000GF-662bc737.json					
+ban_chuan		mat	engine	engine-CCFJ1200JW1200GF-8c85dd3b.json					
+ban_chuan		mat	engine	engine-CCFJ1300JW1300GF-e78111d1.json					
+ban_chuan		mat	engine	engine-CCFJ280JW280GF-0c091ecd.json					
+ban_chuan		mat	engine	engine-CCFJ300JW300GF-d9c33858.json					
+ban_chuan		mat	engine	engine-CCFJ320JW320GF-62991476.json					
+ban_chuan		mat	engine	engine-CCFJ350JW350GF-d7eaeb4f.json					
+ban_chuan		mat	engine	engine-CCFJ400JW400GF-25c27a35.json					
+ban_chuan		mat	engine	engine-CCFJ450JW450GF-db6554a2.json					
+ban_chuan		mat	engine	engine-CCFJ500JW500GF-580609d1.json					
+ban_chuan		mat	engine	engine-CCFJ550JW550GF-6a42a0c2.json					
+ban_chuan		mat	engine	engine-CCFJ600JW600GF-6e79987b.json					
+ban_chuan		mat	engine	engine-CCFJ700JW700GF-2c73161c.json					
+ban_chuan		mat	engine	engine-CCFJ800JW800GF-840fcafc.json					
+ban_chuan		mat	engine	engine-CCFJ900JW900GF-d84305b6.json					
