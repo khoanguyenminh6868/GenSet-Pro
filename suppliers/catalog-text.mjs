@@ -88,7 +88,19 @@ const SC_HEADER = "| Model (Open Type) | ESP kW | PRP kW | Engine Model | Cyl | 
 // WEICHAI 60Hz: five rows print the cylinder count of another engine (6M33… "8", 8M33… "12"), every other supplier writes 6 / 8 for
 // the same code (jet-power "6L" / "8L", uleengen, wiseke…, aosif): left out, listed (`drop`, the row as printed); no cell is changed.
 const SC_CYL = (row, cyl) => ({ line: row, why: `ô xi lanh "${cyl}" khác mọi NCC khác ghi cho cùng mã động cơ` });
+// DCEC 50 Hz of page 05 (soát #1801 C1, Khoa duyệt 16/12/2026): the left table prints its first block of models again twice;
+// three models + engines come back with OTHER figures (ESP 112 ↔ 110, 120 ↔ 110; enclosure / weights of SC188DCF) — both rows
+// of each pair are left out, no row chosen (the 16 rows printed again word for word stay "dòng lặp").
+const SC_TWIN_PAIR = "PDF in hai dòng cùng model + động cơ khác số";
 const SC_DROP = {
+  "DCEC trái | phải (trang 05–06)": [
+    "| SC125DCF | SC125DCE | 112 | 100 | QSB5.9-G3 | L6 | 5.9 | 2350*950*1500 | 1280 | 2800*1100*1480 | 1700",
+    "| SC125DCF | SC125DCE | 110 | 100 | QSB5.9-G3 | L6 | 5.9 | 2350*950*1500 | 1280 | 2800*1100*1480 | 1700",
+    "| SC125DCF | SC125DCE | 120 | 100 | QSB5.9-G31 | L6 | 5.9 | 2350*950*1500 | 1280 | 2800*1100*1480 | 1700",
+    "| SC125DCF | SC125DCE | 110 | 100 | QSB5.9-G31 | L6 | 5.9 | 2350*950*1500 | 1280 | 2800*1100*1480 | 1700",
+    "| SC188DCF | SC188DCE | 165 | 150 | QSB6.7-G32 | L6 | 6.7 | 2400*950*1570 | 1680 | 2800*1100*1800 | 2300",
+    "| SC188DCF | SC188DCE | 165 | 150 | QSB6.7-G32 | L6 | 6.7 | 2400*950*1570 | 1650 | 2800*1100*1700 | 2250",
+  ].map((line) => ({ line, why: SC_TWIN_PAIR })),
   "WEICHAI 60Hz": [
     SC_CYL("| SC718WCF | SC718WCE | 633 | 575 | 6M33D710E201 | 8 | 19.6 | 3800*1600*1900 | 6000 | 5300*2200*2300 | 7100", 8),
     SC_CYL("| SC750WCF | SC750WCE | 660 | 600 | 6M33D740E311 | 8 | 19.6 | 3800*1600*1900 | 6200 | 5300*2200*2300 | 7300", 8),

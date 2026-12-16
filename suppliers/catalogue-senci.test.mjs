@@ -22,7 +22,7 @@ test("senci: bảng lưu = bộ đọc đọc lại chữ PDF đã lưu; bảng 
   assert.deepEqual(missing, []);
   // catalog-text bỏ dòng lặp trong một bảng (DCEC trái in lại 16 dòng): bảng lưu = dòng đọc, mỗi dòng một lần
   assert.deepEqual(S.specTables.filter((t) => t.n === 5001).map((t) => [t.title, t.header, t.rows]), tables.map((t) => [t.title, t.header, [...new Set(t.rows)]]));
-  assert.deepEqual(tables.map((t) => new Set(t.rows).size), [22, 28, 25, 21, 25, 36, 27, 25, 25, 32, 8, 29]);
+  assert.deepEqual(tables.map((t) => new Set(t.rows).size), [22, 28, 25, 21, 25, 36, 21, 25, 25, 32, 8, 29]);
   assert.equal(S.specTables.filter((t) => t.n === 2001).length, 0);
   assert.ok(S.sources.find((s) => s.n === 2001) && S.sources.find((s) => s.n === 5001).url === S.sources.find((s) => s.n === 2001).url);
 });
@@ -48,7 +48,7 @@ test("senci: dòng tự mâu thuẫn bỏ", () => {
 test("senci: trang hai bảng 50 | 60 Hz — trái 50 Hz, phải 60 Hz (theo ảnh trang); dòng một bảng thuộc nửa ảnh cho thấy", () => {
   const by = (title) => recs.filter((o) => o.n === 5001 && String(o.title).endsWith(title));
   const dl = by("DCEC trái | phải (trang 05–06) (50Hz)"), dr = by("DCEC trái | phải (trang 05–06) (60Hz)");
-  assert.deepEqual([dl.length, dl.every((o) => o.freq === 50), dr.length, dr.every((o) => o.freq === 60)], [27, true, 25, true]);
+  assert.deepEqual([dl.length, dl.every((o) => o.freq === 50), dr.length, dr.every((o) => o.freq === 60)], [21, true, 25, true]);
   const [a] = dr.filter((o) => o.genset === "SC25DCF");
   assert.deepEqual([a.model, a.power, a.specs.map((x) => [x.key, x.value])], ["4B3.9-G11", { standby: { kW: 22 }, prime: { kW: 20 } }, [["cyl", "4"], ["disp", "3.9"], ["dims", "1800*850*1300"], ["weight", "710"]]]);
   // dòng 11 ô giữa trang DCEC (bảng phải không có dòng ở đó) là bảng trái: SC80DCF QSB3.9-G3 50 Hz
@@ -58,4 +58,17 @@ test("senci: trang hai bảng 50 | 60 Hz — trái 50 Hz, phải 60 Hz (theo ả
   assert.ok(yr.every((o) => o.freq === 60) && yr.some((o) => o.genset === "SC625YCF" && o.model === "YC6TD840*D32"));
   assert.equal(by("YUCHAI trái | phải (trang 09–10) (50Hz)").every((o) => o.freq === 50 && !/\*/.test(o.model)), true);
   assert.deepEqual([by("SDEC trái | phải (trang 15–16) (50Hz)").length, by("SDEC trái | phải (trang 15–16) (60Hz)").length], [8, 29]);
+});
+
+test("senci: DCEC 50 Hz trang 05 — 3 cặp cùng model + động cơ in khác số: bỏ cả 6 dòng (soát #1801 C1, Khoa 16/12/2026)", () => {
+  const pairs = read().dropped.filter((x) => x.why === "PDF in hai dòng cùng model + động cơ khác số");
+  assert.deepEqual(pairs.map((x) => x.line.split(" | ").slice(0, 5).join(" | ")).sort(), [
+    "| SC125DCF | SC125DCE | 110 | 100 | QSB5.9-G3", "| SC125DCF | SC125DCE | 110 | 100 | QSB5.9-G31", "| SC125DCF | SC125DCE | 112 | 100 | QSB5.9-G3",
+    "| SC125DCF | SC125DCE | 120 | 100 | QSB5.9-G31", "| SC188DCF | SC188DCE | 165 | 150 | QSB6.7-G32", "| SC188DCF | SC188DCE | 165 | 150 | QSB6.7-G32",
+  ]);
+  const dl = recs.filter((o) => o.n === 5001 && String(o.title).endsWith("DCEC trái | phải (trang 05–06) (50Hz)"));
+  for (const [g, m] of [["SC125DCF", "QSB5.9-G3"], ["SC125DCF", "QSB5.9-G31"], ["SC188DCF", "QSB6.7-G32"]]) assert.equal(dl.some((o) => o.genset === g && o.model === m), false, `${g} ${m}`);
+  // các dòng còn lại của bảng: mỗi cặp model + động cơ đúng một dòng
+  const keys = dl.map((o) => `${o.genset}|${o.model}`);
+  assert.equal(new Set(keys).size, keys.length);
 });
