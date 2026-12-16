@@ -1072,6 +1072,27 @@ const CTL_LINE_MODELS = [
   { supplierId: "woodward", n: 1004, line: "| X | 166 | x 45 | mm3", models: ["EASYGEN600"] },
 ];
 const ctlLineModels = (s, t, line) => CTL_LINE_MODELS.find((x) => x.supplierId === s?.id && x.n === t?.n && x.line === line)?.models || null;
+// Ngoại lệ TƯỜNG MINH (easygen-2-dong, Khoa duyệt 16/12/2026 "sửa luôn 2 dòng", cau-hoi/sua-nho-1612.md C2): dòng PDF ghép HAI cột
+// của tờ chung, nửa trái là thông số CHUNG của mọi model, nửa phải là ô của MỘT model. Woodward n1004 (easYgen-600 / 800): cột trái
+// "Power Supply" ("| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power" + "| (Reverse polarity protected) | Supply.", "|
+// Minimum supply voltage | 6.5 V"), cột phải "Housing" (ô kích thước / lỗ khoét của 800: "easYgen-800: | 237", "easYgen-800: |
+// 214"); cùng bố cục với tờ chị em n1001 (easYgen-1600 / 1700 / 1800). Trước đây cả dòng chỉ gắn cho 800. Mỗi phần thành một fact
+// riêng (`line` / `value` / `text` = chữ của phần, `row` = dòng gốc) của đúng các model ghi ở phần đó. Chỉ khi NCC + n + dòng đúng
+// nguyên văn, và các phần ghép bằng một dấu cách ra lại đúng dòng; không nới luật nối dòng.
+const CTL_LINE_PARTS = [
+  { supplierId: "woodward", n: 1004, line: "| (Reverse polarity protected) | Supply. | easYgen-800: | 237", parts: [{ text: "| (Reverse polarity protected) | Supply.", models: ["EASYGEN600", "EASYGEN800"] }, { text: "| easYgen-800: | 237", models: ["EASYGEN800"] }] },
+  { supplierId: "woodward", n: 1004, line: "| Minimum supply voltage | 6.5 V | easYgen-800: | 214", parts: [{ text: "| Minimum supply voltage | 6.5 V", models: ["EASYGEN600", "EASYGEN800"] }, { text: "| easYgen-800: | 214", models: ["EASYGEN800"] }] },
+];
+// The parts of a line of CTL_LINE_PARTS (null when none): [{ text, models }].
+export const ctlLineParts = (supplierId, n, line) => {
+  const e = CTL_LINE_PARTS.find((x) => x.supplierId === supplierId && x.n === n && x.line === line);
+  return e && e.parts.map((p) => p.text).join(" ") === e.line ? e.parts : null;
+};
+// The text of a row that is `model`'s: the parts of CTL_LINE_PARTS that name it (joined by a space), else the whole row.
+export const ctlLineTextOf = (supplierId, n, line, model) => {
+  const parts = ctlLineParts(supplierId, n, line);
+  return parts ? parts.filter((p) => p.models.includes(model)).map((p) => p.text).join(" ") : line;
+};
 // Each fact carries `row`, the index in t.rows of the line it gives (R276): a line repeated under another model's heading is
 // the same text at another row, so the text alone does not say which copy (and which section) the fact is of.
 export function controllerSheetFacts(s, t) {
@@ -1238,8 +1259,11 @@ export function controllerSheetFacts(s, t) {
       for (let j = out.length - 1; j >= lastOut.from; j--) if (out[j].f.line === lastOut.line && names.includes(out[j].model)) out.splice(j, 1);
     }
     const from = out.length;
-    for (const k of own) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, row: i, text: line, sheetModel: nameOf.get(k) || k } });
-    prev = own; last = bare; lastOut = { from, line };
+    const parts = ctlLineParts(s.id, t.n, line);
+    if (parts) for (const p of parts) for (const k of p.models.filter((m) => sheet.has(m))) out.push({ model: k, f: { key: "ctl", label: "", value: p.text, supplierId: s.id, n: t.n, line: p.text, row: i, text: p.text, sheetModel: nameOf.get(k) || k } });
+    else for (const k of own) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, row: i, text: line, sheetModel: nameOf.get(k) || k } });
+    // A line that goes on after it ("| x | 172 | x 45 | mm3") goes on with its LAST part (the right column), not the whole line.
+    prev = parts ? parts[parts.length - 1].models.filter((m) => sheet.has(m)) : own; last = bare; lastOut = parts ? null : { from, line };
     if (keyRow) {
       const cells = line.split("|").map((x) => x.trim()).filter(Boolean);
       key = { from, name: cells[0], text: flat(bare), tailed: false, twin: null };
@@ -1571,7 +1595,97 @@ export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
     }
     if (out.length) facts.set(`${kind}:${e.key}`, out);
   }
+  // Tờ chưa vào catalog, đọc tay (SHEET_ROWS, doc-to-dong-co): chỉ động cơ của danh mục, chỉ NCC có trong danh sách.
+  const usable = new Map((suppliers || []).map((s) => [s?.id, s]));
+  for (const f of sheetRowFacts()) {
+    const e = engineOf.get(f.model), s = usable.get(f.supplierId);
+    if (!e || !s || (!stdKeys && STD_ONLY_KEYS.has(f.key))) continue;
+    const { model, headLine, ...g } = f, h = { ...g, ...(s.role === "engine_maker" && isEngineMakerOf(e, s) ? { sheet: true } : {}) };
+    NORM_CTX.set(h, { title: "", header: headLine ? [headLine] : [], rows: [f.line] });
+    add(`engine:${model}`, h);
+  }
   return facts;
+}
+// ---------- Tờ chưa vào catalog, đọc tay vào modelFacts (doc-to-dong-co, soát #1774 việc (b), điều phối 15/12/2026) ----------
+// Các tờ bộ đọc chưa lấy được dòng động cơ: ô gộp cả bảng (googol n129 "Speed Governing System | Electronic Governing"; yangdong n110
+// "Compression ratio | 18"), bảng hai cột nhãn (hyundai-power-products n5001), tờ khoảng trắng (hyundai-power-products n4, aksa-power
+// n2004, một dòng mecca-power n5001), tờ một tổ máy mà lượt cào bỏ dòng lặp (tecgen-fujian n396 / n309 / n269 / n453 / n681), tờ hai mã
+// (hd-hyundai-infracore n1008 "DM01VP (StageV) / DM01PP (Tier4F)"). Mỗi mục: NCC, số nguồn, dòng NÊU mã động cơ (`head`: số dòng + chữ
+// nguyên văn; bảng nhiều cột thì là dòng tiêu đề cột) và các dòng số (số dòng + chữ nguyên văn + giá trị như nguồn viết). Code KIỂM chữ
+// mỗi dòng đúng từng ký tự với tệp nguồn ở số dòng đó (bỏ khoảng trắng / \r hai đầu), giá trị là đúng ô sau nhãn (bảng nhiều cột: đúng
+// cột của mã, ô gộp cả bảng thì ô duy nhất); sai một chỗ thì bỏ dòng đó (test doc-to-dong-co.test.mjs đòi 0 dòng bị bỏ). Khoá theo nhãn
+// (CAT.specKey) như modelFacts; `key` ghi tay chỉ khi nhãn nằm ở dòng tiêu đề (mecca "Cylinder" / "L" / "GOV.") hay là "Structure"
+// ("4 cylinder,inline"). Không đọc: dòng không có số / kiểu ("Type of Cylinders | V-Type", "Cylinder arrangement | In-line"), ô ít hơn
+// số cột ("Number of cylinders | 3 | 4" của 15 model), dung tích két nước ("Coolant Capacity ( In radiator)": của két, không phải động cơ),
+// tốc độ, và ô có dạng mà khoá của catalog không nhận (`CAT.SPEC[key].ok`: mecca "6/L", HD "1.794 liter"; không nới luật ở đây).
+// Không vào build() (bản ghi catalog); bản chuẩn dựng từ modelFacts (std-engine / spec-standard) nhận fact `sheet` của tờ chính hãng như
+// mọi tờ hãng: 15/12/2026 chỉ DM01VP / DM01PP thêm nén "17.0 : 1" (hd-hyundai-infracore n1008).
+const G129_1 = [76, "| | Model OUTPUT | QTA8V-EG1230D | QTA10V-EG1670D | QTA12VEG1960D | QTA16V-EG2220D | QTA16V-EG2440D"];
+const G129_2 = [92, "| | Model OUTPUT | Q TA16V-EG2660D | Q TA20V-EG2950D | Q TA20V-EG3100D | Q TA20V-EG3200D | QTA20V-EG3330D"];
+const G129_ROWS = (b) => (b === 1
+  ? [[83, "| No. of Cylinders | 8 | 10 | 12 | 16 | 16"], [84, "| Intake Method | Turbocharged &Water-Air Intercooled"], [87, "| Displacement [L] | 43 | 53.8 | 64.5 | 86 | 86"], [91, "| Speed Governing System | Electronic Governing"]]
+  : [[99, "| No. of Cylinders | 16 | 20 | 20 | 20 | 20"], [100, "| Intake Method | Turbocharged &Water-Air Intercooled"], [103, "| Displacement [L] | 86 | 107.5 | 107.5 | 107.5 | 107.5"], [107, "| Speed Governing System | Electronic Governing"]]);
+const YD110_HEAD = [40, "| Model | YD380D | YD385D | YD480D | YND485D | YSD490D | Y490D | Y495D | Y4100D | Y4102D | Y4105D | Y4110D | Y4102ZLD | Y4105ZLD | YD4EZLD | Y4110ZLD"];
+const HD1008 = { s: "hd-hyundai-infracore", n: 1008, head: [32, "| • Engine model | DM01VP (StageV) / DM01PP (Tier4F)"], rows: [
+  [34, "| • Aspiration | Turbocharged and air-to-air aftercooled"], [35, "| • Bore x Stroke | 90 x 94 mm"], [37, "| • Compression ratio | 17.0 : 1"], [55, "| • Governor | Controlled by ECU"]] };
+export const SHEET_ROWS = [
+  ...G129_1[1].split("|").slice(3).map((m) => ({ s: "googol", n: 129, model: m.trim(), head: G129_1, rows: G129_ROWS(1) })),
+  ...G129_2[1].split("|").slice(3).map((m) => ({ s: "googol", n: 129, model: m.trim(), head: G129_2, rows: G129_ROWS(2) })),
+  { s: "hyundai-power-products", n: 5001, model: "HY4A140Z-D25", head: [74, "| Model | HY4A140Z-D25"], rows: [[76, "| Structure | 4 cylinder,inline", { key: "cyl" }], [93, "| Low maintenance and repair cost | Compression ratio | 17.5:1", { label: "Compression ratio" }]] },
+  { s: "hyundai-power-products", n: 4, model: "HY4A140Z-D25", head: [91, "Model                                          HY4A140Z-D25"], rows: [
+    [95, "Structure                                      4 cylinder,inline", { key: "cyl" }], [103, "Governor                                              Electrical"], [121, "Low maintenance and repair cost                          Compression ratio                                     17.5:1", { label: "Compression ratio" }]] },
+  { s: "aksa-power", n: 2004, model: "6BTA5.9-G5", head: [52, "Engine Model                                                                                                          6BTA5.9-G5"], rows: [
+    [54, "Number of Cylinders / Type                                                                                            6 cylinders - in line"], [65, "Displacement l (cu. In)                                                                            5.9"],
+    [67, "Compression Ratio                                                                                  17.6:1"], [79, "Governor System                                                                                    Electronic"]] },
+  // mecca-power n5001 (catalog khoảng trắng): CHỈ dòng soát #1774 nêu; cột "Engine Model" / "Model (new)" cùng một động cơ, nhãn ở dòng tiêu đề 3052.
+  ...["YC6T660-D31", "YCT16660-G31"].map((model) => ({ s: "mecca-power", n: 5001, model, head: [3052, "Model         KVA / KW       KVA/KW       Model                  Model (new)    Origin  Cylinder  L             GOV.  L*W*H (MM)      (KGS)"], tokens: true, rows: [
+    [3138, "MC550YC       550       440  500   400    YC6T660-D31            YCT16660-G31   CN      6/L       16.35         ECU   3270*1410*1620  3730", { key: "disp", label: "L", value: "16.35" }],
+    [3138, "MC550YC       550       440  500   400    YC6T660-D31            YCT16660-G31   CN      6/L       16.35         ECU   3270*1410*1620  3730", { key: "gov", label: "GOV.", value: "ECU" }]] })),
+  { s: "tecgen-fujian", n: 396, model: "4DX21-45D-YFD10W", head: [145, "| Engine Model | 4DX21-45D-YFD10W"], rows: [[147, "| Injection | Indirect"], [148, "| Aspiration | Turbocharged"], [149, "| No. of cylinders | 4"], [152, "| Cooling | water"], [153, "| Compression Ratio | 18:1"], [156, "| Governor | Electric"]] },
+  { s: "tecgen-fujian", n: 309, model: "QC4102D", head: [123, "| Engine Model | QC4102D"], rows: [[120, "| Governor | MECH OR ELECTRIC"], [133, "| Number of Cylinders | 4"], [136, "| Aspiration | Natural Intake"], [138, "| Compression Ratio | 16:1"], [139, "| Cooling | Forced Water Cooled"]] },
+  { s: "tecgen-fujian", n: 269, model: "QC4105D", head: [127, "| Engine Model | QC4105D"], rows: [[124, "| Governor | MECH OR ELECTRIC"], [137, "| Number of Cylinders | 4"], [140, "| Aspiration | Natural Intake"], [142, "| Compression Ratio | 16:1"], [143, "| Cooling | Forced Water Cooled"]] },
+  { s: "tecgen-fujian", n: 453, model: "4DX21-53D-HMS20W", head: [151, "| Engine Model | 4DX21-53D-HMS20W"], rows: [[152, "| Number of Cylinders | 4 Cylinder in Line"], [154, "| Aspiration | Turbocharged"], [156, "| Compression ratio | 17:1"], [161, "| Speed Governor | MECH or Electrical"], [162, "| Cooling System | Forced water cooling cycle"]] },
+  { s: "tecgen-fujian", n: 681, model: "YCD4V22D-55", head: [139, "| Engine Model | YCD4V22D-55"], rows: [[141, "| Injection | Indirect"], [142, "| Aspiration | Turbocharged"], [143, "| No. of cylinders | 4"], [146, "| Cooling | water"], [147, "| Compression Ratio | 17.3:1"], [148, "| Engine Oil capacity (L) | 4.3"], [150, "| Governor | Electric"]] },
+  { s: "teksan", n: 174, model: "4M10G4D0/S", head: [585, "| Model | 4M10G4D0/S"], rows: [[586, "| No of Cylinders | 4"], [591, "| Compression Ratio | 17.5:1"], [592, "| Aspiration | TURBOCHARGED"], [593, "| Governor Type | ELECTRONIC"]] },
+  ...YD110_HEAD[1].split("|").slice(2).map((m) => ({ s: "yangdong", n: 110, model: m.trim(), head: YD110_HEAD, rows: [[45, "| Compression ratio | 18"]] })),
+  ...["DM01VP", "DM01PP"].map((model) => ({ ...HD1008, model })),
+];
+const SHEET_TEXT = new Map();
+const sheetLines = (dir, s, n) => {
+  const k = path.join(dir, s, `${n}.md`);
+  if (!SHEET_TEXT.has(k)) { let t = null; try { t = fs.readFileSync(k, "utf8").split("\n").map((l) => l.replace(/\r$/, "").trim()); } catch {} SHEET_TEXT.set(k, t); }
+  return SHEET_TEXT.get(k);
+};
+// Ô của một dòng: bảng "|" theo CAT.cellsOf; tờ khoảng trắng tách ở ≥ 2 dấu cách (mecca: từng chữ).
+const sheetCells = (line, tokens = false) => (line.includes("|") ? CAT.cellsOf(line) : line.trim().split(tokens ? /\s+/ : /\s{2,}/)).map((x) => String(x).trim()).filter(Boolean);
+// Fact của mọi mục SHEET_ROWS ({ model: khoá danh mục, key, label, value, supplierId, n, line, text, byHand }), kèm lỗi kiểm (`bad`).
+export function sheetRowFacts({ sourcesDir = path.join(ROOT, "sources"), withBad = false } = {}) {
+  const out = [], bad = [];
+  for (const it of SHEET_ROWS) {
+    const L = sheetLines(sourcesDir, it.s, it.n), mk = CAT.keyOf(it.model);
+    const at = (no, text) => !!L && L[no - 1] === String(text).trim();
+    if (!at(...it.head)) { bad.push({ it, why: "dòng tiêu đề không khớp nguồn" }); continue; }
+    // Ô nêu mã: đúng mã, hay một chữ của ô ("DM01VP (StageV) / DM01PP (Tier4F)"); tờ khoảng trắng nhiều cột (mecca) thì mã ở chính dòng số.
+    const hc = sheetCells(it.head[1], it.tokens), j = it.tokens ? 0 : hc.findIndex((c) => CAT.keyOf(c) === mk || String(c).split(/[\s/()]+/).some((w) => CAT.keyOf(w) === mk));
+    if (j < 0) { bad.push({ it, why: "dòng tiêu đề không nêu mã" }); continue; }
+    for (const [no, line, o = {}] of it.rows) {
+      if (!at(no, line)) { bad.push({ it, no, why: "dòng không khớp nguồn" }); continue; }
+      const rc = sheetCells(line, it.tokens);
+      let label = o.label || rc[0], value = o.value;
+      if (it.tokens) { if (!rc.includes(value) || !rc.some((c) => CAT.keyOf(c) === mk) || !hc.includes(label)) { bad.push({ it, no, why: "ô / mã / nhãn không có trong dòng" }); continue; } }
+      else {
+        const li = rc.indexOf(label);
+        // Bảng nhiều cột: số ô bằng dòng tiêu đề → ô đúng cột của mã; một ô sau nhãn → ô gộp cả bảng (hay tờ một model).
+        const want = li < 0 ? undefined : hc.length > 2 && rc.length === hc.length && li === 0 ? rc[j] : rc.length === li + 2 ? rc[li + 1] : undefined;
+        if (want === undefined || (value !== undefined && value !== want)) { bad.push({ it, no, why: "không xác định được ô của mã" }); continue; }
+        value = want;
+      }
+      const key0 = o.key || CAT.specKey(label), key = o.key ? key0 : CAT.lineKey ? CAT.lineKey(key0, [label, value]) : key0;
+      if (!key || CAT.SPEC[key]?.scope !== "engine" || !CAT.SPEC[key].ok.test(value)) { bad.push({ it, no, why: `nhãn / giá trị không đọc được (${key || "không khoá"})` }); continue; }
+      out.push({ model: mk, key, label, value, supplierId: it.s, n: it.n, line, text: [it.head[1], line].join(" \n "), headLine: it.head[1], byHand: "doc-to-dong-co" });
+    }
+  }
+  return withBad ? { facts: out, bad } : out;
 }
 // The facts of a model. A controller written without its generation ("DSE7320", as most genset tables write it) also
 // takes the facts of the datasheets of its generations ("DSE7320 MKII"), each marked with `version`, and its check
@@ -6157,6 +6271,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     makerSheetChecks(c, result.requirements || [], { engine: factsOf(c, "engine"), alternator: factsOf(c, "alternator") }, { hsmtCompr });
     comprChecks(c, result.requirements || [], factsOf(c, "engine"), { hsmtCompr, comprReq: comprRun.req });
     govChecks(c, result.requirements || [], factsOf(c, "engine"));
+    // Xi lanh / tỉ số nén / điều tốc NCC của cấu hình không ghi mà NCC khác cùng mã ghi (ncc-khac-dong-co, Khoa 15/12/2026).
+    otherNccChecks(c, result.requirements || [], factsOf(c, "engine"), { row, sf, hsmtCompr, ...(sourcesDir ? { sourcesDir } : {}) });
     // Tốc độ quay (luat-dong-co-1512, Khoa 15/12/2026): dòng tổ máy → tờ hãng động cơ một tốc độ → Hz + số cực nguồn ghi.
     speedChecks(c, result.requirements || [], { row, sheet: c.engine?.model ? engSheets.get(CAT.keyOf(c.engine.model)) : null, sf, poles: [...altAttrs.filter((a) => a.key === "poles"), ...factsOf(c, "alternator").filter((f) => /\bpoles?\b|số cực|极数/i.test(f.label || ""))] });
     khoaRules(c, result.requirements || [], row, { origin });
@@ -9497,6 +9613,75 @@ export function speedChecks(c, reqs, ctx = {}) {
           : `Code ghi: HSMT yêu cầu tốc độ ${want}; nguồn của cấu hình ghi ${each}: có số thoả, có số không, cần xác nhận.` });
     if (ours) { if (was === undefined) delete x.was; else x.was = was; }
     if (x) delete x.conflict;
+  }
+  return c;
+}
+// ---------- Xi lanh / tỉ số nén / điều tốc theo NCC KHÁC cùng mã (ncc-khac-dong-co, Khoa 15/12/2026 duyệt sau #1774) ----------
+// HSMT yêu cầu số xi lanh / tỉ số nén / bộ điều tốc, check còn chưa rõ, ô của dòng / tờ tổ máy của cấu hình không ghi. Nguồn chấm: fact
+// của ĐÚNG mã động cơ (modelFacts theo khoá danh mục: không gộp biến thể / mã gần giống) của NCC của cấu hình (ownSuppliers: NCC của dòng
+// các bộ phận + c.suppliers; trang khác / tờ hãng của NCC đó, `ownNcc`), không có thì của NCC KHÁC (Khoa 15/12/2026) → nguyên văn, ghi
+// NCC + tệp:dòng (các ca "chưa rõ" của soát #1774 việc (b): số đã vào modelFacts nhưng luật cũ chỉ chấm khi các nguồn mâu thuẫn):
+//   mọi số đọc được cùng một giá trị (xi lanh: số đầu của ô; nén: comprFig; điều tốc: SW.govRead, bỏ ô của GOV_EXCEPTIONS) và cùng
+//   thoả / cùng không thoả (SHEET_CMP, như tờ hãng) → met / not_met; các NCC ghi khác nhau (hay một ô ghi cả hai kiểu điều tốc) →
+//   "cần xác nhận" (confirm, document), không chọn số nào. Yêu cầu không so được (xi lanh kèm "thẳng hàng / chữ V", nén không dấu và
+//   không là số chính xác…) → không đụng. Chỉ check chưa rõ / chưa có / check của chính luật này (lũy đẳng); check của luật khác
+//   (tờ hãng, tỉ số nén, điều tốc theo tờ hãng / dòng chào…), theo biến thể / bộ phận, mâu thuẫn: giữ.
+export const OTHER_NCC_RULE = "ncc-khac";
+const OTHER_NCC_CODES = { cylinders: "cyl", compression: "compr", governor: "gov" }, OTHER_NCC_VI = { cylinders: "số xi lanh", compression: "tỉ số nén", governor: "bộ điều tốc" };
+const SRC_LINES = new Map();
+// Số dòng (1-based) của `line` trong sources/<id>/<n>.md (dòng bằng đúng chữ, bỏ khoảng trắng hai đầu); không thấy → null.
+export function srcLineNo(supplierId, n, line, dir = path.join(ROOT, "sources")) {
+  const k = path.join(dir, String(supplierId), `${n}.md`);
+  if (!SRC_LINES.has(k)) { let t = null; try { t = fs.readFileSync(k, "utf8").split("\n").map((l) => l.replace(/\r$/, "").trim()); } catch {} SRC_LINES.set(k, t); }
+  const L = SRC_LINES.get(k), w = String(line || "").trim();
+  if (!L || !w) return null;
+  const i = L.indexOf(w);
+  return i < 0 ? null : i + 1;
+}
+// Dòng nguồn của một fact: chính `line` khi dòng có giá trị; tờ một tổ máy (line = dòng tiêu đề "| Genset Model | …") thì dòng ĐẦU của tệp
+// có cả nhãn lẫn giá trị của fact (so chữ thường, bỏ khoảng trắng thừa). Không thấy → null (chỉ ghi NCC [n]).
+export function srcLineOf(f, dir = path.join(ROOT, "sources")) {
+  const no = srcLineNo(f.supplierId, f.n, f.line, dir), val = String(f.value ?? "").trim(), lab = String(f.label ?? "").trim();
+  const sq = (t) => String(t).toLowerCase().replace(/\s+/g, " ");
+  if (no && sq(f.line).includes(sq(val))) return { no, text: String(f.line).trim() };
+  const L = SRC_LINES.get(path.join(dir, String(f.supplierId), `${f.n}.md`));
+  if (!L || !val) return null;
+  const i = L.findIndex((l) => sq(l).includes(sq(val)) && (!lab || sq(l).includes(sq(lab))));
+  return i < 0 ? null : { no: i + 1, text: L[i] };
+}
+const otherNccValue = (code, f, g = null) => (code === "cylinders" ? figsOf(f.value)[0] ?? null : code === "compression" ? comprFig(f.value) : g?.kind || null);
+export function otherNccChecks(c, reqs, facts = [], { row = null, sf = [], hsmtCompr = null, sourcesDir = path.join(ROOT, "sources") } = {}) {
+  if (!c.engine?.model) return c;
+  const own = ownSuppliers(c), model = c.engine.model;
+  for (const r of reqs || []) {
+    const code = codeOf(r), key = OTHER_NCC_CODES[code];
+    if (!key || (r.part && r.part !== "engine")) continue;
+    const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item)), ours = x?.byCode && x.rule === OTHER_NCC_RULE;
+    if (x && !ours && (x.status !== "unclear" || x.byCode || x.version || x.parts?.length || x.conflict || x.govBoth || x.govConflict || x.makerBlocked)) continue;
+    // Ô của chính dòng / tờ tổ máy của cấu hình: agent đọc, không phải ca của luật này.
+    if ([...(row?.specs || []), ...(sf || [])].some((f) => f.key === key)) continue;
+    // Fact của NCC của cấu hình (trang khác của NCC đó, tờ chính hãng nó đăng) đi trước; không có thì của NCC khác.
+    const mine = facts.filter((f) => f.key === key && own.has(f.supplierId)), byOwn = mine.length > 0;
+    const others = byOwn ? mine : facts.filter((f) => f.key === key && !own.has(f.supplierId));
+    if (!others.length) continue;
+    const kinds = code === "governor" ? SW.govRead(others) : others.map((f) => ({ f })), list = kinds.map((g) => ({ f: g.f, v: otherNccValue(code, g.f, g) })).filter((g) => g.v != null);
+    if (!list.length) continue;
+    const exact = code === "compression" ? comprExactOf(r, hsmtCompr) : null;
+    const vals = [...new Set(list.map((g) => String(g.v)))], split = vals.length > 1 || vals.includes("both");
+    const fit = split ? [] : list.map((g) => SHEET_CMP[code](String(g.f.value), r.requirement || "", exact));
+    if (!split && (fit.some((b) => b == null) || new Set(fit).size !== 1)) continue;
+    const src = list.map((g) => { const at = srcLineOf(g.f, sourcesDir); return { supplierId: g.f.supplierId, n: g.f.n, line: g.f.line, value: String(g.f.value).trim(), ...(at ? { file: `${g.f.supplierId}/${g.f.n}.md`, lineNo: at.no, ...(at.text !== String(g.f.line || "").trim() ? { quote: at.text } : {}) } : {}) }; });
+    const each = src.map((s) => `${s.value} (${s.supplierId}${s.file ? ` ${s.file}:${s.lineNo}${s.quote ? ` "${s.quote}"` : ""}` : ` [${s.n}]`})`).join("; ");
+    const status = split ? "confirm" : fit[0] ? "met" : "not_met", f = src[0], was = ours ? x.was : undefined;
+    const head = byOwn ? `Code ghi: nguồn của nhà cung cấp của cấu hình ghi ${OTHER_NCC_VI[code]} của động cơ ${model}: ${each}`
+      : `Code ghi: nhà cung cấp của cấu hình không ghi ${OTHER_NCC_VI[code]} của động cơ ${model}; nhà cung cấp khác ghi cho đúng mã: ${each}`;
+    const note = split ? `${head}; các nguồn ghi khác nhau: cần xác nhận, không chọn số nào (Khoa 15/12/2026).`
+      : `${head}; HSMT yêu cầu ${r.requirement || r.quote || ""}: ${status === "met" ? "thoả" : "không thoả"} (${byOwn ? "theo nguồn của NCC" : "theo NCC khác"}, Khoa 15/12/2026).${exact != null ? ` ${COMPR_EXACT_NOTE(exact)}` : ""}`;
+    putCheck(c, x, { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: [...new Set(src.map((s) => s.value))].join(" / "), sourceQuote: f.line,
+      factSrc: { supplierId: f.supplierId, n: f.n, line: f.line }, part: "engine", level: r.level === "option" ? "option" : "core", status, ...(split ? { confirm: "document" } : {}),
+      byCode: true, rule: OTHER_NCC_RULE, otherNcc: src, ...(byOwn ? { ownNcc: true } : {}), note });
+    if (!byOwn) delete x?.ownNcc;
+    if (ours) { if (was === undefined) delete x.was; else x.was = was; if (!split) delete x.confirm; }
   }
   return c;
 }
