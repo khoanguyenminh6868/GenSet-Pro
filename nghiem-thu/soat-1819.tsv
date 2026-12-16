@@ -1,0 +1,570 @@
+loai	goi/to	ncc	mo_ta	gia_tri_main	gia_tri_pr	ghi_chu
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G440/5 engPrime @1500	(không có)	368	src✓ num✓ | ¦ 6M21G440/5 ¦ 1500 ¦ 368 ¦ 405 ¦ 320 ¦ 400 ¦ 352 ¦ 440 ¦ T/A-A ¦ Elec¹
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G440/5 engStandby @1500	(không có)	405	src✓ num✓ | ¦ 6M21G440/5 ¦ 1500 ¦ 368 ¦ 405 ¦ 320 ¦ 400 ¦ 352 ¦ 440 ¦ T/A-A ¦ Elec¹
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G440/5 bore	(không có)	127 x 165 mm	src✓ num✓ | ¦ Bore x Stroke ¦ 127 x 165 mm
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G440/5 disp	(không có)	12.54 L	src✓ num✓ | ¦ Displacement ¦ 12.54 L
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G440/5 cyl	(không có)	6	src✓ num✓ | ¦ N° of Cylinders ¦ 6
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G330/6 engPrime @1800	(không có)	350	src✓ num✓ | ¦ 6M21G330/6 ¦ 1800 ¦ 350 ¦ 385 ¦ 300 ¦ 375 ¦ 330 ¦ 413 ¦ T/A-A ¦ Elec¹
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G330/6 engStandby @1800	(không có)	385	src✓ num✓ | ¦ 6M21G330/6 ¦ 1800 ¦ 350 ¦ 385 ¦ 300 ¦ 375 ¦ 330 ¦ 413 ¦ T/A-A ¦ Elec¹
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G330/6 bore	(không có)	127 x 165 mm	src✓ num✓ | ¦ Bore x Stroke ¦ 127 x 165 mm
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G330/6 disp	(không có)	12.54 L	src✓ num✓ | ¦ Displacement ¦ 12.54 L
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G330/6 cyl	(không có)	6	src✓ num✓ | ¦ N° of Cylinders ¦ 6
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G390/6 engPrime @1800	(không có)	407	src✓ num✓ | ¦ 6M21G390/6 ¦ 1800 ¦ 407 ¦ 448 ¦ 350 ¦ 438 ¦ 390 ¦ 488 ¦ T/A-A ¦ Elec¹
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G390/6 engStandby @1800	(không có)	448	src✓ num✓ | ¦ 6M21G390/6 ¦ 1800 ¦ 407 ¦ 448 ¦ 350 ¦ 438 ¦ 390 ¦ 488 ¦ T/A-A ¦ Elec¹
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G390/6 bore	(không có)	127 x 165 mm	src✓ num✓ | ¦ Bore x Stroke ¦ 127 x 165 mm
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G390/6 disp	(không có)	12.54 L	src✓ num✓ | ¦ Displacement ¦ 12.54 L
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G390/6 cyl	(không có)	6	src✓ num✓ | ¦ N° of Cylinders ¦ 6
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G900/5 engPrime @1500	(không có)	725	src✓ num✓ | ¦ 12M26G900/5 ¦ 1500 ¦ 725 ¦ 793 ¦ 652 ¦ 815 ¦ 720 ¦ 900 ¦ T/A-A ¦ Elec
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G900/5 engStandby @1500	(không có)	793	src✓ num✓ | ¦ 12M26G900/5 ¦ 1500 ¦ 725 ¦ 793 ¦ 652 ¦ 815 ¦ 720 ¦ 900 ¦ T/A-A ¦ Elec
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G900/5 bore	(không có)	150 x 150 mm	src✓ num✓ | ¦ Bore x Stroke ¦ 150 x 150 mm
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G900/5 disp	(không có)	31.8 L	src✓ num✓ | ¦ Displacement ¦ 31.8 L
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G900/5 cyl	(không có)	12	src✓ num✓ | ¦ N° of Cylinders ¦ 12
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G1000/5 engPrime @1500	(không có)	820	src✓ num✓ | ¦ 12M26G1000/5 ¦ 1500 ¦ 820 ¦ 902 ¦ 720 ¦ 900 ¦ 800 ¦ 1000 ¦ T/A-A ¦ Elec
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G1000/5 engStandby @1500	(không có)	902	src✓ num✓ | ¦ 12M26G1000/5 ¦ 1500 ¦ 820 ¦ 902 ¦ 720 ¦ 900 ¦ 800 ¦ 1000 ¦ T/A-A ¦ Elec
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G1000/5 bore	(không có)	150 x 150 mm	src✓ num✓ | ¦ Bore x Stroke ¦ 150 x 150 mm
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G1000/5 disp	(không có)	31.8 L	src✓ num✓ | ¦ Displacement ¦ 31.8 L
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G1000/5 cyl	(không có)	12	src✓ num✓ | ¦ N° of Cylinders ¦ 12
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G704/6 engPrime @1800	(không có)	720	src✓ num✓ | ¦ 12M26G704/6 ¦ 1800 ¦ 720 ¦ 792 ¦ 640 ¦ 800 ¦ 704 ¦ 880 ¦ T/A-A ¦ Elec
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G704/6 engStandby @1800	(không có)	792	src✓ num✓ | ¦ 12M26G704/6 ¦ 1800 ¦ 720 ¦ 792 ¦ 640 ¦ 800 ¦ 704 ¦ 880 ¦ T/A-A ¦ Elec
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G704/6 bore	(không có)	150 x 150 mm	src✓ num✓ | ¦ Bore x Stroke ¦ 150 x 150 mm
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G704/6 disp	(không có)	31.8 L	src✓ num✓ | ¦ Displacement ¦ 31.8 L
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G704/6 cyl	(không có)	12	src✓ num✓ | ¦ N° of Cylinders ¦ 12
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G800/6 engPrime @1800	(không có)	820	src✓ num✓ | ¦ 12M26G800/6 ¦ 1800 ¦ 820 ¦ 902 ¦ 720 ¦ 900 ¦ 800 ¦ 1000 ¦ T/A-A ¦ Elec
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G800/6 engStandby @1800	(không có)	902	src✓ num✓ | ¦ 12M26G800/6 ¦ 1800 ¦ 820 ¦ 902 ¦ 720 ¦ 900 ¦ 800 ¦ 1000 ¦ T/A-A ¦ Elec
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G800/6 bore	(không có)	150 x 150 mm	src✓ num✓ | ¦ Bore x Stroke ¦ 150 x 150 mm
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G800/6 disp	(không có)	31.8 L	src✓ num✓ | ¦ Displacement ¦ 31.8 L
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G800/6 cyl	(không có)	12	src✓ num✓ | ¦ N° of Cylinders ¦ 12
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G900/6 engPrime @1800	(không có)	920	src✓ num✓ | ¦ 12M26G900/6 ¦ 1800 ¦ 920 ¦ 1012 ¦ 800 ¦ 1000 ¦ 900 ¦ 1125 ¦ T/A-A ¦ Elec
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G900/6 engStandby @1800	(không có)	1012	src✓ num✓ | ¦ 12M26G900/6 ¦ 1800 ¦ 920 ¦ 1012 ¦ 800 ¦ 1000 ¦ 900 ¦ 1125 ¦ T/A-A ¦ Elec
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G900/6 bore	(không có)	150 x 150 mm	src✓ num✓ | ¦ Bore x Stroke ¦ 150 x 150 mm
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G900/6 disp	(không có)	31.8 L	src✓ num✓ | ¦ Displacement ¦ 31.8 L
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G900/6 cyl	(không có)	12	src✓ num✓ | ¦ N° of Cylinders ¦ 12
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G1100/5 engPrime @1500	(không có)	889	src✓ num✓ | ¦ 12M26G1100/5 ¦ 1500 ¦ 889 ¦ 973 ¦ 816 ¦ 1020 ¦ 898 ¦ 1120 ¦ T/A-A ¦ Elec
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G1100/5 engStandby @1500	(không có)	973	src✓ num✓ | ¦ 12M26G1100/5 ¦ 1500 ¦ 889 ¦ 973 ¦ 816 ¦ 1020 ¦ 898 ¦ 1120 ¦ T/A-A ¦ Elec
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G1100/5 bore	(không có)	150 x 150 mm	src✓ num✓ | ¦ Bore x Stroke ¦ 150 x 150 mm
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G1100/5 disp	(không có)	31.8 L	src✓ num✓ | ¦ Displacement ¦ 31.8 L
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G1100/5 cyl	(không có)	12	src✓ num✓ | ¦ N° of Cylinders ¦ 12
+FACT_MOI	mtu-rolls-royce n1008	mtu-rolls-royce	engine:16V4000G24F disp	(không có)	76.3	src✓ num✓ | ¦ Displacement: l ¦ 76.3
+FACT_MOI	mtu-rolls-royce n1008	mtu-rolls-royce	engine:16V4000G24F compr	(không có)	16.4	src✓ num✓ | ¦ Compression ratio ¦ 16.4
+FACT_MOI	mtu-rolls-royce n1008	mtu-rolls-royce	engine:16V4000G24F gov	(không có)	ECU 9	src✓ num✓ | ¦ Engine governor ¦ ECU 9 ¦ Coolant flow rate (HT circuit): m3/hr ¦ 68.5
+FACT_MOI	mtu-rolls-royce n1008	mtu-rolls-royce	engine:16V4000G24F oil	(không có)	300	src✓ num✓ | ¦ Total oil system capacity: l ¦ 300
+FACT_MOI	mtu-rolls-royce n1014	mtu-rolls-royce	engine:12V4000G14F disp	(không có)	57.2	src✓ num✓ | ¦ Displacement: l ¦ 57.2
+FACT_MOI	mtu-rolls-royce n1014	mtu-rolls-royce	engine:12V4000G14F compr	(không có)	16.4	src✓ num✓ | ¦ Compression ratio ¦ 16.4
+FACT_MOI	mtu-rolls-royce n1014	mtu-rolls-royce	engine:12V4000G14F gov	(không có)	ECU 9	src✓ num✓ | ¦ Engine governor ¦ ECU 9 ¦ Coolant flow rate (HT circuit): m3/hr ¦ 56
+FACT_MOI	mtu-rolls-royce n1014	mtu-rolls-royce	engine:12V4000G14F oil	(không có)	260	src✓ num✓ | ¦ Total oil system capacity: l ¦ 260
+FACT_MOI	mtu-rolls-royce n1010	mtu-rolls-royce	engine:12V4000G24F disp	(không có)	57.2	src✓ num✓ | ¦ Displacement: l ¦ 57.2
+FACT_MOI	mtu-rolls-royce n1010	mtu-rolls-royce	engine:12V4000G24F compr	(không có)	16.4	src✓ num✓ | ¦ Compression ratio ¦ 16.4
+FACT_MOI	mtu-rolls-royce n1010	mtu-rolls-royce	engine:12V4000G24F gov	(không có)	ECU 9	src✓ num✓ | ¦ Engine governor ¦ ECU 9 ¦ Coolant flow rate (HT circuit): m3/hr ¦ 56
+FACT_MOI	mtu-rolls-royce n1010	mtu-rolls-royce	engine:12V4000G24F oil	(không có)	260	src✓ num✓ | ¦ Total oil system capacity: l ¦ 260
+FACT_MOI	mtu-rolls-royce n1009	mtu-rolls-royce	engine:16V4000G14F disp	(không có)	76.3	src✓ num✓ | ¦ Displacement: l ¦ 76.3
+FACT_MOI	mtu-rolls-royce n1009	mtu-rolls-royce	engine:16V4000G14F compr	(không có)	16.4	src✓ num✓ | ¦ Compression ratio ¦ 16.4
+FACT_MOI	mtu-rolls-royce n1009	mtu-rolls-royce	engine:16V4000G14F gov	(không có)	ECU 9	src✓ num✓ | ¦ Engine governor ¦ ECU 9 ¦ Coolant flow rate (HT circuit): m3/hr ¦ 68.5
+FACT_MOI	mtu-rolls-royce n1009	mtu-rolls-royce	engine:16V4000G14F oil	(không có)	300	src✓ num✓ | ¦ Total oil system capacity: l ¦ 300
+FACT_MOI	mtu-rolls-royce n1012	mtu-rolls-royce	engine:20V4000G24F disp	(không có)	95.4	src✓ num✓ | ¦ Displacement: l ¦ 95.4
+FACT_MOI	mtu-rolls-royce n1012	mtu-rolls-royce	engine:20V4000G24F compr	(không có)	16.4	src✓ num✓ | ¦ Compression ratio ¦ 16.4
+FACT_MOI	mtu-rolls-royce n1012	mtu-rolls-royce	engine:20V4000G24F gov	(không có)	ECU 9	src✓ num✓ | ¦ Engine governor ¦ ECU 9 ¦ Coolant flow rate (HT circuit): m3/hr ¦ 80
+FACT_MOI	mtu-rolls-royce n1012	mtu-rolls-royce	engine:20V4000G24F oil	(không có)	390	src✓ num✓ | ¦ Total oil system capacity: l ¦ 390
+FACT_MOI	mtu-rolls-royce n1011	mtu-rolls-royce	engine:20V4000G34F disp	(không có)	95.4	src✓ num✓ | ¦ Displacement: l ¦ 95.4
+FACT_MOI	mtu-rolls-royce n1011	mtu-rolls-royce	engine:20V4000G34F compr	(không có)	16.4	src✓ num✓ | ¦ Compression ratio ¦ 16.4
+FACT_MOI	mtu-rolls-royce n1011	mtu-rolls-royce	engine:20V4000G34F gov	(không có)	ECU 9	src✓ num✓ | ¦ Engine governor ¦ ECU 9 ¦ Coolant flow rate (HT circuit): m3/hr ¦ 80
+FACT_MOI	mtu-rolls-royce n1011	mtu-rolls-royce	engine:20V4000G34F oil	(không có)	390	src✓ num✓ | ¦ Total oil system capacity: l ¦ 390
+FACT_MOI	mtu-rolls-royce n1013	mtu-rolls-royce	engine:20V4000G14F disp	(không có)	95.4	src✓ num✓ | ¦ Displacement: l ¦ 95.4
+FACT_MOI	mtu-rolls-royce n1013	mtu-rolls-royce	engine:20V4000G14F compr	(không có)	16.4	src✓ num✓ | ¦ Compression ratio ¦ 16.4
+FACT_MOI	mtu-rolls-royce n1013	mtu-rolls-royce	engine:20V4000G14F gov	(không có)	ECU 9	src✓ num✓ | ¦ Engine governor ¦ ECU 9 ¦ Coolant flow rate (HT circuit): m3/hr ¦ 80
+FACT_MOI	mtu-rolls-royce n1013	mtu-rolls-royce	engine:20V4000G14F oil	(không có)	390	src✓ num✓ | ¦ Total oil system capacity: l ¦ 390
+FACT_MOI	mtu-rolls-royce n1015	mtu-rolls-royce	engine:16V4000G14S compr	(không có)	16.5:1	src✓ num✓ | ¦ Compression ratio ¦ 16.5:1 ¦ and discharge side of radiator: kPa (in. H₂0) ¦ 0.12 (0.5)
+FACT_MOI	mtu-rolls-royce n1015	mtu-rolls-royce	engine:16V4000G14S gov	(không có)	electronic	src✓ num✓ | ¦ Engine governor ¦ electronic
+FACT_MOI	mtu-rolls-royce n1015	mtu-rolls-royce	engine:16V4000G14S oil	(không có)	300 (79.3)	src✓ num✓ | ¦ Total oil system: L (gal) ¦ 300 (79.3)
+FACT_MOI	mtu-rolls-royce n1016	mtu-rolls-royce	engine:12V1600G70F disp	(không có)	21	src✓ num✓ | ¦ Displacement: l ¦ 21
+FACT_MOI	mtu-rolls-royce n1016	mtu-rolls-royce	engine:12V1600G70F compr	(không có)	17.5	src✓ num✓ | ¦ Compression ratio ¦ 17.5
+FACT_MOI	mtu-rolls-royce n1016	mtu-rolls-royce	engine:12V1600G70F gov	(không có)	ECU 8	src✓ num✓ | ¦ Engine governor ¦ ECU 8
+FACT_MOI	mtu-rolls-royce n1016	mtu-rolls-royce	engine:12V1600G70F oil	(không có)	72.5	src✓ num✓ | ¦ Total oil system: l ¦ 72.5 ¦ Cooling air flow: m3/s ¦ 11.7
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G385/5 engPrime @1500	(không có)	350	src✓ num✓ | ¦ 6M21G385/5 ¦ 1500 ¦ 350 ¦ 385 ¦ 280 ¦ 350 ¦ 308 ¦ 385 ¦ T/A-A ¦ Elec¹
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G385/5 engStandby @1500	(không có)	385	src✓ num✓ | ¦ 6M21G385/5 ¦ 1500 ¦ 350 ¦ 385 ¦ 280 ¦ 350 ¦ 308 ¦ 385 ¦ T/A-A ¦ Elec¹
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G385/5 bore	(không có)	127 x 165 mm	src✓ num✓ | ¦ Bore x Stroke ¦ 127 x 165 mm
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G385/5 disp	(không có)	12.54 L	src✓ num✓ | ¦ Displacement ¦ 12.54 L
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G385/5 cyl	(không có)	6	src✓ num✓ | ¦ N° of Cylinders ¦ 6
+FACT_MOI	ricardo-weifang n1001	ricardo-weifang	engine:R6113AZLD cyl	(không có)	6	src✓ num✓ | ¦ Cylinder Number ¦ 6
+FACT_MOI	ricardo-weifang n1001	ricardo-weifang	engine:R6113AZLD bore	(không có)	113*130	src✓ num✓ | ¦ Bore*Stroke ¦ 113*130
+FACT_MOI	ricardo-weifang n1001	ricardo-weifang	engine:R6113AZLD disp	(không có)	7.82	src✓ num✓ | ¦ Total Displacement of Piston(L) ¦ 7.82
+FACT_MOI	ricardo-weifang n1001	ricardo-weifang	engine:R6113AZLD asp	(không có)	Turbocharger and inter cooler	src✓ num✓ | ¦ Air Intake Type ¦ Turbocharger and inter cooler
+FACT_MOI	ricardo-weifang n1001	ricardo-weifang	engine:R6113AZLD exhTemp	(không có)	600	src✓ num✓ | ¦ Exhaust Temperature(℃） ¦ 600
+FACT_MOI	ricardo-weifang n1001	ricardo-weifang	engine:R6113AZLD cooling	(không có)	Forced Cooling	src✓ num✓ | ¦ Cooling Mode ¦ Forced Cooling
+FACT_MOI	mtu-rolls-royce n1017	mtu-rolls-royce	engine:16V2000G76F disp	(không có)	35.7	src✓ num✓ | ¦ Displacement: l ¦ 35.7 ¦ Coolant flow rate (HT circuit): m3/hr ¦ 41.6
+FACT_MOI	mtu-rolls-royce n1017	mtu-rolls-royce	engine:16V2000G76F compr	(không có)	17.5	src✓ num✓ | ¦ Compression ratio ¦ 17.5
+FACT_MOI	mtu-rolls-royce n1017	mtu-rolls-royce	engine:16V2000G76F gov	(không có)	ADEC (ECU 9)	src✓ num✓ | ¦ Engine governor ¦ ADEC (ECU 9)
+FACT_MOI	mtu-rolls-royce n1017	mtu-rolls-royce	engine:16V2000G76F oil	(không có)	102	src✓ num✓ | ¦ Total oil system capacity: l ¦ 102
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G500/5^ engStandby @1500	(không có)	450	src✓ num✓ | ¦ 6M21G500/5^ ¦ 1500 ¦ 409 ¦ 450 ¦ 360 ¦ 450 ¦ 400 ¦ 500 ¦ T/A-A ¦ ECU
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G500/5^ bore	(không có)	127 x 165 mm	src✓ num✓ | ¦ Bore x Stroke ¦ 127 x 165 mm
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G500/5^ disp	(không có)	12.54 L	src✓ num✓ | ¦ Displacement ¦ 12.54 L
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G500/5^ cyl	(không có)	6	src✓ num✓ | ¦ N° of Cylinders ¦ 6
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G400/6^ engStandby @1800	(không có)	460	src✓ num✓ | ¦ 6M21G400/6^ ¦ 1800 ¦ 418 ¦ 460 ¦ 360 ¦ 450 ¦ 400 ¦ 500 ¦ T/A-A ¦ ECU
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G400/6^ bore	(không có)	127 x 165 mm	src✓ num✓ | ¦ Bore x Stroke ¦ 127 x 165 mm
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G400/6^ disp	(không có)	12.54 L	src✓ num✓ | ¦ Displacement ¦ 12.54 L
+FACT_MOI	baudouin n1024	baudouin	engine:6M21G400/6^ cyl	(không có)	6	src✓ num✓ | ¦ N° of Cylinders ¦ 6
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G825/5 engPrime @1500	(không có)	683	src✓ num✓ | ¦ 12M26G825/5 ¦ 1500 ¦ 683 ¦ 748 ¦ 600 ¦ 750 ¦ 660 ¦ 825 ¦ T/A-A ¦ Elec
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G825/5 engStandby @1500	(không có)	748	src✓ num✓ | ¦ 12M26G825/5 ¦ 1500 ¦ 683 ¦ 748 ¦ 600 ¦ 750 ¦ 660 ¦ 825 ¦ T/A-A ¦ Elec
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G825/5 bore	(không có)	150 x 150 mm	src✓ num✓ | ¦ Bore x Stroke ¦ 150 x 150 mm
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G825/5 disp	(không có)	31.8 L	src✓ num✓ | ¦ Displacement ¦ 31.8 L
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G825/5 cyl	(không có)	12	src✓ num✓ | ¦ N° of Cylinders ¦ 12
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G660/6 engPrime @1800	(không có)	680	src✓ num✓ | ¦ 12M26G660/6 ¦ 1800 ¦ 680 ¦ 748 ¦ 600 ¦ 750 ¦ 660 ¦ 825 ¦ T/A-A ¦ Elec
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G660/6 engStandby @1800	(không có)	748	src✓ num✓ | ¦ 12M26G660/6 ¦ 1800 ¦ 680 ¦ 748 ¦ 600 ¦ 750 ¦ 660 ¦ 825 ¦ T/A-A ¦ Elec
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G660/6 bore	(không có)	150 x 150 mm	src✓ num✓ | ¦ Bore x Stroke ¦ 150 x 150 mm
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G660/6 disp	(không có)	31.8 L	src✓ num✓ | ¦ Displacement ¦ 31.8 L
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G660/6 cyl	(không có)	12	src✓ num✓ | ¦ N° of Cylinders ¦ 12
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G1000/6^ engStandby @1800	(không có)	1115	src✓ num✓ | ¦ 12M26G1000/6^ ¦ 1800 ¦ 1014 ¦ 1115 ¦ 910 ¦ 1138 ¦ 1000 ¦ 1250 ¦ T/A-A ¦ Elec
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G1000/6^ bore	(không có)	150 x 150 mm	src✓ num✓ | ¦ Bore x Stroke ¦ 150 x 150 mm
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G1000/6^ disp	(không có)	31.8 L	src✓ num✓ | ¦ Displacement ¦ 31.8 L
+FACT_MOI	baudouin n1025	baudouin	engine:12M26G1000/6^ cyl	(không có)	12	src✓ num✓ | ¦ N° of Cylinders ¦ 12
+TOP30_DOI_DIEM	IB2200003043#0	agg-fuzhou	12M26G704/6 | ||B875D6	99 (hạng 2123)	115 (hạng 2120)	model có fact mới
+TOP30_DOI_DIEM	IB2200003383#0	agg-fuzhou	12M26G704/6 | ||B875D6	99 (hạng 2123)	115 (hạng 2120)	model có fact mới
+TOP30_HANG_BIEN_MAT	IB2200004914#0	victory-generator	R6113AZLD | ||V160T	164 (hạng 59)	(mất khỏi danh sách)	model có fact mới
+TOP30_HANG_BIEN_MAT	IB2200004914#0	victory-generator	R6113AZLD | ||V170T	156 (hạng 80)	(mất khỏi danh sách)	model có fact mới
+TOP30_HANG_BIEN_MAT	IB2200004914#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 146)	(mất khỏi danh sách)	model có fact mới
+TOP30_HANG_BIEN_MAT	IB2200004914#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 148)	(mất khỏi danh sách)	model có fact mới
+TOP30_DOI_DIEM	IB2200005800#0	comappower	6M21G385/5 | ||COM385B	204 (hạng 969)	220 (hạng 586)	model có fact mới
+TOP30_DOI_DIEM	IB2200005800#0	deman-power	6M21G385/5 | ||DM385B	164 (hạng 1413)	180 (hạng 1127)	model có fact mới
+TOP30_DOI_DIEM	IB2200005800#0	yanan-power	6M21G385/5 | ||YN385B	114 (hạng 2166)	130 (hạng 1690)	model có fact mới
+TOP30_DOI_DIEM	IB2200005800#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	114 (hạng 2169)	130 (hạng 1791)	model có fact mới
+TOP30_DOI_DIEM	IB2200012983#0	comappower	6M21G385/5 | ||COM385B	196 (hạng 602)	212 (hạng 482)	model có fact mới
+TOP30_DOI_DIEM	IB2200012983#0	deman-power	6M21G385/5 | ||DM385B	156 (hạng 894)	172 (hạng 797)	model có fact mới
+TOP30_DOI_DIEM	IB2200012983#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	111 (hạng 1318)	127 (hạng 1167)	model có fact mới
+TOP30_DOI_DIEM	IB2200012983#0	yanan-power	6M21G385/5 | ||YN385B	106 (hạng 1326)	122 (hạng 1233)	model có fact mới
+TOP30_DOI_DIEM	IB2200015953#0	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 439)	233 (hạng 261)	model có fact mới
+TOP30_DOI_DIEM	IB2200021335#0	victory-generator	R6113AZLD | ||V170T	158 (hạng 624)	198 (hạng 404)	model có fact mới
+TOP30_DOI_DIEM	IB2200021335#0	xinzhengfa	R6113AZLD | ||ZF150GF	68 (hạng 1010)	108 (hạng 977)	model có fact mới
+TOP30_DOI_DIEM	IB2200021335#0	xinzhengfa	R6113AZLD | ||ZF150GF	68 (hạng 1012)	108 (hạng 978)	model có fact mới
+TOP30_DOI_DIEM	IB2200023019#0	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 1034)	213 (hạng 686)	model có fact mới
+TOP30_DOI_DIEM	IB2200023806#0	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 1034)	213 (hạng 686)	model có fact mới
+TOP30_DOI_DIEM	IB2200031943#0	agg-fuzhou	12M26G704/6 | ||B875D6	99 (hạng 2123)	115 (hạng 2120)	model có fact mới
+TOP30_DOI_DIEM	IB2200034488#3	victory-generator	R6113AZLD | ||V160T	156 (hạng 1185)	196 (hạng 802)	model có fact mới
+TOP30_DOI_DIEM	IB2200043616#0	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 1035)	213 (hạng 692)	model có fact mới
+TOP30_DOI_DIEM	IB2200060447#0	comappower	6M21G385/5 | ||COM385B	196 (hạng 1449)	212 (hạng 1292)	model có fact mới
+TOP30_DOI_DIEM	IB2200060447#0	deman-power	6M21G385/5 | ||DM385B	156 (hạng 1820)	172 (hạng 1700)	model có fact mới
+TOP30_DOI_DIEM	IB2200060447#0	yanan-power	6M21G385/5 | ||YN385B	106 (hạng 2442)	122 (hạng 2273)	model có fact mới
+TOP30_DOI_DIEM	IB2200060447#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	106 (hạng 2445)	122 (hạng 2339)	model có fact mới
+TOP30_DOI_DIEM	IB2200067367#0	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 147)	233 (hạng 80)	model có fact mới
+TOP30_HANG_BIEN_MAT	IB2200067764#0	victory-generator	R6113AZLD | ||V160T	364 (hạng 122)	(mất khỏi danh sách)	model có fact mới
+TOP30_HANG_BIEN_MAT	IB2200067764#0	victory-generator	R6113AZLD | ||V170T	356 (hạng 129)	(mất khỏi danh sách)	model có fact mới
+TOP30_HANG_BIEN_MAT	IB2200067764#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 424)	(mất khỏi danh sách)	model có fact mới
+TOP30_HANG_BIEN_MAT	IB2200067764#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 426)	(mất khỏi danh sách)	model có fact mới
+TOP30_DOI_DIEM	IB2200069185#0	victory-generator	R6113AZLD | ||V160T	356 (hạng 89)	416 (hạng 36)	model có fact mới
+TOP30_DOI_DIEM	IB2200070865#0	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 980)	213 (hạng 716)	model có fact mới
+TOP30_DOI_DIEM	IB2200075147#0	victory-generator	R6113AZLD | ||V160T	166 (hạng 776)	206 (hạng 509)	model có fact mới
+TOP30_DOI_DIEM	IB2200075147#0	victory-generator	R6113AZLD | ||V170T	158 (hạng 821)	198 (hạng 522)	model có fact mới
+TOP30_DOI_DIEM	IB2200075147#0	xinzhengfa	R6113AZLD | ||ZF150GF	68 (hạng 1314)	108 (hạng 1273)	model có fact mới
+TOP30_DOI_DIEM	IB2200075147#0	xinzhengfa	R6113AZLD | ||ZF150GF	68 (hạng 1316)	108 (hạng 1274)	model có fact mới
+TOP30_DOI_DIEM	IB2200080385#0	victory-generator	R6113AZLD | ||V160T	173 (hạng 1162)	213 (hạng 790)	model có fact mới
+TOP30_DOI_DIEM	IB2200080385#0	victory-generator	R6113AZLD | ||V170T	166 (hạng 1209)	206 (hạng 819)	model có fact mới
+TOP30_DOI_DIEM	IB2200080385#0	penlucky	R6113AZLD | SWT274H||PLR220	159 (hạng 1259)	199 (hạng 837)	model có fact mới
+TOP30_DOI_DIEM	IB2200080385#0	xinzhengfa	R6113AZLD | ||ZF150GF	76 (hạng 2001)	116 (hạng 1919)	model có fact mới
+TOP30_DOI_DIEM	IB2200080385#0	xinzhengfa	R6113AZLD | ||ZF150GF	76 (hạng 2002)	116 (hạng 1921)	model có fact mới
+TOP30_HANG_BIEN_MAT	IB2200092179#0	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 628)	(mất khỏi danh sách)	model có fact mới
+TOP30_DOI_DIEM	IB2200094981#0	wintpower	12V1600G70F | ||WTMT650	206 (hạng 869)	214 (hạng 732)	model có fact mới
+TOP30_DOI_DIEM	IB2200094981#0	victory-generator	12V1600G70F | ||V520M	206 (hạng 871)	214 (hạng 733)	model có fact mới
+TOP30_DOI_DIEM	IB2200094981#0	comappower	12V1600G70F | ||COM660MTU	204 (hạng 879)	212 (hạng 755)	model có fact mới
+TOP30_DOI_DIEM	IB2200094981#0	legapower	12V1600G70F | ||LG650M	116 (hạng 2189)	124 (hạng 2006)	model có fact mới
+TOP30_DOI_DIEM	IB2200094981#0	simpson-power	12V1600G70F | ||SP0520DU	116 (hạng 2190)	124 (hạng 2007)	model có fact mới
+TOP30_DOI_DIEM	IB2200094981#0	simpson-power	12V1600G70F | ||SS0520DU	116 (hạng 2191)	124 (hạng 2008)	model có fact mới
+TOP30_DOI_DIEM	IB2200094981#0	keypower	12V1600G70F | ||GENERATORMODEL	116 (hạng 2192)	124 (hạng 2009)	model có fact mới
+TOP30_DOI_DIEM	IB2200094981#0	yanan-power	12V1600G70F | ||YN660MTU	114 (hạng 2204)	122 (hạng 2037)	model có fact mới
+TOP30_DOI_DIEM	IB2300002060#1	wintpower	12V1600G70F | ||WTMT650	255 (hạng 901)	263 (hạng 888)	model có fact mới
+TOP30_DOI_DIEM	IB2300002060#1	comappower	12V1600G70F | ||COM660MTU	253 (hạng 911)	261 (hạng 894)	model có fact mới
+TOP30_DOI_DIEM	IB2300002060#1	legapower	12V1600G70F | ||LG650M	165 (hạng 2076)	173 (hạng 2029)	model có fact mới
+TOP30_DOI_DIEM	IB2300002060#1	yanan-power	12V1600G70F | ||YN660MTU	163 (hạng 2082)	171 (hạng 2042)	model có fact mới
+TOP30_DOI_DIEM	IB2300016900#1	victory-generator	R6113AZLD | ||V160T	164 (hạng 902)	204 (hạng 597)	model có fact mới
+TOP30_DOI_DIEM	IB2300016900#1	victory-generator	R6113AZLD | ||V170T	156 (hạng 947)	196 (hạng 616)	model có fact mới
+TOP30_DOI_DIEM	IB2300016900#1	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1486)	106 (hạng 1431)	model có fact mới
+TOP30_DOI_DIEM	IB2300016900#1	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1488)	106 (hạng 1441)	model có fact mới
+TOP30_DOI_DIEM	IB2300017270#0	comappower	6M21G385/5 | ||COM385B	213 (hạng 1093)	229 (hạng 494)	model có fact mới
+TOP30_DOI_DIEM	IB2300017270#0	deman-power	6M21G385/5 | ||DM385B	173 (hạng 1665)	189 (hạng 1277)	model có fact mới
+TOP30_DOI_DIEM	IB2300017270#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	128 (hạng 2437)	144 (hạng 1898)	model có fact mới
+TOP30_DOI_DIEM	IB2300017270#0	yanan-power	6M21G385/5 | ||YN385B	123 (hạng 2670)	139 (hạng 1947)	model có fact mới
+TOP30_DOI_DIEM	IB2300046166#0	victory-generator	R6113AZLD | ||V160T	156 (hạng 976)	196 (hạng 650)	model có fact mới
+TOP30_DOI_DIEM	IB2300046166#3	wintpower	12V1600G70F | ||WTMT650	211 (hạng 612)	219 (hạng 455)	model có fact mới
+TOP30_DOI_DIEM	IB2300046166#3	victory-generator	12V1600G70F | ||V520M	206 (hạng 714)	214 (hạng 577)	model có fact mới
+TOP30_DOI_DIEM	IB2300046166#3	comappower	12V1600G70F | ||COM660MTU	204 (hạng 717)	212 (hạng 604)	model có fact mới
+TOP30_DOI_DIEM	IB2300046166#3	legapower	12V1600G70F | ||LG650M	121 (hạng 1855)	129 (hạng 1587)	model có fact mới
+TOP30_DOI_DIEM	IB2300046166#3	keypower	12V1600G70F | ||GENERATORMODEL	121 (hạng 1856)	129 (hạng 1588)	model có fact mới
+TOP30_DOI_DIEM	IB2300046166#3	simpson-power	12V1600G70F | ||SP0520DU	116 (hạng 2005)	124 (hạng 1793)	model có fact mới
+TOP30_DOI_DIEM	IB2300046166#3	simpson-power	12V1600G70F | ||SS0520DU	116 (hạng 2006)	124 (hạng 1794)	model có fact mới
+TOP30_DOI_DIEM	IB2300046166#3	yanan-power	12V1600G70F | ||YN660MTU	114 (hạng 2018)	122 (hạng 1843)	model có fact mới
+TOP30_DOI_DIEM	IB2300046231#0	victory-generator	R6113AZLD | ||V160T	156 (hạng 794)	216 (hạng 551)	model có fact mới
+TOP30_DOI_DIEM	IB2300056149#0	wintpower	12V1600G70F | ||WTMT650	200 (hạng 1325)	208 (hạng 1286)	model có fact mới
+TOP30_DOI_DIEM	IB2300056149#0	victory-generator	12V1600G70F | ||V520M	195 (hạng 1397)	203 (hạng 1296)	model có fact mới
+TOP30_DOI_DIEM	IB2300056149#0	comappower	12V1600G70F | ||COM660MTU	193 (hạng 1417)	201 (hạng 1317)	model có fact mới
+TOP30_DOI_DIEM	IB2300056149#0	legapower	12V1600G70F | ||LG650M	110 (hạng 3114)	118 (hạng 3053)	model có fact mới
+TOP30_DOI_DIEM	IB2300056149#0	yanan-power	12V1600G70F | ||YN660MTU	103 (hạng 3166)	111 (hạng 3095)	model có fact mới
+TOP30_DOI_DIEM	IB2300057123#0	victory-generator	R6113AZLD | ||V160T	164 (hạng 925)	224 (hạng 865)	model có fact mới
+TOP30_DOI_DIEM	IB2300057123#0	victory-generator	R6113AZLD | ||V170T	156 (hạng 941)	216 (hạng 877)	model có fact mới
+TOP30_DOI_DIEM	IB2300057123#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1037)	126 (hạng 980)	model có fact mới
+TOP30_DOI_DIEM	IB2300057123#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1039)	126 (hạng 981)	model có fact mới
+TOP30_DOI_DIEM	IB2300064290#0	victory-generator	R6113AZLD | ||V160T	164 (hạng 1224)	224 (hạng 767)	model có fact mới
+TOP30_DOI_DIEM	IB2300064290#0	victory-generator	R6113AZLD | ||V170T	156 (hạng 1259)	216 (hạng 808)	model có fact mới
+TOP30_DOI_DIEM	IB2300064290#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1444)	126 (hạng 1384)	model có fact mới
+TOP30_DOI_DIEM	IB2300064290#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1446)	126 (hạng 1385)	model có fact mới
+TOP30_DOI_DIEM	IB2300074496#0	comappower	12V1600G70F | ||COM660MTU	213 (hạng 457)	281 (hạng 136)	model có fact mới
+TOP30_DOI_DIEM	IB2300074496#0	yanan-power	12V1600G70F | ||YN660MTU	123 (hạng 551)	191 (hạng 354)	model có fact mới
+TOP30_DOI_DIEM	IB2300083282#0	victory-generator	R6113AZLD | ||V160T	156 (hạng 1179)	196 (hạng 827)	model có fact mới
+TOP30_DOI_DIEM	IB2300083662#0	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 1073)	233 (hạng 731)	model có fact mới
+TOP30_DOI_DIEM	IB2300094137#0	comappower	6M21G385/5 | ||COM385B	236 (hạng 511)	252 (hạng 461)	model có fact mới
+TOP30_DOI_DIEM	IB2300094137#0	deman-power	6M21G385/5 | ||DM385B	196 (hạng 579)	212 (hạng 540)	model có fact mới
+TOP30_DOI_DIEM	IB2300094137#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	151 (hạng 645)	167 (hạng 611)	model có fact mới
+TOP30_DOI_DIEM	IB2300094137#0	yanan-power	6M21G385/5 | ||YN385B	146 (hạng 647)	162 (hạng 616)	model có fact mới
+TOP30_DOI_DIEM	IB2300100562#0	victory-generator	R6113AZLD | ||V160T	156 (hạng 1185)	196 (hạng 802)	model có fact mới
+TOP30_DOI_DIEM	IB2300100562#3	comappower	6M21G385/5 | ||COM385B	198 (hạng 874)	214 (hạng 654)	model có fact mới
+TOP30_DOI_DIEM	IB2300100562#3	deman-power	6M21G385/5 | ||DM385B	158 (hạng 1376)	174 (hạng 1196)	model có fact mới
+TOP30_DOI_DIEM	IB2300100562#3	yanan-power	6M21G385/5 | ||YN385B	108 (hạng 2130)	124 (hạng 1877)	model có fact mới
+TOP30_DOI_DIEM	IB2300100562#3	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	108 (hạng 2133)	124 (hạng 1976)	model có fact mới
+TOP30_DOI_DIEM	IB2300111838#0	victory-generator	R6113AZLD | ||V160T	156 (hạng 1185)	196 (hạng 802)	model có fact mới
+TOP30_DOI_DIEM	IB2300134577#2	victory-generator	R6113AZLD | ||V160T	156 (hạng 1122)	196 (hạng 797)	model có fact mới
+TOP30_DOI_DIEM	IB2300144900#0	victory-generator	R6113AZLD | ||V160T	156 (hạng 1185)	196 (hạng 802)	model có fact mới
+TOP30_DOI_DIEM	IB2300146729#0	comappower	6M21G385/5 | ||COM385B	196 (hạng 1033)	212 (hạng 881)	model có fact mới
+TOP30_DOI_DIEM	IB2300146729#0	deman-power	6M21G385/5 | ||DM385B	156 (hạng 1441)	172 (hạng 1275)	model có fact mới
+TOP30_DOI_DIEM	IB2300146729#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	111 (hạng 2180)	127 (hạng 1928)	model có fact mới
+TOP30_DOI_DIEM	IB2300146729#0	yanan-power	6M21G385/5 | ||YN385B	106 (hạng 2206)	122 (hạng 2021)	model có fact mới
+TOP30_DOI_DIEM	IB2300147640#0	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 410)	213 (hạng 269)	model có fact mới
+TOP30_DOI_DIEM	IB2300147913#0	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 406)	233 (hạng 251)	model có fact mới
+TOP30_DOI_DIEM	IB2300158312#0	victory-generator	R6113AZLD | ||V160T	156 (hạng 763)	196 (hạng 449)	model có fact mới
+TOP30_HANG_BIEN_MAT	IB2300163186#3	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 216)	(mất khỏi danh sách)	model có fact mới
+TOP30_DOI_DIEM	IB2300190927#1	victory-generator	R6113AZLD | ||V160T	156 (hạng 1290)	216 (hạng 1180)	model có fact mới
+TOP30_DOI_DIEM	IB2300193337#0	victory-generator	R6113AZLD | ||V160T	356 (hạng 296)	416 (hạng 225)	model có fact mới
+TOP30_DOI_DIEM	IB2300194791#0	wintpower	12V1600G70F | ||WTMT650	200 (hạng 1325)	208 (hạng 1286)	model có fact mới
+TOP30_DOI_DIEM	IB2300194791#0	victory-generator	12V1600G70F | ||V520M	195 (hạng 1397)	203 (hạng 1296)	model có fact mới
+TOP30_DOI_DIEM	IB2300194791#0	comappower	12V1600G70F | ||COM660MTU	193 (hạng 1417)	201 (hạng 1317)	model có fact mới
+TOP30_DOI_DIEM	IB2300194791#0	legapower	12V1600G70F | ||LG650M	110 (hạng 3114)	118 (hạng 3053)	model có fact mới
+TOP30_DOI_DIEM	IB2300194791#0	yanan-power	12V1600G70F | ||YN660MTU	103 (hạng 3166)	111 (hạng 3095)	model có fact mới
+TOP30_DOI_DIEM	IB2300204857#0	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 572)	233 (hạng 440)	model có fact mới
+TOP30_DOI_DIEM	IB2300208535#0	comappower	6M21G385/5 | ||COM385B	253 (hạng 1017)	269 (hạng 912)	model có fact mới
+TOP30_DOI_DIEM	IB2300208535#0	deman-power	6M21G385/5 | ||DM385B	213 (hạng 1524)	229 (hạng 1442)	model có fact mới
+TOP30_DOI_DIEM	IB2300208535#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	168 (hạng 2354)	184 (hạng 2231)	model có fact mới
+TOP30_DOI_DIEM	IB2300208535#0	yanan-power	6M21G385/5 | ||YN385B	163 (hạng 2388)	179 (hạng 2294)	model có fact mới
+TOP30_DOI_DIEM	IB2300220302#0	penlucky	R6113AZLD | SWT274H||PLR220	373 (hạng 737)	413 (hạng 536)	model có fact mới
+TOP30_DOI_DIEM	IB2300220577#0	comappower	6M21G385/5 | ||COM385B	196 (hạng 1060)	212 (hạng 849)	model có fact mới
+TOP30_DOI_DIEM	IB2300220577#0	deman-power	6M21G385/5 | ||DM385B	156 (hạng 1586)	172 (hạng 1412)	model có fact mới
+TOP30_DOI_DIEM	IB2300220577#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	111 (hạng 2404)	127 (hạng 2121)	model có fact mới
+TOP30_DOI_DIEM	IB2300220577#0	yanan-power	6M21G385/5 | ||YN385B	106 (hạng 2430)	122 (hạng 2229)	model có fact mới
+TOP30_DOI_DIEM	IB2300231276#0	victory-generator	R6113AZLD | ||V170T	169 (hạng 1369)	209 (hạng 1023)	model có fact mới
+TOP30_DOI_DIEM	IB2300231276#0	penlucky	R6113AZLD | SWT274H||PLR220	162 (hạng 1553)	202 (hạng 1051)	model có fact mới
+TOP30_DOI_DIEM	IB2300231276#0	xinzhengfa	R6113AZLD | ||ZF150GF	79 (hạng 1810)	119 (hạng 1759)	model có fact mới
+TOP30_DOI_DIEM	IB2300231276#0	xinzhengfa	R6113AZLD | ||ZF150GF	79 (hạng 1811)	119 (hạng 1760)	model có fact mới
+TOP30_DOI_DIEM	IB2300233853#1	wintpower	12V1600G70F | ||WTMT650	213 (hạng 726)	221 (hạng 563)	model có fact mới
+TOP30_DOI_DIEM	IB2300233853#1	victory-generator	12V1600G70F | ||V520M	208 (hạng 826)	216 (hạng 695)	model có fact mới
+TOP30_DOI_DIEM	IB2300233853#1	comappower	12V1600G70F | ||COM660MTU	206 (hạng 832)	214 (hạng 715)	model có fact mới
+TOP30_DOI_DIEM	IB2300233853#1	legapower	12V1600G70F | ||LG650M	123 (hạng 1968)	131 (hạng 1730)	model có fact mới
+TOP30_DOI_DIEM	IB2300233853#1	keypower	12V1600G70F | ||GENERATORMODEL	122 (hạng 2057)	130 (hạng 1734)	model có fact mới
+TOP30_DOI_DIEM	IB2300233853#1	simpson-power	12V1600G70F | ||SP0520DU	117 (hạng 2108)	125 (hạng 1937)	model có fact mới
+TOP30_DOI_DIEM	IB2300233853#1	simpson-power	12V1600G70F | ||SS0520DU	117 (hạng 2109)	125 (hạng 1938)	model có fact mới
+TOP30_DOI_DIEM	IB2300233853#1	yanan-power	12V1600G70F | ||YN660MTU	116 (hạng 2114)	124 (hạng 1955)	model có fact mới
+TOP30_DOI_DIEM	IB2300234954#0	victory-generator	R6113AZLD | ||V160T	164 (hạng 906)	204 (hạng 596)	model có fact mới
+TOP30_DOI_DIEM	IB2300234954#0	victory-generator	R6113AZLD | ||V170T	156 (hạng 947)	196 (hạng 619)	model có fact mới
+TOP30_DOI_DIEM	IB2300234954#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1482)	106 (hạng 1427)	model có fact mới
+TOP30_DOI_DIEM	IB2300234954#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1484)	106 (hạng 1437)	model có fact mới
+TOP30_DOI_DIEM	IB2300252701#0	wintpower	12V1600G70F | ||WTMT650	195 (hạng 1379)	203 (hạng 1294)	model có fact mới
+TOP30_DOI_DIEM	IB2300252701#0	victory-generator	12V1600G70F | ||V520M	195 (hạng 1383)	203 (hạng 1295)	model có fact mới
+TOP30_DOI_DIEM	IB2300252701#0	comappower	12V1600G70F | ||COM660MTU	193 (hạng 1415)	201 (hạng 1303)	model có fact mới
+TOP30_DOI_DIEM	IB2300252701#0	legapower	12V1600G70F | ||LG650M	105 (hạng 3158)	113 (hạng 3080)	model có fact mới
+TOP30_DOI_DIEM	IB2300252701#0	yanan-power	12V1600G70F | ||YN660MTU	103 (hạng 3167)	111 (hạng 3090)	model có fact mới
+TOP30_DOI_DIEM	IB2300253227#1	victory-generator	R6113AZLD | ||V160T	156 (hạng 1319)	216 (hạng 820)	model có fact mới
+TOP30_DOI_DIEM	IB2300262532#0	victory-generator	R6113AZLD | ||V160T	164 (hạng 905)	204 (hạng 657)	model có fact mới
+TOP30_DOI_DIEM	IB2300262532#0	victory-generator	R6113AZLD | ||V170T	156 (hạng 947)	196 (hạng 674)	model có fact mới
+TOP30_DOI_DIEM	IB2300262532#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1468)	106 (hạng 1415)	model có fact mới
+TOP30_DOI_DIEM	IB2300262532#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1470)	106 (hạng 1424)	model có fact mới
+TOP30_DOI_DIEM	IB2300263053#0	wintpower	12V1600G70F | ||WTMT650	206 (hạng 869)	214 (hạng 732)	model có fact mới
+TOP30_DOI_DIEM	IB2300263053#0	victory-generator	12V1600G70F | ||V520M	206 (hạng 871)	214 (hạng 733)	model có fact mới
+TOP30_DOI_DIEM	IB2300263053#0	comappower	12V1600G70F | ||COM660MTU	204 (hạng 879)	212 (hạng 755)	model có fact mới
+TOP30_DOI_DIEM	IB2300263053#0	legapower	12V1600G70F | ||LG650M	116 (hạng 2189)	124 (hạng 2006)	model có fact mới
+TOP30_DOI_DIEM	IB2300263053#0	simpson-power	12V1600G70F | ||SP0520DU	116 (hạng 2190)	124 (hạng 2007)	model có fact mới
+TOP30_DOI_DIEM	IB2300263053#0	simpson-power	12V1600G70F | ||SS0520DU	116 (hạng 2191)	124 (hạng 2008)	model có fact mới
+TOP30_DOI_DIEM	IB2300263053#0	keypower	12V1600G70F | ||GENERATORMODEL	116 (hạng 2192)	124 (hạng 2009)	model có fact mới
+TOP30_DOI_DIEM	IB2300263053#0	yanan-power	12V1600G70F | ||YN660MTU	114 (hạng 2204)	122 (hạng 2037)	model có fact mới
+TOP30_DOI_DIEM	IB2300273061#1	victory-generator	R6113AZLD | ||V160T	164 (hạng 1227)	224 (hạng 768)	model có fact mới
+TOP30_DOI_DIEM	IB2300273061#1	victory-generator	R6113AZLD | ||V170T	156 (hạng 1261)	216 (hạng 811)	model có fact mới
+TOP30_DOI_DIEM	IB2300273061#1	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1444)	126 (hạng 1384)	model có fact mới
+TOP30_DOI_DIEM	IB2300273061#1	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1446)	126 (hạng 1385)	model có fact mới
+TOP30_DOI_DIEM	IB2300274793#2	wintpower	12V1600G70F | ||WTMT650	255 (hạng 901)	263 (hạng 888)	model có fact mới
+TOP30_DOI_DIEM	IB2300274793#2	comappower	12V1600G70F | ||COM660MTU	253 (hạng 911)	261 (hạng 894)	model có fact mới
+TOP30_DOI_DIEM	IB2300274793#2	legapower	12V1600G70F | ||LG650M	165 (hạng 2076)	173 (hạng 2029)	model có fact mới
+TOP30_DOI_DIEM	IB2300274793#2	yanan-power	12V1600G70F | ||YN660MTU	163 (hạng 2082)	171 (hạng 2042)	model có fact mới
+TOP30_DOI_DIEM	IB2300277166#0	victory-generator	R6113AZLD | ||V170T	156 (hạng 308)	196 (hạng 180)	model có fact mới
+TOP30_DOI_DIEM	IB2300277166#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 444)	106 (hạng 412)	model có fact mới
+TOP30_DOI_DIEM	IB2300277166#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 446)	106 (hạng 413)	model có fact mới
+TOP30_DOI_DIEM	IB2300285436#0	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 1034)	213 (hạng 686)	model có fact mới
+TOP30_DOI_DIEM	IB2300285618#0	comappower	6M21G385/5 | ||COM385B	247 (hạng 668)	263 (hạng 632)	model có fact mới
+TOP30_DOI_DIEM	IB2300285618#0	deman-power	6M21G385/5 | ||DM385B	207 (hạng 959)	223 (hạng 922)	model có fact mới
+TOP30_DOI_DIEM	IB2300285618#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	162 (hạng 1504)	178 (hạng 1441)	model có fact mới
+TOP30_DOI_DIEM	IB2300285618#0	yanan-power	6M21G385/5 | ||YN385B	157 (hạng 1525)	173 (hạng 1463)	model có fact mới
+TOP30_DOI_DIEM	IB2300293341#0	victory-generator	R6113AZLD | ||V170T	169 (hạng 1264)	209 (hạng 972)	model có fact mới
+TOP30_DOI_DIEM	IB2300293341#0	penlucky	R6113AZLD | SWT274H||PLR220	162 (hạng 1307)	202 (hạng 987)	model có fact mới
+TOP30_DOI_DIEM	IB2300293341#0	xinzhengfa	R6113AZLD | ||ZF150GF	79 (hạng 1905)	119 (hạng 1833)	model có fact mới
+TOP30_DOI_DIEM	IB2300293341#0	xinzhengfa	R6113AZLD | ||ZF150GF	79 (hạng 1906)	119 (hạng 1835)	model có fact mới
+TOP30_DOI_DIEM	IB2300293753#2	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 1030)	213 (hạng 726)	model có fact mới
+TOP30_DOI_DIEM	IB2300319233#0	wintpower	12V1600G70F | ||WTMT650	200 (hạng 1062)	208 (hạng 1029)	model có fact mới
+TOP30_DOI_DIEM	IB2300319233#0	victory-generator	12V1600G70F | ||V520M	195 (hạng 1130)	203 (hạng 1035)	model có fact mới
+TOP30_DOI_DIEM	IB2300319233#0	comappower	12V1600G70F | ||COM660MTU	193 (hạng 1147)	201 (hạng 1056)	model có fact mới
+TOP30_DOI_DIEM	IB2300319233#0	legapower	12V1600G70F | ||LG650M	110 (hạng 2560)	118 (hạng 2511)	model có fact mới
+TOP30_DOI_DIEM	IB2300319233#0	yanan-power	12V1600G70F | ||YN660MTU	103 (hạng 2609)	111 (hạng 2546)	model có fact mới
+TOP30_DOI_DIEM	IB2300329118#0	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 1034)	213 (hạng 686)	model có fact mới
+TOP30_DOI_DIEM	IB2300331398#0	comappower	6M21G385/5 | ||COM385B	405 (hạng 1129)	421 (hạng 939)	model có fact mới
+TOP30_DOI_DIEM	IB2300331398#0	deman-power	6M21G385/5 | ||DM385B	365 (hạng 1250)	381 (hạng 1164)	model có fact mới
+TOP30_DOI_DIEM	IB2300331398#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	120 (hạng 2206)	136 (hạng 1831)	model có fact mới
+TOP30_DOI_DIEM	IB2300331398#0	yanan-power	6M21G385/5 | ||YN385B	115 (hạng 2241)	131 (hạng 1895)	model có fact mới
+TOP30_HANG_BIEN_MAT	IB2300335255#0	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 550)	(mất khỏi danh sách)	model có fact mới
+TOP30_DOI_DIEM	IB2300340274#0	victory-generator	R6113AZLD | ||V160T	156 (hạng 1186)	196 (hạng 812)	model có fact mới
+TOP30_DOI_DIEM	IB2300359120#0	victory-generator	R6113AZLD | ||V160T	167 (hạng 248)	227 (hạng 152)	model có fact mới
+TOP30_DOI_DIEM	IB2300359120#0	victory-generator	R6113AZLD | ||V170T	159 (hạng 265)	219 (hạng 162)	model có fact mới
+TOP30_DOI_DIEM	IB2300359120#0	xinzhengfa	R6113AZLD | ||ZF150GF	69 (hạng 395)	129 (hạng 348)	model có fact mới
+TOP30_DOI_DIEM	IB2300359120#0	xinzhengfa	R6113AZLD | ||ZF150GF	69 (hạng 397)	129 (hạng 349)	model có fact mới
+TOP30_DOI_DIEM	IB2300364360#2	comappower	6M21G385/5 | ||COM385B	204 (hạng 906)	220 (hạng 507)	model có fact mới
+TOP30_DOI_DIEM	IB2300364360#2	deman-power	6M21G385/5 | ||DM385B	164 (hạng 1369)	180 (hạng 1074)	model có fact mới
+TOP30_DOI_DIEM	IB2300364360#2	yanan-power	6M21G385/5 | ||YN385B	114 (hạng 2159)	130 (hạng 1665)	model có fact mới
+TOP30_DOI_DIEM	IB2300364360#2	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	114 (hạng 2162)	130 (hạng 1766)	model có fact mới
+TOP30_HANG_BIEN_MAT	IB2300364488#0	penlucky	R6113AZLD | SWT274H||PLR220	473 (hạng 20)	(mất khỏi danh sách)	RA top30 (hạng cũ 20); model có fact mới
+TOP30_DOI_DIEM	IB2300364488#0	agestar	612668D | ASG274H||GR220(S)	439 (hạng 31)	439 (hạng 30)	VÀO top30 (hạng 30); đổi hạng do dòng khác đổi điểm
+TOP30_DOI_DIEM	IB2400026437#0	comappower	6M21G385/5 | ||COM385B	253 (hạng 1515)	269 (hạng 1498)	model có fact mới
+TOP30_DOI_DIEM	IB2400026437#0	deman-power	6M21G385/5 | ||DM385B	213 (hạng 1618)	229 (hạng 1602)	model có fact mới
+TOP30_DOI_DIEM	IB2400026437#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	168 (hạng 1765)	184 (hạng 1734)	model có fact mới
+TOP30_DOI_DIEM	IB2400026437#0	yanan-power	6M21G385/5 | ||YN385B	163 (hạng 1788)	179 (hạng 1747)	model có fact mới
+TOP30_DOI_DIEM	IB2400031211#0	wintpower	12V1600G70F | ||WTMT650	200 (hạng 1177)	208 (hạng 1154)	model có fact mới
+TOP30_DOI_DIEM	IB2400031211#0	victory-generator	12V1600G70F | ||V520M	195 (hạng 1193)	203 (hạng 1161)	model có fact mới
+TOP30_DOI_DIEM	IB2400031211#0	comappower	12V1600G70F | ||COM660MTU	193 (hạng 1201)	201 (hạng 1171)	model có fact mới
+TOP30_DOI_DIEM	IB2400031211#0	legapower	12V1600G70F | ||LG650M	110 (hạng 2561)	118 (hạng 2513)	model có fact mới
+TOP30_DOI_DIEM	IB2400031211#0	yanan-power	12V1600G70F | ||YN660MTU	103 (hạng 2609)	111 (hạng 2547)	model có fact mới
+TOP30_DOI_DIEM	IB2400032948#1	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 1034)	213 (hạng 686)	model có fact mới
+TOP30_DOI_DIEM	IB2400043707#1	victory-generator	R6113AZLD | ||V160T	156 (hạng 976)	196 (hạng 650)	model có fact mới
+TOP30_DOI_DIEM	IB2400062394#2	victory-generator	R6113AZLD | ||V160T	156 (hạng 1185)	196 (hạng 850)	model có fact mới
+TOP30_DOI_DIEM	IB2400078017#0	wintpower	12V1600G70F | ||WTMT650	200 (hạng 1036)	208 (hạng 1005)	model có fact mới
+TOP30_DOI_DIEM	IB2400078017#0	victory-generator	12V1600G70F | ||V520M	195 (hạng 1101)	203 (hạng 1010)	model có fact mới
+TOP30_DOI_DIEM	IB2400078017#0	comappower	12V1600G70F | ||COM660MTU	193 (hạng 1117)	201 (hạng 1029)	model có fact mới
+TOP30_DOI_DIEM	IB2400078017#0	yanan-power	12V1600G70F | ||YN660MTU	103 (hạng 2675)	111 (hạng 2591)	model có fact mới
+TOP30_DOI_DIEM	IB2400104800#0	elcos	6M21G385/5 | |GEBD385/350SS385413350375BAUD	296 (hạng 45)	312 (hạng 40)	model có fact mới
+TOP30_DOI_DIEM	IB2400116021#0	legapower	12V1600G70F | ||LG650M	105 (hạng 558)	113 (hạng 544)	model có fact mới
+TOP30_DOI_DIEM	IB2400131610#0	comappower	6M21G385/5 | ||COM385B	244 (hạng 809)	260 (hạng 469)	model có fact mới
+TOP30_DOI_DIEM	IB2400131610#0	deman-power	6M21G385/5 | ||DM385B	204 (hạng 1154)	220 (hạng 917)	model có fact mới
+TOP30_DOI_DIEM	IB2400131610#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	159 (hạng 1753)	175 (hạng 1304)	model có fact mới
+TOP30_DOI_DIEM	IB2400131610#0	yanan-power	6M21G385/5 | ||YN385B	154 (hạng 1785)	170 (hạng 1407)	model có fact mới
+TOP30_DOI_DIEM	IB2400183459#0	wintpower	12V1600G70F | ||WTMT650	213 (hạng 726)	221 (hạng 563)	model có fact mới
+TOP30_DOI_DIEM	IB2400183459#0	victory-generator	12V1600G70F | ||V520M	208 (hạng 826)	216 (hạng 695)	model có fact mới
+TOP30_DOI_DIEM	IB2400183459#0	comappower	12V1600G70F | ||COM660MTU	206 (hạng 832)	214 (hạng 715)	model có fact mới
+TOP30_DOI_DIEM	IB2400183459#0	legapower	12V1600G70F | ||LG650M	123 (hạng 1968)	131 (hạng 1730)	model có fact mới
+TOP30_DOI_DIEM	IB2400183459#0	keypower	12V1600G70F | ||GENERATORMODEL	122 (hạng 2057)	130 (hạng 1734)	model có fact mới
+TOP30_DOI_DIEM	IB2400183459#0	simpson-power	12V1600G70F | ||SP0520DU	117 (hạng 2108)	125 (hạng 1937)	model có fact mới
+TOP30_DOI_DIEM	IB2400183459#0	simpson-power	12V1600G70F | ||SS0520DU	117 (hạng 2109)	125 (hạng 1938)	model có fact mới
+TOP30_DOI_DIEM	IB2400183459#0	yanan-power	12V1600G70F | ||YN660MTU	116 (hạng 2114)	124 (hạng 1955)	model có fact mới
+TOP30_DOI_DIEM	IB2400184214#1	victory-generator	R6113AZLD | ||V160T	164 (hạng 902)	204 (hạng 597)	model có fact mới
+TOP30_DOI_DIEM	IB2400184214#1	victory-generator	R6113AZLD | ||V170T	156 (hạng 947)	196 (hạng 616)	model có fact mới
+TOP30_DOI_DIEM	IB2400184214#1	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1486)	106 (hạng 1431)	model có fact mới
+TOP30_DOI_DIEM	IB2400184214#1	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1488)	106 (hạng 1441)	model có fact mới
+TOP30_DOI_DIEM	IB2400184214#2	victory-generator	R6113AZLD | ||V170T	169 (hạng 1145)	209 (hạng 780)	model có fact mới
+TOP30_DOI_DIEM	IB2400184214#2	penlucky	R6113AZLD | SWT274H||PLR220	162 (hạng 1194)	202 (hạng 798)	model có fact mới
+TOP30_DOI_DIEM	IB2400184214#2	xinzhengfa	R6113AZLD | ||ZF150GF	79 (hạng 1903)	119 (hạng 1825)	model có fact mới
+TOP30_DOI_DIEM	IB2400184214#2	xinzhengfa	R6113AZLD | ||ZF150GF	79 (hạng 1904)	119 (hạng 1827)	model có fact mới
+TOP30_DOI_DIEM	IB2400200509#0	victory-generator	R6113AZLD | ||V160T	156 (hạng 1185)	196 (hạng 802)	model có fact mới
+TOP30_DOI_DIEM	IB2400201825#0	comappower	12V1600G70F | ||COM660MTU	273 (hạng 756)	281 (hạng 575)	model có fact mới
+TOP30_DOI_DIEM	IB2400201825#0	yanan-power	12V1600G70F | ||YN660MTU	183 (hạng 1801)	191 (hạng 1580)	model có fact mới
+TOP30_DOI_DIEM	IB2400238472#1	victory-generator	R6113AZLD | ||V160T	156 (hạng 1157)	196 (hạng 843)	model có fact mới
+TOP30_DOI_DIEM	IB2400249622#0	victory-generator	R6113AZLD | ||V160T	164 (hạng 1014)	224 (hạng 630)	model có fact mới
+TOP30_DOI_DIEM	IB2400249622#0	victory-generator	R6113AZLD | ||V170T	156 (hạng 1072)	216 (hạng 658)	model có fact mới
+TOP30_DOI_DIEM	IB2400249622#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1573)	126 (hạng 1485)	model có fact mới
+TOP30_DOI_DIEM	IB2400249622#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1574)	126 (hạng 1495)	model có fact mới
+TOP30_DOI_DIEM	IB2400249622#1	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 1201)	233 (hạng 770)	model có fact mới
+TOP30_DOI_DIEM	IB2400254417#0	wintpower	12V1600G70F | ||WTMT650	240 (hạng 914)	248 (hạng 884)	model có fact mới
+TOP30_DOI_DIEM	IB2400254417#0	victory-generator	12V1600G70F | ||V520M	235 (hạng 952)	243 (hạng 893)	model có fact mới
+TOP30_DOI_DIEM	IB2400254417#0	comappower	12V1600G70F | ||COM660MTU	233 (hạng 969)	241 (hạng 910)	model có fact mới
+TOP30_DOI_DIEM	IB2400254417#0	legapower	12V1600G70F | ||LG650M	150 (hạng 2284)	158 (hạng 2241)	model có fact mới
+TOP30_DOI_DIEM	IB2400254417#0	yanan-power	12V1600G70F | ||YN660MTU	143 (hạng 2322)	151 (hạng 2277)	model có fact mới
+TOP30_DOI_DIEM	IB2400257900#0	victory-generator	R6113AZLD | ||V170T	169 (hạng 822)	209 (hạng 557)	model có fact mới
+TOP30_DOI_DIEM	IB2400257900#0	penlucky	R6113AZLD | SWT274H||PLR220	162 (hạng 859)	202 (hạng 574)	model có fact mới
+TOP30_DOI_DIEM	IB2400257900#0	xinzhengfa	R6113AZLD | ||ZF150GF	79 (hạng 1536)	119 (hạng 1449)	model có fact mới
+TOP30_DOI_DIEM	IB2400257900#0	xinzhengfa	R6113AZLD | ||ZF150GF	79 (hạng 1537)	119 (hạng 1451)	model có fact mới
+TOP30_DOI_DIEM	IB2400258597#0	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 1150)	213 (hạng 916)	model có fact mới
+TOP30_DOI_DIEM	IB2400270154#0	victory-generator	R6113AZLD | ||V160T	156 (hạng 1280)	216 (hạng 1177)	model có fact mới
+TOP30_DOI_DIEM	IB2400285076#0	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 898)	213 (hạng 815)	model có fact mới
+TOP30_DOI_DIEM	IB2400302943#0	comappower	6M21G385/5 | ||COM385B	313 (hạng 692)	329 (hạng 653)	model có fact mới
+TOP30_DOI_DIEM	IB2400302943#0	deman-power	6M21G385/5 | ||DM385B	273 (hạng 973)	289 (hạng 920)	model có fact mới
+TOP30_DOI_DIEM	IB2400302943#0	yanan-power	6M21G385/5 | ||YN385B	223 (hạng 1498)	239 (hạng 1449)	model có fact mới
+TOP30_DOI_DIEM	IB2400302943#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	223 (hạng 1499)	239 (hạng 1451)	model có fact mới
+TOP30_DOI_DIEM	IB2400303471#0	victory-generator	R6113AZLD | ||V160T	156 (hạng 363)	196 (hạng 226)	model có fact mới
+TOP30_DOI_DIEM	IB2400333602#0	elcos	6M21G385/5 | |GEBD385/350SS385413350375BAUD	304 (hạng 26)	320 (hạng 21)	model có fact mới
+TOP30_DOI_DIEM	IB2400352866#0	comappower	12V1600G70F | ||COM660MTU	193 (hạng 67)	201 (hạng 65)	model có fact mới
+TOP30_DOI_DIEM	IB2400352866#0	wintpower	12V1600G70F | ||WTMT650	200 (hạng 1548)	208 (hạng 1529)	model có fact mới
+TOP30_DOI_DIEM	IB2400352866#0	victory-generator	12V1600G70F | ||V520M	195 (hạng 1590)	203 (hạng 1534)	model có fact mới
+TOP30_DOI_DIEM	IB2400352866#0	yanan-power	12V1600G70F | ||YN660MTU	103 (hạng 2732)	111 (hạng 2663)	model có fact mới
+TOP30_DOI_DIEM	IB2400367041#0	wintpower	12V1600G70F | ||WTMT650	260 (hạng 887)	268 (hạng 866)	model có fact mới
+TOP30_DOI_DIEM	IB2400367041#0	comappower	12V1600G70F | ||COM660MTU	253 (hạng 907)	261 (hạng 886)	model có fact mới
+TOP30_DOI_DIEM	IB2400367041#0	legapower	12V1600G70F | ||LG650M	170 (hạng 2044)	178 (hạng 2014)	model có fact mới
+TOP30_DOI_DIEM	IB2400367041#0	yanan-power	12V1600G70F | ||YN660MTU	163 (hạng 2086)	171 (hạng 2042)	model có fact mới
+TOP30_HANG_BIEN_MAT	IB2400367420#0	welland-power	12M26G825/5 | TAL049B||53WB0825A00	195 (hạng 10)	(mất khỏi danh sách)	RA top30 (hạng cũ 10); model có fact mới
+TOP30_DOI_DIEM	IB2400389666#0	comappower	6M21G385/5 | ||COM385B	236 (hạng 1142)	252 (hạng 945)	model có fact mới
+TOP30_DOI_DIEM	IB2400389666#0	deman-power	6M21G385/5 | ||DM385B	196 (hạng 1532)	212 (hạng 1341)	model có fact mới
+TOP30_DOI_DIEM	IB2400389666#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	151 (hạng 2184)	167 (hạng 2084)	model có fact mới
+TOP30_DOI_DIEM	IB2400389666#0	yanan-power	6M21G385/5 | ||YN385B	146 (hạng 2205)	162 (hạng 2111)	model có fact mới
+TOP30_DOI_DIEM	IB2400390611#0	comappower	12V1600G70F | ||COM660MTU	213 (hạng 721)	221 (hạng 534)	model có fact mới
+TOP30_DOI_DIEM	IB2400390611#0	yanan-power	12V1600G70F | ||YN660MTU	123 (hạng 1847)	131 (hạng 1614)	model có fact mới
+TOP30_DOI_DIEM	IB2400444280#0	elcos	6M21G385/5 | |GEBD385/350SS385413350375BAUD	244 (hạng 13)	260 (hạng 10)	model có fact mới
+TOP30_HANG_BIEN_MAT	IB2400448320#0	victory-generator	R6113AZLD | ||V160T	156 (hạng 531)	(mất khỏi danh sách)	model có fact mới
+TOP30_DOI_DIEM	IB2400484488#0	comappower	6M21G385/5 | ||COM385B	236 (hạng 47)	252 (hạng 44)	model có fact mới
+TOP30_DOI_DIEM	IB2400484488#0	elcos	6M21G385/5 | |GEBD385/350SS385413350375BAUD	236 (hạng 1281)	252 (hạng 1088)	model có fact mới
+TOP30_DOI_DIEM	IB2400484488#0	deman-power	6M21G385/5 | ||DM385B	196 (hạng 1675)	212 (hạng 1474)	model có fact mới
+TOP30_DOI_DIEM	IB2400484488#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	151 (hạng 2312)	167 (hạng 2210)	model có fact mới
+TOP30_DOI_DIEM	IB2400484488#0	yanan-power	6M21G385/5 | ||YN385B	146 (hạng 2333)	162 (hạng 2237)	model có fact mới
+TOP30_DOI_DIEM	IB2400489361#0	comappower	6M21G385/5 | ||COM385B	247 (hạng 695)	263 (hạng 635)	model có fact mới
+TOP30_DOI_DIEM	IB2400489361#0	deman-power	6M21G385/5 | ||DM385B	207 (hạng 999)	223 (hạng 956)	model có fact mới
+TOP30_DOI_DIEM	IB2400489361#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	162 (hạng 1545)	178 (hạng 1482)	model có fact mới
+TOP30_DOI_DIEM	IB2400489361#0	yanan-power	6M21G385/5 | ||YN385B	157 (hạng 1566)	173 (hạng 1504)	model có fact mới
+TOP30_DOI_DIEM	IB2400491226#0	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 827)	233 (hạng 463)	model có fact mới
+TOP30_DOI_DIEM	IB2400495696#2	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 1019)	233 (hạng 683)	model có fact mới
+TOP30_DOI_DIEM	IB2400515309#0	victory-generator	R6113AZLD | ||V160T	156 (hạng 1187)	196 (hạng 860)	model có fact mới
+TOP30_DOI_DIEM	IB2400545050#0	comappower	6M21G385/5 | ||COM385B	456 (hạng 470)	472 (hạng 399)	model có fact mới
+TOP30_DOI_DIEM	IB2400545050#0	deman-power	6M21G385/5 | ||DM385B	416 (hạng 532)	432 (hạng 522)	model có fact mới
+TOP30_DOI_DIEM	IB2400545050#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	171 (hạng 1417)	187 (hạng 1387)	model có fact mới
+TOP30_DOI_DIEM	IB2400545050#0	yanan-power	6M21G385/5 | ||YN385B	166 (hạng 1420)	182 (hạng 1404)	model có fact mới
+TOP30_DOI_DIEM	IB2400558775#0	victory-generator	R6113AZLD | ||V160T	356 (hạng 769)	396 (hạng 684)	model có fact mới
+TOP30_DOI_DIEM	IB2400560998#0	comappower	6M21G385/5 | ||COM385B	204 (hạng 906)	220 (hạng 507)	model có fact mới
+TOP30_DOI_DIEM	IB2400560998#0	deman-power	6M21G385/5 | ||DM385B	164 (hạng 1369)	180 (hạng 1074)	model có fact mới
+TOP30_DOI_DIEM	IB2400560998#0	yanan-power	6M21G385/5 | ||YN385B	114 (hạng 2159)	130 (hạng 1665)	model có fact mới
+TOP30_DOI_DIEM	IB2400560998#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	114 (hạng 2162)	130 (hạng 1766)	model có fact mới
+TOP30_DOI_DIEM	IB2400573714#0	comappower	6M21G385/5 | ||COM385B	205 (hạng 889)	221 (hạng 499)	model có fact mới
+TOP30_DOI_DIEM	IB2400573714#0	deman-power	6M21G385/5 | ||DM385B	165 (hạng 1340)	181 (hạng 1074)	model có fact mới
+TOP30_DOI_DIEM	IB2400573714#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	120 (hạng 2086)	136 (hạng 1535)	model có fact mới
+TOP30_DOI_DIEM	IB2400573714#0	yanan-power	6M21G385/5 | ||YN385B	115 (hạng 2142)	131 (hạng 1642)	model có fact mới
+TOP30_DOI_DIEM	IB2400589278#0	comappower	6M21G385/5 | ||COM385B	196 (hạng 1033)	212 (hạng 881)	model có fact mới
+TOP30_DOI_DIEM	IB2400589278#0	deman-power	6M21G385/5 | ||DM385B	156 (hạng 1441)	172 (hạng 1275)	model có fact mới
+TOP30_DOI_DIEM	IB2400589278#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	111 (hạng 2180)	127 (hạng 1928)	model có fact mới
+TOP30_DOI_DIEM	IB2400589278#0	yanan-power	6M21G385/5 | ||YN385B	106 (hạng 2206)	122 (hạng 2021)	model có fact mới
+TOP30_DOI_DIEM	IB2400602840#0	victory-generator	R6113AZLD | ||V160T	164 (hạng 1159)	224 (hạng 705)	model có fact mới
+TOP30_DOI_DIEM	IB2400602840#0	victory-generator	R6113AZLD | ||V170T	156 (hạng 1187)	216 (hạng 746)	model có fact mới
+TOP30_DOI_DIEM	IB2400602840#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1383)	126 (hạng 1308)	model có fact mới
+TOP30_DOI_DIEM	IB2400602840#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1385)	126 (hạng 1309)	model có fact mới
+TOP30_DOI_DIEM	IB2500007745#3	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 1034)	213 (hạng 686)	model có fact mới
+TOP30_DOI_DIEM	IB2500015269#0	victory-generator	R6113AZLD | ||V160T	156 (hạng 1185)	196 (hạng 802)	model có fact mới
+TOP30_DOI_DIEM	IB2500042107#0	wintpower	12V1600G70F | ||WTMT650	240 (hạng 910)	248 (hạng 886)	model có fact mới
+TOP30_DOI_DIEM	IB2500042107#0	comappower	12V1600G70F | ||COM660MTU	233 (hạng 930)	241 (hạng 907)	model có fact mới
+TOP30_DOI_DIEM	IB2500042107#0	legapower	12V1600G70F | ||LG650M	150 (hạng 2113)	158 (hạng 2072)	model có fact mới
+TOP30_DOI_DIEM	IB2500042107#0	yanan-power	12V1600G70F | ||YN660MTU	143 (hạng 2147)	151 (hạng 2107)	model có fact mới
+TOP30_DOI_DIEM	IB2500056085#0	wintpower	12V1600G70F | ||WTMT650	260 (hạng 642)	268 (hạng 633)	model có fact mới
+TOP30_DOI_DIEM	IB2500056085#0	victory-generator	12V1600G70F | ||V520M	255 (hạng 674)	263 (hạng 635)	model có fact mới
+TOP30_DOI_DIEM	IB2500056085#0	comappower	12V1600G70F | ||COM660MTU	253 (hạng 692)	261 (hạng 642)	model có fact mới
+TOP30_DOI_DIEM	IB2500056085#0	legapower	12V1600G70F | ||LG650M	170 (hạng 1902)	178 (hạng 1870)	model có fact mới
+TOP30_DOI_DIEM	IB2500056085#0	yanan-power	12V1600G70F | ||YN660MTU	163 (hạng 1944)	171 (hạng 1899)	model có fact mới
+TOP30_DOI_DIEM	IB2500089757#2	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 1071)	233 (hạng 723)	model có fact mới
+TOP30_DOI_DIEM	IB2500143055#0	wintpower	12V1600G70F | ||WTMT650	200 (hạng 1056)	208 (hạng 1023)	model có fact mới
+TOP30_DOI_DIEM	IB2500143055#0	victory-generator	12V1600G70F | ||V520M	195 (hạng 1124)	203 (hạng 1029)	model có fact mới
+TOP30_DOI_DIEM	IB2500143055#0	comappower	12V1600G70F | ||COM660MTU	193 (hạng 1141)	201 (hạng 1050)	model có fact mới
+TOP30_DOI_DIEM	IB2500143055#0	legapower	12V1600G70F | ||LG650M	110 (hạng 2545)	118 (hạng 2496)	model có fact mới
+TOP30_DOI_DIEM	IB2500143055#0	yanan-power	12V1600G70F | ||YN660MTU	103 (hạng 2594)	111 (hạng 2531)	model có fact mới
+TOP30_DOI_DIEM	IB2500172970#2	wintpower	12V1600G70F | ||WTMT650	208 (hạng 819)	216 (hạng 672)	model có fact mới
+TOP30_DOI_DIEM	IB2500172970#2	victory-generator	12V1600G70F | ||V520M	208 (hạng 822)	216 (hạng 673)	model có fact mới
+TOP30_DOI_DIEM	IB2500172970#2	comappower	12V1600G70F | ||COM660MTU	206 (hạng 829)	214 (hạng 692)	model có fact mới
+TOP30_DOI_DIEM	IB2500172970#2	legapower	12V1600G70F | ||LG650M	118 (hạng 2102)	126 (hạng 1901)	model có fact mới
+TOP30_DOI_DIEM	IB2500172970#2	simpson-power	12V1600G70F | ||SP0520DU	117 (hạng 2106)	125 (hạng 1904)	model có fact mới
+TOP30_DOI_DIEM	IB2500172970#2	simpson-power	12V1600G70F | ||SS0520DU	117 (hạng 2107)	125 (hạng 1905)	model có fact mới
+TOP30_DOI_DIEM	IB2500172970#2	keypower	12V1600G70F | ||GENERATORMODEL	117 (hạng 2108)	125 (hạng 1906)	model có fact mới
+TOP30_DOI_DIEM	IB2500172970#2	yanan-power	12V1600G70F | ||YN660MTU	116 (hạng 2114)	124 (hạng 1924)	model có fact mới
+TOP30_DOI_DIEM	IB2500173287#0	comappower	6M21G385/5 | ||COM385B	413 (hạng 912)	429 (hạng 505)	model có fact mới
+TOP30_DOI_DIEM	IB2500173287#0	deman-power	6M21G385/5 | ||DM385B	373 (hạng 1128)	389 (hạng 971)	model có fact mới
+TOP30_DOI_DIEM	IB2500173287#0	yanan-power	6M21G385/5 | ||YN385B	123 (hạng 2720)	139 (hạng 2052)	model có fact mới
+TOP30_DOI_DIEM	IB2500173287#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	123 (hạng 2723)	139 (hạng 2147)	model có fact mới
+TOP30_DOI_DIEM	IB2500173287#1	wintpower	12V1600G70F | ||WTMT650	695 (hạng 55)	703 (hạng 49)	model có fact mới
+TOP30_DOI_DIEM	IB2500173287#1	victory-generator	12V1600G70F | ||V520M	695 (hạng 57)	703 (hạng 50)	model có fact mới
+TOP30_DOI_DIEM	IB2500173287#1	comappower	12V1600G70F | ||COM660MTU	693 (hạng 58)	701 (hạng 52)	model có fact mới
+TOP30_DOI_DIEM	IB2500173287#1	legapower	12V1600G70F | ||LG650M	405 (hạng 836)	413 (hạng 771)	model có fact mới
+TOP30_DOI_DIEM	IB2500173287#1	yanan-power	12V1600G70F | ||YN660MTU	403 (hạng 839)	411 (hạng 779)	model có fact mới
+TOP30_DOI_DIEM	IB2500249932#0	wintpower	12V1600G70F | ||WTMT650	260 (hạng 1635)	328 (hạng 593)	model có fact mới
+TOP30_DOI_DIEM	IB2500249932#0	victory-generator	12V1600G70F | ||V520M	255 (hạng 1638)	323 (hạng 598)	model có fact mới
+TOP30_DOI_DIEM	IB2500249932#0	comappower	12V1600G70F | ||COM660MTU	253 (hạng 1639)	321 (hạng 601)	model có fact mới
+TOP30_DOI_DIEM	IB2500249932#0	legapower	12V1600G70F | ||LG650M	170 (hạng 1816)	238 (hạng 1366)	model có fact mới
+TOP30_DOI_DIEM	IB2500249932#0	yanan-power	12V1600G70F | ||YN660MTU	163 (hạng 1833)	231 (hạng 1381)	model có fact mới
+TOP30_DOI_DIEM	IB2500261097#0	wintpower	12V1600G70F | ||WTMT650	200 (hạng 128)	208 (hạng 124)	model có fact mới
+TOP30_DOI_DIEM	IB2500261097#0	victory-generator	12V1600G70F | ||V520M	195 (hạng 131)	203 (hạng 126)	model có fact mới
+TOP30_DOI_DIEM	IB2500261097#0	comappower	12V1600G70F | ||COM660MTU	193 (hạng 135)	201 (hạng 129)	model có fact mới
+TOP30_DOI_DIEM	IB2500261097#0	legapower	12V1600G70F | ||LG650M	110 (hạng 358)	118 (hạng 339)	model có fact mới
+TOP30_DOI_DIEM	IB2500261097#0	yanan-power	12V1600G70F | ||YN660MTU	103 (hạng 374)	111 (hạng 354)	model có fact mới
+TOP30_HANG_BIEN_MAT	IB2500271735#0	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 455)	(mất khỏi danh sách)	model có fact mới
+TOP30_DOI_DIEM	IB2500302333#0	victory-generator	R6113AZLD | ||V160T	164 (hạng 797)	224 (hạng 502)	model có fact mới
+TOP30_DOI_DIEM	IB2500302333#0	victory-generator	R6113AZLD | ||V170T	156 (hạng 850)	216 (hạng 522)	model có fact mới
+TOP30_DOI_DIEM	IB2500302333#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1280)	126 (hạng 1194)	model có fact mới
+TOP30_DOI_DIEM	IB2500302333#0	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1282)	126 (hạng 1204)	model có fact mới
+TOP30_DOI_DIEM	IB2500327119#3	comappower	6M21G385/5 | ||COM385B	204 (hạng 753)	220 (hạng 404)	model có fact mới
+TOP30_DOI_DIEM	IB2500327119#3	elcos	6M21G385/5 | |GEBD385/350SS385413350375BAUD	204 (hạng 754)	220 (hạng 419)	model có fact mới
+TOP30_DOI_DIEM	IB2500327119#3	deman-power	6M21G385/5 | ||DM385B	164 (hạng 1092)	180 (hạng 842)	model có fact mới
+TOP30_DOI_DIEM	IB2500327119#3	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	119 (hạng 1910)	135 (hạng 1318)	model có fact mới
+TOP30_DOI_DIEM	IB2500327119#3	yanan-power	6M21G385/5 | ||YN385B	114 (hạng 1937)	130 (hạng 1426)	model có fact mới
+TOP30_DOI_DIEM	IB2500363403#0	victory-generator	R6113AZLD | ||V160T	356 (hạng 922)	396 (hạng 667)	model có fact mới
+TOP30_DOI_DIEM	IB2500363751#3	wintpower	12V1600G70F | ||WTMT650	195 (hạng 1112)	203 (hạng 1033)	model có fact mới
+TOP30_DOI_DIEM	IB2500363751#3	victory-generator	12V1600G70F | ||V520M	195 (hạng 1116)	203 (hạng 1034)	model có fact mới
+TOP30_DOI_DIEM	IB2500363751#3	comappower	12V1600G70F | ||COM660MTU	193 (hạng 1140)	201 (hạng 1042)	model có fact mới
+TOP30_DOI_DIEM	IB2500363751#3	legapower	12V1600G70F | ||LG650M	105 (hạng 2600)	113 (hạng 2532)	model có fact mới
+TOP30_DOI_DIEM	IB2500363751#3	yanan-power	12V1600G70F | ||YN660MTU	103 (hạng 2609)	111 (hạng 2542)	model có fact mới
+TOP30_DOI_DIEM	IB2500371475#0	wintpower	12V1600G70F | ||WTMT650	220 (hạng 502)	228 (hạng 500)	model có fact mới
+TOP30_DOI_DIEM	IB2500371475#0	victory-generator	12V1600G70F | ||V520M	215 (hạng 504)	223 (hạng 502)	model có fact mới
+TOP30_DOI_DIEM	IB2500371475#0	comappower	12V1600G70F | ||COM660MTU	213 (hạng 506)	221 (hạng 504)	model có fact mới
+TOP30_DOI_DIEM	IB2500371475#0	legapower	12V1600G70F | ||LG650M	130 (hạng 1044)	138 (hạng 1037)	model có fact mới
+TOP30_DOI_DIEM	IB2500371475#0	yanan-power	12V1600G70F | ||YN660MTU	123 (hạng 1052)	131 (hạng 1045)	model có fact mới
+TOP30_DOI_DIEM	IB2500386288#1	victory-generator	R6113AZLD | ||V160T	170 (hạng 1150)	210 (hạng 838)	model có fact mới
+TOP30_DOI_DIEM	IB2500386288#1	victory-generator	R6113AZLD | ||V170T	163 (hạng 1189)	203 (hạng 878)	model có fact mới
+TOP30_DOI_DIEM	IB2500386288#1	xinzhengfa	R6113AZLD | ||ZF150GF	73 (hạng 2090)	113 (hạng 1949)	model có fact mới
+TOP30_DOI_DIEM	IB2500386288#1	xinzhengfa	R6113AZLD | ||ZF150GF	73 (hạng 2092)	113 (hạng 1963)	model có fact mới
+TOP30_DOI_DIEM	IB2500393358#1	comappower	6M21G385/5 | ||COM385B	196 (hạng 1039)	212 (hạng 821)	model có fact mới
+TOP30_DOI_DIEM	IB2500393358#1	deman-power	6M21G385/5 | ||DM385B	156 (hạng 1582)	172 (hạng 1407)	model có fact mới
+TOP30_DOI_DIEM	IB2500393358#1	yanan-power	6M21G385/5 | ||YN385B	106 (hạng 2429)	122 (hạng 2201)	model có fact mới
+TOP30_DOI_DIEM	IB2500393358#1	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	106 (hạng 2432)	122 (hạng 2300)	model có fact mới
+TOP30_DOI_DIEM	IB2500393358#2	wintpower	12V1600G70F | ||WTMT650	195 (hạng 1112)	203 (hạng 1033)	model có fact mới
+TOP30_DOI_DIEM	IB2500393358#2	victory-generator	12V1600G70F | ||V520M	195 (hạng 1116)	203 (hạng 1034)	model có fact mới
+TOP30_DOI_DIEM	IB2500393358#2	comappower	12V1600G70F | ||COM660MTU	193 (hạng 1140)	201 (hạng 1042)	model có fact mới
+TOP30_DOI_DIEM	IB2500393358#2	legapower	12V1600G70F | ||LG650M	105 (hạng 2600)	113 (hạng 2532)	model có fact mới
+TOP30_DOI_DIEM	IB2500393358#2	yanan-power	12V1600G70F | ||YN660MTU	103 (hạng 2609)	111 (hạng 2542)	model có fact mới
+TOP30_DOI_DIEM	IB2500395874#0	comappower	6M21G385/5 | ||COM385B	196 (hạng 1060)	212 (hạng 849)	model có fact mới
+TOP30_DOI_DIEM	IB2500395874#0	deman-power	6M21G385/5 | ||DM385B	156 (hạng 1586)	172 (hạng 1412)	model có fact mới
+TOP30_DOI_DIEM	IB2500395874#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	111 (hạng 2404)	127 (hạng 2121)	model có fact mới
+TOP30_DOI_DIEM	IB2500395874#0	yanan-power	6M21G385/5 | ||YN385B	106 (hạng 2430)	122 (hạng 2229)	model có fact mới
+TOP30_HANG_BIEN_MAT	IB2500410768#2	penlucky	R6113AZLD | SWT274H||PLR220	173 (hạng 189)	(mất khỏi danh sách)	model có fact mới
+TOP30_DOI_DIEM	IB2600041157#0	wintpower	12V1600G70F | ||WTMT650	195 (hạng 1112)	203 (hạng 1033)	model có fact mới
+TOP30_DOI_DIEM	IB2600041157#0	victory-generator	12V1600G70F | ||V520M	195 (hạng 1116)	203 (hạng 1034)	model có fact mới
+TOP30_DOI_DIEM	IB2600041157#0	comappower	12V1600G70F | ||COM660MTU	193 (hạng 1140)	201 (hạng 1042)	model có fact mới
+TOP30_DOI_DIEM	IB2600041157#0	legapower	12V1600G70F | ||LG650M	105 (hạng 2600)	113 (hạng 2532)	model có fact mới
+TOP30_DOI_DIEM	IB2600041157#0	yanan-power	12V1600G70F | ||YN660MTU	103 (hạng 2609)	111 (hạng 2542)	model có fact mới
+TOP30_DOI_DIEM	IB2600046158#0	victory-generator	R6113AZLD | ||V160T	156 (hạng 1427)	216 (hạng 768)	model có fact mới
+TOP30_DOI_DIEM	IB2600046158#1	wintpower	12V1600G70F | ||WTMT650	220 (hạng 1026)	228 (hạng 1004)	model có fact mới
+TOP30_DOI_DIEM	IB2600046158#1	victory-generator	12V1600G70F | ||V520M	215 (hạng 1083)	223 (hạng 1008)	model có fact mới
+TOP30_DOI_DIEM	IB2600046158#1	comappower	12V1600G70F | ||COM660MTU	213 (hạng 1108)	221 (hạng 1024)	model có fact mới
+TOP30_DOI_DIEM	IB2600046158#1	legapower	12V1600G70F | ||LG650M	130 (hạng 2480)	138 (hạng 2452)	model có fact mới
+TOP30_DOI_DIEM	IB2600046158#1	yanan-power	12V1600G70F | ||YN660MTU	123 (hạng 2524)	131 (hạng 2478)	model có fact mới
+TOP30_DOI_DIEM	IB2600098464#0	comappower	6M21G385/5 | ||COM385B	213 (hạng 1277)	229 (hạng 1195)	model có fact mới
+TOP30_DOI_DIEM	IB2600098464#0	deman-power	6M21G385/5 | ||DM385B	173 (hạng 1755)	189 (hạng 1655)	model có fact mới
+TOP30_DOI_DIEM	IB2600098464#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	128 (hạng 2708)	144 (hạng 2583)	model có fact mới
+TOP30_DOI_DIEM	IB2600098464#0	yanan-power	6M21G385/5 | ||YN385B	123 (hạng 2741)	139 (hạng 2640)	model có fact mới
+TOP30_DOI_DIEM	IB2600164177#1	victory-generator	R6113AZLD | ||V160T	164 (hạng 979)	204 (hạng 722)	model có fact mới
+TOP30_DOI_DIEM	IB2600164177#1	victory-generator	R6113AZLD | ||V170T	156 (hạng 1022)	196 (hạng 746)	model có fact mới
+TOP30_DOI_DIEM	IB2600164177#1	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1571)	106 (hạng 1521)	model có fact mới
+TOP30_DOI_DIEM	IB2600164177#1	xinzhengfa	R6113AZLD | ||ZF150GF	66 (hạng 1572)	106 (hạng 1531)	model có fact mới
+TOP30_DOI_DIEM	IB2600173566#0	wintpower	12V1600G70F | ||WTMT650	195 (hạng 1112)	203 (hạng 1033)	model có fact mới
+TOP30_DOI_DIEM	IB2600173566#0	victory-generator	12V1600G70F | ||V520M	195 (hạng 1116)	203 (hạng 1034)	model có fact mới
+TOP30_DOI_DIEM	IB2600173566#0	comappower	12V1600G70F | ||COM660MTU	193 (hạng 1140)	201 (hạng 1042)	model có fact mới
+TOP30_DOI_DIEM	IB2600173566#0	legapower	12V1600G70F | ||LG650M	105 (hạng 2600)	113 (hạng 2532)	model có fact mới
+TOP30_DOI_DIEM	IB2600173566#0	yanan-power	12V1600G70F | ||YN660MTU	103 (hạng 2609)	111 (hạng 2542)	model có fact mới
+TOP30_DOI_DIEM	IB2600252436#0	wintpower	12V1600G70F | ||WTMT650	200 (hạng 805)	208 (hạng 783)	model có fact mới
+TOP30_DOI_DIEM	IB2600252436#0	victory-generator	12V1600G70F | ||V520M	195 (hạng 850)	203 (hạng 786)	model có fact mới
+TOP30_DOI_DIEM	IB2600252436#0	comappower	12V1600G70F | ||COM660MTU	193 (hạng 859)	201 (hạng 800)	model có fact mới
+TOP30_DOI_DIEM	IB2600252436#0	legapower	12V1600G70F | ||LG650M	110 (hạng 2302)	118 (hạng 2247)	model có fact mới
+TOP30_DOI_DIEM	IB2600252436#0	yanan-power	12V1600G70F | ||YN660MTU	103 (hạng 2357)	111 (hạng 2286)	model có fact mới
+TOP30_DOI_DIEM	IB2600253287#0	victory-generator	R6113AZLD | ||V160T	156 (hạng 960)	196 (hạng 618)	model có fact mới
+TOP30_DOI_DIEM	IB2600313010#0	victory-generator	R6113AZLD | ||V160T	173 (hạng 1514)	233 (hạng 963)	model có fact mới
+TOP30_DOI_DIEM	IB2600313010#0	victory-generator	R6113AZLD | ||V170T	166 (hạng 1540)	226 (hạng 1011)	model có fact mới
+TOP30_DOI_DIEM	IB2600313010#0	penlucky	R6113AZLD | SWT274H||PLR220	159 (hạng 1592)	219 (hạng 1035)	model có fact mới
+TOP30_DOI_DIEM	IB2600313010#0	xinzhengfa	R6113AZLD | ||ZF150GF	76 (hạng 1818)	136 (hạng 1739)	model có fact mới
+TOP30_DOI_DIEM	IB2600313010#0	xinzhengfa	R6113AZLD | ||ZF150GF	76 (hạng 1819)	136 (hạng 1741)	model có fact mới
+TOP30_DOI_DIEM	IB2600327799#2	elcos	6M21G385/5 | |GEBD385/350SS385413350375BAUD	236 (hạng 22)	252 (hạng 22)	model có fact mới
+TOP30_DOI_DIEM	IB2600365013#0	victory-generator	R6113AZLD | ||V170T	169 (hạng 1088)	229 (hạng 762)	model có fact mới
+TOP30_DOI_DIEM	IB2600365013#0	penlucky	R6113AZLD | SWT274H||PLR220	162 (hạng 1141)	222 (hạng 783)	model có fact mới
+TOP30_DOI_DIEM	IB2600365013#0	xinzhengfa	R6113AZLD | ||ZF150GF	79 (hạng 1758)	139 (hạng 1621)	model có fact mới
+TOP30_DOI_DIEM	IB2600365013#0	xinzhengfa	R6113AZLD | ||ZF150GF	79 (hạng 1759)	139 (hạng 1623)	model có fact mới
+TOP30_DOI_DIEM	IB2600429093#0	victory-generator	R6113AZLD | ||V160T	356 (hạng 952)	396 (hạng 701)	model có fact mới
+TOP30_DOI_DIEM	IB2600490077#0	victory-generator	R6113AZLD | ||V160T	167 (hạng 1048)	227 (hạng 1013)	model có fact mới
+TOP30_DOI_DIEM	IB2600490077#0	victory-generator	R6113AZLD | ||V170T	159 (hạng 1063)	219 (hạng 1020)	model có fact mới
+TOP30_DOI_DIEM	IB2600490077#0	xinzhengfa	R6113AZLD | ||ZF150GF	69 (hạng 1140)	129 (hạng 1096)	model có fact mới
+TOP30_DOI_DIEM	IB2600490077#0	xinzhengfa	R6113AZLD | ||ZF150GF	69 (hạng 1141)	129 (hạng 1097)	model có fact mới
+TOP30_DOI_DIEM	IB2600584005#0	comappower	6M21G385/5 | ||COM385B	213 (hạng 1085)	229 (hạng 462)	model có fact mới
+TOP30_DOI_DIEM	IB2600584005#0	deman-power	6M21G385/5 | ||DM385B	173 (hạng 1658)	189 (hạng 1266)	model có fact mới
+TOP30_DOI_DIEM	IB2600584005#0	yanan-power	6M21G385/5 | ||YN385B	123 (hạng 2667)	139 (hạng 1918)	model có fact mới
+TOP30_DOI_DIEM	IB2600584005#0	depco-power	6M21G385/5 | |ITEMNO:DPKDB385FREQUENCY(HZ):	123 (hạng 2670)	139 (hạng 2017)	model có fact mới
