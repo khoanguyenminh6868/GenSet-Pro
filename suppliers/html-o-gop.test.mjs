@@ -104,3 +104,19 @@ test("the jichai.com pages saved with the new reader keep every old cell, in ord
   const c = fs.readFileSync(path.join(ROOT, "sources", "jichai", "101.md"), "utf8");
   assert.ok(c.includes("| C6190ZLC | Four stroke, pressurized intercooled, water-cooled, direct-injection combustor | 6 cylinders, in-line | 190 | 230 | 550/748 | 1350 | 39.13 | ≤ 204 | ≤ 1.0 |"));
 });
+
+// Soát #1818 (16/12/2026): the re-read must never give a table fewer rows than it had. The lighting-tower table n105 of
+// specs/jichai.json lost 20 / 39 rows when re-read (its header "| Basic Model |" has a colspan cell in column 0, written once,
+// so `tablesOf` saw a header narrower than the rows); it is kept as on main (not re-read: a lighting tower is not used by
+// Gợi ý). Row counts on main 2502a152 / 9214a944, every jichai table of cn/ and specs/.
+test("every jichai table re-read has at least as many rows as before (n105 kept as on main)", () => {
+  const MAIN = { 101: 40, 102: 4, 103: 8, 104: 12, 105: 39, 106: 4, 107: 3, 108: 3, 109: 3, 110: 2, 111: 5, 112: 6, 113: 5 };
+  const cn = JSON.parse(fs.readFileSync(path.join(ROOT, "cn", "jichai.json"), "utf8")).specTables;
+  const specs = JSON.parse(fs.readFileSync(path.join(ROOT, "specs", "jichai.json"), "utf8"));
+  for (const [where, ts] of [["cn", cn], ["specs", specs]]) for (const t of ts.filter((x) => MAIN[x.n])) {
+    assert.ok(t.rows.length >= MAIN[t.n], `${where} n${t.n}: ${t.rows.length} < ${MAIN[t.n]} rows`);
+  }
+  const tower = specs.find((t) => t.n === 105);
+  assert.equal(tower.rows.length, 39);
+  assert.ok(tower.rows.some((r) => /Fuel tank capacity/i.test(r)));
+});
