@@ -312,7 +312,9 @@
     // ^ "6 in line" / "6in line" (longkai, xinhengxin), "12缸V型水冷" (lees): a count before the layout (bo-doc-tieu-hao).
     ["compr", "engine", "Tỉ số nén", /compression|压缩比/i, null, /^(?!\d+\s+\.\d)(?:[\s\S]*\d\s*[:：]\s*1|\d+(\.\d+)?$)/],
     ["asp", "engine", "Nạp khí", /aspirat|intake|进气|吸气/i, null, /turbo|natural|aftercool|intercool|增压|自然|ta\b|na\b/i],
-    ["gov", "engine", "Điều tốc", /gov|调速/i, null, /electr|mechan|electron|ecu|governor|电子|机械|\bg[123]\b|class/i],
+    ["gov", "engine", "Điều tốc", /gov|调速/i, null, /electr|mechan|electron|ecu|governor|电子|机械|\bg[123]\b|class|^\s*(?:mech|ecm)\s*$/i],
+    // ^ Ô điều tốc ghi đúng một chữ "MECH" / "Mech" (cơ khí) hay "ECM" (điện tử): tờ tecgen-fujian (tecgen-mech, Khoa duyệt 16/12/2026,
+    //   cau-hoi tecgen-to-sot C1). Chỉ cả ô là chữ đó; chữ HSMT không đọc theo luật này (SW.govCell).
     ["emission", "engine", "Tiêu chuẩn khí thải", /emission|排放/i, null, /^(?![\s\S]*stage(?:[4-9]|[1-9]\d)\b)[\s\S]*(?:stage|tier|euro|epa|non-road|exempt|china|\bgb\b|国[一二三四五ⅡⅢⅣ]|[ⅡⅢⅣ]|\b(ii|iii|iv|v)\b|\bt[1-4]\b)/i],
     // ^ "CHINA STAGE4" … "CHINA STAGE18" (baifa n101, a spreadsheet's fill run counting up from "CHINA STAGE3"): no such
     //   stage; a figure glued to "STAGE" from 4 up is not read (catalog-a; no other value in cn/ is written that way).
