@@ -31,5 +31,21 @@
    "| Aspiration | Turbocharged and air-to-air",
    "| Displacement - L (cu in) | 4.5 (275)"
   ]
+ },
+ {
+  "n": 1003,
+  "url": "https://www.deere.com/assets/pdfs/common/industries/engines-and-drivetrain/specsheets/6135HF475_A.pdf",
+  "title": "Datasheet: 6135HF475 Diesel Engine",
+  "from": "https://www.deere.com/assets/pdfs/common/industries/engines-and-drivetrain/specsheets/6135HF475_A.pdf",
+  "header": [],
+  "rows": [
+   "6135HF475 Diesel Engine",
+   "| Number of cylinders | 6",
+   "| Bore and Stroke-- mm (in) | 132 x 165 (5.20 x 6.50)",
+   "| Weight, dry - kg (lb) | 1334 (2941)",
+   "| Compression Ratio | 16.0 : 1",
+   "| Engine Type | In-line, 4-Cycle",
+   "| Aspiration | Turbocharged and air-to-"
+  ]
  }
 ]
