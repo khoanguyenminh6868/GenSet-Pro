@@ -1,0 +1,216 @@
+phần	PR	khoá	mục	main	nhánh gộp	ghi chú
+A-sdec-dòng-nạp	#1830	n1001	4Z2.3-G12	—	1500rpm PRP/ESP=///; 1800rpm PRP/ESP=21/23	dòng nguyên văn có trong sources/sdec/1001.md
+A-sdec-dòng-nạp	#1830	n1001	4Z2.7-G12	—	1500rpm PRP/ESP=///; 1800rpm PRP/ESP=26/29	dòng nguyên văn có trong sources/sdec/1001.md
+A-sdec-dòng-nạp	#1830	n1001	4Z2.9-G430	—	1500rpm PRP/ESP=16/18; 1800rpm PRP/ESP=21/23	dòng nguyên văn có trong sources/sdec/1001.md
+A-sdec-dòng-nạp	#1830	n1001	4Z3.0-G12	—	1500rpm PRP/ESP=///; 1800rpm PRP/ESP=30/33	dòng nguyên văn có trong sources/sdec/1001.md
+A-sdec-dòng-nạp	#1830	n1001	4Z3.2-G11	—	1500rpm PRP/ESP=32/35; 1800rpm PRP/ESP=///	dòng nguyên văn có trong sources/sdec/1001.md
+A-sdec-dòng-nạp	#1830	n1001	4ZT3.5-G21	—	1500rpm PRP/ESP=49/54; 1800rpm PRP/ESP=60/66	dòng nguyên văn có trong sources/sdec/1001.md
+A-sdec-dòng-nạp	#1830	n1002	4HT4.3-G22	—	1500rpm PRP/ESP=62/68; 1800rpm PRP/ESP=67/74	dòng nguyên văn có trong sources/sdec/1002.md
+A-sdec-dòng-nạp	#1830	n1002	4HTAA4.3-G21	—	1500rpm PRP/ESP=95/105; 1800rpm PRP/ESP=105/116	dòng nguyên văn có trong sources/sdec/1002.md
+A-sdec-dòng-nạp	#1830	n1002	6HTAA6.5-G22	—	1500rpm PRP/ESP=140/155; 1800rpm PRP/ESP=150/165	dòng nguyên văn có trong sources/sdec/1002.md
+A-sdec-dòng-nạp	#1830	n1002	6HTAA6.5-G31	—	1500rpm PRP/ESP=128/141; 1800rpm PRP/ESP=136/150	dòng nguyên văn có trong sources/sdec/1002.md
+A-sdec-dòng-nạp	#1830	n1003	6DTAA8.9-G21	—	1500rpm PRP/ESP=185/204; 1800rpm PRP/ESP=205/226	dòng nguyên văn có trong sources/sdec/1003.md
+A-sdec-dòng-nạp	#1830	n1003	6DTAA8.9-G23	—	1500rpm PRP/ESP=230/253; 1800rpm PRP/ESP=255/282	dòng nguyên văn có trong sources/sdec/1003.md
+A-sdec-dòng-nạp	#1830	n1003	6DTAA8.9-G31	—	1500rpm PRP/ESP=185/204; 1800rpm PRP/ESP=205/226	dòng nguyên văn có trong sources/sdec/1003.md
+A-sdec-dòng-nạp	#1830	n1003	6DTAA8.9-G33	—	1500rpm PRP/ESP=230/253; 1800rpm PRP/ESP=255/282	dòng nguyên văn có trong sources/sdec/1003.md
+A-lister-dòng-nạp	#1831	n1018	| Cooling System | Liquid	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1018	| Minimum Full Load Speed | 1500 r/min	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1018	| Maximum Full Load Speed | 1800 r/min	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1018	| Number of Cylinders | 3L	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1018	| Bore | 94 mm	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1018	| Stroke | 107 mm	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1018	| Displacement | 2.2 litres	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1018	| Injection | BOSCH Common Rail with ECU	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1018	| Aspiration | Natural	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1018	| Starting | Electric	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1018	| Compression Ratio | 18.0:1	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1018	| Weight | 130 kg	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1018	| Emissions | Stage V	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1019	| Cooling System | Liquid	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1019	| Minimum Full Load Speed | 1500 r/min	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1019	| Maximum Full Load Speed | 1800 r/min	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1019	| Number of Cylinders | 3L	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1019	| Bore | 94 mm	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1019	| Stroke | 107 mm	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1019	| Displacement | 2.2 litres	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1019	| Injection | BOSCH Common Rail with ECU	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1019	| Aspiration | Turbo & Intercooler	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1019	| Starting | Electric	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1019	| Compression Ratio | 17.5:1	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1019	| Weight | 288 kg	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1019	| Emissions | Stage V	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1020	| Cooling System | Liquid	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1020	| Minimum Full Load Speed | 1500 r/min	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1020	| Maximum Full Load Speed | 1800 r/min	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1020	| Number of Cylinders | 4L	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1020	| Bore | 94 mm	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1020	| Stroke | 107 mm	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1020	| Displacement | 3.0 litres	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1020	| Injection | BOSCH Common Rail with ECU	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1020	| Aspiration | Turbo	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1020	| Starting | Electric	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1020	| Compression Ratio | 17.5:1	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1020	| Weight | 302 kg	—	—	có nguyên văn trong tệp nguồn
+A-lister-dòng-nạp	#1831	n1020	| Emissions | Stage V	—	—	có nguyên văn trong tệp nguồn
+A-perkins-dòng-nạp	#1832	n1143	| Number of Cylinders | 6	—	—	có nguyên văn trong tệp nguồn
+A-perkins-dòng-nạp	#1832	n1143	| Cycle | 4 stroke	—	—	có nguyên văn trong tệp nguồn
+A-perkins-dòng-nạp	#1832	n1143	| Combustion System | Direct injection	—	—	có nguyên văn trong tệp nguồn
+A-perkins-dòng-nạp	#1832	n1143	| Cooling System | Water-cooled	—	—	có nguyên văn trong tệp nguồn
+A-perkins-dòng-nạp	#1832	n1143	| Bore and Stroke | 116.6 x 135.9 mm	—	—	có nguyên văn trong tệp nguồn
+A-perkins-dòng-nạp	#1832	n1143	| Displacement | 8.7 litres	—	—	có nguyên văn trong tệp nguồn
+A-perkins-dòng-nạp	#1832	n1143	| Compression Ratio | 16.9:1	—	—	có nguyên văn trong tệp nguồn
+A-perkins-dòng-nạp	#1832	n1143	| Total Coolant Capacity | 37.2 litres	—	—	có nguyên văn trong tệp nguồn
+A-perkins-dòng-nạp	#1832	n1143	| Dry Weight (Engine) | 895 kg	—	—	có nguyên văn trong tệp nguồn
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300239791#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	— (loại vào dropped)	top30 main 
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2200004566#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	91	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2200004916#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	91	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2200011710#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	136	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2200011710#0 | tide-power|LP322EVG1|||FB38XLP|30|38|33|41|LP322EVG1|3L/TC|DSE4520	LP322EVG1	78	142	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2200012854#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	94	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2200015953#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2200016981#1 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2200023019#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	155	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2200023806#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	155	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2200026268#1 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	136	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2200026268#1 | tide-power|LP322EVG1|||FB38XLP|30|38|33|41|LP322EVG1|3L/TC|DSE4520	LP322EVG1	78	142	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2200029720#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2200029720#0 | tide-power|LP322EVG2|||FB50XLP|40|50|44|55|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2200029720#0 | tide-power|LP430EVG2|||FB56XLP|45|56|50|62|LP430EVG2|4L/TC|DSE4520	LP430EVG2	93	157	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2200034488#2 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	66	130	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2200034488#2 | tide-power|LP322EVG1|||FB38XLP|30|38|33|41|LP322EVG1|3L/TC|DSE4520	LP322EVG1	75	139	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2200040782#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2200043601#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2200043616#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	155	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2200044785#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	91	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2200062073#1 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2200067367#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	155	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2200070865#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	155	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2200092179#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300010931#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300027083#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	305	369	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300044204#1 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	97	161	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2300083662#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	155	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300089150#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	94	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300089882#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2300100562#1 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	139	163	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300117998#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300120176#1 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300123990#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	272	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300131371#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300134577#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300135189#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300139580#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	136	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2300147640#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2300147913#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300163186#1 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300163844#1 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300164047#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300189076#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	136	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300189076#0 | tide-power|LP322EVG1|||FB38XLP|30|38|33|41|LP322EVG1|3L/TC|DSE4520	LP322EVG1	78	142	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300198424#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2300204857#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2300220302#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	331	355	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300243166#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	298	362	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300263757#1 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	136	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300265021#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	229	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300268623#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	65	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300284871#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	91	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2300285436#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	155	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300293753#1 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	94	158	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2300293753#2 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	155	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300327096#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2300329118#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	155	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2300335255#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	215	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300340070#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300356962#1 | tide-power|LP322EVG2|||FB50XLP|40|50|44|55|LP322EVG2|3L/TC|DSE4520	LP322EVG2	94	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300356962#1 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	94	198	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300360864#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	229	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300363458#1 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2300364488#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	215	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2300370623#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	272	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400011202#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	305	369	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400030247#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400030247#0 | tide-power|LP322EVG2|||FB50XLP|40|50|44|55|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400030247#0 | tide-power|LP430EVG2|||FB56XLP|45|56|50|62|LP430EVG2|4L/TC|DSE4520	LP430EVG2	93	157	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400032584#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2400032948#1 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	155	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400052694#1 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	91	155	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400061965#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	136	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400062394#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400116787#1 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400133990#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	91	155	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2400141856#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	642	666	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400162597#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	91	155	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400218348#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	136	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400233711#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	305	369	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400234459#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2400249622#1 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	155	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400255232#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	136	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2400258597#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	155	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400265203#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400265203#0 | tide-power|LP322EVG2|||FB50XLP|40|50|44|55|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400265203#0 | tide-power|LP430EVG2|||FB56XLP|45|56|50|62|LP430EVG2|4L/TC|DSE4520	LP430EVG2	93	157	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400267274#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2400285076#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	215	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400299108#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400311120#1 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400311120#2 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	94	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400311290#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	136	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400313681#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	136	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400313681#1 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	86	150	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400337082#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	305	369	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400366979#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400379144#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400424576#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	87	151	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400431781#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	305	369	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400434949#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	94	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400442989#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400466201#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	91	155	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400487460#1 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	209	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2400491226#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	155	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400495696#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2400495696#2 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	155	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2400509473#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	155	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400587900#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400595350#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400606080#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	229	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2400607862#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	272	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2500007745#2 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	136	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2500007745#2 | tide-power|LP322EVG1|||FB38XLP|30|38|33|41|LP322EVG1|3L/TC|DSE4520	LP322EVG1	78	142	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2500007745#3 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	155	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2500031588#1 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2500062950#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	136	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2500062950#0 | tide-power|LP322EVG1|||FB38XLP|30|38|33|41|LP322EVG1|3L/TC|DSE4520	LP322EVG1	78	142	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2500062950#1 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2500062950#1 | tide-power|LP322EVG2|||FB50XLP|40|50|44|55|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2500062950#1 | tide-power|LP430EVG2|||FB56XLP|45|56|50|62|LP430EVG2|4L/TC|DSE4520	LP430EVG2	93	157	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2500089757#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2500089757#2 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	155	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2500198727#0 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2500198727#0 | tide-power|LP322EVG2|||FB50XLP|40|50|44|55|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2500198727#0 | tide-power|LP430EVG2|||FB56XLP|45|56|50|62|LP430EVG2|4L/TC|DSE4520	LP430EVG2	93	157	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2500222084#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2500235727#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	142	166	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2500271331#1 | tide-power|LP322EVG1|||FB38XLP|30|38|33|41|LP322EVG1|3L/TC|DSE4520	LP322EVG1	78	142	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2500271331#1 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	136	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2500271735#0 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	131	215	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2500337925#1 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2500410768#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	— (loại vào dropped)	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2600064877#1 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	136	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2600064877#1 | tide-power|LP322EVG1|||FB38XLP|30|38|33|41|LP322EVG1|3L/TC|DSE4520	LP322EVG1	78	142	
+B-dòng-đổi-trong-Gợi-ý	#1832 perkins	IB2600219527#1 | mingbang-mbkl|1306CE87TAG5|||22|MBP188|235|188|258|207|1306CE87TAG5|6|87|1166*13	1306CE87TAG5	145	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2600245437#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	136	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2600245437#0 | tide-power|LP322EVG1|||FB38XLP|30|38|33|41|LP322EVG1|3L/TC|DSE4520	LP322EVG1	78	142	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2600248328#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	-164	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2600300483#1 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	98	162	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2600341462#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	72	136	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2600341462#0 | tide-power|LP322EVG1|||FB38XLP|30|38|33|41|LP322EVG1|3L/TC|DSE4520	LP322EVG1	78	142	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2600341462#1 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2600341462#1 | tide-power|LP322EVG2|||FB50XLP|40|50|44|55|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	169	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2600341462#1 | tide-power|LP430EVG2|||FB56XLP|45|56|50|62|LP430EVG2|4L/TC|DSE4520	LP430EVG2	93	157	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2600457659#1 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	86	150	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2600490227#1 | tide-power|LP430EVG2|||PC50LP|40|50|44|55|LP430EVG2|4L/TC|DSE4520	LP430EVG2	105	189	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2600490227#1 | tide-power|LP322EVG2|||FB50XLP|40|50|44|55|LP322EVG2|3L/TC|DSE4520	LP322EVG2	105	189	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2600490227#1 | tide-power|LP430EVG2|||FB56XLP|45|56|50|62|LP430EVG2|4L/TC|DSE4520	LP430EVG2	93	177	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2600604619#0 | tide-power|LP322EVG2|||PC40LP|32|40|35|44|LP322EVG2|3L/TC|DSE4520	LP322EVG2	98	162	
+B-dòng-đổi-trong-Gợi-ý	#1831 lister	IB2600604619#0 | tide-power|LP322EVG1|||FB38XLP|30|38|33|41|LP322EVG1|3L/TC|DSE4520	LP322EVG1	104	168	
