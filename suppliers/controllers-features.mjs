@@ -12,7 +12,7 @@
 //   nói về sản phẩm khác (mô-đun truyền thông, DSEWebNet...) KHÔNG cho giá trị (lý do ghi vào `skipped`).
 // - Không có dòng thì để trống: không bao giờ ghi `false`. Không suy từ tên / số model, không lấy của model anh em.
 // Không đổi config-bot.mjs / ctl-module.mjs: Gợi ý cấu hình vẫn chấm theo dòng datasheet như cũ.
-import { controllerSheetFacts } from "./config-bot.mjs";
+import { controllerSheetFacts, ctlLineTextOf, ctlLineParts } from "./config-bot.mjs";
 import { moduleIn } from "./ctl-module.mjs";
 import { NFKC, spaced, mentionsOf, names, sharedManual, baseGC315Line, presenceOf, variantRestrict, HEADER_SPAN, POS } from "./ctl-variants.mjs";
 export { mentionsOf, sharedManual, baseGC315Line, presenceOf };
@@ -30,6 +30,8 @@ const CAT = globalThis.GenbidCatalog;
 export function sheetFactsOf(s, t) {
   if (![t.title, ...(t.rows || [])].some((x) => spaced(x) !== String(x ?? ""))) return controllerSheetFacts(s, t);
   return controllerSheetFacts(s, { ...t, title: spaced(t.title), rows: t.rows.map(spaced) }).map(({ model, f }) => {
+    // A part of a row split by CTL_LINE_PARTS (config-bot.mjs) keeps its own text.
+    if (t.rows[f.row] != null && f.line !== spaced(t.rows[f.row])) return { model, f };
     const line = t.rows[f.row] ?? f.line;
     return { model, f: { ...f, value: line, line, text: line } };
   });
@@ -214,7 +216,7 @@ export function sheetCtx(t, models = [], { supplierId = null } = {}) {
   // (h) Items of the typed alarm sections (bộ đọc B): rows from … to of one item.
   const { items: alarmItems, otherHeads } = alarmSections(t, { supplierId });
   const itemsAt = (from, to) => alarmItems.filter((x) => x.from === from && x.to === to);
-  return { restrict, block, presence, columns, columnOf, colCell, spans, spanOf, starOpt, optStars, ansiFull, alarmItems, itemsAt, otherHeads };
+  return { supplierId, restrict, block, presence, columns, columnOf, colCell, spans, spanOf, starOpt, optStars, ansiFull, alarmItems, itemsAt, otherHeads };
 }
 
 // ---------- Trường chữ / bảng: đọc theo nhãn ô của chính dòng (PR G phần 2, Khoa 25/11/2026) ----------
@@ -735,9 +737,20 @@ export function featuresOfLine(line, model, { mustName = false, ctx = null, row 
 // Every value of `model` at row `row` of sheet t (rowEnd: a "✓" item of a "<model> Unique Features" column, read as one line
 // from row to rowEnd): bool / number fields (featuresOfLine) + text / table fields (rowFeatures). A row inside such a column
 // gives nothing on its own, and nothing at all to another model. Used by controllerFeatures and the cross-check alike.
-export function valuesAt(t, ctx, model, row, rowEnd = null) {
+export function valuesAt(t, ctx, model, row, rowEnd = null, { join = null } = {}) {
   const col = ctx.columnOf(row);
   if (col && !(row === col.from && rowEnd === col.to && model === col.owner)) return { values: [], skipped: "cot-bien-the", foreign: [], line: t.rows[row] };
+  // A row of two columns split by CTL_LINE_PARTS (config-bot.mjs): only the parts that are `model`'s are read.
+  const own = rowEnd == null ? ctlLineTextOf(ctx.supplierId, t.n, t.rows[row], model) : null;
+  // CTL_VALUE_JOIN: the value cell of `row` goes on in the cell `join.cell` of row `join.tail` (read as one value).
+  if (join && rowEnd == null) {
+    const text = `${t.rows[row]} ${join.cell}`, mustName = sharedManual(t.title) && !baseGC315Line(t.title, model, text), r = featuresOfLine(text, model, { mustName, ctx, row });
+    return { ...r, values: [...r.values, ...rowFeatures(t.rows, row, model, { mustName, ctx, line: text })], line: joinRaw(t, ctx.supplierId, row, join, model) };
+  }
+  if (own != null && own !== t.rows[row]) {
+    const mustName = sharedManual(t.title) && !baseGC315Line(t.title, model, own), r = featuresOfLine(own, model, { mustName, ctx, row });
+    return { ...r, values: [...r.values, ...rowFeatures(t.rows, row, model, { mustName, ctx, line: own })], line: own };
+  }
   const line = rowEnd == null ? t.rows[row] : t.rows.slice(row, rowEnd + 1).join(" "), mustName = sharedManual(t.title) && !baseGC315Line(t.title, model, line);
   // Items of a typed alarm section (bộ đọc B) whose source is exactly these rows: a name of the section's type.
   const itemVals = () => {
@@ -796,7 +809,8 @@ export function checkCtlFeatureValues(docs, suppliers = []) {
     const k = `${s.id}|${ti}`;
     if (!sheetCache.has(k)) {
       const m = new Map(), facts = sheetFactsOf(s, s.specTables[ti]);
-      for (const { model, f } of facts) m.set(`${model}\u0000${f.line}`, true);
+      // By text, and by row index for a row split by CTL_LINE_PARTS (its facts carry the text of a part, not of the row).
+      for (const { model, f } of facts) { m.set(`${model}\u0000${f.line}`, true); m.set(`${model}\u0000#${f.row}`, true); }
       sheetCache.set(k, { has: m, ctx: sheetCtx(s.specTables[ti], [...new Set(facts.map((x) => x.model))], { supplierId: s.id }) });
     }
     return sheetCache.get(k);
@@ -810,15 +824,22 @@ export function checkCtlFeatureValues(docs, suppliers = []) {
       const s = byId.get(it.src?.supplierId), t = s?.specTables?.[it.src?.table];
       if (!s || s.role !== "controller_maker" || !t || t.n !== it.src.n) { bad("không có bảng nguồn của hãng BĐK"); continue; }
       const end = it.src.rowEnd ?? it.src.row, span = t.rows.slice(it.src.row, end + 1);
-      if (!span.length || span.join(" ") !== it.raw) { bad("raw không phải dòng src.row (… rowEnd) của bảng"); continue; }
+      // CTL_VALUE_JOIN: src.joinRow must be the join's tail row, raw = the first row + the model's part of the tail row.
+      const join = it.src.joinRow != null ? joinOf(s.id, t, it.src.row) : null;
+      if (it.src.joinRow != null && (it.src.rowEnd != null || join?.tail !== it.src.joinRow)) { bad("src.joinRow không phải ngoại lệ CTL_VALUE_JOIN"); continue; }
+      const rawOK = join ? joinRaw(t, s.id, it.src.row, join, d.key) === it.raw
+        : it.src.rowEnd == null ? !!span.length && ctlLineTextOf(s.id, t.n, span[0], d.key) === it.raw : !!span.length && span.join(" ") === it.raw;
+      if (!rawOK) { bad("raw không phải dòng src.row (… rowEnd) của bảng"); continue; }
       const sh = sheetOf(s, it.src.table);
       // SHARED_ALARM_SHEETS: an item of a typed alarm section (bộ đọc B) of that sheet is of every model listed.
       const sharedItem = sharedAlarmOf(s.id, t, d.key) && (sh.ctx.itemsAt(it.src.row, end) || []).some((x) => x.fid === fid && x.value === it.value);
-      if (otherSheet(t.title) || foreignSheet(t) || (!sharedItem && span.some((r) => !sh.has.has(`${d.key}\u0000${r}`)))) { bad("dòng không thuộc datasheet của chính model"); continue; }
+      const rowIds = [...Array(end - it.src.row + 1).keys()].map((k) => it.src.row + k).concat(join ? [join.tail] : []);
+      const ownsRow = (k) => (ctlLineParts(s.id, t.n, t.rows[k]) ? sh.has.has(`${d.key}\u0000#${k}`) : sh.has.has(`${d.key}\u0000${t.rows[k]}`));
+      if (otherSheet(t.title) || foreignSheet(t) || (!sharedItem && rowIds.some((k) => !ownsRow(k)))) { bad("dòng không thuộc datasheet của chính model"); continue; }
       if (boolIds.has(fid) && it.value !== true) bad(`trường bool phải là true, có ${JSON.stringify(it.value)}`);
       if (fid === "max_sets" && items.length > 1 && items.some((x) => !x.cond)) bad("nhiều số tổ máy hoà cho một model");
       if (it.cond) { if (fid !== "max_sets" || !condSetsOf(d.key, it)) bad("điều kiện không có ở MAX_SETS_COND"); continue; }
-      if (!valuesAt(t, sh.ctx, d.key, it.src.row, it.src.rowEnd ?? null).values.some((v) => v.fid === fid && JSON.stringify(v.value) === JSON.stringify(it.value))) bad("đọc lại dòng không ra giá trị này");
+      if (!valuesAt(t, sh.ctx, d.key, it.src.row, it.src.rowEnd ?? null, { join }).values.some((v) => v.fid === fid && JSON.stringify(v.value) === JSON.stringify(it.value))) bad("đọc lại dòng không ra giá trị này");
     }
   }
   return out;
@@ -864,6 +885,27 @@ export const KHOA_DROP = [
 // Tờ chung "DSExx10/20" (soát #1356 L1, 08/12/2026): tiêu đề "AUTO START & AUTO MAINS FAILURE MODULES" và các câu về mất lưới là của
 // CẢ TỜ, nhưng chính tờ ghi xx10 là "Auto Start Control Module", chỉ xx20 là "Auto Mains (Utility) Failure". Dòng dùng chung hai
 // model nên không loại theo dòng (controllers-features-loai.json) được: NGOẠI LỆ TƯỜNG MINH theo NCC + số nguồn + model + trường.
+// Ngoại lệ TƯỜNG MINH (easygen-2-dong, Khoa duyệt 16/12/2026 "sửa luôn 2 dòng", cau-hoi/sua-nho-1612.md C2): ô giá trị của một dòng
+// đi tiếp ở một ô của dòng SAU dòng kế (PDF hai cột chen dòng của cột kia vào giữa). Woodward n1004: "| Operating Voltage | 8.0 VDC
+// to 35.0 VDC, Continuous Power" (dòng 66) + ô "Supply." của "| (Reverse polarity protected) | Supply." (nửa trái dòng 68, tách bằng
+// CTL_LINE_PARTS của config-bot.mjs); dòng 67 ở giữa là kích thước của easYgen-600 (cột phải). Đọc một giá trị "8.0 VDC to 35.0 VDC,
+// Continuous Power Supply." như tờ in (tờ chị em n1001 cùng câu). Chỉ khi NCC + n + dòng đầu đúng nguyên văn, phần `tail` (một phần
+// của CTL_LINE_PARTS hoặc cả dòng) ở trong 3 dòng sau và có ô `cell`; model phải có cả hai dòng (controllerSheetFacts). `src.joinRow`
+// = dòng của `tail`; `raw` = dòng đầu + " " + phần của model ở dòng `tail`. Không nới contEnd / luật nối dòng chung.
+export const CTL_VALUE_JOIN = [
+  { supplierId: "woodward", n: 1004, line: "| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power", tail: "| (Reverse polarity protected) | Supply.", cell: "Supply." },
+];
+// The join of row `row` of sheet t (CTL_VALUE_JOIN): { tail: row index of the tail, cell } or null.
+export function joinOf(supplierId, t, row) {
+  const e = CTL_VALUE_JOIN.find((x) => x.supplierId === supplierId && x.n === t?.n && x.line === t.rows?.[row]);
+  if (!e || !CAT.cellsOf(e.tail).includes(e.cell)) return null;
+  for (let j = row + 1; j < Math.min(t.rows.length, row + 4); j++) {
+    const r = t.rows[j], parts = ctlLineParts(supplierId, t.n, r);
+    if (r === e.tail || parts?.some((p) => p.text === e.tail)) return { tail: j, cell: e.cell };
+  }
+  return null;
+}
+export const joinRaw = (t, supplierId, row, join, model) => `${t.rows[row]} ${ctlLineTextOf(supplierId, t.n, t.rows[join.tail], model)}`;
 export const SHEET_MODEL_DROP = [
   { supplierId: "deep-sea-electronics", n: 1045, model: "DSE7410", fid: "mains_failure" },
   { supplierId: "deep-sea-electronics", n: 1050, model: "DSE4310", fid: "mains_failure" },
@@ -897,10 +939,10 @@ export function controllerFeatures(suppliers = []) {
       // at its own index, in its own context, not at the first copy's.
       const facts = sheetFactsOf(s, t), ctx = sheetCtx(t, [...new Set(facts.map((x) => x.model))], { supplierId: s.id });
       const has = new Set(facts.map(({ model, f }) => `${model}\u0000${f.row}`));
-      const take = (model, row, rowEnd = null) => {
-        const r = valuesAt(t, ctx, model, row, rowEnd);
+      const take = (model, row, rowEnd = null, join = null) => {
+        const r = valuesAt(t, ctx, model, row, rowEnd, { join });
         if (!r.values.length && !r.skipped && !r.foreign.length) return;
-        const src = { supplierId: s.id, n: t.n, table: ti, row, ...(rowEnd != null ? { rowEnd } : {}) };
+        const src = { supplierId: s.id, n: t.n, table: ti, row, ...(rowEnd != null ? { rowEnd } : {}), ...(join ? { joinRow: join.tail } : {}) };
         audit.push({ model, line: r.line, src, values: r.values, skipped: r.skipped, hits: r.hits || [], foreign: r.foreign });
         for (const v of r.values) {
           const l = out.get(model) || [];
@@ -908,7 +950,10 @@ export function controllerFeatures(suppliers = []) {
           out.set(model, l);
         }
       };
-      for (const { model, f } of facts) take(model, f.row);
+      for (const { model, f } of facts) {
+        const j = joinOf(s.id, t, f.row);
+        take(model, f.row, null, j && has.has(`${model}\u0000${j.tail}`) ? j : null);
+      }
       const all = (m, a, b) => { for (let k = a; k <= b; k++) if (!has.has(`${m}\u0000${k}`)) return false; return true; };
       for (const c of ctx.columns) if (all(c.owner, c.from, c.to)) take(c.owner, c.from, c.to);
       for (const sp of ctx.spans) for (const m of sp.owners) if (all(m, sp.from, sp.to)) take(m, sp.from, sp.to);

@@ -28,9 +28,10 @@ test("dòng kích thước của 600 chỉ là của EASYGEN600; dòng của 800
   assert.deepEqual(modelsOf("| x | 160 | mm2"), ["EASYGEN800"]);
 });
 
-test("số dòng của hai model: 180 / 180 (trước ngoại lệ 180 / 181)", () => {
-  assert.equal(facts.filter((x) => x.model === "EASYGEN600").length, 180);
-  assert.equal(facts.filter((x) => x.model === "EASYGEN800").length, 180);
+// easygen-2-dong (16/12/2026): hai dòng ghép hai cột tách thành phần chung (cả hai) + ô của 800 → mỗi model thêm 2 fact.
+test("số dòng của hai model: 182 / 182 (trước ngoại lệ 180 / 181; trước easygen-2-dong 180 / 180)", () => {
+  assert.equal(facts.filter((x) => x.model === "EASYGEN600").length, 182);
+  assert.equal(facts.filter((x) => x.model === "EASYGEN800").length, 182);
 });
 
 test("ngoại lệ chỉ áp đúng NCC + n: cùng dòng ở bảng khác vẫn theo luật chung", () => {
