@@ -631,6 +631,16 @@
         "4045HFG82 Diesel Engine"
       ],
       "file": "sources/john-deere-power/1002.md"
+    },
+    {
+      "n": 1003,
+      "url": "https://www.deere.com/assets/pdfs/common/industries/engines-and-drivetrain/specsheets/6135HF475_A.pdf",
+      "accessedAt": "2026-12-16",
+      "tier": "A",
+      "quote": [
+        "6135HF475 Diesel Engine"
+      ],
+      "file": "sources/john-deere-power/1003.md"
     }
   ],
   "confidence": "medium",
@@ -997,6 +1007,20 @@
         "| Engine Type | In-line, 4-cycle",
         "| Aspiration | Turbocharged and air-to-air",
         "| Displacement - L (cu in) | 4.5 (275)"
+      ]
+    },
+    {
+      "n": 1003,
+      "title": "Datasheet: 6135HF475 Diesel Engine",
+      "header": [],
+      "rows": [
+        "6135HF475 Diesel Engine",
+        "| Number of cylinders | 6",
+        "| Bore and Stroke-- mm (in) | 132 x 165 (5.20 x 6.50)",
+        "| Weight, dry - kg (lb) | 1334 (2941)",
+        "| Compression Ratio | 16.0 : 1",
+        "| Engine Type | In-line, 4-Cycle",
+        "| Aspiration | Turbocharged and air-to-"
       ]
     }
   ]

@@ -40,5 +40,114 @@
    "Mechanical",
    "| The TNV engines now proudly take up the running as Yanmar’s premium small | 3.5L Capacity Shallow Oil Pan"
   ]
+ },
+ {
+  "n": 1003,
+  "url": "https://yanmarengines.com/wp-content/uploads/Sales-Sheet-3TNV74F-NGGE.pdf",
+  "title": "Datasheet: 3TNM74F-NGGE",
+  "from": "https://yanmarengines.com/wp-content/uploads/Sales-Sheet-3TNV74F-NGGE.pdf",
+  "header": [],
+  "rows": [
+   "3TNM74F-NGGE",
+   "| ENGINE POWER hp (kW) | 10.6 (7.9)",
+   "| WEIGHT (DRY) | 243 (110)",
+   "| CYLINDERS | 3",
+   "| DISPLACEMENT L (ci) | 0.99 | (61)",
+   "| RATED SPEED rpm | 1800",
+   "| ASPIRATION | Naturally Aspirated",
+   "| GOVERNOR TYPE | Mechanical",
+   "| LUBRICATION SYSTEM | 2.9L Capacity Oil Pan",
+   "| (Mechanical) | 3TNM74F-NGGE-PP",
+   "| COOLING SYSTEM | Water Pump"
+  ]
+ },
+ {
+  "n": 1004,
+  "url": "https://yanmarengines.com/wp-content/uploads/Sales-Sheet-3TNV80F-NGGE.pdf",
+  "title": "Datasheet: 3TNV80F-NGGE",
+  "from": "https://yanmarengines.com/wp-content/uploads/Sales-Sheet-3TNV80F-NGGE.pdf",
+  "header": [],
+  "rows": [
+   "3TNV80F-NGGE",
+   "| ENGINE POWER hp (kW) | 13 (9.7)",
+   "| WEIGHT (DRY) | 287 (130)",
+   "| CYLINDERS | 3",
+   "| DISPLACEMENT L (ci) | 1.27 | (78)",
+   "| RATED SPEED rpm | 1800",
+   "| ASPIRATION | Naturally Aspirated",
+   "| GOVERNOR TYPE | Mechanical",
+   "| LUBRICATION SYSTEM | 3.4L Capacity Oil Pan",
+   "| (Mechanical) | 3TNV80F-NGGE-PPG",
+   "| COOLING SYSTEM | Water Pump"
+  ]
+ },
+ {
+  "n": 1005,
+  "url": "https://yanmarengines.com/wp-content/uploads/Sales-Sheet-3TNV88F-UGGE.pdf",
+  "title": "Datasheet: 3TNV88F-UGGE",
+  "from": "https://yanmarengines.com/wp-content/uploads/Sales-Sheet-3TNV88F-UGGE.pdf",
+  "header": [],
+  "rows": [
+   "3TNV88F-UGGE",
+   "| ENGINE POWER hp (kW) | 19.2 (14.3)",
+   "| WEIGHT (DRY) | 348.3 (158)",
+   "| CYLINDERS | 3",
+   "| BORE X STROKE (mm) | 88 x 90",
+   "| RATED SPEED rpm | 1800",
+   "| ASPIRATION | Naturally Aspirated",
+   "| GOVERNOR TYPE | Mechanical",
+   "| LUBRICATION SYSTEM | 6.7L Capacity Oil Pan",
+   "| (Mechanical) | 3TNV88F-UGGE-PPG",
+   "| COOLING SYSTEM | Water Pump"
+  ]
+ },
+ {
+  "n": 1006,
+  "url": "https://yanmarengines.com/wp-content/uploads/Sales-Sheet-4TNV98C-GGE.pdf",
+  "title": "Datasheet: 4TNV98C-GGE",
+  "from": "https://yanmarengines.com/wp-content/uploads/Sales-Sheet-4TNV98C-GGE.pdf",
+  "header": [],
+  "rows": [
+   "4TNV98C-GGE",
+   "| ENGINE POWER hp (kW) | 50.6 (37.7)",
+   "| WEIGHT (DRY) | 639 (290)",
+   "| CYLINDERS | 4",
+   "| BORE X STROKE (mm) | 98 x 110",
+   "| RATED SPEED rpm | 1800",
+   "| ASPIRATION | Naturally Aspirated",
+   "| GOVERNOR TYPE | Electronic",
+   "| LUBRICATION SYSTEM | 10.5L Capacity Oil",
+   "| FUEL SYSTEM | Common Rail | 4TNV98C-GGE-PIH"
+  ]
+ },
+ {
+  "n": 1007,
+  "url": "https://yanmarengines.com/l100v/",
+  "title": "Datasheet: L100V - YANMAR Industrial Engines",
+  "from": "https://yanmarengines.com/l100v/",
+  "header": [],
+  "rows": [
+   "| CYLINDERS | 1",
+   "| BORE x STROKE (mm) | 86 X 75",
+   "| RATED SPEED | 3600",
+   "| DRY WEIGHT RECOIL START lbs (kg) | ~ 106.9 / 48.5",
+   "| DRY WEIGHT ELECTRIC START lbs (kg) | ~ 117.9 / 53.5",
+   "| ASPIRATION | Naturally Aspirated"
+  ]
+ },
+ {
+  "n": 1008,
+  "url": "https://yanmarengines.com/l70v-diesel-engine/",
+  "title": "Datasheet: L70V - YANMAR Industrial Engines",
+  "from": "https://yanmarengines.com/l70v-diesel-engine/",
+  "header": [],
+  "rows": [
+   "| CYLINDERS | 1",
+   "| BORE x STROKE (mm) | 78 X 67",
+   "| RATED SPEED | 3600",
+   "| DRY WEIGHT RECOIL START lbs (kg) | ~ 78 / 36",
+   "| DRY WEIGHT ELECTRIC START lbs (kg) | ~ 88 / 40",
+   "| ASPIRATION | Naturally Aspirated"
+  ]
  }
 ]

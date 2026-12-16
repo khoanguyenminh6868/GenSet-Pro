@@ -329,6 +329,16 @@
         "| Model | YCA08350-G30"
       ],
       "file": "sources/yuchai/1014.md"
+    },
+    {
+      "n": 1024,
+      "url": "https://en.yuchaidiesel.com/product/pro-detail-95.htm",
+      "accessedAt": "2026-12-15",
+      "tier": "A",
+      "quote": [
+        "| Model | YC12VC1680-D31 | YC12VC2070-D31 | YC12VC2270-D31 | YC12VC2510-D31 | YC12VC2700-D31 | YC12VC3000-D30"
+      ],
+      "file": "sources/yuchai/1024.md"
     }
   ],
   "confidence": "high",
@@ -672,6 +682,24 @@
         "| ESP(kWe) | 220",
         "| COP(kWe) | /",
         "| DCP(kWe) | /"
+      ]
+    },
+    {
+      "n": 1024,
+      "title": "Guangxi Yuchai Machinery Co., Ltd.",
+      "header": [
+        "| Model | YC12VC1680-D31 | YC12VC2070-D31 | YC12VC2270-D31 | YC12VC2510-D31 | YC12VC2700-D31 | YC12VC3000-D30"
+      ],
+      "rows": [
+        "| Number of cylinders-Bore × Stroke（mm）mm | 12-200×210 | 12-200×210 | 12-200×210 | 12-200×210 | 12-200×210 | 12-200×210",
+        "| Displacement(L) | 79.17 | 79.17 | 79.17 | 79.17 | 79.17 | 79.17",
+        "| Number of valves per cylinder | 4 | 4 | 4 | 4 | 4 | 4",
+        "| 进气方式 | 增压中冷 | 增压中冷 | 增压中冷 | 增压中冷 | 增压中冷 | 增压中冷",
+        "| 常用功率/转速kW/(r/min) | 1120/1500 | 1380/1500 | 1520/1500 | 1680/1500 | 1805/1500 | 2005/1500",
+        "| 备用功率/转速kW/(r/min) | 1230/1500 | 1520/1500 | 1670/1500 | 1850/1500 | 1985/1500 | 2205/1500",
+        "| 排放水平 | GB20891-2014第三阶段 | GB20891-2014第三阶段 | GB20891-2014第三阶段 | GB20891-2014第三阶段 | GB20891-2014第三阶段 | GB20891-2014第三阶段",
+        "| 排放Technical Route | 电控单体泵 | 电控单体泵 | 电控单体泵 | 电控单体泵 | 电控单体泵 | 电控High pressure Common Rail",
+        "| 外特性最低燃油耗g/kW·h | ≤196 | ≤196 | ≤196 | ≤196 | ≤196 | ≤196"
       ]
     }
   ],

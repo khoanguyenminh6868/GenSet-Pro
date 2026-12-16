@@ -279,5 +279,71 @@
    "| Flywheel | SAE #7.5",
    "| Flywheel Housing | SAE #5"
   ]
+ },
+ {
+  "n": 1012,
+  "url": "https://f.hubspotusercontent10.net/hubfs/5570069/00.%20Website/02.%20Industrial/02.%20Products/Contant%20Speed/000.%20Documents/Mitsubishi%20Diesel%20Engine%20-%20S16R2-PTAW2-E.pdf",
+  "title": "Datasheet: S16R2-PTAW2-E",
+  "from": "https://f.hubspotusercontent10.net/hubfs/5570069/00.%20Website/02.%20Industrial/02.%20Products/Contant%20Speed/000.%20Documents/Mitsubishi%20Diesel%20Engine%20-%20S16R2-PTAW2-E.pdf",
+  "header": [],
+  "rows": [
+   "S16R2-PTAW2-E",
+   "| Cooling system | water and charge-air cooling circuits",
+   "| Engine type | 4-stroke, diesel",
+   "| Bore x stroke (mm) | 170 x 220",
+   "| Total displacement (l) | 79.9",
+   "| Electrical system (V) | 24",
+   "| Dry weight (kg) | 7750 | Rotation (ISO 1204)",
+   "| Aspiration | turbocharged",
+   "| Output (bhp) | 3257 | 3123 | 2961 | 2827",
+   "| Engine speed (rpm) | 1500 | 1500",
+   "| Fuel consumption 100% load (g/kWh)5 | 205 | 214 | 203 | 212",
+   "| Fuel consumption 75% load (g/kWh)5 | 200 | 209 | 200 | 209",
+   "| Fuel consumption 50% load (g/kWh)5 | 202 | 211 | 204 | 213"
+  ]
+ },
+ {
+  "n": 1014,
+  "url": "https://f.hubspotusercontent10.net/hubfs/5570069/00.%20Website/02.%20Industrial/02.%20Products/Contant%20Speed/000.%20Documents/Mitsubishi%20Diesel%20Engine%20-%20S4L2-61SD-NP2.pdf",
+  "title": "Datasheet: S4L2-61SD-NP2",
+  "from": "https://f.hubspotusercontent10.net/hubfs/5570069/00.%20Website/02.%20Industrial/02.%20Products/Contant%20Speed/000.%20Documents/Mitsubishi%20Diesel%20Engine%20-%20S4L2-61SD-NP2.pdf",
+  "header": [],
+  "rows": [
+   "S4L2-61SD-NP2",
+   "| Cooling system | water and charge-air cooling circuits",
+   "| Engine type | 4-stroke, diesel",
+   "| Cylinder configuration | 4 in-line",
+   "| Bore x stroke (mm) | 78 x 92",
+   "| Total displacement (l) | 1.758",
+   "| Electrical system (V) | 12",
+   "| Dry weight (kg) | 160 | Rotation (ISO 1204)",
+   "| Aspiration | natural",
+   "| Output (bhp) | 20.5 | 18.6",
+   "| Engine speed (rpm) | 1485 | 1485"
+  ]
+ },
+ {
+  "n": 1015,
+  "url": "https://f.hubspotusercontent10.net/hubfs/5570069/00.%20Website/02.%20Industrial/02.%20Products/Contant%20Speed/000.%20Documents/Mitsubishi%20Diesel%20Engine%20-%20S3L2-61SD-NP2.pdf",
+  "title": "Datasheet: S3L2-61SD-NP2",
+  "from": "https://f.hubspotusercontent10.net/hubfs/5570069/00.%20Website/02.%20Industrial/02.%20Products/Contant%20Speed/000.%20Documents/Mitsubishi%20Diesel%20Engine%20-%20S3L2-61SD-NP2.pdf",
+  "header": [],
+  "rows": [
+   "S3L2-61SD-NP2",
+   "| Cooling system | water and charge-air cooling circuits",
+   "| Engine type | 4-stroke, diesel",
+   "| Cylinder configuration | 3 in-line",
+   "| Bore x stroke (mm) | 78 x 92",
+   "| Total displacement (l) | 1.318",
+   "| Electrical system (V) | 12",
+   "| Dry weight (kg) | 150 | Rotation (ISO 1204)",
+   "| Aspiration | natural",
+   "| Output (bhp) | 14.1 | 12.6",
+   "| Engine speed (rpm) | 1485 | 1485",
+   "| Cylinder configuration | 4 in-line",
+   "| Total displacement (l) | 1.758",
+   "| Dry weight (kg) | 160 | Rotation (ISO 1204)",
+   "| Output (bhp) | 20.5 | 18.6"
+  ]
  }
 ]

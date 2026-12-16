@@ -670,6 +670,16 @@
         "| 6M33G660/5 | 1500 | 536 | 587 | 480 | 600 | 528 | 660 | T/A-A | Elec"
       ],
       "file": "sources/baudouin/1023.md"
+    },
+    {
+      "n": 7008,
+      "url": "https://baudouin.com/wp-content/uploads/2021/05/10403_6M16_Spec_Sheet_revB_.pdf",
+      "accessedAt": "2026-12-16",
+      "tier": "A",
+      "quote": [
+        "6M16G2D0/S         204            187                           176         220  160       200       1500       T/A-A     ELEC"
+      ],
+      "file": "sources/baudouin/7008.md"
     }
   ],
   "confidence": "medium",
