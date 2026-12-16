@@ -1,0 +1,137 @@
+NCC	tiêu đề	số ô	khoá	vị trí ô	số bản ghi	ví dụ dòng	ví dụ giá trị	n
+agg-power	tờ Datasheet: P450E5	-	gov	dòng tờ: | Governor | ECM	1	P450E5 Industrial Range Powered By PERKINS	ECM	1004
+agg-power	tờ Datasheet: P500E5	-	gov	dòng tờ: | Governor | ECM	1	P500E5 Industrial Range Powered By PERKINS	ECM	1006
+agg-power	tờ Datasheet: P550E5	-	gov	dòng tờ: | Governor | ECM	1	P550E5 Industrial Range Powered By PERKINS	ECM	1007
+agg-power	tờ Datasheet: P660E5	-	gov	dòng tờ: | Governor | ECM	1	P660E5 Industrial Range Powered By PERKINS	ECM	1010
+agg-power	tờ Datasheet: P770E5	-	gov	dòng tờ: | Governor | ECM	1	P770E5 Industrial Range Powered By PERKINS	ECM	1013
+aosif	tờ Datasheet: 253424835920.pdf	-	gov	dòng tờ: | Governor | ECM	1		ECM	1053
+aosif	tờ Datasheet: 252813184304.pdf	-	gov	dòng tờ: | Governor | ECM	1		ECM	1055
+aosif	tờ Datasheet: 252727641372.pdf	-	gov	dòng tờ: | Governor | ECM	1		ECM	1056
+aosif	tờ Datasheet: 253758433577.pdf	-	gov	dòng tờ: | Governor | ECM	1		ECM	1059
+aosif	tờ Datasheet: 255656347587.pdf	-	gov	dòng tờ: | Governor | ECM	1		ECM	1070
+aosif	tờ Datasheet: 255705512637.pdf	-	gov	dòng tờ: | Governor | ECM	1		ECM	1079
+aosif	tờ Datasheet: 251023307339.pdf	-	gov	dòng tờ: | Governor | ECM	1		ECM	1087
+aosif	tờ Datasheet: 255711164165.pdf	-	gov	dòng tờ: | Governor | ECM	1		ECM	1090
+aosif	tờ Datasheet: 250822043486.pdf	-	gov	dòng tờ: | Governor | ECM	1		ECM	1095
+aosif	tờ Datasheet: 250642315308.pdf	-	gov	dòng tờ: | Governor | ECM	1		ECM	1097
+baifa-power	| BAIFA MODEL | POWER | DIESEL ENGINE | ALTERNATOR | Emission | ENGINE MANUFACTURER / COUNTRY // | Standby KVA | Prime KVA | Brand | Model | Gov. | STAMFORD	ô 9	gov	vị trí 5	2	| BF-C28Q-3 | 28 | 25 | CUMMINS (CHINA) | QSB3.9-G31 | ECM | S0L2-M1 | Stage IIIA / CHINA STAGE3 | CHINA	ECM	101
+baifa-power	| BAIFA MODEL | POWER | DIESEL ENGINE | ALTERNATOR | Emission | ENGINE MANUFACTURER / COUNTRY // | Standby KVA | Prime KVA | Brand | Model | Gov. | STAMFORD	ô 8	gov	vị trí 4	34	| BF-C40Q-3 | 44 | 40 | QSB3.9-G33 | ECM | S1L2-K1 | Stage IIIA / CHINA STAGE3 | CHINA	ECM	101
+genlitec	tờ Datasheet: GPP350S5-II	-	gov	dòng tờ: | Governor type | ECM	1	| Model | GPP350S5-II | GPP350D5-II	ECM	1085
+genlitec	tờ Datasheet: GPP250S5-II	-	gov	dòng tờ: | Governor type | ECM	1	| Model | GPP250S5-II | GPP250D5-II	ECM	1091
+kaihua-genset	tờ Datasheet: HC-230GF-60	-	gov	dòng tờ: | Governor type | ECM	1	| MODEL: HC-230GF-60 | 440V | 1800rpm | 60Hz	ECM	1090
+kaihua-genset	tờ Datasheet: HC-275GF-60	-	gov	dòng tờ: | Governor type | ECM	1	| MODEL: HC-275GF-60 | 440V | 1800rpm | 60Hz	ECM	1091
+kaihua-genset	tờ Datasheet: HC-300GF-60	-	gov	dòng tờ: | Governor type | ECM	1	| MODEL: HC-300GF-60 | 440V | 1800rpm | 60Hz	ECM	1092
+kaihua-genset	tờ Datasheet: HC-330GF-60	-	gov	dòng tờ: | Governor type | ECM	1	| MODEL: HC-330GF-60 | 440V | 1800rpm | 60Hz	ECM	1093
+kaihua-genset	tờ Datasheet: HC-450GF-60	-	gov	dòng tờ: | Governor type | ECM	1	| MODEL: HC-450GF-60 | 440V | 1800rpm | 60Hz	ECM	1094
+kaihua-genset	tờ Datasheet: HC-500GF-60	-	gov	dòng tờ: | Governor type | ECM	1	| MODEL: HC-500GF-60 | 440V | 1800rpm | 60Hz	ECM	1095
+kaihua-genset	tờ Datasheet: HC-550GF-60	-	gov	dòng tờ: | Governor type | ECM	1	| MODEL: HC-550GF-60 | 440V | 1800rpm | 60Hz	ECM	1096
+kaihua-genset	tờ Datasheet: HC-720GF-60	-	gov	dòng tờ: | Governor type | ECM	1	| MODEL: HC-720GF-60 | 440V | 1800rpm | 60Hz	ECM	1097
+kaihua-genset	tờ Datasheet: HC-400GF-60	-	gov	dòng tờ: | Governor type | ECM	1	| MODEL: HC-400GF-60 | 440V | 1800rpm | 60Hz	ECM	1256
+kaihua-genset	tờ Datasheet: HC-510GF-60	-	gov	dòng tờ: | Governor type | ECM	1	| MODEL: HC-510GF-60 | 440V | 1800rpm | 60Hz	ECM	1257
+kaihua-genset	tờ Datasheet: HC-625GF-60	-	gov	dòng tờ: | Governor type | ECM	1	| MODEL: HC-625GF-60 | 440V | 1800rpm | 60Hz	ECM	1258
+legapower	| Genset Specification 400/230V 50HZ | Engine Soecification | Datasheet // | Genset Model | KVA | Cons 100%（L/h） | Engine Model | Cyl | Gov | Displacement(L) // | ESP | PRP	ô 8	gov	vị trí 6	62	| LG413C | 413 | 375 | 76.5 | 6ZTAA13-G3 | 6L | ECM | 13 |	ECM	101,102,104,109
+legapower	| Genset Specification 400/230V 50HZ | Engine Soecification | Datasheet // | Genset Model | KVA | Cons 100%（L/h） | Engine Model | Cyl | Gov | Displacement(L) // | ESP | PRP	ô 8	disp	vị trí 7	62	| LG413C | 413 | 375 | 76.5 | 6ZTAA13-G3 | 6L | ECM | 13 |	13 ; 10.8 ; 19 ; 37.7 ; 10.50 ; 14.00 ; 17.50 ; 21.00	101,102,104,109
+legapower	| Genset Specification 220/127V 60HZ | Engine Soecification | Datasheet // | Genset Model | KVA | Cons 100%（L/h） | Engine Model | Cyl | Gov | Displacement(L) // | ESP | PRP	ô 8	gov	vị trí 6	22	| LG500C | 500 | 450 | 90.2 | QSZ13-G2 | 6L | ECM | 13 |	ECM	101,104,109
+legapower	| Genset Specification 220/127V 60HZ | Engine Soecification | Datasheet // | Genset Model | KVA | Cons 100%（L/h） | Engine Model | Cyl | Gov | Displacement(L) // | ESP | PRP	ô 8	disp	vị trí 7	22	| LG500C | 500 | 450 | 90.2 | QSZ13-G2 | 6L | ECM | 13 |	13 ; 10.8 ; 18.9 ; 6.69 ; 8.8 ; 15 ; 6.7 ; 8.7	101,104,109
+legapower	| Genset Specification 440/254V 60HZ | Engine Soecification | Datasheet // | Genset Model | KVA | Cons 100%（L/h） | Engine Model | Cyl | Gov | Displacement(L) // | ESP | PRP	ô 8	gov	vị trí 6	38	| LG1320 | 1320 | 1200 | 274 | QSK38-G5 | 12V | ECM | 37.7 |	ECM	101,102,104,109
+legapower	| Genset Specification 440/254V 60HZ | Engine Soecification | Datasheet // | Genset Model | KVA | Cons 100%（L/h） | Engine Model | Cyl | Gov | Displacement(L) // | ESP | PRP	ô 8	disp	vị trí 7	38	| LG1320 | 1320 | 1200 | 274 | QSK38-G5 | 12V | ECM | 37.7 |	37.7 ; 10.50 ; 14.00 ; 17.50 ; 21.00 ; 23.88 ; 31.84 ; 35.82	101,102,104,109
+legapower	| Genset Specification 400/230V 50HZ | Engine Soecification | Datasheet // | Genset Model | KVA | Cons 100%（L/h） | Engine Model | Cyl | Gov | Displacement(L) // | ESP | PRP	ô 9	gov	vị trí 6	7	| LG413C | 413 | 375 | 76.5 | 6ZTAA13-G3 | 6L | ECM | 13 | LG413C 6ZTAA13-G3 HCI444FS.pdf	ECM	105
+legapower	| Genset Specification 400/230V 50HZ | Engine Soecification | Datasheet // | Genset Model | KVA | Cons 100%（L/h） | Engine Model | Cyl | Gov | Displacement(L) // | ESP | PRP	ô 9	disp	vị trí 7	7	| LG413C | 413 | 375 | 76.5 | 6ZTAA13-G3 | 6L | ECM | 13 | LG413C 6ZTAA13-G3 HCI444FS.pdf	13 ; 19 ; 37.7	105
+legapower	| Genset Specification 220/127V 60HZ | Engine Soecification | Datasheet // | Genset Model | KVA | Cons 100%（L/h） | Engine Model | Cyl | Gov | Displacement(L) // | ESP | PRP	ô 9	gov	vị trí 6	2	| LG700C | 700 | 638 | 140 | QSK19-G4 | 6L | ECM | 18.9 | LG700C 60 Hz.pdf LG750C 60 Hz-1.pdf	ECM	105
+legapower	| Genset Specification 220/127V 60HZ | Engine Soecification | Datasheet // | Genset Model | KVA | Cons 100%（L/h） | Engine Model | Cyl | Gov | Displacement(L) // | ESP | PRP	ô 9	disp	vị trí 7	2	| LG700C | 700 | 638 | 140 | QSK19-G4 | 6L | ECM | 18.9 | LG700C 60 Hz.pdf LG750C 60 Hz-1.pdf	18.9	105
+legapower	| Genset Specification 440/254V 60HZ | Engine Soecification | Datasheet // | Genset Model | KVA | Cons 100%（L/h） | Engine Model | Cyl | Gov | Displacement(L) // | ESP | PRP	ô 9	gov	vị trí 6	2	| LG1320 | 1320 | 1200 | 274 | QSK38-G5 | 12V | ECM | 37.7 | LG1320C 60 Hz.pdf	ECM	105
+legapower	| Genset Specification 440/254V 60HZ | Engine Soecification | Datasheet // | Genset Model | KVA | Cons 100%（L/h） | Engine Model | Cyl | Gov | Displacement(L) // | ESP | PRP	ô 9	disp	vị trí 7	2	| LG1320 | 1320 | 1200 | 274 | QSK38-G5 | 12V | ECM | 37.7 | LG1320C 60 Hz.pdf	37.7	105
+longkai-power	tờ Datasheet: LG400SD	-	gov	dòng tờ: | Governor type | ECM	1	| Model | LG400SD	ECM	1039
+longkai-power	tờ Datasheet: LG460SD	-	gov	dòng tờ: | Governor type | ECM	1	| Model | LG460SD	ECM	1040
+longkai-power	tờ Datasheet: LG510SD	-	gov	dòng tờ: | Governor type | ECM	1	| Model | LG510SD	ECM	1041
+longkai-power	tờ Datasheet: LG728SD	-	gov	dòng tờ: | Governor type | ECM	1	| Model | LG728SD	ECM	1045
+longkai-power	tờ Datasheet: LG800SD	-	gov	dòng tờ: | Governor type | ECM	1	| Model | LG800SD	ECM	1046
+mecca-power	| Model | LTP | PRP | Engine | Fuel Cons. | Cylinder | Displacement | Gov. | Dimention | Weight // | KVA / KW | KVA/KW | Model | Origin | L/H(100%) | L | L*W*H (MM) | KGS	ô 13	gov	vị trí 10	84	| MC385C | 385 | 308 | 350 | 280 | 6ZTAA13-G3 | CN | 76.5 | 6L | 13.0 | ECM | 3390*1360*2010 | 3218	ECM	102,104,108,110,134
+mecca-power	| Model | LTP | PRP | Engine | Fuel Cons. | Cylinder | Displacement | Gov. | Dimention | Weight // | KVA / KW | KVA/KW | Model | Origin | L/H(100%) | L | L*W*H (MM) | KGS	ô 13	disp	vị trí 9	84	| MC385C | 385 | 308 | 350 | 280 | 6ZTAA13-G3 | CN | 76.5 | 6L | 13.0 | ECM | 3390*1360*2010 | 3218	13.0 ; 3.9 ; 5.9 ; 6.7 ; 8.9 ; 8.8 ; 12.5 ; 15.2	102,104,108,110,134
+mecca-power	| Model | LTP | PRP | Engine | Fuel Cons. | Cylinder | Displacement | Gov. | Dimention | Weight // | KVA / KW | KVA/KW | Model | Origin | L/H(100%) | L | L*W*H (MM) | KGS	ô 13	cyl	vị trí 8	84	| MC385C | 385 | 308 | 350 | 280 | 6ZTAA13-G3 | CN | 76.5 | 6L | 13.0 | ECM | 3390*1360*2010 | 3218	6L ; 12V ; 6L/TCA ; 12V/TCA ; 16V/TCA ; 16V	102,104,108,110,134
+mecca-power	| Model | LTP | PRP | Engine | Fuel Cons. | Cylinder | Displacement | Gov. | Dimention | Weight // | KVA / KW | KVA/KW | Model | Origin | L/H(100%) | L | L*W*H (MM) | KGS	ô 13	fuel	vị trí 7	84	| MC385C | 385 | 308 | 350 | 280 | 6ZTAA13-G3 | CN | 76.5 | 6L | 13.0 | ECM | 3390*1360*2010 | 3218	76.5 ; 81.6 ; 89.2 ; 89.1 ; 91.4 ; 88.8 ; 93.2 ; 101.0	102,104,108,110,134
+mpmc-powertech	tờ Datasheet: MDS85(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model:MDS85(S)-1	ECM	1007
+mpmc-powertech	tờ Datasheet: MU650(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU650(S)-1	ECM	1008
+mpmc-powertech	tờ Datasheet: MDS815(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model:MDS815(S)-1	ECM	1016
+mpmc-powertech	tờ Datasheet: MU910(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU910(S)-1	ECM	1017
+mpmc-powertech	tờ Datasheet: MDS120(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model:MDS120(S)-1	ECM	1019
+mpmc-powertech	tờ Datasheet: MU800(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU800(S)-1	ECM	1020
+mpmc-powertech	tờ Datasheet: MDS915(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model:MDS915(S)-1	ECM	1025
+mpmc-powertech	tờ Datasheet: MU1000(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU1000(S)-1	ECM	1026
+mpmc-powertech	tờ Datasheet: MU700(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU700(S)-2	ECM	1033
+mpmc-powertech	tờ Datasheet: MU1135(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU1135(S)-1	ECM	1037
+mpmc-powertech	tờ Datasheet: MU1600(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU1600(S)-1	ECM	1043
+mpmc-powertech	tờ Datasheet: MDS760(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model:MDS760(S)-2	ECM	1047
+mpmc-powertech	tờ Datasheet: MU1800(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU1800(S)-1	ECM	1048
+mpmc-powertech	tờ Datasheet: MU2100(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU2100(S)-1	ECM	1053
+mpmc-powertech	tờ Datasheet: MU2250(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU2250(S)-1	ECM	1058
+mpmc-powertech	tờ Datasheet: MU2500(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU2500(S)-1	ECM	1066
+mpmc-powertech	tờ Datasheet: MU2800(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU2800(S)-1	ECM	1073
+mpmc-powertech	tờ Datasheet: MU3000(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU3000(S)-1	ECM	1078
+mpmc-powertech	tờ Datasheet: MU910(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU910(S)-2	ECM	1085
+mpmc-powertech	tờ Datasheet: MU1000(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU1000(S)-2	ECM	1090
+mpmc-powertech	tờ Datasheet: MCL1000(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MCL1000(S)-1	ECM	1092
+mpmc-powertech	tờ Datasheet: MU1200(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU1200(S)-2	ECM	1097
+mpmc-powertech	tờ Datasheet: MU1540(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU1540(S)-2	ECM	1105
+mpmc-powertech	tờ Datasheet: MU1760(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU1760(S)-2	ECM	1111
+mpmc-powertech	tờ Datasheet: MU2035(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU2035(S)-2	ECM	1115
+mpmc-powertech	tờ Datasheet: MU2310(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU2310(S)-2	ECM	1126
+mpmc-powertech	tờ Datasheet: MDS765(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model:MDS765(S)-1	ECM	1133
+mpmc-powertech	tờ Datasheet: MU2530(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MU2530(S)-2	ECM	1134
+mpmc-powertech	tờ Datasheet: MCL1250(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MCL1250(S)-1	ECM	1136
+mpmc-powertech	tờ Datasheet: MDS88(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model:MDS88(S)-2	ECM	1141
+mpmc-powertech	tờ Datasheet: MK15(S)-2S	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MK15(S)-2S	ECM	1146
+mpmc-powertech	tờ Datasheet: MDS120(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model:MDS120(S)-2	ECM	1148
+mpmc-powertech	tờ Datasheet: MK20(S)-2S	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MK20(S)-2S	ECM	1153
+mpmc-powertech	tờ Datasheet: MCL250(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MCL250(S)-1	ECM	1181
+mpmc-powertech	tờ Datasheet: MK15(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MK15(S)-2	ECM	1206
+mpmc-powertech	tờ Datasheet: MCL275(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MCL275(S)-1	ECM	1214
+mpmc-powertech	tờ Datasheet: MCL315(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MCL315(S)-1	ECM	1229
+mpmc-powertech	tờ Datasheet: MC1150(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MC1150(S)-2	ECM	1249
+mpmc-powertech	tờ Datasheet: MC1240(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MC1240(S)-2	ECM	1254
+mpmc-powertech	tờ Datasheet: MYC90(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MYC90(S)-2	ECM	1263
+mpmc-powertech	tờ Datasheet: MYC100(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MYC100(S)-2	ECM	1267
+mpmc-powertech	tờ Datasheet: MYC110(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MYC110(S)-2	ECM	1271
+mpmc-powertech	tờ Datasheet: MYC132(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MYC132(S)-2	ECM	1275
+mpmc-powertech	tờ Datasheet: MCL400(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MCL400(S)-1	ECM	1277
+mpmc-powertech	tờ Datasheet: MYC160(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MYC160(S)-2	ECM	1279
+mpmc-powertech	tờ Datasheet: MYC180(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MYC180(S)-2	ECM	1282
+mpmc-powertech	tờ Datasheet: MYC190(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MYC190(S)-2	ECM	1285
+mpmc-powertech	tờ Datasheet: MCL450(S)-1	-	gov	dòng tờ: | Speed governor | ECM	2	Model: MCL450(S)-1	ECM	1287,1288
+mpmc-powertech	tờ Datasheet: MYC220(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MYC220(S)-2	ECM	1290
+mpmc-powertech	tờ Datasheet: MCL500(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MCL500(S)-1	ECM	1295
+mpmc-powertech	tờ Datasheet: MYC275(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MYC275(S)-2	ECM	1298
+mpmc-powertech	tờ Datasheet: MCL575(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MCL575(S)-1	ECM	1305
+mpmc-powertech	tờ Datasheet: MYC330(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MYC330(S)-2	ECM	1307
+mpmc-powertech	tờ Datasheet: MCL590(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MCL590(S)-1	ECM	1309
+mpmc-powertech	tờ Datasheet: MYC500(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MYC500(S)-2	ECM	1313
+mpmc-powertech	tờ Datasheet: MCL650(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MCL650(S)-1	ECM	1315
+mpmc-powertech	tờ Datasheet: MYC550(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MYC550(S)-2	ECM	1316
+mpmc-powertech	tờ Datasheet: MYC600(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MYC600(S)-2	ECM	1319
+mpmc-powertech	tờ Datasheet: MCL750(S)-1	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MCL750(S)-1	ECM	1322
+mpmc-powertech	tờ Datasheet: MYC660(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MYC660(S)-2	ECM	1323
+mpmc-powertech	tờ Datasheet: MCL570(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MCL570(S)-2	ECM	1371
+mpmc-powertech	tờ Datasheet: MCL600(S)-2	-	gov	dòng tờ: | Speed governor | ECM	1	Model: MCL600(S)-2	ECM	1372
+nenjo-generator	| 型号 Model | 发动机品牌 Engine brand | 发动机型号 Engine Model | 机组功率 Genset Prime KW | 机组功率 Genset Prime KVA | 发动机功率 Engine Output KW | 转速可调 Switchable | 调速方式 Control | 排放标准 Emission	ô 9	emission	vị trí 8	36	| HJ16.2P | 帕金斯 PERKINS | 404D-22G L | 16.2 | 20.2 | 20.6 | N | mech | Stage IIIA	Stage IIIA ; EU Stage V ; Tier 4 Final ; Tier 3 ; Tier 2	119
+nenjo-generator	| 型号 Model | 发动机品牌 Engine brand | 发动机型号 Engine Model | 机组功率 Genset Prime KW | 机组功率 Genset Prime KVA | 发动机功率 Engine Output KW | 转速可调 Switchable | 调速方式 Control | 排放标准 Emission	ô 9	gov	vị trí 7	36	| HJ16.2P | 帕金斯 PERKINS | 404D-22G L | 16.2 | 20.2 | 20.6 | N | mech | Stage IIIA	mech ; ECM	119
+powerpack	tờ Perkins PG250-P 250 kVA Diesel Generator 200 kW | Powerpa	-	gov	dòng tờ: | Governing Type | | ECM	1		ECM	193
+powerpack	tờ Perkins PG275-P 275 kVA Diesel Generator 220 kW | Powerpa	-	gov	dòng tờ: | Governing Type | | ECM	1		ECM	195
+sr-genset	| Standby | Prime | Engine | Alternator | Open Type Dimension | Silent Type Dimension // | kVA | kW | kVA | kW | Model | Gov | Stamford | Leroy Somer | SRGENSET	ô 11	gov	vị trí 5	46	| 43.75 | 35 | 40 | 32 | 4BT3.9-G1 | Mech | S1L2-K1 | TAL-A42-F | SA224-34 | 1900*940*1450 | 2286*956*1255	Mech ; ECM	2002,2004
+sr-genset	| Standby | Prime | Engine | Alternator | Open Type Dimension | Silent Type Dimension // | kVA | kW | kVA | kW | Model | Gov | Leroy Somer | SRGENSET | Stamford	ô 11	gov	vị trí 5	36	| 10.78 | 8.58 | 9.8 | 7.8 | 3TNV76-GGE | Mech | TAL-A40-C | SA164-7.8 | S0L1-H1 | 1460*730*1170 | 1800*750*1050	Mech ; ECM	2006,2010
+tecgen-fujian	tờ 13KVA-375KVA Prime Ricardo Diesel Generators	-	gov	dòng tờ: | Governor | MECH | Controller | DC52D	2		MECH	174
+tecgen-fujian	tờ 21kW Yangdong diesel silent generator 60Hz China genset w	-	gov	dòng tờ: | Governor | Mech | Power Factor | P.F 0.8	2		Mech	180
+tecgen-fujian	tờ Backup 138kVA Open Type Diesel Generators 110kW Ensuring 	-	gov	dòng tờ: | Governor | MECH | Power Rating | 138KVA	2		MECH	220
+tecgen-fujian	| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm // | KVA | KW | KVA | KW | KW | L/H | Open Type | Silent Type	ô 13	gov	vị trí 8	44	| TG14N | 13 | 10 | 14 | 11 | M4D18 | 18 | 4L | MECH | TGI164S10 | 2.3 | 1300x750x960 | 1950x910x1170	MECH	538
+tecgen-fujian	| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm // | KVA | KW | KVA | KW | KW | L/H | Open Type | Silent Type	ô 13	gov	vị trí 8	24	| TG10P | 9 | 7 | 10 | 8 | 403D-11G | 9 | 3L | MECH | TGI164S7 | 2.9 | 1300x700x1100 | 1700x850x1120	MECH	556
+tecgen-fujian	tờ 125kVA Yuchai Diesel Generator	-	gov	dòng tờ: | Governor | Electric | MECH	1		MECH	695
+voltgent	tờ Datasheet: VFP110-5	-	gov	dòng tờ: | Governor type | Mech	1	| www.voltgent.com | VFP110-5 | · 01	Mech	1285
+voltgent	tờ Datasheet: VFP132-5	-	gov	dòng tờ: | Governor type | Mech	1	| www.voltgent.com | VFP132-5 | · 01	Mech	1286
+voltgent	tờ Datasheet: VFP165-5	-	gov	dòng tờ: | Governor type | Mech	1	| www.voltgent.com | VFP165-5 | · 01	Mech	1287
+voltgent	tờ Datasheet: VFP188-5	-	gov	dòng tờ: | Governor type | Mech	1	| www.voltgent.com | VFP188-5 | · 01	Mech	1288
+voltgent	tờ Datasheet: VFP220-5	-	gov	dòng tờ: | Governor type | Mech	1	| www.voltgent.com | VFP220-5 | · 01	Mech	1289
+voltgent	tờ Datasheet: VF27.5-5E	-	gov	dòng tờ: | Governor type | Mech	1	| www.voltgent.com | VF27.5-5E | · 01	Mech	1522
+waeta-fujian	| Model | Standby Power | Prime Power | Engine | Read More // | Kva | Kw | Kva | Kw | Engine Model | Governor | No. of Cylinder | Displacement(L) | Download	ô 10	gov	vị trí 6	10	| WTA-IS22 | 22 | 18 | 20 | 16 | JE493DB-04 | Mech | 4 L | 2.771 | ISUZU Series.xlsx	Mech	102
+wintpower	| Genset Model | 50HZ PF=0.8 400/230V 3Phase 4Wire | Engine Model | cyl | displacement | Battery Vol. | Max power | Gov. | Open Type Dimension // | Standby Power | Prime Power | Cons 100% ( L/H ) // | KVA/KW | KVA/KW | L | V | KW | | L×W×H ( MM ) | Weight KG	ô 12	gov	vị trí 9	2	| WT-C500 | 500/400 | 450/360 | 88.8 | QSZ13G2 | 6L | 13 | 24 | 400 | ECM | 3100*1450*1950 | 3120	ECM	101
+wintpower	| Genset Model | 60HZ PF=0.8 440/220V 3Phase 4Wire | Engine specification | Genset canopy data | Genset open data // | Standby Power | Prime Power | Cons 100% ( L/H ) | Engine Model | Cyl. | Gov. | Displacement ( L ) | Dimention ( MM ) | weight ( KG ) | Dimention ( MM ) | Weight ( KG ) // | KVA/KW | KVA/KW	ô 12	gov	vị trí 6	30	| WT-C500 | 500/400 | 450/360 | 89 | QSZ13-G2 | 6L | ECM | 13 | 4350*1400*2260 | 4020 | 3050*1200*1740 | 3260	ECM	101,111
+wintpower	| Genset Model | 60HZ PF=0.8 440/220V 3Phase 4Wire | Engine specification | Genset canopy data | Genset open data // | Standby Power | Prime Power | Cons 100% ( L/H ) | Engine Model | Cyl. | Gov. | Displacement ( L ) | Dimention ( MM ) | weight ( KG ) | Dimention ( MM ) | Weight ( KG ) // | KVA/KW | KVA/KW	ô 12	disp	vị trí 7	18	| WT-C1320 | 1320/1056 | 1200/960 | 274 | QSK38-G5 | 12V | ECM | 37.7 | 20GP container | 20800 | 5000*2080*2290 | 9281	37.7 ; 23.88 ; 31.84 ; 35.82 ; 57.20 ; 57.2 ; 76.30 ; 76.3	101,111
+wintpower	| Genset Model | 50HZ PF=0.8 400/230V 3Phase 4Wire | Engine Model | cyl | displacement | Battery Vol. | Max power | Governor | Open Type Dimension // | Standby Power | Prime Power | Cons 100% ( L/H ) // | KVA/KW | KVA/KW | L | V | KW | | L×W×H ( MM ) | Weight KG	ô 12	gov	vị trí 9	32	| WT-P400 | 400/320 | 350/280 | 75 | 2206C-E13TAG2 | 6L | 12.5 | 24 | 368 | ECM | 3250*1230*2010 | 3178	ECM	109,111

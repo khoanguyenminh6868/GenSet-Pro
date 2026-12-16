@@ -1,0 +1,6 @@
+- 2026-12-16: XONG phần mã tecgen-mech (C1, Khoa duyệt 16/12): danh mục nhận ô điều tốc trọn chữ "MECH" / "Mech" (cơ khí), "ECM" (điện tử).
+- PR NHÁP #1829, nhánh `tecgen-mech` từ main fbcf6a03 (sau #1814), đầu nhánh cbf015cb8a27788d1420b07c74da7925ec7e3b9f. Commit không Co-Authored-By. Không merge.
+- Số chính: spec-diff 624 bản ghi chỉ thêm (gov 624, disp 235, cyl 84, tiêu hao 84, khí thải 36; 16 NCC), mất 0, đảo vai 0. modelFacts mất 0, thêm 1.880. Bản chuẩn 260 / 11.803 doc khác, 0 giá trị mất. quality --check đạt. Test trên máy 122/122 xanh. sheet-rows-tecgen +76 dòng.
+- Chờ: CI; điều phối đo top 30 trên cloud; câu hỏi cau-hoi/tecgen-mech.md (C1 5 ô dung tích nguồn ghi sai, C2 wintpower 34 kích thước mất mm, C3 "Elec." / "Mech."; đều không chặn).
+- Báo cáo: nghiem-thu/tecgen-mech.md (+ tecgen-mech-so.tsv, tecgen-mech-nhom.tsv).
+- Worktree `wt-tecgen-mech` còn trên máy; `wt-tecgen-1612` xoá được (PR #1814 đã merge). Worktree đo tạm ở scratchpad (tm/base) sẽ xoá.

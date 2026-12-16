@@ -1,0 +1,11 @@
+- [ ] C1 | không chặn (#1829) | Nhận ô "ECM" làm lượt đọc theo tiêu đề đi tiếp, nên lộ ra 5 ô dung tích nguồn tự ghi lệch NCC khác.
+  - QSL9-G3 "8.8": legapower n104 (C275, C316), mecca n134 (MC275C, MC316C). Cummins QSL9 = 8,9 L; aosif ghi 8.9. Tiền lệ: điều phối từng duyệt `dropspec` 8800 cho tecnogen n2002.
+  - mecca n134 MC2200C QSK60-G5 "50.3": 3 NCC ghi 60.2; 50.3 là dung tích QSK50.
+  - Hệ quả hôm nay: QSL9G3 không có số đông (8.8 ×2 NCC, 8.9 ×1); QSK60G5 số đông 60.2 vẫn thắng.
+  - Có thêm `dropspec` disp tường minh cho các dòng đó không? | Đề xuất: thêm `dropspec` disp cho 5 dòng (không ghi số thay), PR sau.
+- [ ] C2 | không chặn (#1829) | wintpower n101 / n109 / n111 có tiêu đề ba tầng "… | Gov. | Open Type Dimension" trên "| | L×W×H ( MM ) | Weight KG".
+  - 34 dòng ghi "ECM" nay lấy kích thước theo lượt đi từ trái: nhãn "Open Type Dimension".
+  - Bản chuẩn được bản trần (trước: "thiếu bản" hoặc "có vỏ" sai), nhưng mất đơn vị mm và thứ tự L×W×H.
+  - Dòng "Elec." / "Mech." cùng bảng vẫn đọc như cũ (nhãn có mm).
+  - Giữ như PR, hay sửa để lượt đi mang ô đơn vị tiêu đề con? | Đề xuất: giữ PR này; việc riêng sửa `walkedSpecs` cho tiêu đề ba tầng, có đo.
+- [ ] C3 | không chặn (#1829) | "Elec." / "Mech." (có dấu chấm, wintpower; chữ viết tắt) `SPEC.ok` vẫn không nhận. Có nhận như "MECH" / "ECM" không? | Đề xuất: không, trong phạm vi C1 (Khoa chỉ duyệt MECH / Mech / ECM).
