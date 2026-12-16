@@ -1082,6 +1082,14 @@ const ctlLineModels = (s, t, line) => CTL_LINE_MODELS.find((x) => x.supplierId =
 const CTL_LINE_PARTS = [
   { supplierId: "woodward", n: 1004, line: "| (Reverse polarity protected) | Supply. | easYgen-800: | 237", parts: [{ text: "| (Reverse polarity protected) | Supply.", models: ["EASYGEN600", "EASYGEN800"] }, { text: "| easYgen-800: | 237", models: ["EASYGEN800"] }] },
   { supplierId: "woodward", n: 1004, line: "| Minimum supply voltage | 6.5 V | easYgen-800: | 214", parts: [{ text: "| Minimum supply voltage | 6.5 V", models: ["EASYGEN600", "EASYGEN800"] }, { text: "| easYgen-800: | 214", models: ["EASYGEN800"] }] },
+  // easygen-1600 (Khoa duyệt 16/12/2026, cau-hoi/easygen-2-dong.md C1; soát theo ảnh trang 2 của B37686A_H.pdf): Woodward n1001
+  // (một tờ cho easYgen-1400 / 1600 / 1700 / 1800). Cột trái "Power Supply" không nêu model (của cả tờ); cột phải là ô "Excitation
+  // current D+ (easYgen-1600, -1700 and -1800) | 110 mA (12 V); 230 mA (24 V)", nhãn ô vỡ qua bốn dòng ("(easYgen-1600, -1700" +
+  // "and -" + "1800)"). Trước đây "Operating Voltage …" chỉ gắn cho 1600 (dòng nêu "easYgen-1600") và ô D+ gắn cả cho 1400. Dòng
+  // "| and | -" ở giữa đi tiếp phần phải của dòng trên (luật nối dòng sẵn có) nên không cần mục riêng.
+  { supplierId: "woodward", n: 1001, line: "| Power Supply | Excitation current D+ | 110 mA (12 V); 230 mA (24 V)", parts: [{ text: "| Power Supply", models: ["EASYGEN1400", "EASYGEN1600", "EASYGEN1700", "EASYGEN1800"] }, { text: "| Excitation current D+ | 110 mA (12 V); 230 mA (24 V)", models: ["EASYGEN1600", "EASYGEN1700", "EASYGEN1800"] }] },
+  { supplierId: "woodward", n: 1001, line: "| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power | (easYgen-1600, -1700", parts: [{ text: "| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power", models: ["EASYGEN1400", "EASYGEN1600", "EASYGEN1700", "EASYGEN1800"] }, { text: "| (easYgen-1600, -1700", models: ["EASYGEN1600", "EASYGEN1700", "EASYGEN1800"] }] },
+  { supplierId: "woodward", n: 1001, line: "| (Reverse polarity protected) | Supply. | 1800)", parts: [{ text: "| (Reverse polarity protected) | Supply.", models: ["EASYGEN1400", "EASYGEN1600", "EASYGEN1700", "EASYGEN1800"] }, { text: "| 1800)", models: ["EASYGEN1600", "EASYGEN1700", "EASYGEN1800"] }] },
 ];
 // The parts of a line of CTL_LINE_PARTS (null when none): [{ text, models }].
 export const ctlLineParts = (supplierId, n, line) => {

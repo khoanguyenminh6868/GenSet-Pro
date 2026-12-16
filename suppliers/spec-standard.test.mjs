@@ -35,6 +35,12 @@ test("mọi raw có dòng / bảng nguồn nó trỏ tới chứa nguyên văn",
     const text = flat([...(t.header || []), ...(t.rows || [])].join("\n"));
     // rawJoined: the catalog joined cells of a vertical sheet ("lt | 3,3" → "3,3 L"); each figure must still be in the table.
     if (it.rawJoined) { for (const x of String(it.raw).match(/\d+(?:[.,]\d+)?/g) || []) assert.ok(text.includes(flat(x)), `${id} ${it.raw}`); }
+    // CTL_VALUE_JOIN of a BĐK sheet (src.joinRow): raw = a part of row src.row + a part of row src.joinRow (rows of the other column
+    // in between, easygen-2-dong / easygen-1600): each part word for word in its own row.
+    else if (it.src.joinRow != null) {
+      const r = flat(it.raw), a = flat(t.rows[it.src.row] ?? ""), b = flat(t.rows[it.src.joinRow] ?? "");
+      assert.ok([...Array(r.length + 1).keys()].some((k) => k > 0 && k < r.length && a.includes(r.slice(0, k)) && b.includes(r.slice(k))), `${id} ${it.raw} ${stable(it.src)}`);
+    }
     else if (!text.includes(flat(it.raw)) && !/^\d+(\.\d+)?$/.test(String(it.raw))) assert.fail(`${id} ${it.raw} ${stable(it.src)}`);
     n++;
   }

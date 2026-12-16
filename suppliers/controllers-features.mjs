@@ -744,7 +744,7 @@ export function valuesAt(t, ctx, model, row, rowEnd = null, { join = null } = {}
   const own = rowEnd == null ? ctlLineTextOf(ctx.supplierId, t.n, t.rows[row], model) : null;
   // CTL_VALUE_JOIN: the value cell of `row` goes on in the cell `join.cell` of row `join.tail` (read as one value).
   if (join && rowEnd == null) {
-    const text = `${t.rows[row]} ${join.cell}`, mustName = sharedManual(t.title) && !baseGC315Line(t.title, model, text), r = featuresOfLine(text, model, { mustName, ctx, row });
+    const text = `${join.head ?? t.rows[row]} ${join.cell}`, mustName = sharedManual(t.title) && !baseGC315Line(t.title, model, text), r = featuresOfLine(text, model, { mustName, ctx, row });
     return { ...r, values: [...r.values, ...rowFeatures(t.rows, row, model, { mustName, ctx, line: text })], line: joinRaw(t, ctx.supplierId, row, join, model) };
   }
   if (own != null && own !== t.rows[row]) {
@@ -891,21 +891,27 @@ export const KHOA_DROP = [
 // CTL_LINE_PARTS của config-bot.mjs); dòng 67 ở giữa là kích thước của easYgen-600 (cột phải). Đọc một giá trị "8.0 VDC to 35.0 VDC,
 // Continuous Power Supply." như tờ in (tờ chị em n1001 cùng câu). Chỉ khi NCC + n + dòng đầu đúng nguyên văn, phần `tail` (một phần
 // của CTL_LINE_PARTS hoặc cả dòng) ở trong 3 dòng sau và có ô `cell`; model phải có cả hai dòng (controllerSheetFacts). `src.joinRow`
-// = dòng của `tail`; `raw` = dòng đầu + " " + phần của model ở dòng `tail`. Không nới contEnd / luật nối dòng chung.
+// = dòng của `tail`; `raw` = phần của model ở dòng đầu + " " + phần của model ở dòng `tail`. Không nới contEnd / luật nối dòng chung.
+// easygen-1600 (Khoa duyệt 16/12/2026, cau-hoi/easygen-2-dong.md C1; soát ảnh trang 2 B37686A_H.pdf): Woodward n1001 cùng câu, nhưng
+// dòng đầu cũng ghép hai cột ("| Operating Voltage | … Continuous Power | (easYgen-1600, -1700", tách bằng CTL_LINE_PARTS): `line`
+// khớp cả dòng HOẶC một phần CTL_LINE_PARTS của dòng; giá trị đọc từ `line` + " " + `cell` (không lấy phần cột phải). Dòng 69 ở giữa
+// ("| and | -") là nhãn ô cột phải.
 export const CTL_VALUE_JOIN = [
   { supplierId: "woodward", n: 1004, line: "| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power", tail: "| (Reverse polarity protected) | Supply.", cell: "Supply." },
+  { supplierId: "woodward", n: 1001, line: "| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power", tail: "| (Reverse polarity protected) | Supply.", cell: "Supply." },
 ];
-// The join of row `row` of sheet t (CTL_VALUE_JOIN): { tail: row index of the tail, cell } or null.
+// The join of row `row` of sheet t (CTL_VALUE_JOIN): { tail: row index of the tail, cell, head: the text the value starts in } or null.
 export function joinOf(supplierId, t, row) {
-  const e = CTL_VALUE_JOIN.find((x) => x.supplierId === supplierId && x.n === t?.n && x.line === t.rows?.[row]);
+  const r0 = t.rows?.[row], heads = ctlLineParts(supplierId, t?.n, r0);
+  const e = CTL_VALUE_JOIN.find((x) => x.supplierId === supplierId && x.n === t?.n && (x.line === r0 || !!heads?.some((p) => p.text === x.line)));
   if (!e || !CAT.cellsOf(e.tail).includes(e.cell)) return null;
   for (let j = row + 1; j < Math.min(t.rows.length, row + 4); j++) {
     const r = t.rows[j], parts = ctlLineParts(supplierId, t.n, r);
-    if (r === e.tail || parts?.some((p) => p.text === e.tail)) return { tail: j, cell: e.cell };
+    if (r === e.tail || parts?.some((p) => p.text === e.tail)) return { tail: j, cell: e.cell, head: e.line };
   }
   return null;
 }
-export const joinRaw = (t, supplierId, row, join, model) => `${t.rows[row]} ${ctlLineTextOf(supplierId, t.n, t.rows[join.tail], model)}`;
+export const joinRaw = (t, supplierId, row, join, model) => `${ctlLineTextOf(supplierId, t.n, t.rows[row], model)} ${ctlLineTextOf(supplierId, t.n, t.rows[join.tail], model)}`;
 export const SHEET_MODEL_DROP = [
   { supplierId: "deep-sea-electronics", n: 1045, model: "DSE7410", fid: "mains_failure" },
   { supplierId: "deep-sea-electronics", n: 1050, model: "DSE4310", fid: "mains_failure" },
@@ -950,7 +956,13 @@ export function controllerFeatures(suppliers = []) {
           out.set(model, l);
         }
       };
+      // A row split by CTL_LINE_PARTS gives a model one fact per part, but valuesAt reads all of the model's parts at once: read it once.
+      const splitDone = new Set();
       for (const { model, f } of facts) {
+        if (ctlLineParts(s.id, t.n, t.rows[f.row])) {
+          if (splitDone.has(`${model}\u0000${f.row}`)) continue;
+          splitDone.add(`${model}\u0000${f.row}`);
+        }
         const j = joinOf(s.id, t, f.row);
         take(model, f.row, null, j && has.has(`${model}\u0000${j.tail}`) ? j : null);
       }
