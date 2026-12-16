@@ -58,3 +58,10 @@ chưa làm, đo trước.
   phát | BĐK). Danh sách 47 cấu hình trước / sau: `ncc-5-bdk.tsv` (dấu `*` = dòng ghi BĐK, `c` = hasController, `!` = unverified).
 - top 30: `do-gop.mjs` cây main (worktree origin/main) và cây nhánh, chung `--bidhist` + `cn`; `do/top30.mjs` đếm dòng ghi BĐK và số
   NCC mỗi động cơ trên `top` của lượt main.
+
+### Sửa sau soát #1827 (16/12/2026, SHA `3141a3be727074b07ecd6f75b847bd8c531113d4`)
+- `ctlOnLine` chỉ còn so khoá `CM.ctlKey` của model `ctlNames` đọc từ dòng (bỏ đời MK), bỏ nhánh chuỗi con. Trên 160 dòng của
+  `soat-1827-1828.tsv`: 155 false; 5 true vì dòng ghi đúng model (smartgen "HGM6110N/6120N without" cho HGM6110N, "HGM6110U/6120U"
+  cho HGM6110U, comap / elcos "IG-NTC-BB", comap "InteliDrive DCU Marine"). Đổi lại: tên catalog.js không đọc ("AMF 20" trơ của
+  long-gen, DynaGen "TG350" của aurora) không được lên — nghiêng về an toàn.
+- Số đo cũ không đổi: candidates không đụng (top 30 giống từng byte); configmatch đã lưu chỉ 1 cấu hình có dòng ghi BĐK và là cấu hình một NCC.

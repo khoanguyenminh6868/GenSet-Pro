@@ -1,6 +1,6 @@
-# ncc-5-bdk (cập nhật 2026-12-16 12:35Z) — XONG
-- PR nháp #1827, nhánh `claude/ncc-5-bdk`, SHA đầu `282fce7a542ef3c84174c44a0bfcb8ad7b3863d9` (trên main 81ac637c). Không merge.
+# ncc-5-bdk (cập nhật 2026-12-16 ~15:20Z) — XONG lần sửa theo soát #1827
+- PR nháp #1827, nhánh `claude/ncc-5-bdk`, SHA đầu `3141a3be727074b07ecd6f75b847bd8c531113d4` (đã gộp main mới nhất, merge f93efd53). Không merge.
 - CI trên SHA đó: suppliers, web, khong-cat-chu, server, to-may-loc xanh.
-- Báo cáo: `nghiem-thu/ncc-5-bdk.md` (+ `.tsv`). Top 30 main ↔ nhánh giống từng byte; configmatch 47 cấu hình: 0 đổi NCC đầu, 0 cấu hình 4–5 NCC (agent cũ ghi ≤ 3).
-- Câu chờ Khoa: `cau-hoi/ncc-5-bdk.md` C1 (không chặn): cộng điểm dòng ghi BĐK ở `candidates`.
+- Sửa theo soát (`nghiem-thu/soat-1827-1828.md` mục 1): `ctlOnLine` CHỈ so khoá (`CM.ctlKey`, bỏ đời MK) của model `ctlNames` đọc từ dòng; bỏ nhánh chuỗi con. 160 dòng `.tsv` của soát: 155 → false; 5 còn true vì dòng ghi ĐÚNG model (HGM6110N, HGM6110U, IG-NTC-BB ×2, InteliDrive DCU Marine). Test: 15 ca nhầm của soát → false, 4 ca đúng → true. Sửa chú thích fromFind của test.
+- Báo cáo: `nghiem-thu/ncc-5-bdk.md` (+ `.tsv`). Câu chờ Khoa: `cau-hoi/ncc-5-bdk.md` C1 (không chặn).
 - Bị chặn: không.
