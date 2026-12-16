@@ -63,3 +63,28 @@ trang tr.; thử thêm vào hồ sơ (không ghi): `fromSupplier` ra 13 bản gh
 Tệp nguồn đã lưu là chữ của bộ đọc cũ; đọc lại trang hãng đã nạp bằng `--html` sẽ ra dòng khác (Yuchai hàng tên thứ hai
 "(YC4A140-D30)" thành "| Model | (YC4A140-D30) | …" do ô "Model" rowspan 2 → tên thứ hai không còn được `makerAcrossFacts`
 nhận; hd-hyundai, baudouin tiêu đề nhiều tầng đủ cột).
+
+## Phần B — nạp cnpcjichai.com (Khoa duyệt 16/12/2026: C1 (a) + C2)
+**PR.** #1824 NHÁP, base `html-o-gop` (#1818), nhánh `cnpcjichai-en`, đầu `a9cfb211761dd4d0d3b581a5c75eecf5db0336bb`. Chưa merge.
+- Nạp: 3 trang tiếng Anh H12V190 → n1001, L6190 → n1002, A12V190 → n1003 (hồ sơ `jichai`; `maker-datasheets --html` trên trang
+  đã tải 16/12, 0 lượt Firecrawl). Bảng chèn thẳng `cn/jichai.json` + `datasheets/jichai.json`, tệp nguồn chữ trích.
+- Bỏ khỏi bảng (trang lưu giữ nguyên), giữ số jichai.com: n1001 "Net weight" (9300 ↔ 9500 kg); n1002 "Fuel consumption" /
+  "Oil consumption" (≤188 / ≤0.9 ↔ ≤200 / ≤1.0). Cột "A12V190ZLC-1" thứ hai của n1003: `verify` đòi dòng bảng là đoạn
+  NGUYÊN VĂN của trang nên không cắt được cột giữa → bỏ hai dòng duy nhất cột đó khác cột "A12V190ZLC-1" đầu (Rated power
+  1080 kW, Speed 1350 rpm); hai dòng đó của 3 cột kia đã có ở jichai.com n102. Khác cách chữ của C1 (bỏ cột) — cần điều phối
+  biết; kết quả số như nhau (không giá trị nào của cột thứ hai còn khác cột đầu).
+- Không làm: trang ô chéo (b), ru. / tr. (c). C2: tệp nguồn hãng khác giữ nguyên.
+
+**Kiểm (gốc = #1818 @ef4340db, toàn bộ).**
+- verify: 439 bản ghi, 0 lỗi (one-source 236, 0 lỗi). quality --check: exit 0.
+- spec-diff mọi NCC: 88.118 → 88.129 bản ghi; 0 đổi, 0 mất, 11 thêm — chỉ jichai, 3 bảng (11 = 4 + 3 + 4 cột; hai cột
+  "A12V190ZLC-1" ra hai bản ghi giống hệt); đảo vai 0 → 0; "Chưa đọc được" mọi lý do y gốc; tự kiểm số 0 ca cần soát tay.
+- modelFacts (toàn cn/, jichai A ↔ B): fact jichai 218 → 218, mất 0, thêm 0 (bảng ngang này không qua `makerAcrossFacts`).
+  `build()` jichai 91 → 101 bản ghi (10 model, không model mới ngoài danh mục jichai.com).
+- Bản chuẩn (11.765 doc, A ↔ B): doc chỉ cũ / chỉ mới 0; doc đổi 10 (engine H12V190ZLC / ZLC1 / ZLC2 / ZLC3, L6190ZLC / ZLC1 /
+  ZLC2, A12V190ZLC / ZLC1 / ZLC2); giá trị MẤT 0; thêm 21: compression 14.5 ×10, starting ×10, bore_stroke "190 × 255"
+  cho L6190ZLC. Danh sách: `nghiem-thu/html-o-gop-b-ban-chuan.tsv`.
+- Test mới `suppliers/cnpcjichai-en.test.mjs` 3 / 3 (dòng nguyên văn trong trang lưu; dòng khác số không trong bảng; 14.5:1
+  đúng 10 khoá; H12V không khối lượng, L6190 không tiêu hao từ bảng mới).
+- Top 30: không đo trên máy. Gợi ý đọc tỉ số nén từ bản chuẩn (`GENBID_STD_ENGINE` bật) → 10 model có thêm số nén 14.5:1
+  (HSMT ghi tỉ số nén thì dòng jichai các model này đổi điểm / loại): cloud đo.

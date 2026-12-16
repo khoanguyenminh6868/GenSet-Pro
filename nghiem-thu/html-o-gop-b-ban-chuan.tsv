@@ -1,0 +1,22 @@
+loai	doc	truong	gia_tri
+THÊM	engine:A12V190ZLC	compression	{"ids":["jichai"],"maker":true,"suppliers":1,"value":14.5}
+THÊM	engine:A12V190ZLC	starting	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"Electric starting or air starting"}
+THÊM	engine:A12V190ZLC1	compression	{"ids":["jichai"],"maker":true,"suppliers":1,"value":14.5}
+THÊM	engine:A12V190ZLC1	starting	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"Electric starting or air starting"}
+THÊM	engine:A12V190ZLC2	compression	{"ids":["jichai"],"maker":true,"suppliers":1,"value":14.5}
+THÊM	engine:A12V190ZLC2	starting	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"Electric starting or air starting"}
+THÊM	engine:H12V190ZLC	compression	{"ids":["jichai"],"maker":true,"suppliers":1,"value":14.5}
+THÊM	engine:H12V190ZLC	starting	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"Electric starting or air starting"}
+THÊM	engine:H12V190ZLC1	compression	{"ids":["jichai"],"maker":true,"suppliers":1,"value":14.5}
+THÊM	engine:H12V190ZLC1	starting	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"Electric starting or air starting"}
+THÊM	engine:H12V190ZLC2	compression	{"ids":["jichai"],"maker":true,"suppliers":1,"value":14.5}
+THÊM	engine:H12V190ZLC2	starting	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"Electric starting or air starting"}
+THÊM	engine:H12V190ZLC3	compression	{"ids":["jichai"],"maker":true,"suppliers":1,"value":14.5}
+THÊM	engine:H12V190ZLC3	starting	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"Electric starting or air starting"}
+THÊM	engine:L6190ZLC	bore_stroke	{"ids":["jichai"],"maker":true,"suppliers":1,"unit":"mm","value":"190 × 255"}
+THÊM	engine:L6190ZLC	compression	{"ids":["jichai"],"maker":true,"suppliers":1,"value":14.5}
+THÊM	engine:L6190ZLC	starting	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"Electric starting or air starting"}
+THÊM	engine:L6190ZLC1	compression	{"ids":["jichai"],"maker":true,"suppliers":1,"value":14.5}
+THÊM	engine:L6190ZLC1	starting	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"Electric starting or air starting"}
+THÊM	engine:L6190ZLC2	compression	{"ids":["jichai"],"maker":true,"suppliers":1,"value":14.5}
+THÊM	engine:L6190ZLC2	starting	{"ids":["jichai"],"maker":true,"suppliers":1,"value":"Electric starting or air starting"}
