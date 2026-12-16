@@ -950,11 +950,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2031
+          5001
         ]
       },
       "src": [
-        2031
+        5001
       ]
     },
     {
@@ -973,11 +973,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2032
+          5001
         ]
       },
       "src": [
-        2032
+        5001
       ]
     },
     {
@@ -2997,11 +2997,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2120
+          5001
         ]
       },
       "src": [
-        2120
+        5001
       ]
     },
     {
@@ -3020,11 +3020,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2121
+          5001
         ]
       },
       "src": [
-        2121
+        5001
       ]
     },
     {
@@ -3043,11 +3043,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2122
+          5001
         ]
       },
       "src": [
-        2122
+        5001
       ]
     },
     {
@@ -3066,11 +3066,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2123
+          5001
         ]
       },
       "src": [
-        2123
+        5001
       ]
     },
     {
@@ -3135,11 +3135,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2126
+          5001
         ]
       },
       "src": [
-        2126
+        5001
       ]
     },
     {
@@ -3342,11 +3342,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2135
+          5001
         ]
       },
       "src": [
-        2135
+        5001
       ]
     },
     {
@@ -3949,28 +3949,6 @@
       "official": true
     },
     {
-      "n": 2031,
-      "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
-      "accessedAt": "2026-11-14",
-      "tier": "A",
-      "quote": [
-        "ZEUS G2000PO            2.250                   2.000        4016-61TRG2            1500    diesel               16         61120        400     1      QTV2A-7320     6050  2150         2550  13920"
-      ],
-      "file": "sources/genmac/2031.md",
-      "official": true
-    },
-    {
-      "n": 2032,
-      "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
-      "accessedAt": "2026-11-14",
-      "tier": "A",
-      "quote": [
-        "ZEUS G2250PO            2.500                   2.250        4016-61TRG3            1500    diesel               16         61120        400     1      QTV2A-7320     6400  2150         2550  16220"
-      ],
-      "file": "sources/genmac/2032.md",
-      "official": true
-    },
-    {
       "n": 2052,
       "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
       "accessedAt": "2026-11-14",
@@ -4259,54 +4237,6 @@
       "official": true
     },
     {
-      "n": 2120,
-      "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
-      "accessedAt": "2026-11-14",
-      "tier": "A",
-      "quote": [
-        "ZEUS G1000BO            1.100        1.000        12M26G1100/5  1500           diesel  12         3180     400     3      QTVA-7320      4100       2100       2000     6500",
-        "PLATINUM G1000BS            1.100        1.000        12M26G1100/5  1500           diesel  12         3180         400     3      QTVA-7320      5800  1940         2550  8800"
-      ],
-      "file": "sources/genmac/2120.md",
-      "official": true
-    },
-    {
-      "n": 2121,
-      "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
-      "accessedAt": "2026-11-14",
-      "tier": "A",
-      "quote": [
-        "ZEUS G1150BO            1.250        1.150        12M33G1250/5  1500           diesel  12         3920     400     2      QTVA-7320      4900       2100       2530     9000",
-        "EXTREME G1150BS             1.250        1.150        12M33G1250/5  1500           diesel  12         3920         400     2      QTVA-7320      8600  2200         3400  14000"
-      ],
-      "file": "sources/genmac/2121.md",
-      "official": true
-    },
-    {
-      "n": 2122,
-      "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
-      "accessedAt": "2026-11-14",
-      "tier": "A",
-      "quote": [
-        "ZEUS G1250BO            1.350        1.250        12M33G1400/5  1500           diesel  12         3920     400     2      QTVA-7320      4900       2100       2530     9100",
-        "EXTREME G1250BS             1.350        1.250        12M33G1400/5  1500           diesel  12         3920         400     2      QTVA-7320      8600  2200         3400  14000"
-      ],
-      "file": "sources/genmac/2122.md",
-      "official": true
-    },
-    {
-      "n": 2123,
-      "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
-      "accessedAt": "2026-11-14",
-      "tier": "A",
-      "quote": [
-        "ZEUS G1500BO            1.650        1.500        12M33G1650/5  1500           diesel  12         3920     400     2      QTVA-7320      4900       2100       2530     9300",
-        "EXTREME G1500BS             1.650        1.500        12M33G1650/5  1500           diesel  12         3920         400     2      QTVA-7320      8600  2200         3400  14500"
-      ],
-      "file": "sources/genmac/2123.md",
-      "official": true
-    },
-    {
       "n": 2124,
       "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
       "accessedAt": "2026-11-14",
@@ -4326,17 +4256,6 @@
         "ZEUS G2000BO            2.250        2.080        20M33G2250/5  1500           diesel  20         6540     400     1      QTVA-7320      5400       2220       2700     15930"
       ],
       "file": "sources/genmac/2125.md",
-      "official": true
-    },
-    {
-      "n": 2126,
-      "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
-      "accessedAt": "2026-11-14",
-      "tier": "A",
-      "quote": [
-        "ZEUS G2500BO            2.750        2.500        12M55G2750/5  1500           diesel  12         6565     400     1      QTVA-7320           n.a.     n.a.       n.a.      n.a."
-      ],
-      "file": "sources/genmac/2126.md",
       "official": true
     },
     {
@@ -4409,18 +4328,6 @@
         "PLATINUM G800DSS 860                     800          DP222CB     1500               diesel  12         21927        400        3      QTVA-7320       5800    1940    2550      6700"
       ],
       "file": "sources/genmac/2134.md",
-      "official": true
-    },
-    {
-      "n": 2135,
-      "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
-      "accessedAt": "2026-11-14",
-      "tier": "A",
-      "quote": [
-        "EXPERT G900DSO              1.000        910          DP222CC     1500 diesel                12         21927     900        7      QTVA-7320          3640    1700    2440          5500",
-        "PLATINUM G900DSS 1.000                   910          DP222CC     1500               diesel  12         21927        400        3      QTVA-7320       5800    1940    2550      6900"
-      ],
-      "file": "sources/genmac/2135.md",
       "official": true
     },
     {
@@ -4597,6 +4504,13 @@
         "| EXPERT G650PO | 720 | 670 | 2806A-E18TAG2 | 1500 | 6 | 4680",
         "| ZEUS G750PO | 825 | 750 | 4006-23TAG2A | 1500 | 6 | 6040",
         "| ZEUS G800PO | 860 | 800 | 4006-23TAG3A | 1500 | 6 | 6230",
+        "| ZEUS G1000PO | 1125 | 1035 | 4008-TAG2A | 1500 | 8 | 8020",
+        "| ZEUS G1150PO | 1250 | 1130 | 4008-30TAG3 | 1500 | 8 | 8500",
+        "| ZEUS G1260PO | 1350 | 1253 | 4012-46TWG2A | 1500 | 12 | 10500",
+        "| ZEUS G1500PO | 1656 | 1505 | 4012-46TAG2A | 1500 | 12 | 12150",
+        "| ZEUS G1700PO | 1875 | 1705 | 4012-46TAG3A | 1500 | 12 | 12700",
+        "| ZEUS G2000PO | 2250 | 2000 | 4016-61TRG2 | 1500 | 16 | 13920",
+        "| ZEUS G2250PO | 2500 | 2250 | 4016-61TRG3 | 1500 | 16 | 16220",
         "| INFINITY G10PS | 10 | 9 | 403A-11G1 | 1500 | 3 | 508",
         "| INFINITY G13PS | 14 | 13 | 403A-15G1 | 1500 | 3 | 571",
         "| INFINITY G15PS | 17 | 15 | 403A-15G2 | 1500 | 3 | 588",
@@ -4621,6 +4535,11 @@
         "| ORION G600PS | 660 | 600 | 2806A-E18TAG1A | 1500 | 6 | 6100",
         "| ORION G650PS | 720 | 670 | 2806A-E18TAG2 | 1500 | 6 | 6100",
         "| PLATINUM G800PS | 860 | 800 | 4006-23TAG3A | 1500 | 6 | 6450",
+        "| EXTREME G1000PS | 1125 | 1035 | 4008-TAG2A | 1500 | 8 | 11450",
+        "| EXTREME G1150PS | 1250 | 1130 | 4008-30TAG3 | 1500 | 8 | 14100",
+        "| EXTREME G1260PS | 1350 | 1253 | 4012-46TWG2A | 1500 | 12 | 14100",
+        "| EXTREME G1500PS | 1656 | 1505 | 4012-46TAG2A | 1500 | 12 | 14050",
+        "| EXTREME G1700PS | 1875 | 1705 | 4012-46TAG3A | 1500 | 12 | 15500",
         "| ALPHA G30IO-E3 | 33 | 30 | R24MSFS01.31A01 | 1500 | 4 | 694",
         "| ALPHA G40IO-E3 | 44 | 40 | R24MSFS01.40A01 | 1500 | 4 | 705",
         "| ALPHA G50IO | 55 | 50 | NEF45AM2 | 1500 | 4 | 801",
@@ -4663,7 +4582,11 @@
         "| APOLLO G400IS | 440 | 400 | CURSOR13TE3A | 1500 | 6 | 4690",
         "| APOLLO G500IS | 520 | 500 | CURSOR13TE7W | 1500 | 6 | 4890",
         "| APOLLO G600IS | 660 | 600 | CURSOR16TE1W | 1500 | 6 | 5380",
+        "| ZEUS G1010CO | 1100 | 1000 | KTA38G14 | 1500 | 12 | 9000",
+        "| ZEUS G1250CO | 1350 | 1260 | KTA50G3 | 1500 | 16 | 11200",
         "| EXTREME G800CS | 860 | 810 | QSK23G3 | 1500 | 6 | 9550",
+        "| EXTREME G1010CS | 1100 | 1000 | KTA38G14 | 1500 | 12 | 12300",
+        "| EXTREME G1250CS | 1350 | 1260 | KTA50G3 | 1500 | 16 | 14870",
         "| ALPHA G30JO | 33 | 30 | 3029DFU20 | 1500 | 3 | 640",
         "| ALPHA G40JO | 44 | 40 | 3029TFU20 | 1500 | 3 | 705",
         "| ALPHA G60JO | 65 | 59 | 3029HFU20 | 1500 | 4 | 801",
@@ -4751,6 +4674,13 @@
         "| EXPERT G650BO | 715 | 650 | 6M33G715/5 | 1500 | 6 | 5700",
         "| EXPERT G750BO | 825 | 750 | 6M33G825/5 | 1500 | 6 | 5900",
         "| ZEUS G800BO | 860 | 810 | 12M26G900/5 | 1500 | 12 | 6650",
+        "| ZEUS G1000BO | 1100 | 1000 | 12M26G1100/5 | 1500 | 12 | 6500",
+        "| ZEUS G1150BO | 1250 | 1150 | 12M33G1250/5 | 1500 | 12 | 9000",
+        "| ZEUS G1250BO | 1350 | 1250 | 12M33G1400/5 | 1500 | 12 | 9100",
+        "| ZEUS G1500BO | 1650 | 1500 | 12M33G1650/5 | 1500 | 12 | 9300",
+        "| ZEUS G1700BO | 1900 | 1750 | 16M33G1900/5 | 1500 | 16 | n.a.",
+        "| ZEUS G2000BO | 2250 | 2080 | 20M33G2250/5 | 1500 | 20 | 15930",
+        "| ZEUS G2500BO | 2750 | 2500 | 12M55G2750/5 | 1500 | 12 | n.a.",
         "| ROMA G21BS | 22 | 20 | 4M06G4D0/S | 1500 | 4 | 980",
         "| ROMA G31BS | 33 | 30 | 4M06G8D0/S | 1500 | 4 | 1040",
         "| ROMA G41BS | 44 | 40 | 4M06G8D0/S | 1500 | 4 | 1090",
@@ -4773,6 +4703,11 @@
         "| ORION G650BS | 715 | 650 | 6M33G715/5 | 1500 | 6 | 6300",
         "| ORION G750BS | 825 | 750 | 6M33G825/5 | 1500 | 6 | 6500",
         "| PLATINUM G800BS | 860 | 810 | 12M26G900/5 | 1500 | 12 | 8650",
+        "| PLATINUM G1000BS | 1100 | 1000 | 12M26G1100/5 | 1500 | 12 | 8800",
+        "| EXTREME G1150BS | 1250 | 1150 | 12M33G1250/5 | 1500 | 12 | 14000",
+        "| EXTREME G1250BS | 1350 | 1250 | 12M33G1400/5 | 1500 | 12 | 14000",
+        "| EXTREME G1500BS | 1650 | 1500 | 12M33G1650/5 | 1500 | 12 | 14500",
+        "| EXPERT G900DSO | 1000 | 910 | DP222CC | 1500 | 12 | 5500",
         "| DIAMOND G308DSS | 340 | 308 | DP086CE | 1500 | 6 | 3510",
         "| APOLLO G450DSS | 500 | 450 | DP158LC | 1500 | 8 | 4650",
         "| APOLLO G500DSS | 550 | 500 | DP158LD | 1500 | 8 | 5000",
@@ -4836,6 +4771,9 @@
         "| EXPERT GU700PO-ESE | 500 | 625 | 550 | 687 | 2506C-E15TAG4 | 6 | 4280",
         "| ZEUS GU826PO | 600 | 750 | 660 | 825 | 4006-23TAG2A | 6 | 6040",
         "| ZEUS GU951PO | 675 | 844 | 750 | 938 | 4006-23TAG3A | 6 | 6230",
+        "| ZEUS RGU1101PO | 796 | 995 | 878 | 1098 | 4008-TAG2 | 8 | 8000",
+        "| ZEUS RGU1301PO | 1002 | 1253 | 1108 | 1385 | 4012-46TWG2A | 12 | 10290",
+        "| ZEUS GU1601PO | 1208 | 1510 | 1329 | 1661 | 4012-46TAG2A | 12 | 12000",
         "| INFINITY GU17PS | 12 | 15 | 13 | 17 | 403A-15G1 | 3 | 500",
         "| DYNAMIC GU17PS | 12 | 15 | 13 | 17 | 403A-15G1 | 3 | 550",
         "| INFINITY GU20PS | 14 | 18 | 16 | 20 | 403A-15G2 | 3 | 600",
@@ -4864,6 +4802,9 @@
         "| ORION GU700PS-ESE | 500 | 625 | 550 | 687 | 2506C-E15TAG4 | 6 | 6150",
         "| EXTREME GU826PS | 600 | 750 | 660 | 825 | 4006-23TAG2A | 6 | 9100",
         "| EXTREME GU951PS | 675 | 844 | 750 | 938 | 4006-23TAG3A | 6 | 8680",
+        "| EXTREME GU1101PS | 796 | 995 | 878 | 1098 | 4008-TAG2 | 8 | 11450",
+        "| EXTREME RGU1301PS | 1002 | 1253 | 1108 | 1385 | 4012-46TWG2A | 12 | 14900",
+        "| EXTREME GU1601PS | 1208 | 1510 | 1329 | 1661 | 4012-46TAG2A | 12 | 14970",
         "| ALPHA GU40IO | 27 | 33 | 29 | 37 | S8000 AM1 | 4 | 640",
         "| ALPHA GU50IO | 40 | 50 | 44 | 55 | NEF45AM1A | 4 | 705",
         "| ALPHA GU80IO | 53 | 66 | 59 | 73 | NEF45SM1A | 4 | 801",
@@ -4893,6 +4834,11 @@
         "| APOLLO GU400IS | 307 | 384 | 338 | 423 | CURSOR13TE2A | 6 | 4500",
         "| APOLLO GU450IS | 336 | 420 | 372 | 465 | CURSOR13TE3A | 6 | 4690",
         "| ORION GU700IS | 492 | 615 | 543 | 679 | CURSOR16TE1W | 6 | 6350",
+        "| ZEUS GU1001CO | 727 | 909 | 800 | 1000 | QSK23G3 | 6 | 3770",
+        "| ZEUS GU1601CO | 1135 | 1419 | 1280 | 1600 | KTA50G3 | 16 | 11200",
+        "| EXTREME GU1001CS | 727 | 909 | 800 | 1000 | QSK23G3 | 6 | 9600",
+        "| EXTREME GU1311CS | 910 | 1138 | 1000 | 1250 | KTA38G14 | 12 | 12540",
+        "| EXTREME GU1601CS | 1135 | 1419 | 1280 | 1600 | KTA50G3 | 16 | 14870",
         "| ALPHA GU40JO | 28 | 35 | 31 | 39 | 3029DFU20 | 3 | 640",
         "| ALPHA GU50JO | 37 | 46 | 41 | 51 | 3029TFU20 | 3 | 705",
         "| ALPHA GU78JO | 56 | 70 | 62 | 78 | 3029HFU20 | 3 | 1080",
@@ -5015,26 +4961,6 @@
       "rows": [
         "ZEUS G1700PO            1.875                   1.705        4012-46TAG3A           1500    diesel               12         45840        400     1      QTV2A-7320     5300  2200         2400  12700",
         "EXTREME G1700PS             1.875               1.705        4012-46TAG3A    1500               diesel       12     45840           400     1   QTV2A-7320            9380  2900          3550  15500"
-      ]
-    },
-    {
-      "n": 2031,
-      "title": "GENMAC ZEUS G2000PO - Perkins 4016-61TRG2 - 2.000 kVA PRP (catalogue Industrial 50Hz 01-2026)",
-      "header": [
-        "MODEL                                                        ENGINE                                                                                     CONTROL"
-      ],
-      "rows": [
-        "ZEUS G2000PO            2.250                   2.000        4016-61TRG2            1500    diesel               16         61120        400     1      QTV2A-7320     6050  2150         2550  13920"
-      ]
-    },
-    {
-      "n": 2032,
-      "title": "GENMAC ZEUS G2250PO - Perkins 4016-61TRG3 - 2.250 kVA PRP (catalogue Industrial 50Hz 01-2026)",
-      "header": [
-        "MODEL                                                        ENGINE                                                                                     CONTROL"
-      ],
-      "rows": [
-        "ZEUS G2250PO            2.500                   2.250        4016-61TRG3            1500    diesel               16         61120        400     1      QTV2A-7320     6400  2150         2550  16220"
       ]
     },
     {
@@ -5302,50 +5228,6 @@
       ]
     },
     {
-      "n": 2120,
-      "title": "GENMAC ZEUS G1000BO - Baudouin 12M26G1100/5 - 1.000 kVA PRP (catalogue Industrial 50Hz 01-2026)",
-      "header": [
-        "MODEL                                             ENGINE                                                                  CONTROL"
-      ],
-      "rows": [
-        "ZEUS G1000BO            1.100        1.000        12M26G1100/5  1500           diesel  12         3180     400     3      QTVA-7320      4100       2100       2000     6500",
-        "PLATINUM G1000BS            1.100        1.000        12M26G1100/5  1500           diesel  12         3180         400     3      QTVA-7320      5800  1940         2550  8800"
-      ]
-    },
-    {
-      "n": 2121,
-      "title": "GENMAC ZEUS G1150BO - Baudouin 12M33G1250/5 - 1.150 kVA PRP (catalogue Industrial 50Hz 01-2026)",
-      "header": [
-        "MODEL                                             ENGINE                                                                  CONTROL"
-      ],
-      "rows": [
-        "ZEUS G1150BO            1.250        1.150        12M33G1250/5  1500           diesel  12         3920     400     2      QTVA-7320      4900       2100       2530     9000",
-        "EXTREME G1150BS             1.250        1.150        12M33G1250/5  1500           diesel  12         3920         400     2      QTVA-7320      8600  2200         3400  14000"
-      ]
-    },
-    {
-      "n": 2122,
-      "title": "GENMAC ZEUS G1250BO - Baudouin 12M33G1400/5 - 1.250 kVA PRP (catalogue Industrial 50Hz 01-2026)",
-      "header": [
-        "MODEL                                             ENGINE                                                                  CONTROL"
-      ],
-      "rows": [
-        "ZEUS G1250BO            1.350        1.250        12M33G1400/5  1500           diesel  12         3920     400     2      QTVA-7320      4900       2100       2530     9100",
-        "EXTREME G1250BS             1.350        1.250        12M33G1400/5  1500           diesel  12         3920         400     2      QTVA-7320      8600  2200         3400  14000"
-      ]
-    },
-    {
-      "n": 2123,
-      "title": "GENMAC ZEUS G1500BO - Baudouin 12M33G1650/5 - 1.500 kVA PRP (catalogue Industrial 50Hz 01-2026)",
-      "header": [
-        "MODEL                                             ENGINE                                                                  CONTROL"
-      ],
-      "rows": [
-        "ZEUS G1500BO            1.650        1.500        12M33G1650/5  1500           diesel  12         3920     400     2      QTVA-7320      4900       2100       2530     9300",
-        "EXTREME G1500BS             1.650        1.500        12M33G1650/5  1500           diesel  12         3920         400     2      QTVA-7320      8600  2200         3400  14500"
-      ]
-    },
-    {
       "n": 2124,
       "title": "GENMAC ZEUS G1700BO - Baudouin 16M33G1900/5 - 1.750 kVA PRP (catalogue Industrial 50Hz 01-2026)",
       "header": [
@@ -5363,16 +5245,6 @@
       ],
       "rows": [
         "ZEUS G2000BO            2.250        2.080        20M33G2250/5  1500           diesel  20         6540     400     1      QTVA-7320      5400       2220       2700     15930"
-      ]
-    },
-    {
-      "n": 2126,
-      "title": "GENMAC ZEUS G2500BO - Baudouin 12M55G2750/5 - 2.500 kVA PRP (catalogue Industrial 50Hz 01-2026)",
-      "header": [
-        "MODEL                                             ENGINE                                                                  CONTROL"
-      ],
-      "rows": [
-        "ZEUS G2500BO            2.750        2.500        12M55G2750/5  1500           diesel  12         6565     400     1      QTVA-7320           n.a.     n.a.       n.a.      n.a."
       ]
     },
     {
@@ -5439,17 +5311,6 @@
       "rows": [
         "EXPERT G800DSO              860          800          DP222CB     1500 diesel                12         21927     900        7      QTVA-7320          3640    1700    2440          4900",
         "PLATINUM G800DSS 860                     800          DP222CB     1500               diesel  12         21927        400        3      QTVA-7320       5800    1940    2550      6700"
-      ]
-    },
-    {
-      "n": 2135,
-      "title": "GENMAC EXPERT G900DSO - Doosan DP222CC - 910 kVA PRP (catalogue Industrial 50Hz 01-2026)",
-      "header": [
-        "MODEL                                                 ENGINE                                                                           CONTROL"
-      ],
-      "rows": [
-        "EXPERT G900DSO              1.000        910          DP222CC     1500 diesel                12         21927     900        7      QTVA-7320          3640    1700    2440          5500",
-        "PLATINUM G900DSS 1.000                   910          DP222CC     1500               diesel  12         21927        400        3      QTVA-7320       5800    1940    2550      6900"
       ]
     },
     {
@@ -5614,7 +5475,14 @@
         "| EXPERT G600PO | 660 | 600 | 2806A-E18TAG1A | 1500 | 6 | 4670",
         "| EXPERT G650PO | 720 | 670 | 2806A-E18TAG2 | 1500 | 6 | 4680",
         "| ZEUS G750PO | 825 | 750 | 4006-23TAG2A | 1500 | 6 | 6040",
-        "| ZEUS G800PO | 860 | 800 | 4006-23TAG3A | 1500 | 6 | 6230"
+        "| ZEUS G800PO | 860 | 800 | 4006-23TAG3A | 1500 | 6 | 6230",
+        "| ZEUS G1000PO | 1125 | 1035 | 4008-TAG2A | 1500 | 8 | 8020",
+        "| ZEUS G1150PO | 1250 | 1130 | 4008-30TAG3 | 1500 | 8 | 8500",
+        "| ZEUS G1260PO | 1350 | 1253 | 4012-46TWG2A | 1500 | 12 | 10500",
+        "| ZEUS G1500PO | 1656 | 1505 | 4012-46TAG2A | 1500 | 12 | 12150",
+        "| ZEUS G1700PO | 1875 | 1705 | 4012-46TAG3A | 1500 | 12 | 12700",
+        "| ZEUS G2000PO | 2250 | 2000 | 4016-61TRG2 | 1500 | 16 | 13920",
+        "| ZEUS G2250PO | 2500 | 2250 | 4016-61TRG3 | 1500 | 16 | 16220"
       ]
     },
     {
@@ -5647,7 +5515,12 @@
         "| APOLLO G500PS | 520 | 500 | 2506A-E15TAG2 | 1500 | 6 | 5210",
         "| ORION G600PS | 660 | 600 | 2806A-E18TAG1A | 1500 | 6 | 6100",
         "| ORION G650PS | 720 | 670 | 2806A-E18TAG2 | 1500 | 6 | 6100",
-        "| PLATINUM G800PS | 860 | 800 | 4006-23TAG3A | 1500 | 6 | 6450"
+        "| PLATINUM G800PS | 860 | 800 | 4006-23TAG3A | 1500 | 6 | 6450",
+        "| EXTREME G1000PS | 1125 | 1035 | 4008-TAG2A | 1500 | 8 | 11450",
+        "| EXTREME G1150PS | 1250 | 1130 | 4008-30TAG3 | 1500 | 8 | 14100",
+        "| EXTREME G1260PS | 1350 | 1253 | 4012-46TWG2A | 1500 | 12 | 14100",
+        "| EXTREME G1500PS | 1656 | 1505 | 4012-46TAG2A | 1500 | 12 | 14050",
+        "| EXTREME G1700PS | 1875 | 1705 | 4012-46TAG3A | 1500 | 12 | 15500"
       ]
     },
     {
@@ -5712,12 +5585,25 @@
     },
     {
       "n": 5001,
+      "title": "Catalog GENMAC_CG50Hz-Industrial — khối 5: C Motore CUMMINS (50Hz)",
+      "header": [
+        "| MODEL | LTP kVA | PRP kVA | ENGINE model | RPM | cylinders | Kg"
+      ],
+      "rows": [
+        "| ZEUS G1010CO | 1100 | 1000 | KTA38G14 | 1500 | 12 | 9000",
+        "| ZEUS G1250CO | 1350 | 1260 | KTA50G3 | 1500 | 16 | 11200"
+      ]
+    },
+    {
+      "n": 5001,
       "title": "Catalog GENMAC_CG50Hz-Industrial — khối 6: C Motore CUMMINS (50Hz)",
       "header": [
         "| MODEL | LTP kVA | PRP kVA | ENGINE model | RPM | cylinders | Kg"
       ],
       "rows": [
-        "| EXTREME G800CS | 860 | 810 | QSK23G3 | 1500 | 6 | 9550"
+        "| EXTREME G800CS | 860 | 810 | QSK23G3 | 1500 | 6 | 9550",
+        "| EXTREME G1010CS | 1100 | 1000 | KTA38G14 | 1500 | 12 | 12300",
+        "| EXTREME G1250CS | 1350 | 1260 | KTA50G3 | 1500 | 16 | 14870"
       ]
     },
     {
@@ -5885,12 +5771,19 @@
         "| EXPERT G600BO | 660 | 600 | 6M33G660/5 | 1500 | 6 | 5700",
         "| EXPERT G650BO | 715 | 650 | 6M33G715/5 | 1500 | 6 | 5700",
         "| EXPERT G750BO | 825 | 750 | 6M33G825/5 | 1500 | 6 | 5900",
-        "| ZEUS G800BO | 860 | 810 | 12M26G900/5 | 1500 | 12 | 6650"
+        "| ZEUS G800BO | 860 | 810 | 12M26G900/5 | 1500 | 12 | 6650",
+        "| ZEUS G1000BO | 1100 | 1000 | 12M26G1100/5 | 1500 | 12 | 6500",
+        "| ZEUS G1150BO | 1250 | 1150 | 12M33G1250/5 | 1500 | 12 | 9000",
+        "| ZEUS G1250BO | 1350 | 1250 | 12M33G1400/5 | 1500 | 12 | 9100",
+        "| ZEUS G1500BO | 1650 | 1500 | 12M33G1650/5 | 1500 | 12 | 9300",
+        "| ZEUS G1700BO | 1900 | 1750 | 16M33G1900/5 | 1500 | 16 | n.a.",
+        "| ZEUS G2000BO | 2250 | 2080 | 20M33G2250/5 | 1500 | 20 | 15930",
+        "| ZEUS G2500BO | 2750 | 2500 | 12M55G2750/5 | 1500 | 12 | n.a."
       ]
     },
     {
       "n": 5001,
-      "title": "Catalog GENMAC_CG50Hz-Industrial — khối 19: B Motore BAUDOUIN (50Hz)",
+      "title": "Catalog GENMAC_CG50Hz-Industrial — khối 18: B Motore BAUDOUIN (50Hz)",
       "header": [
         "| MODEL | LTP kVA | PRP kVA | ENGINE model | RPM | cylinders | Kg"
       ],
@@ -5916,12 +5809,26 @@
         "| ORION G600BS | 660 | 600 | 6M33G660/5 | 1500 | 6 | 6300",
         "| ORION G650BS | 715 | 650 | 6M33G715/5 | 1500 | 6 | 6300",
         "| ORION G750BS | 825 | 750 | 6M33G825/5 | 1500 | 6 | 6500",
-        "| PLATINUM G800BS | 860 | 810 | 12M26G900/5 | 1500 | 12 | 8650"
+        "| PLATINUM G800BS | 860 | 810 | 12M26G900/5 | 1500 | 12 | 8650",
+        "| PLATINUM G1000BS | 1100 | 1000 | 12M26G1100/5 | 1500 | 12 | 8800",
+        "| EXTREME G1150BS | 1250 | 1150 | 12M33G1250/5 | 1500 | 12 | 14000",
+        "| EXTREME G1250BS | 1350 | 1250 | 12M33G1400/5 | 1500 | 12 | 14000",
+        "| EXTREME G1500BS | 1650 | 1500 | 12M33G1650/5 | 1500 | 12 | 14500"
       ]
     },
     {
       "n": 5001,
-      "title": "Catalog GENMAC_CG50Hz-Industrial — khối 21: DS Motore DOOSAN (50Hz)",
+      "title": "Catalog GENMAC_CG50Hz-Industrial — khối 19: DS Motore DOOSAN (50Hz)",
+      "header": [
+        "| MODEL | LTP kVA | PRP kVA | ENGINE model | RPM | cylinders | Kg"
+      ],
+      "rows": [
+        "| EXPERT G900DSO | 1000 | 910 | DP222CC | 1500 | 12 | 5500"
+      ]
+    },
+    {
+      "n": 5001,
+      "title": "Catalog GENMAC_CG50Hz-Industrial — khối 20: DS Motore DOOSAN (50Hz)",
       "header": [
         "| MODEL | LTP kVA | PRP kVA | ENGINE model | RPM | cylinders | Kg"
       ],
@@ -5935,7 +5842,7 @@
     },
     {
       "n": 5001,
-      "title": "Catalog GENMAC_CG50Hz-Industrial — khối 33: P Motore PERKINS (50Hz)",
+      "title": "Catalog GENMAC_CG50Hz-Industrial — khối 32: P Motore PERKINS (50Hz)",
       "header": [
         "| MODEL | LTP kVA | PRP kVA | ENGINE model | RPM | cylinders | Kg"
       ],
@@ -5948,7 +5855,7 @@
     },
     {
       "n": 5001,
-      "title": "Catalog GENMAC_CG50Hz-Industrial — khối 34: I Motore IVECO (50Hz)",
+      "title": "Catalog GENMAC_CG50Hz-Industrial — khối 33: I Motore IVECO (50Hz)",
       "header": [
         "| MODEL | LTP kVA | PRP kVA | ENGINE model | RPM | cylinders | Kg"
       ],
@@ -5966,7 +5873,7 @@
     },
     {
       "n": 5001,
-      "title": "Catalog GENMAC_CG50Hz-Industrial — khối 35: I Motore IVECO (50Hz)",
+      "title": "Catalog GENMAC_CG50Hz-Industrial — khối 34: I Motore IVECO (50Hz)",
       "header": [
         "| MODEL | LTP kVA | PRP kVA | ENGINE model | RPM | cylinders | Kg"
       ],
@@ -5986,7 +5893,7 @@
     },
     {
       "n": 5001,
-      "title": "Catalog GENMAC_CG50Hz-Industrial — khối 37: Y Motore YANMAR (50Hz)",
+      "title": "Catalog GENMAC_CG50Hz-Industrial — khối 36: Y Motore YANMAR (50Hz)",
       "header": [
         "| MODEL | LTP kVA | PRP kVA | ENGINE model | RPM | cylinders | Kg"
       ],
@@ -6024,7 +5931,10 @@
         "| EXPERT GU600PO-ESE | 455 | 569 | 500 | 625 | 2506C-E15TAG3 | 6 | 5000",
         "| EXPERT GU700PO-ESE | 500 | 625 | 550 | 687 | 2506C-E15TAG4 | 6 | 4280",
         "| ZEUS GU826PO | 600 | 750 | 660 | 825 | 4006-23TAG2A | 6 | 6040",
-        "| ZEUS GU951PO | 675 | 844 | 750 | 938 | 4006-23TAG3A | 6 | 6230"
+        "| ZEUS GU951PO | 675 | 844 | 750 | 938 | 4006-23TAG3A | 6 | 6230",
+        "| ZEUS RGU1101PO | 796 | 995 | 878 | 1098 | 4008-TAG2 | 8 | 8000",
+        "| ZEUS RGU1301PO | 1002 | 1253 | 1108 | 1385 | 4012-46TWG2A | 12 | 10290",
+        "| ZEUS GU1601PO | 1208 | 1510 | 1329 | 1661 | 4012-46TAG2A | 12 | 12000"
       ]
     },
     {
@@ -6061,7 +5971,10 @@
         "| ORION GU600PS-ESE | 455 | 569 | 500 | 625 | 2506C-E15TAG3 | 6 | 5840",
         "| ORION GU700PS-ESE | 500 | 625 | 550 | 687 | 2506C-E15TAG4 | 6 | 6150",
         "| EXTREME GU826PS | 600 | 750 | 660 | 825 | 4006-23TAG2A | 6 | 9100",
-        "| EXTREME GU951PS | 675 | 844 | 750 | 938 | 4006-23TAG3A | 6 | 8680"
+        "| EXTREME GU951PS | 675 | 844 | 750 | 938 | 4006-23TAG3A | 6 | 8680",
+        "| EXTREME GU1101PS | 796 | 995 | 878 | 1098 | 4008-TAG2 | 8 | 11450",
+        "| EXTREME RGU1301PS | 1002 | 1253 | 1108 | 1385 | 4012-46TWG2A | 12 | 14900",
+        "| EXTREME GU1601PS | 1208 | 1510 | 1329 | 1661 | 4012-46TAG2A | 12 | 14970"
       ]
     },
     {
@@ -6109,6 +6022,29 @@
         "| APOLLO GU400IS | 307 | 384 | 338 | 423 | CURSOR13TE2A | 6 | 4500",
         "| APOLLO GU450IS | 336 | 420 | 372 | 465 | CURSOR13TE3A | 6 | 4690",
         "| ORION GU700IS | 492 | 615 | 543 | 679 | CURSOR16TE1W | 6 | 6350"
+      ]
+    },
+    {
+      "n": 5002,
+      "title": "Catalog GENMAC_CG60Hz-Industrial — khối 7: C Motor CUMMINS (60Hz)",
+      "header": [
+        "| MODEL | PRP kW | PRP kVA | LTP kW | LTP kVA | ENGINE model | cylinders | Kg"
+      ],
+      "rows": [
+        "| ZEUS GU1001CO | 727 | 909 | 800 | 1000 | QSK23G3 | 6 | 3770",
+        "| ZEUS GU1601CO | 1135 | 1419 | 1280 | 1600 | KTA50G3 | 16 | 11200"
+      ]
+    },
+    {
+      "n": 5002,
+      "title": "Catalog GENMAC_CG60Hz-Industrial — khối 8: C Motor CUMMINS (60Hz)",
+      "header": [
+        "| MODEL | PRP kW | PRP kVA | LTP kW | LTP kVA | ENGINE model | cylinders | Kg"
+      ],
+      "rows": [
+        "| EXTREME GU1001CS | 727 | 909 | 800 | 1000 | QSK23G3 | 6 | 9600",
+        "| EXTREME GU1311CS | 910 | 1138 | 1000 | 1250 | KTA38G14 | 12 | 12540",
+        "| EXTREME GU1601CS | 1135 | 1419 | 1280 | 1600 | KTA50G3 | 16 | 14870"
       ]
     },
     {

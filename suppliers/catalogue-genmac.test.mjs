@@ -1,6 +1,7 @@
 // node --test suppliers/catalogue-genmac.test.mjs — genmac (catalogue-5-ncc, 15/12/2026): hai catalogue "Industrial" (50 Hz 01-2026,
 // 60 Hz 1-2024) đọc từ chữ đã lưu bằng `pairs` của catalog-text.mjs (mỗi model hai dòng cố định), n5001 / n5002; 97 bảng Tìm NCC
 // n2003–2156 cùng URL 50 Hz mà bản mới chứa trọn (cùng tổ máy + động cơ + tần số, mọi số cũ giống) bị thay, 57 bảng còn lại giữ.
+// genmac-tiep (Khoa 16/12/2026): dòng chấm hàng nghìn ≥ 1000 kVA đọc theo danh sách GM_THOUSANDS, thay nốt 8 bảng cũ (còn 49).
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -25,8 +26,10 @@ test("genmac: bảng lưu = bộ đọc đọc lại chữ PDF đã lưu; 97 b�
     assert.deepEqual(S.specTables.filter((t) => t.n === n).map((t) => [t.title, t.header, t.rows]), tables.map((t) => [t.title, t.header, t.rows]));
     assert.ok(decodeURIComponent(S.sources.find((s) => s.n === n).url).endsWith(`/${FILES[n]}.pdf`));
   }
-  assert.deepEqual([5001, 5002].map((n) => S.specTables.filter((t) => t.n === n).reduce((a, t) => a + t.rows.length, 0)), [232, 140]);
-  assert.equal(S.specTables.filter((t) => t.n >= 2003 && t.n < 5000).length, 57);
+  assert.deepEqual([5001, 5002].map((n) => S.specTables.filter((t) => t.n === n).reduce((a, t) => a + t.rows.length, 0)), [260, 151]);
+  // genmac-tiep: 8 bảng cũ của máy ≥ 1000 kVA (nay đọc nhờ GM_THOUSANDS) bị thay nốt; 49 còn lại là máy bộ đọc bỏ vì lý do khác
+  assert.equal(S.specTables.filter((t) => t.n >= 2003 && t.n < 5000).length, 49);
+  for (const n of [2031, 2032, 2120, 2121, 2122, 2123, 2126, 2135]) assert.ok(!S.sources.some((s) => s.n === n), `n${n}`);
   // bảng cũ còn lại: không bản ghi nào trùng tổ máy + động cơ + tần số với bản ghi catalogue (bộ đọc mới bỏ dòng đó)
   const key = (o) => [C.keyOf(o.genset || ""), C.keyOf(o.model), o.freq].join("|");
   const neu = new Set(recs.filter((o) => o.n >= 5001).map(key));
@@ -50,14 +53,40 @@ test("genmac: bản ghi theo đúng ô của đúng model (50 Hz LTP / PRP kVA; 
 test("genmac: dòng không đủ chắc bị bỏ, không ghép / không đổi số", () => {
   const a = read(5001), b = read(5002);
   const why = (d, start) => d.dropped.find((x) => x.line.startsWith(start))?.why;
-  assert.match(why(a, "| EXTREME G1000PS |"), /dòng model 5 ô \/ không đúng dạng cột/); // "1.125" dấu chấm hàng nghìn
-  assert.match(why(b, "| ZEUS RGU1101PO |"), /dòng model 6 ô \/ không đúng dạng cột/); // "1.098" không đọc thành 1,098 kVA
+  assert.match(why(b, "| ZEUS | GU13011CO |"), /số trong model ZEUS GU13011CO không khớp công suất/); // ngoại lệ chấm nghìn vẫn qua `fits`
   assert.match(why(a, "| EXPERT | G250VO |"), /dòng model 6 ô/); // model gãy hai ô
   assert.match(why(a, "| PLATINUM G800DSS 860 |"), /dòng model 4 ô/); // model dính số
   assert.match(why(b, "| BETA-GAS GU40GO |"), /dòng model 10 ô/);
   assert.match(why(b, "| ALPHA-AIR GU50DO |"), /không có đủ tiêu đề cột \(\| PRP \| PRP\)/); // chữ tiêu đề "| RP | PRP"
-  for (const g of ["EXTREME G1000PS", "ZEUS RGU1101PO", "EXPERT G250VO", "ALPHA-AIR GU50DO"]) assert.equal(recs.filter((o) => o.n >= 5001 && o.genset === g).length, 0, g);
+  for (const g of ["ZEUS GU13011CO", "EXPERT G250VO", "ALPHA-AIR GU50DO"]) assert.equal(recs.filter((o) => o.n >= 5001 && o.genset === g).length, 0, g);
   // chỉ ô có tiêu đề bộ đọc hiểu: không ô "cm3", "l", "h", mã tủ "QFIA-G4500" (không thành bộ điều khiển)
   assert.deepEqual([...new Set(recs.filter((o) => o.n >= 5001).flatMap((o) => o.specs.map((x) => x.key)))].sort(), ["cyl", "speed", "weight"]);
   assert.equal(recs.filter((o) => o.n >= 5001 && o.kind !== "engine").length, 0);
+});
+
+test("genmac GM_THOUSANDS (Khoa 16/12/2026): mỗi mục là dòng nguyên văn của chữ PDF; dòng ghi chỉ bỏ chấm nghìn / tách ô gộp / nối model / thêm n.a.", async () => {
+  const { GM_THOUSANDS } = await import("./catalog-text.mjs");
+  const TH = /^\d{1,3}\.\d{3}$/;
+  let total = 0;
+  for (const [n, file] of Object.entries(FILES)) {
+    const lines = pdfText(n).split(/\r?\n/).map((l) => l.trim());
+    for (const e of GM_THOUSANDS[file]) {
+      total++;
+      const src = e.slice(0, -1), at = lines.indexOf(src[0]);
+      assert.ok(at >= 0 && src.every((l, j) => lines[at + j] === l), `nguyên văn: ${src[0]}`);
+      // ô in theo thứ tự (n.a. trơn của dòng không "|"), rồi biến đổi cho phép, phải ra đúng dòng ghi
+      let cells = src.flatMap((l) => (l.startsWith("|") ? l.replace(/^\|/, "").split("|").map((c) => c.trim()) : [l]));
+      if (!/\d/.test(cells[0])) cells = [`${cells[0]} ${cells[1]}`, ...cells.slice(2)];
+      cells = cells.flatMap((c) => (/^(\d{1,3}(\.\d{3})?|\d{4}) (\d{1,3}(\.\d{3})?|[Dd]iesel)$/.test(c) ? c.split(" ") : [c])).map((c) => (TH.test(c) ? c.replace(".", "") : c));
+      assert.equal(`| ${cells.join(" | ")}`, e[e.length - 1]);
+      assert.ok(src.some((l) => /\b\d{1,3}\.\d{3}\b/.test(l)), "mục phải có ô chấm nghìn");
+    }
+  }
+  assert.equal(total, 40);
+  // số đọc: ZEUS G1000PO LTP 1125 / PRP 1035 kVA; ZEUS RGU1101PO LTP 878 kW / 1098 kVA; ZEUS G2500BO không kg (n.a.)
+  const one = (g) => recs.filter((o) => o.n >= 5001 && o.genset === g);
+  assert.deepEqual(one("ZEUS G1000PO").map((o) => [o.model, o.power]), [["4008-TAG2A", { standby: { kVA: 1125 }, prime: { kVA: 1035 } }]]);
+  assert.deepEqual(one("ZEUS RGU1101PO").map((o) => [o.model, o.power]), [["4008-TAG2", { prime: { kW: 796, kVA: 995 }, standby: { kW: 878, kVA: 1098 } }]]);
+  assert.deepEqual(one("ZEUS GU1001CO").map((o) => [o.model, o.freq]), [["QSK23G3", 60]]);
+  assert.deepEqual(one("ZEUS G2500BO").map((o) => o.specs.map((x) => x.key)), [["speed", "cyl"]]);
 });

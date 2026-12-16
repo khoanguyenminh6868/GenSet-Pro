@@ -271,13 +271,67 @@ function readLead(spec, text, base) {
 // (the gas pages' "GPL" / "Gas" rows are left out, listed).
 // "gmPow": a power cell; "1.125" / "1.098" (a dot and three digits: the PDF's thousands, ≥ 1000 kVA, "ZEUS RGU1101PO | 796 | 995 |
 // 878 | 1.098") is not read as a figure (1.098 kVA beside 878 kW passes `fits` and would read wrong): the row is left out,
-// listed; no figure is changed.
+// listed; no figure is changed. Only the rows of GM_THOUSANDS below (each listed word for word) are read, as Khoa decided.
 SHAPES.gmPow = (c) => NUM.test(c) && !/^\d{1,3}\.\d{3}$/.test(c);
 const GM_FIRST50 = ["model", "gmPow", "gmPow", "code", "num"], GM_FIRST60 = ["model", "gmPow", "gmPow", "gmPow", "gmPow", "code"];
 const GM_SECOND = ["diesel", "num", "num", "num", "num", "code", "num", "num", "num", "num"];
 const GM_LEGEND = /^\| [A-Z]{1,2} \| Motore? [A-Z][A-Z ]*[A-Z]$/;
 SHAPES.diesel = (c) => /^diesel$/i.test(c);
 const GM_MODEL = /^[A-Z]+(-[A-Z]+)? R?GU?\d+[A-Z]+(-[A-Z0-9]+)?\*?$/, GM_FUEL = /^(diesel|gas|gpl|gpl-lpg)$/i;
+// Ngoại lệ TƯỜNG MINH (genmac-tiep, Khoa 16/12/2026, cau-hoi catalogue-5-ncc C1): các dòng ≥ 1000 kVA in số bằng dấu chấm hàng
+// nghìn kiểu Ý ("1.125" = 1125 kVA). CHỈ đúng các dòng này của hai catalogue genmac, liệt kê nguyên văn (mọi dòng của mục, theo thứ
+// tự trang: dòng model, dòng diesel, có khi dòng "n.a." của các ô kích thước / kg ngay dưới); phần tử cuối là dòng ghi vào bảng:
+// từng ô như in, chỉ (1) bỏ dấu chấm của ô "d.ddd", (2) tách ô gộp hai số ("1.002 1.253" = PRP kW + PRP kVA, "1500 diesel" =
+// RPM + nhiên liệu), (3) nối model gãy hai ô ("ZEUS | GU1001CO"), (4) đưa ô "n.a." của dòng ngay dưới vào cuối (không là số: không
+// đọc). Không nới `gmPow` / NUM chung: dòng khác có "d.ddd" vẫn bị bỏ. Chữ trang đổi (một dòng khác một ký tự) → mục không áp, dòng
+// bị bỏ như trước. Dòng vẫn qua mọi phép kiểm khác (dạng ô, số trong model khớp công suất: "GU13011CO" bị bỏ). Test
+// `catalogue-genmac.test.mjs` kiểm (1)–(4).
+export const GM_THOUSANDS = {
+  "GENMAC_CG50Hz-Industrial": [
+    ["| ZEUS G1000PO | 1.125 | 1.035 | 4008-TAG2A | 1500", "| diesel | 8 | 30560 | 400 | 3 | QTVA-7320 | 4900 | 2100 | 2300 | 8020", "| ZEUS G1000PO | 1125 | 1035 | 4008-TAG2A | 1500 | diesel | 8 | 30560 | 400 | 3 | QTVA-7320 | 4900 | 2100 | 2300 | 8020"],
+    ["| ZEUS G1150PO | 1.250 | 1.130 | 4008-30TAG3 | 1500", "| diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 4810 | 2200 | 2100 | 8500", "| ZEUS G1150PO | 1250 | 1130 | 4008-30TAG3 | 1500 | diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 4810 | 2200 | 2100 | 8500"],
+    ["| ZEUS G1260PO | 1.350 | 1.253 | 4012-46TWG2A | 1500", "| diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 5300 | 2050 | 2400 | 10500", "| ZEUS G1260PO | 1350 | 1253 | 4012-46TWG2A | 1500 | diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 5300 | 2050 | 2400 | 10500"],
+    ["| ZEUS G1500PO | 1.656 | 1.505 | 4012-46TAG2A | 1500", "| diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 5300 | 2100 | 2400 | 12150", "| ZEUS G1500PO | 1656 | 1505 | 4012-46TAG2A | 1500 | diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 5300 | 2100 | 2400 | 12150"],
+    ["| ZEUS G1700PO | 1.875 | 1.705 | 4012-46TAG3A | 1500", "| diesel | 12 | 45840 | 400 | 1 | QTV2A-7320 | 5300 | 2200 | 2400 | 12700", "| ZEUS G1700PO | 1875 | 1705 | 4012-46TAG3A | 1500 | diesel | 12 | 45840 | 400 | 1 | QTV2A-7320 | 5300 | 2200 | 2400 | 12700"],
+    ["| ZEUS G2000PO | 2.250 | 2.000 | 4016-61TRG2 | 1500", "| diesel | 16 | 61120 | 400 | 1 | QTV2A-7320 | 6050 | 2150 | 2550 | 13920", "| ZEUS G2000PO | 2250 | 2000 | 4016-61TRG2 | 1500 | diesel | 16 | 61120 | 400 | 1 | QTV2A-7320 | 6050 | 2150 | 2550 | 13920"],
+    ["| ZEUS G2250PO | 2.500 | 2.250 | 4016-61TRG3 | 1500", "| diesel | 16 | 61120 | 400 | 1 | QTV2A-7320 | 6400 | 2150 | 2550 | 16220", "| ZEUS G2250PO | 2500 | 2250 | 4016-61TRG3 | 1500 | diesel | 16 | 61120 | 400 | 1 | QTV2A-7320 | 6400 | 2150 | 2550 | 16220"],
+    ["| EXTREME G1000PS | 1.125 | 1.035 | 4008-TAG2A | 1500", "| diesel | 8 | 30560 | 400 | 3 | QTVA-7320 | 8600 | 2200 | 3200 | 11450", "| EXTREME G1000PS | 1125 | 1035 | 4008-TAG2A | 1500 | diesel | 8 | 30560 | 400 | 3 | QTVA-7320 | 8600 | 2200 | 3200 | 11450"],
+    ["| EXTREME G1150PS | 1.250 | 1.130 | 4008-30TAG3 | 1500", "| diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14100", "| EXTREME G1150PS | 1250 | 1130 | 4008-30TAG3 | 1500 | diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14100"],
+    ["| EXTREME G1260PS | 1.350 | 1.253 | 4012-46TWG2A | 1500", "| diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14100", "| EXTREME G1260PS | 1350 | 1253 | 4012-46TWG2A | 1500 | diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14100"],
+    ["| EXTREME G1500PS | 1.656 | 1.505 | 4012-46TAG2A | 1500", "| diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 9380 | 2200 | 3400 | 14050", "| EXTREME G1500PS | 1656 | 1505 | 4012-46TAG2A | 1500 | diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 9380 | 2200 | 3400 | 14050"],
+    ["| EXTREME G1700PS | 1.875 | 1.705 | 4012-46TAG3A | 1500", "| diesel | 12 | 45840 | 400 | 1 | QTV2A-7320 | 9380 | 2900 | 3550 | 15500", "| EXTREME G1700PS | 1875 | 1705 | 4012-46TAG3A | 1500 | diesel | 12 | 45840 | 400 | 1 | QTV2A-7320 | 9380 | 2900 | 3550 | 15500"],
+    ["| ZEUS G1010CO | 1.100 | 1.000 | KTA38G14 | 1500 diesel | 12 | 37800 | 400 | 2 | QTVA-7320 | 5000 | 2200 | 2400 | 9000", "| ZEUS G1010CO | 1100 | 1000 | KTA38G14 | 1500 | diesel | 12 | 37800 | 400 | 2 | QTVA-7320 | 5000 | 2200 | 2400 | 9000"],
+    ["| ZEUS G1250CO | 1.350 | 1.260 | KTA50G3 | 1500 diesel | 16 | 50300 | 400 | 2 | QTV2A-7320 | 5500 | 2200 | 2400 | 11200", "| ZEUS G1250CO | 1350 | 1260 | KTA50G3 | 1500 | diesel | 16 | 50300 | 400 | 2 | QTV2A-7320 | 5500 | 2200 | 2400 | 11200"],
+    ["| EXTREME G1010CS | 1.100 | 1.000 | KTA38G14 | 1500", "| diesel | 12 | 37800 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 12300", "| EXTREME G1010CS | 1100 | 1000 | KTA38G14 | 1500 | diesel | 12 | 37800 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 12300"],
+    ["| EXTREME G1250CS | 1.350 | 1.260 | KTA50G3 | 1500", "| diesel | 16 | 50300 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14870", "| EXTREME G1250CS | 1350 | 1260 | KTA50G3 | 1500 | diesel | 16 | 50300 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14870"],
+    ["| ZEUS G1000BO | 1.100 | 1.000 | 12M26G1100/5 | 1500", "| diesel | 12 | 3180 | 400 | 3 | QTVA-7320 | 4100 | 2100 | 2000 | 6500", "| ZEUS G1000BO | 1100 | 1000 | 12M26G1100/5 | 1500 | diesel | 12 | 3180 | 400 | 3 | QTVA-7320 | 4100 | 2100 | 2000 | 6500"],
+    ["| ZEUS G1150BO | 1.250 | 1.150 | 12M33G1250/5 | 1500", "| diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2530 | 9000", "| ZEUS G1150BO | 1250 | 1150 | 12M33G1250/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2530 | 9000"],
+    ["| ZEUS G1250BO | 1.350 | 1.250 | 12M33G1400/5 | 1500", "| diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2530 | 9100", "| ZEUS G1250BO | 1350 | 1250 | 12M33G1400/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2530 | 9100"],
+    ["| ZEUS G1500BO | 1.650 | 1.500 | 12M33G1650/5 | 1500", "| diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2530 | 9300", "| ZEUS G1500BO | 1650 | 1500 | 12M33G1650/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2530 | 9300"],
+    ["| ZEUS G1700BO | 1.900 | 1.750 | 16M33G1900/5 | 1500", "| diesel | 16 | 5230 | 400 | 2 | QTVA-7320 | 5400 | 2220 | 2700", "n.a.", "| ZEUS G1700BO | 1900 | 1750 | 16M33G1900/5 | 1500 | diesel | 16 | 5230 | 400 | 2 | QTVA-7320 | 5400 | 2220 | 2700 | n.a."],
+    ["| ZEUS G2000BO | 2.250 | 2.080 | 20M33G2250/5 | 1500", "| diesel | 20 | 6540 | 400 | 1 | QTVA-7320 | 5400 | 2220 | 2700 | 15930", "| ZEUS G2000BO | 2250 | 2080 | 20M33G2250/5 | 1500 | diesel | 20 | 6540 | 400 | 1 | QTVA-7320 | 5400 | 2220 | 2700 | 15930"],
+    ["| ZEUS G2500BO | 2.750 | 2.500 | 12M55G2750/5 | 1500", "| diesel | 12 | 6565 | 400 | 1 | QTVA-7320", "| n.a. | n.a. | n.a. | n.a.", "| ZEUS G2500BO | 2750 | 2500 | 12M55G2750/5 | 1500 | diesel | 12 | 6565 | 400 | 1 | QTVA-7320 | n.a. | n.a. | n.a. | n.a."],
+    ["| PLATINUM G1000BS | 1.100 | 1.000 | 12M26G1100/5 | 1500", "| diesel | 12 | 3180 | 400 | 3 | QTVA-7320 | 5800 | 1940 | 2550 | 8800", "| PLATINUM G1000BS | 1100 | 1000 | 12M26G1100/5 | 1500 | diesel | 12 | 3180 | 400 | 3 | QTVA-7320 | 5800 | 1940 | 2550 | 8800"],
+    ["| EXTREME G1150BS | 1.250 | 1.150 | 12M33G1250/5 | 1500", "| diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14000", "| EXTREME G1150BS | 1250 | 1150 | 12M33G1250/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14000"],
+    ["| EXTREME G1250BS | 1.350 | 1.250 | 12M33G1400/5 | 1500", "| diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14000", "| EXTREME G1250BS | 1350 | 1250 | 12M33G1400/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14000"],
+    ["| EXTREME G1500BS | 1.650 | 1.500 | 12M33G1650/5 | 1500", "| diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14500", "| EXTREME G1500BS | 1650 | 1500 | 12M33G1650/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14500"],
+    ["| EXPERT G900DSO | 1.000 | 910 | DP222CC | 1500 diesel | 12 | 21927 | 900 | 7 | QTVA-7320 | 3640 | 1700 | 2440 | 5500", "| EXPERT G900DSO | 1000 | 910 | DP222CC | 1500 | diesel | 12 | 21927 | 900 | 7 | QTVA-7320 | 3640 | 1700 | 2440 | 5500"],
+  ],
+  "GENMAC_CG60Hz-Industrial": [
+    ["| ZEUS RGU1101PO | 796 | 995 | 878 | 1.098 | 4008-TAG2", "| Diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2300 | 8000", "| ZEUS RGU1101PO | 796 | 995 | 878 | 1098 | 4008-TAG2 | Diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2300 | 8000"],
+    ["| ZEUS RGU1301PO | 1.002 1.253 | 1.108 1.385 | 4012-46TWG2A", "| Diesel | 12 | 45480 | 400 | 2 | QTV2A-7320 | 5300 | 2050 | 2400 | 10290", "| ZEUS RGU1301PO | 1002 | 1253 | 1108 | 1385 | 4012-46TWG2A | Diesel | 12 | 45480 | 400 | 2 | QTV2A-7320 | 5300 | 2050 | 2400 | 10290"],
+    ["| ZEUS GU1601PO | 1.208 1.510 | 1.329 1.661 | 4012-46TAG2A", "| Diesel | 12 | 45480 | 400 | 2 | QTV2A-7320 | 5230 | 2030 | 2352 | 12000", "| ZEUS GU1601PO | 1208 | 1510 | 1329 | 1661 | 4012-46TAG2A | Diesel | 12 | 45480 | 400 | 2 | QTV2A-7320 | 5230 | 2030 | 2352 | 12000"],
+    ["| EXTREME GU1101PS | 796 | 995 | 878 | 1.098 | 4008-TAG2", "| Diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3200 | 11450", "| EXTREME GU1101PS | 796 | 995 | 878 | 1098 | 4008-TAG2 | Diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3200 | 11450"],
+    ["| EXTREME RGU1301PS | 1.002 1.253 | 1.108 1.385 | 4012-46TWG2A", "| Diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 9380 | 2900 | 3550 | 14900", "| EXTREME RGU1301PS | 1002 | 1253 | 1108 | 1385 | 4012-46TWG2A | Diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 9380 | 2900 | 3550 | 14900"],
+    ["| EXTREME GU1601PS | 1.208 1.510 | 1.329 1.661 | 4012-46TAG2A", "| Diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 9380 | 2900 | 3550 | 14970", "| EXTREME GU1601PS | 1208 | 1510 | 1329 | 1661 | 4012-46TAG2A | Diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 9380 | 2900 | 3550 | 14970"],
+    ["| ZEUS | GU1001CO | 727 | 909 | 800 | 1.000 | QSK23G3", "| Diesel | 6 | 23100 | 400 | 3 | QTVA-7320 | 4500 | 2200 | 2400 | 3770", "| ZEUS GU1001CO | 727 | 909 | 800 | 1000 | QSK23G3 | Diesel | 6 | 23100 | 400 | 3 | QTVA-7320 | 4500 | 2200 | 2400 | 3770"],
+    ["| ZEUS | GU13011CO | 910 | 1.138 | 1.000 1.250 | KTA38G14", "| Diesel | 12 | 37800 | 400 | 2 | QTV2A-7320 | 5000 | 2200 | 2400 | 9000", "| ZEUS GU13011CO | 910 | 1138 | 1000 | 1250 | KTA38G14 | Diesel | 12 | 37800 | 400 | 2 | QTV2A-7320 | 5000 | 2200 | 2400 | 9000"],
+    ["| ZEUS | GU1601CO | 1.135 1.419 | 1.280 1.600 | KTA50G3", "| Diesel | 16 | 50000 | 400 | 2 | QTV2A-7320 | 5500 | 2200 | 2400 | 11200", "| ZEUS GU1601CO | 1135 | 1419 | 1280 | 1600 | KTA50G3 | Diesel | 16 | 50000 | 400 | 2 | QTV2A-7320 | 5500 | 2200 | 2400 | 11200"],
+    ["| EXTREME | GU1001CS | 727 | 909 | 800 | 1.000 | QSK23G3", "| Diesel | 6 | 23100 | 400 | 3 | QTVA-7320 | 5700 | 2200 | 3400 | 9600", "| EXTREME GU1001CS | 727 | 909 | 800 | 1000 | QSK23G3 | Diesel | 6 | 23100 | 400 | 3 | QTVA-7320 | 5700 | 2200 | 3400 | 9600"],
+    ["| EXTREME | GU1311CS | 910 | 1.138 | 1.000 1.250 | KTA38G14", "| Diesel | 12 | 37800 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 12540", "| EXTREME GU1311CS | 910 | 1138 | 1000 | 1250 | KTA38G14 | Diesel | 12 | 37800 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 12540"],
+    ["| EXTREME | GU1601CS | 1.135 1.419 | 1.280 1.600 | KTA50G3", "| Diesel | 16 | 50000 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14870", "| EXTREME GU1601CS | 1135 | 1419 | 1280 | 1600 | KTA50G3 | Diesel | 16 | 50000 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14870"],
+  ],
+};
 CATALOG_TEXT.genmac = [
   { file: "GENMAC_CG50Hz-Industrial", model: GM_MODEL, known: false,
     pairs: { freq: 50, first: GM_FIRST50, second: GM_SECOND, keep: [0, 1, 2, 3, 4, 6, 14], power: [1, 2],
@@ -292,8 +346,22 @@ function readPairs(spec, text, base) {
   const p = spec.pairs, lines = text.split(/\r?\n/).map((l) => l.trim());
   const ok = (cells, shape) => cells.length === shape.length && cells.every((c, i) => SHAPES[shape[i]](c, spec));
   const dropped = [], blocks = [];
+  // GM_THOUSANDS: a listed entry whose lines stand word for word from line i on is one row (its written cells); "n.a." (from the
+  // line under it, listed) passes the figure shape of the size / kg cells only, and is not read (no figure)
+  const listed = GM_THOUSANDS[spec.file] || [];
+  const naOk = (cells, shape) => cells.length === shape.length && cells.every((c, i) => SHAPES[shape[i]](c, spec) || (c === "n.a." && i >= 6 && shape[i] === "num"));
   let cur = null;
   for (let i = 0; i < lines.length; i++) {
+    const hit = listed.find((x) => x.slice(0, -1).every((l, j) => lines[i + j] === l));
+    if (hit) {
+      const c = cellsOf(hit[hit.length - 1]), a = c.slice(0, p.first.length), b = c.slice(p.first.length);
+      const why = !ok(a, p.first) ? `dòng model (ngoại lệ chấm nghìn) không đúng dạng cột` : !naOk(b, p.second) ? `dòng sau (ngoại lệ chấm nghìn) không đúng dạng cột` : null;
+      if (!cur || cur.end !== i) blocks.push((cur = { start: i, end: i, rows: [] }));
+      cur.rows.push({ cells: c, line: hit.slice(0, -1).join(" ⏎ "), why, listed: true });
+      cur.end = i + hit.length - 1;
+      i += hit.length - 2;
+      continue;
+    }
     const a = lines[i].startsWith("|") ? cellsOf(lines[i]) : [];
     const b = (lines[i + 1] || "").startsWith("|") ? cellsOf(lines[i + 1]) : [];
     // a model line, or any line right above a fuel line ("| EXPERT | G250VO | …", "| MINICAGE | RGU10000KEO | …"): listed when not read
