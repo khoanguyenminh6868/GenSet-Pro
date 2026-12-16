@@ -1,5 +1,5 @@
 - 2026-12-16 ~07:30 UTC: XONG việc C3 tecgen-to-sot (tờ một tổ máy tecgen-fujian vào modelFacts).
-- PR NHÁP #1814, nhánh `tecgen-to-sot`, đầu nhánh 979bc547409c2bb905115285937fe00264bea197 (base main 1b9a48616). Không merge.
+- PR NHÁP #1814, nhánh `tecgen-to-sot`, đầu nhánh 710b42520e03c665eeef8c00c538fbde6853c345 (16/12: gộp origin/main, xung đột chỉ ở suppliers/CLAUDE.md, gộp tay giữ cả bullet mecca-n5001 của main và bullet tecgen-to-sot; sau gộp tecgen-to-sot + regress-config + check-idempotent + config-one-source + doc-to-dong-co + spec-readers xanh 38/38; GitHub báo MERGEABLE). Trước gộp: 979bc547409c2bb905115285937fe00264bea197. Không merge, điều phối merge.
 - Số chính: 465 tờ / 1.238 dòng nguồn; modelFacts mất 0, thêm 1.036 fact (× 2 với stdKeys); 49 mâu thuẫn tecgen giữ cả hai (cần xác nhận).
 - Kiểm: bản chuẩn 0 doc đổi, spec-diff 0 khác, test liên quan xanh trên máy; CI test-suppliers xanh trên 979bc547 (run 49742588819).
 - Chờ: điều phối đo top 30 trên cloud (PR đụng modelFacts).

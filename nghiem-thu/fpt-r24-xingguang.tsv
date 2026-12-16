@@ -1,0 +1,179 @@
+phan	khoa	key	value	rpm	rating	ncc	n	dong
+modelFacts-them	engine:CURSOR16TE1W	cyl	6L			fpt-industrial	1003	| CURSOR 16 | CURSOR16TE1W | 15.9 | 6L/TAA | ECR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%
+modelFacts-them	engine:CURSOR16TE1W	disp	15.9			fpt-industrial	1003	| CURSOR 16 | CURSOR16TE1W | 15.9 | 6L/TAA | ECR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%
+modelFacts-them	engine:CURSOR16TE1W	engPrime	505	1500		fpt-industrial	1003	| CURSOR 16 | CURSOR16TE1W | 15.9 | 6L/TAA | ECR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%
+modelFacts-them	engine:CURSOR16TE1W	engPrime	523	1800		fpt-industrial	1003	| CURSOR 16 | CURSOR16TE1W | 15.9 | 6L/TAA | ECR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%
+modelFacts-them	engine:CURSOR16TE1W	engStandby	557	1500		fpt-industrial	1003	| CURSOR 16 | CURSOR16TE1W | 15.9 | 6L/TAA | ECR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%
+modelFacts-them	engine:CURSOR16TE1W	engStandby	578	1800		fpt-industrial	1003	| CURSOR 16 | CURSOR16TE1W | 15.9 | 6L/TAA | ECR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%
+modelFacts-them	engine:CURSOR87TE4	cyl	6L			fpt-industrial	1003	| CURSOR 9 | CURSOR87TE4 | 8.7 | 6L/TAA | ECR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%
+modelFacts-them	engine:CURSOR87TE4	disp	8.7			fpt-industrial	1003	| CURSOR 9 | CURSOR87TE4 | 8.7 | 6L/TAA | ECR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%
+modelFacts-them	engine:CURSOR87TE4	engPrime	275	1500		fpt-industrial	1003	| CURSOR 9 | CURSOR87TE4 | 8.7 | 6L/TAA | ECR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%
+modelFacts-them	engine:CURSOR87TE4	engPrime	306	1800		fpt-industrial	1003	| CURSOR 9 | CURSOR87TE4 | 8.7 | 6L/TAA | ECR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%
+modelFacts-them	engine:CURSOR87TE4	engStandby	299	1500		fpt-industrial	1003	| CURSOR 9 | CURSOR87TE4 | 8.7 | 6L/TAA | ECR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%
+modelFacts-them	engine:CURSOR87TE4	engStandby	333	1800		fpt-industrial	1003	| CURSOR 9 | CURSOR87TE4 | 8.7 | 6L/TAA | ECR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%
+modelFacts-them	engine:NEF45TM2AA96	cyl	4L			fpt-industrial	1003	| N45 | NEF45TM2A.A96 | 4.5 | 4L/TAA | M | 96 | 89 | 111 | 88 | 81 | 101 | 107 | 99 | 123 | 98 | 90 | 112 | 92%
+modelFacts-them	engine:NEF45TM2AA96	disp	4.5			fpt-industrial	1003	| N45 | NEF45TM2A.A96 | 4.5 | 4L/TAA | M | 96 | 89 | 111 | 88 | 81 | 101 | 107 | 99 | 123 | 98 | 90 | 112 | 92%
+modelFacts-them	engine:NEF45TM2AA96	engPrime	88	1500		fpt-industrial	1003	| N45 | NEF45TM2A.A96 | 4.5 | 4L/TAA | M | 96 | 89 | 111 | 88 | 81 | 101 | 107 | 99 | 123 | 98 | 90 | 112 | 92%
+modelFacts-them	engine:NEF45TM2AA96	engPrime	98	1800		fpt-industrial	1003	| N45 | NEF45TM2A.A96 | 4.5 | 4L/TAA | M | 96 | 89 | 111 | 88 | 81 | 101 | 107 | 99 | 123 | 98 | 90 | 112 | 92%
+modelFacts-them	engine:NEF45TM2AA96	engStandby	107	1800		fpt-industrial	1003	| N45 | NEF45TM2A.A96 | 4.5 | 4L/TAA | M | 96 | 89 | 111 | 88 | 81 | 101 | 107 | 99 | 123 | 98 | 90 | 112 | 92%
+modelFacts-them	engine:NEF45TM2AA96	engStandby	96	1500		fpt-industrial	1003	| N45 | NEF45TM2A.A96 | 4.5 | 4L/TAA | M | 96 | 89 | 111 | 88 | 81 | 101 | 107 | 99 | 123 | 98 | 90 | 112 | 92%
+modelFacts-them	engine:NEF45TM3A120	cyl	4L			fpt-industrial	1003	| N45 | NEF45TM3.A120 | 4.5 | 4L/TAA | M | 118 | 109 | 136 | 107 | 98 | 123 | - | - | - | - | - | - | 92%
+modelFacts-them	engine:NEF45TM3A120	disp	4.5			fpt-industrial	1003	| N45 | NEF45TM3.A120 | 4.5 | 4L/TAA | M | 118 | 109 | 136 | 107 | 98 | 123 | - | - | - | - | - | - | 92%
+modelFacts-them	engine:NEF45TM3A120	engPrime	107	1500		fpt-industrial	1003	| N45 | NEF45TM3.A120 | 4.5 | 4L/TAA | M | 118 | 109 | 136 | 107 | 98 | 123 | - | - | - | - | - | - | 92%
+modelFacts-them	engine:NEF45TM3A120	engStandby	118	1500		fpt-industrial	1003	| N45 | NEF45TM3.A120 | 4.5 | 4L/TAA | M | 118 | 109 | 136 | 107 | 98 | 123 | - | - | - | - | - | - | 92%
+modelFacts-them	engine:NEF67SM1A125	cyl	6L			fpt-industrial	1003	| N67 | NEF67SM1.A125 | 6.7 | 6L/TC | M | 121 | 111 | 139 | 110 | 101 | 127 | - | - | - | - | - | - | 92%
+modelFacts-them	engine:NEF67SM1A125	disp	6.7			fpt-industrial	1003	| N67 | NEF67SM1.A125 | 6.7 | 6L/TC | M | 121 | 111 | 139 | 110 | 101 | 127 | - | - | - | - | - | - | 92%
+modelFacts-them	engine:NEF67SM1A125	engPrime	110	1500		fpt-industrial	1003	| N67 | NEF67SM1.A125 | 6.7 | 6L/TC | M | 121 | 111 | 139 | 110 | 101 | 127 | - | - | - | - | - | - | 92%
+modelFacts-them	engine:NEF67SM1A125	engStandby	121	1500		fpt-industrial	1003	| N67 | NEF67SM1.A125 | 6.7 | 6L/TC | M | 121 | 111 | 139 | 110 | 101 | 127 | - | - | - | - | - | - | 92%
+modelFacts-them	engine:NEF67TE8PA263	cyl	6L			fpt-industrial	1003	| N67 | NEF67TE8P.A263 | 6.7 | 6L/TAA | ECR | 239 | 219 | 274 | 216 | 199 | 248 | 254 | 233 | 292 | 230 | 211 | 264 | 92%
+modelFacts-them	engine:NEF67TE8PA263	disp	6.7			fpt-industrial	1003	| N67 | NEF67TE8P.A263 | 6.7 | 6L/TAA | ECR | 239 | 219 | 274 | 216 | 199 | 248 | 254 | 233 | 292 | 230 | 211 | 264 | 92%
+modelFacts-them	engine:NEF67TE8PA263	engPrime	216	1500		fpt-industrial	1003	| N67 | NEF67TE8P.A263 | 6.7 | 6L/TAA | ECR | 239 | 219 | 274 | 216 | 199 | 248 | 254 | 233 | 292 | 230 | 211 | 264 | 92%
+modelFacts-them	engine:NEF67TE8PA263	engPrime	230	1800		fpt-industrial	1003	| N67 | NEF67TE8P.A263 | 6.7 | 6L/TAA | ECR | 239 | 219 | 274 | 216 | 199 | 248 | 254 | 233 | 292 | 230 | 211 | 264 | 92%
+modelFacts-them	engine:NEF67TE8PA263	engStandby	239	1500		fpt-industrial	1003	| N67 | NEF67TE8P.A263 | 6.7 | 6L/TAA | ECR | 239 | 219 | 274 | 216 | 199 | 248 | 254 | 233 | 292 | 230 | 211 | 264 | 92%
+modelFacts-them	engine:NEF67TE8PA263	engStandby	254	1800		fpt-industrial	1003	| N67 | NEF67TE8P.A263 | 6.7 | 6L/TAA | ECR | 239 | 219 | 274 | 216 | 199 | 248 | 254 | 233 | 292 | 230 | 211 | 264 | 92%
+modelFacts-them	engine:NEF67TM3AA156	cyl	6L			fpt-industrial	1003	| N67 | NEF67TM3A.A156 | 6.7 | 6L/TAA | M | 152 | 140 | 175 | 138 | 127 | 158 | 165 | 152 | 190 | 149 | 137 | 172 | 92%
+modelFacts-them	engine:NEF67TM3AA156	disp	6.7			fpt-industrial	1003	| N67 | NEF67TM3A.A156 | 6.7 | 6L/TAA | M | 152 | 140 | 175 | 138 | 127 | 158 | 165 | 152 | 190 | 149 | 137 | 172 | 92%
+modelFacts-them	engine:NEF67TM3AA156	engPrime	138	1500		fpt-industrial	1003	| N67 | NEF67TM3A.A156 | 6.7 | 6L/TAA | M | 152 | 140 | 175 | 138 | 127 | 158 | 165 | 152 | 190 | 149 | 137 | 172 | 92%
+modelFacts-them	engine:NEF67TM3AA156	engPrime	149	1800		fpt-industrial	1003	| N67 | NEF67TM3A.A156 | 6.7 | 6L/TAA | M | 152 | 140 | 175 | 138 | 127 | 158 | 165 | 152 | 190 | 149 | 137 | 172 | 92%
+modelFacts-them	engine:NEF67TM3AA156	engStandby	152	1500		fpt-industrial	1003	| N67 | NEF67TM3A.A156 | 6.7 | 6L/TAA | M | 152 | 140 | 175 | 138 | 127 | 158 | 165 | 152 | 190 | 149 | 137 | 172 | 92%
+modelFacts-them	engine:NEF67TM3AA156	engStandby	165	1800		fpt-industrial	1003	| N67 | NEF67TM3A.A156 | 6.7 | 6L/TAA | M | 152 | 140 | 175 | 138 | 127 | 158 | 165 | 152 | 190 | 149 | 137 | 172 | 92%
+modelFacts-them	engine:NEF67TM4A170	cyl	6L			fpt-industrial	1003	| N67 | NEF67TM4.A170 | 6.7 | 6L/TAA | M | 165 | 152 | 190 | 150 | 138 | 172 | - | - | - | - | - | - | 92%
+modelFacts-them	engine:NEF67TM4A170	disp	6.7			fpt-industrial	1003	| N67 | NEF67TM4.A170 | 6.7 | 6L/TAA | M | 165 | 152 | 190 | 150 | 138 | 172 | - | - | - | - | - | - | 92%
+modelFacts-them	engine:NEF67TM4A170	engPrime	150	1500		fpt-industrial	1003	| N67 | NEF67TM4.A170 | 6.7 | 6L/TAA | M | 165 | 152 | 190 | 150 | 138 | 172 | - | - | - | - | - | - | 92%
+modelFacts-them	engine:NEF67TM4A170	engStandby	165	1500		fpt-industrial	1003	| N67 | NEF67TM4.A170 | 6.7 | 6L/TAA | M | 165 | 152 | 190 | 150 | 138 | 172 | - | - | - | - | - | - | 92%
+modelFacts-them	engine:NEF67TM7A200	cyl	6L			fpt-industrial	1003	| N67 | NEF67TM7.A200 | 6.7 | 6L/TAA | M | 195 | 179 | 224 | 177 | 163 | 204 | - | - | - | - | - | - | 92%
+modelFacts-them	engine:NEF67TM7A200	disp	6.7			fpt-industrial	1003	| N67 | NEF67TM7.A200 | 6.7 | 6L/TAA | M | 195 | 179 | 224 | 177 | 163 | 204 | - | - | - | - | - | - | 92%
+modelFacts-them	engine:NEF67TM7A200	engPrime	177	1500		fpt-industrial	1003	| N67 | NEF67TM7.A200 | 6.7 | 6L/TAA | M | 195 | 179 | 224 | 177 | 163 | 204 | - | - | - | - | - | - | 92%
+modelFacts-them	engine:NEF67TM7A200	engStandby	195	1500		fpt-industrial	1003	| N67 | NEF67TM7.A200 | 6.7 | 6L/TAA | M | 195 | 179 | 224 | 177 | 163 | 204 | - | - | - | - | - | - | 92%
+modelFacts-them	engine:R24MAFS0123A01	bore	87 x 103			fpt-industrial	1002	| Bore x Stroke [mm] | 87 x 103
+modelFacts-them	engine:R24MAFS0123A01	cyl	4 in line			fpt-industrial	1002	| Number of cylinders / valves | 4 in line / 2 per cyl.
+modelFacts-them	engine:R24MAFS0123A01	disp	2.4			fpt-industrial	1002	| Displacement [L] | 2.4
+modelFacts-them	engine:R24MAFS0123A01	engPrime	22	1500		fpt-industrial	1002	| 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88% | ≤ | 250 | ≤ | 240 | ≤ | 243
+modelFacts-them	engine:R24MAFS0123A01	engPrime	23	1800		fpt-industrial	1002	| 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88% | ≤ | 250 | ≤ | 240 | ≤ | 243
+modelFacts-them	engine:R24MAFS0123A01	engStandby	22	1500		fpt-industrial	1002	| 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88% | ≤ | 250 | ≤ | 240 | ≤ | 243
+modelFacts-them	engine:R24MAFS0123A01	engStandby	23	1800		fpt-industrial	1002	| 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88% | ≤ | 250 | ≤ | 240 | ≤ | 243
+modelFacts-them	engine:R24MANS0123A02	bore	87 x 103			fpt-industrial	1002	| Bore x Stroke [mm] | 87 x 103
+modelFacts-them	engine:R24MANS0123A02	cyl	4 in line			fpt-industrial	1002	| Number of cylinders / valves | 4 in line / 2 per cyl.
+modelFacts-them	engine:R24MANS0123A02	cyl	4L			fpt-industrial	1003	| R24 | R24MANS01.23A02 | 2.4 | 4L/NA | M | 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88%
+modelFacts-them	engine:R24MANS0123A02	disp	2.4			fpt-industrial	1002	| Displacement [L] | 2.4
+modelFacts-them	engine:R24MANS0123A02	disp	2.4			fpt-industrial	1003	| R24 | R24MANS01.23A02 | 2.4 | 4L/NA | M | 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88%
+modelFacts-them	engine:R24MANS0123A02	engPrime	22	1500		fpt-industrial	1002	| 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88% | ≤ | 250 | ≤ | 240 | ≤ | 243
+modelFacts-them	engine:R24MANS0123A02	engPrime	22	1500		fpt-industrial	1003	| R24 | R24MANS01.23A02 | 2.4 | 4L/NA | M | 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88%
+modelFacts-them	engine:R24MANS0123A02	engPrime	23	1800		fpt-industrial	1002	| 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88% | ≤ | 250 | ≤ | 240 | ≤ | 243
+modelFacts-them	engine:R24MANS0123A02	engPrime	23	1800		fpt-industrial	1003	| R24 | R24MANS01.23A02 | 2.4 | 4L/NA | M | 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88%
+modelFacts-them	engine:R24MANS0123A02	engStandby	22	1500		fpt-industrial	1002	| 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88% | ≤ | 250 | ≤ | 240 | ≤ | 243
+modelFacts-them	engine:R24MANS0123A02	engStandby	22	1500		fpt-industrial	1003	| R24 | R24MANS01.23A02 | 2.4 | 4L/NA | M | 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88%
+modelFacts-them	engine:R24MANS0123A02	engStandby	23	1800		fpt-industrial	1002	| 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88% | ≤ | 250 | ≤ | 240 | ≤ | 243
+modelFacts-them	engine:R24MANS0123A02	engStandby	23	1800		fpt-industrial	1003	| R24 | R24MANS01.23A02 | 2.4 | 4L/NA | M | 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88%
+modelFacts-them	engine:R24MSFS0131A01	bore	87 x 103			fpt-industrial	1002	| Bore x Stroke [mm] | 87 x 103
+modelFacts-them	engine:R24MSFS0131A01	cyl	4 in line			fpt-industrial	1002	| Number of cylinders / valves | 4 in line / 2 per cyl.
+modelFacts-them	engine:R24MSFS0131A01	disp	2.4			fpt-industrial	1002	| Displacement [L] | 2.4
+modelFacts-them	engine:R24MSFS0131A01	engPrime	27	1500		fpt-industrial	1002	| 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88% | ≤ | 245 | ≤ | 251 | ≤ | 257
+modelFacts-them	engine:R24MSFS0131A01	engPrime	30	1800		fpt-industrial	1002	| 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88% | ≤ | 245 | ≤ | 251 | ≤ | 257
+modelFacts-them	engine:R24MSFS0131A01	engStandby	30	1500		fpt-industrial	1002	| 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88% | ≤ | 245 | ≤ | 251 | ≤ | 257
+modelFacts-them	engine:R24MSFS0131A01	engStandby	33	1800		fpt-industrial	1002	| 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88% | ≤ | 245 | ≤ | 251 | ≤ | 257
+modelFacts-them	engine:R24MSFS0140A01	bore	87 x 103			fpt-industrial	1002	| Bore x Stroke [mm] | 87 x 103
+modelFacts-them	engine:R24MSFS0140A01	cyl	4 in line			fpt-industrial	1002	| Number of cylinders / valves | 4 in line / 2 per cyl.
+modelFacts-them	engine:R24MSFS0140A01	disp	2.4			fpt-industrial	1002	| Displacement [L] | 2.4
+modelFacts-them	engine:R24MSFS0140A01	engPrime	34	1800		fpt-industrial	1002	| 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88% | ≤ | 244 | ≤ | 248 | ≤ | 258
+modelFacts-them	engine:R24MSFS0140A01	engPrime	35	1500		fpt-industrial	1002	| 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88% | ≤ | 244 | ≤ | 248 | ≤ | 258
+modelFacts-them	engine:R24MSFS0140A01	engStandby	37	1800		fpt-industrial	1002	| 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88% | ≤ | 244 | ≤ | 248 | ≤ | 258
+modelFacts-them	engine:R24MSFS0140A01	engStandby	38	1500		fpt-industrial	1002	| 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88% | ≤ | 244 | ≤ | 248 | ≤ | 258
+modelFacts-them	engine:R24MSNS0131A02	bore	87 x 103			fpt-industrial	1002	| Bore x Stroke [mm] | 87 x 103
+modelFacts-them	engine:R24MSNS0131A02	cyl	4 in line			fpt-industrial	1002	| Number of cylinders / valves | 4 in line / 2 per cyl.
+modelFacts-them	engine:R24MSNS0131A02	cyl	4L			fpt-industrial	1003	| R24 | R24MSNS01.31A02 | 2.4 | 4L/TC | M | 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88%
+modelFacts-them	engine:R24MSNS0131A02	disp	2.4			fpt-industrial	1002	| Displacement [L] | 2.4
+modelFacts-them	engine:R24MSNS0131A02	disp	2.4			fpt-industrial	1003	| R24 | R24MSNS01.31A02 | 2.4 | 4L/TC | M | 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88%
+modelFacts-them	engine:R24MSNS0131A02	engPrime	27	1500		fpt-industrial	1002	| 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88% | ≤ | 245 | ≤ | 251 | ≤ | 257
+modelFacts-them	engine:R24MSNS0131A02	engPrime	27	1500		fpt-industrial	1003	| R24 | R24MSNS01.31A02 | 2.4 | 4L/TC | M | 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88%
+modelFacts-them	engine:R24MSNS0131A02	engPrime	30	1800		fpt-industrial	1002	| 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88% | ≤ | 245 | ≤ | 251 | ≤ | 257
+modelFacts-them	engine:R24MSNS0131A02	engPrime	30	1800		fpt-industrial	1003	| R24 | R24MSNS01.31A02 | 2.4 | 4L/TC | M | 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88%
+modelFacts-them	engine:R24MSNS0131A02	engStandby	30	1500		fpt-industrial	1002	| 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88% | ≤ | 245 | ≤ | 251 | ≤ | 257
+modelFacts-them	engine:R24MSNS0131A02	engStandby	30	1500		fpt-industrial	1003	| R24 | R24MSNS01.31A02 | 2.4 | 4L/TC | M | 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88%
+modelFacts-them	engine:R24MSNS0131A02	engStandby	33	1800		fpt-industrial	1002	| 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88% | ≤ | 245 | ≤ | 251 | ≤ | 257
+modelFacts-them	engine:R24MSNS0131A02	engStandby	33	1800		fpt-industrial	1003	| R24 | R24MSNS01.31A02 | 2.4 | 4L/TC | M | 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88%
+modelFacts-them	engine:R24MSNS0140A02	bore	87 x 103			fpt-industrial	1002	| Bore x Stroke [mm] | 87 x 103
+modelFacts-them	engine:R24MSNS0140A02	cyl	4 in line			fpt-industrial	1002	| Number of cylinders / valves | 4 in line / 2 per cyl.
+modelFacts-them	engine:R24MSNS0140A02	cyl	4L			fpt-industrial	1003	| R24 | R24MSNS01.40A02 | 2.4 | 4L/TC | M | 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88%
+modelFacts-them	engine:R24MSNS0140A02	disp	2.4			fpt-industrial	1002	| Displacement [L] | 2.4
+modelFacts-them	engine:R24MSNS0140A02	disp	2.4			fpt-industrial	1003	| R24 | R24MSNS01.40A02 | 2.4 | 4L/TC | M | 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88%
+modelFacts-them	engine:R24MSNS0140A02	engPrime	34	1800		fpt-industrial	1002	| 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88% | ≤ | 244 | ≤ | 248 | ≤ | 258
+modelFacts-them	engine:R24MSNS0140A02	engPrime	34	1800		fpt-industrial	1003	| R24 | R24MSNS01.40A02 | 2.4 | 4L/TC | M | 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88%
+modelFacts-them	engine:R24MSNS0140A02	engPrime	35	1500		fpt-industrial	1002	| 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88% | ≤ | 244 | ≤ | 248 | ≤ | 258
+modelFacts-them	engine:R24MSNS0140A02	engPrime	35	1500		fpt-industrial	1003	| R24 | R24MSNS01.40A02 | 2.4 | 4L/TC | M | 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88%
+modelFacts-them	engine:R24MSNS0140A02	engStandby	37	1800		fpt-industrial	1002	| 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88% | ≤ | 244 | ≤ | 248 | ≤ | 258
+modelFacts-them	engine:R24MSNS0140A02	engStandby	37	1800		fpt-industrial	1003	| R24 | R24MSNS01.40A02 | 2.4 | 4L/TC | M | 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88%
+modelFacts-them	engine:R24MSNS0140A02	engStandby	38	1500		fpt-industrial	1002	| 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88% | ≤ | 244 | ≤ | 248 | ≤ | 258
+modelFacts-them	engine:R24MSNS0140A02	engStandby	38	1500		fpt-industrial	1003	| R24 | R24MSNS01.40A02 | 2.4 | 4L/TC | M | 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88%
+modelFacts-them	engine:R38MSNS0155A01	cyl	4L			fpt-industrial	1003	| R38 | R38MSNS01.55A01 | 3.8 | 4L/TC | M | 53 | 47 | 59 | 48 | 43 | 54 | 51 | 46 | 57 | 46 | 41 | 52 | 89%
+modelFacts-them	engine:R38MSNS0155A01	disp	3.8			fpt-industrial	1003	| R38 | R38MSNS01.55A01 | 3.8 | 4L/TC | M | 53 | 47 | 59 | 48 | 43 | 54 | 51 | 46 | 57 | 46 | 41 | 52 | 89%
+modelFacts-them	engine:R38MSNS0155A01	engPrime	46	1800		fpt-industrial	1003	| R38 | R38MSNS01.55A01 | 3.8 | 4L/TC | M | 53 | 47 | 59 | 48 | 43 | 54 | 51 | 46 | 57 | 46 | 41 | 52 | 89%
+modelFacts-them	engine:R38MSNS0155A01	engPrime	48	1500		fpt-industrial	1003	| R38 | R38MSNS01.55A01 | 3.8 | 4L/TC | M | 53 | 47 | 59 | 48 | 43 | 54 | 51 | 46 | 57 | 46 | 41 | 52 | 89%
+modelFacts-them	engine:R38MSNS0155A01	engStandby	51	1800		fpt-industrial	1003	| R38 | R38MSNS01.55A01 | 3.8 | 4L/TC | M | 53 | 47 | 59 | 48 | 43 | 54 | 51 | 46 | 57 | 46 | 41 | 52 | 89%
+modelFacts-them	engine:R38MSNS0155A01	engStandby	53	1500		fpt-industrial	1003	| R38 | R38MSNS01.55A01 | 3.8 | 4L/TC | M | 53 | 47 | 59 | 48 | 43 | 54 | 51 | 46 | 57 | 46 | 41 | 52 | 89%
+modelFacts-them	engine:R38MSNS0166A01	cyl	4L			fpt-industrial	1003	| R38 | R38MSNS01.66A01 | 3.8 | 4L/TC | M | 64 | 57 | 71 | 58 | 52 | 65 | 62 | 56 | 69 | 56 | 50 | 63 | 89%
+modelFacts-them	engine:R38MSNS0166A01	disp	3.8			fpt-industrial	1003	| R38 | R38MSNS01.66A01 | 3.8 | 4L/TC | M | 64 | 57 | 71 | 58 | 52 | 65 | 62 | 56 | 69 | 56 | 50 | 63 | 89%
+modelFacts-them	engine:R38MSNS0166A01	engPrime	56	1800		fpt-industrial	1003	| R38 | R38MSNS01.66A01 | 3.8 | 4L/TC | M | 64 | 57 | 71 | 58 | 52 | 65 | 62 | 56 | 69 | 56 | 50 | 63 | 89%
+modelFacts-them	engine:R38MSNS0166A01	engPrime	58	1500		fpt-industrial	1003	| R38 | R38MSNS01.66A01 | 3.8 | 4L/TC | M | 64 | 57 | 71 | 58 | 52 | 65 | 62 | 56 | 69 | 56 | 50 | 63 | 89%
+modelFacts-them	engine:R38MSNS0166A01	engStandby	62	1800		fpt-industrial	1003	| R38 | R38MSNS01.66A01 | 3.8 | 4L/TC | M | 64 | 57 | 71 | 58 | 52 | 65 | 62 | 56 | 69 | 56 | 50 | 63 | 89%
+modelFacts-them	engine:R38MSNS0166A01	engStandby	64	1500		fpt-industrial	1003	| R38 | R38MSNS01.66A01 | 3.8 | 4L/TC | M | 64 | 57 | 71 | 58 | 52 | 65 | 62 | 56 | 69 | 56 | 50 | 63 | 89%
+ban-chuan-them	CURSOR16TE1W	power_kwm	{"cond":{"hz":50,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"505","src":{"n":1003,"row":18,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":505,"rating":"prime","rpm":nu
+ban-chuan-them	CURSOR16TE1W	power_kwm	{"cond":{"hz":60,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"523","src":{"n":1003,"row":18,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":523,"rating":"prime","rpm":nu
+ban-chuan-them	CURSOR16TE1W	power_kwm	{"cond":{"hz":50,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"557","src":{"n":1003,"row":18,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":557,"rating":"standby","rpm
+ban-chuan-them	CURSOR16TE1W	power_kwm	{"cond":{"hz":60,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"578","src":{"n":1003,"row":18,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":578,"rating":"standby","rpm
+ban-chuan-them	CURSOR87TE4	power_kwm	{"cond":{"hz":50,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"275","src":{"n":1003,"row":13,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":275,"rating":"prime","rpm":nu
+ban-chuan-them	CURSOR87TE4	power_kwm	{"cond":{"hz":50,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"299","src":{"n":1003,"row":13,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":299,"rating":"standby","rpm
+ban-chuan-them	CURSOR87TE4	power_kwm	{"cond":{"hz":60,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"306","src":{"n":1003,"row":13,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":306,"rating":"prime","rpm":nu
+ban-chuan-them	CURSOR87TE4	power_kwm	{"cond":{"hz":60,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"333","src":{"n":1003,"row":13,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":333,"rating":"standby","rpm
+ban-chuan-them	NEF45TM2AA96	power_kwm	{"cond":{"hz":60,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"107","src":{"n":1003,"row":6,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":107,"rating":"standby","rpm"
+ban-chuan-them	NEF45TM2AA96	power_kwm	{"cond":{"hz":50,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"88","src":{"n":1003,"row":6,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":88,"rating":"prime","rpm":null}
+ban-chuan-them	NEF45TM2AA96	power_kwm	{"cond":{"hz":50,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"96","src":{"n":1003,"row":6,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":96,"rating":"standby","rpm":n
+ban-chuan-them	NEF45TM2AA96	power_kwm	{"cond":{"hz":60,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"98","src":{"n":1003,"row":6,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":98,"rating":"prime","rpm":null}
+ban-chuan-them	NEF45TM3A120	power_kwm	{"cond":{"hz":50,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"107","src":{"n":1003,"row":7,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":107,"rating":"prime","rpm":nul
+ban-chuan-them	NEF45TM3A120	power_kwm	{"cond":{"hz":50,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"118","src":{"n":1003,"row":7,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":118,"rating":"standby","rpm"
+ban-chuan-them	NEF67SM1A125	power_kwm	{"cond":{"hz":50,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"110","src":{"n":1003,"row":8,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":110,"rating":"prime","rpm":nul
+ban-chuan-them	NEF67SM1A125	power_kwm	{"cond":{"hz":50,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"121","src":{"n":1003,"row":8,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":121,"rating":"standby","rpm"
+ban-chuan-them	NEF67TE8PA263	power_kwm	{"cond":{"hz":50,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"216","src":{"n":1003,"row":12,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":216,"rating":"prime","rpm":nu
+ban-chuan-them	NEF67TE8PA263	power_kwm	{"cond":{"hz":60,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"230","src":{"n":1003,"row":12,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":230,"rating":"prime","rpm":nu
+ban-chuan-them	NEF67TE8PA263	power_kwm	{"cond":{"hz":50,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"239","src":{"n":1003,"row":12,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":239,"rating":"standby","rpm
+ban-chuan-them	NEF67TE8PA263	power_kwm	{"cond":{"hz":60,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"254","src":{"n":1003,"row":12,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":254,"rating":"standby","rpm
+ban-chuan-them	NEF67TM3AA156	power_kwm	{"cond":{"hz":50,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"138","src":{"n":1003,"row":9,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":138,"rating":"prime","rpm":nul
+ban-chuan-them	NEF67TM3AA156	power_kwm	{"cond":{"hz":60,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"149","src":{"n":1003,"row":9,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":149,"rating":"prime","rpm":nul
+ban-chuan-them	NEF67TM3AA156	power_kwm	{"cond":{"hz":50,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"152","src":{"n":1003,"row":9,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":152,"rating":"standby","rpm"
+ban-chuan-them	NEF67TM3AA156	power_kwm	{"cond":{"hz":60,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"165","src":{"n":1003,"row":9,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":165,"rating":"standby","rpm"
+ban-chuan-them	NEF67TM4A170	power_kwm	{"cond":{"hz":50,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"150","src":{"n":1003,"row":10,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":150,"rating":"prime","rpm":nu
+ban-chuan-them	NEF67TM4A170	power_kwm	{"cond":{"hz":50,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"165","src":{"n":1003,"row":10,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":165,"rating":"standby","rpm
+ban-chuan-them	NEF67TM7A200	power_kwm	{"cond":{"hz":50,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"177","src":{"n":1003,"row":11,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":177,"rating":"prime","rpm":nu
+ban-chuan-them	NEF67TM7A200	power_kwm	{"cond":{"hz":50,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"195","src":{"n":1003,"row":11,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":195,"rating":"standby","rpm
+ban-chuan-them	R24MAFS0123A01	power_kwm	{"cond":{"hz":50,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"22","src":{"n":1002,"row":22,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":22,"rating":"prime","rpm":null
+ban-chuan-them	R24MAFS0123A01	power_kwm	{"cond":{"hz":50,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"22","src":{"n":1002,"row":22,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":22,"rating":"standby","rpm":
+ban-chuan-them	R24MAFS0123A01	power_kwm	{"cond":{"hz":60,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"23","src":{"n":1002,"row":22,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":23,"rating":"prime","rpm":null
+ban-chuan-them	R24MAFS0123A01	power_kwm	{"cond":{"hz":60,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"23","src":{"n":1002,"row":22,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":23,"rating":"standby","rpm":
+ban-chuan-them	R24MANS0123A02	power_kwm	{"cond":{"hz":50,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"22","src":{"n":1002,"row":22,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":22,"rating":"prime","rpm":null
+ban-chuan-them	R24MANS0123A02	power_kwm	{"cond":{"hz":50,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"22","src":{"n":1002,"row":22,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":22,"rating":"standby","rpm":
+ban-chuan-them	R24MANS0123A02	power_kwm	{"cond":{"hz":60,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"23","src":{"n":1002,"row":22,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":23,"rating":"prime","rpm":null
+ban-chuan-them	R24MANS0123A02	power_kwm	{"cond":{"hz":60,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"23","src":{"n":1002,"row":22,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":23,"rating":"standby","rpm":
+ban-chuan-them	R24MSFS0131A01	power_kwm	{"cond":{"hz":50,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"27","src":{"n":1002,"row":25,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":27,"rating":"prime","rpm":null
+ban-chuan-them	R24MSFS0131A01	power_kwm	{"cond":{"hz":50,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"30","src":{"n":1002,"row":25,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":30,"rating":"standby","rpm":
+ban-chuan-them	R24MSFS0131A01	power_kwm	{"cond":{"hz":60,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"30","src":{"n":1002,"row":25,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":30,"rating":"prime","rpm":null
+ban-chuan-them	R24MSFS0131A01	power_kwm	{"cond":{"hz":60,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"33","src":{"n":1002,"row":25,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":33,"rating":"standby","rpm":
+ban-chuan-them	R24MSFS0140A01	power_kwm	{"cond":{"hz":60,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"34","src":{"n":1002,"row":28,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":34,"rating":"prime","rpm":null
+ban-chuan-them	R24MSFS0140A01	power_kwm	{"cond":{"hz":50,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"35","src":{"n":1002,"row":28,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":35,"rating":"prime","rpm":null
+ban-chuan-them	R24MSFS0140A01	power_kwm	{"cond":{"hz":60,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"37","src":{"n":1002,"row":28,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":37,"rating":"standby","rpm":
+ban-chuan-them	R24MSFS0140A01	power_kwm	{"cond":{"hz":50,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"38","src":{"n":1002,"row":28,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":38,"rating":"standby","rpm":
+ban-chuan-them	R24MSNS0131A02	power_kwm	{"cond":{"hz":50,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"27","src":{"n":1002,"row":25,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":27,"rating":"prime","rpm":null
+ban-chuan-them	R24MSNS0131A02	power_kwm	{"cond":{"hz":50,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"30","src":{"n":1002,"row":25,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":30,"rating":"standby","rpm":
+ban-chuan-them	R24MSNS0131A02	power_kwm	{"cond":{"hz":60,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"30","src":{"n":1002,"row":25,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":30,"rating":"prime","rpm":null
+ban-chuan-them	R24MSNS0131A02	power_kwm	{"cond":{"hz":60,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"33","src":{"n":1002,"row":25,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":33,"rating":"standby","rpm":
+ban-chuan-them	R24MSNS0140A02	power_kwm	{"cond":{"hz":60,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"34","src":{"n":1002,"row":28,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":34,"rating":"prime","rpm":null
+ban-chuan-them	R24MSNS0140A02	power_kwm	{"cond":{"hz":50,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"35","src":{"n":1002,"row":28,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":35,"rating":"prime","rpm":null
+ban-chuan-them	R24MSNS0140A02	power_kwm	{"cond":{"hz":60,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"37","src":{"n":1002,"row":28,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":37,"rating":"standby","rpm":
+ban-chuan-them	R24MSNS0140A02	power_kwm	{"cond":{"hz":50,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"38","src":{"n":1002,"row":28,"supplierId":"fpt-industrial","table":3},"unit":"kWm","value":{"kwm":38,"rating":"standby","rpm":
+ban-chuan-them	R38MSNS0155A01	power_kwm	{"cond":{"hz":60,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"46","src":{"n":1003,"row":3,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":46,"rating":"prime","rpm":null}
+ban-chuan-them	R38MSNS0155A01	power_kwm	{"cond":{"hz":50,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"48","src":{"n":1003,"row":3,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":48,"rating":"prime","rpm":null}
+ban-chuan-them	R38MSNS0155A01	power_kwm	{"cond":{"hz":60,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"51","src":{"n":1003,"row":3,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":51,"rating":"standby","rpm":n
+ban-chuan-them	R38MSNS0155A01	power_kwm	{"cond":{"hz":50,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"53","src":{"n":1003,"row":3,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":53,"rating":"standby","rpm":n
+ban-chuan-them	R38MSNS0166A01	power_kwm	{"cond":{"hz":60,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"56","src":{"n":1003,"row":4,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":56,"rating":"prime","rpm":null}
+ban-chuan-them	R38MSNS0166A01	power_kwm	{"cond":{"hz":50,"output":"net","rating":"prime"},"ext":["fpt-industrial"],"raw":"58","src":{"n":1003,"row":4,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":58,"rating":"prime","rpm":null}
+ban-chuan-them	R38MSNS0166A01	power_kwm	{"cond":{"hz":60,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"62","src":{"n":1003,"row":4,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":62,"rating":"standby","rpm":n
+ban-chuan-them	R38MSNS0166A01	power_kwm	{"cond":{"hz":50,"output":"net","rating":"standby"},"ext":["fpt-industrial"],"raw":"64","src":{"n":1003,"row":4,"supplierId":"fpt-industrial","table":4},"unit":"kWm","value":{"kwm":64,"rating":"standby","rpm":n
