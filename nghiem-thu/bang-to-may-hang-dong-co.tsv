@@ -1,0 +1,551 @@
+loai	ncc	thay_doi	kind	model	genset	n	dong_nguon	power	other
+ban_ghi	googol	mat	engine	GPDG3300E		119	| GPDG3300E | 2640/3300 | 2400/3000 | QTA20V-EG2950C | 2950 | 2680 | V20 | GP3000-4P | 7250×2900×3300 | 20500	null	
+ban_ghi	googol	mat	engine	GPDG3438E		119	| GPDG3438E | 2750/3438 | 2500/3125 | QTA20V-EG3100C | 3100 | 2810 | V20 | GP3125-4P | 7400×2900×3300 | 20800	null	
+ban_ghi	googol	mat	engine	GPDG3575E		119	| GPDG3575E | 2860/3575 | 2600/3250 | QTA20V-EG3200C | 3200 | 2900 | V20 | GP3250-4P | 7400×2900×3300 | 21600	null	
+ban_ghi	googol	mat	engine	GPDG3750E		119	| GPDG3750E | 3000/3750 | 2700/3375 | QTA20V-EG3330C | 3330 | 3010 | V20 | GP3500-4P | 7500×2900×3300 | 21600	null	
+ban_ghi	googol	mat	engine	GPDG4125E		119	| GPDG4125E | 3300/4125 | 3000/3750 | QTA20V-EG3600C | 3600 | 3300 | V20 | GP3750-4P | 7600×2900×3300 | 21800	null	
+ban_ghi	googol	mat	engine	GPDG2063E		123	| GPDG2063E | 1650/2063 | 1500/1875 | QTA12V-EG1850C | 1850 | 1680 | V12 | GP1875-4P | 5600×2600×2900 | 11500	null	
+ban_ghi	googol	mat	engine	GPDG2250E		123	| GPDG2250E | 1800/2250 | 1640/2050 | QTA12V-EG1990C | 1990 | 1810 | V12 | GP2050-4P | 5600×2600×2900 | 11850	null	
+ban_ghi	googol	mat	engine	GPDG2500E		124	| GPDG2500E | 2000/2500 | 1800/2250 | QTA16V-EG2220C | 2220 | 2000 | V16 | GP2250-4P | 6100×2600×2900 | 14150	null	
+ban_ghi	googol	mat	engine	GPDG2750E		124	| GPDG2750E | 2200/2750 | 2000/2500 | QTA16V-EG2440C | 2440 | 2220 | V16 | GP2500-4P | 6450×2900×3300 | 14890	null	
+ban_ghi	googol	mat	engine	GPDG3000E		124	| GPDG3000E | 2420/3025 | 2200/2750 | QTA16V-EG2660C | 2660 | 2440 | V16 | GP2750-4P | 6600×2900×3300 | 16770	null	
+ban_ghi	wudong-wuxi	mat	engine	WD250		105	| WD250 | 250 | 200 | 275 | 220 | WD129TAD23 | WD274K | 3200×1100×1800 | 3000 | 4350×1650×1810 | 3600	null	
+ban_ghi	wudong-wuxi	mat	engine	WD275		105	| WD275 | 275 | 220 | 303 | 242 | WD129TAD25 | WD444D | 3200×1100×1800 | 3000 | 4350×1650×1810 | 3600	null	
+ban_ghi	wudong-wuxi	mat	engine	WD313		105	| WD313 | 313 | 250 | 344 | 275 | WD135TAD28 | WD4AAEc | 3250×1250×1800 | 3200 | 4350×1650×1950 | 3800	null	
+ban_ghi	wudong-wuxi	mat	engine	WD350		105	| WD350 | 350 | 280 | 385 | 308 | WD145TAD30 | WD444E | 3250×1250×1800 | 3400 | 4350×1650×1950 | 4200	null	
+ban_ghi	wudong-wuxi	mat	engine	WD375		105	| WD375 | 375 | 300 | 413 | 330 | WD145TAD33L | WD444FS | 3250×1250×1800 | 3400 | 4350×1650×1950 | 4200	null	
+ban_ghi	wudong-wuxi	mat	engine	WD400		105	| WD400 | 400 | 320 | 440 | 352 | WD145TAD35 | WD444F | 3250×1250×1800 | 3600 | 4350×1650×1950 | 4450	null	
+ban_ghi	wudong-wuxi	mat	engine	WD438		105	| WD438 | 438 | 350 | 481 | 385 | WD269TAD38 | WD544C | 3520×1550×2250 | 4000 | 5035×1885×2250 | 5000	null	
+ban_ghi	wudong-wuxi	mat	engine	WD450		105	| WD450 | 450 | 360 | 495 | 396 | WD269TAD41 | WD544C | 3520×1550×2250 | 4200 | 5035×1885×2250 | 5200	null	
+ban_ghi	wudong-wuxi	mat	engine	WD500		105	| WD500 | 500 | 400 | 550 | 440 | WD269TAD43 | WD544C | 3520×1550×2250 | 4200 | 5035×1885×2250 | 5200	null	
+ban_ghi	wudong-wuxi	mat	engine	WD525		105	| WD525 | 525 | 420 | 578 | 462 | WD269TAD48 | WD544D | 3600×1620×2300 | 4200 | 5035×1885×2450 | 5200	null	
+ban_ghi	wudong-wuxi	mat	engine	WD563		105	| WD563 | 563 | 450 | 619 | 495 | WD269TAD50 | WD544DL | 3600×1620×2300 | 4200 | 5035×1885×2450 | 5200	null	
+ban_ghi	wudong-wuxi	mat	engine	WD625		105	| WD625 | 625 | 500 | 688 | 550 | WD269TAD56 | WD544FS | 3600×1620×2300 | 4400 | 5035×1885×2450 | 5400	null	
+ban_ghi	wudong-wuxi	mat	engine	WD650		105	| WD650 | 650 | 520 | 715 | 572 | WD287TAD58 | WD544F | 3600×1620×2300 | 4400 | 5035×1885×2450 | 5400	null	
+ban_ghi	wudong-wuxi	mat	engine	WD688		105	| WD688 | 688 | 550 | 756 | 605 | WD287TAD61L | WD634B | 3600×1620×2300 | 4400 | 5035×1885×2450 | 5400	null	
+ban_ghi	wudong-wuxi	mat	engine	WD750		105	| WD750 | 750 | 600 | 825 | 660 | WX287TAD68 | WD634B | 3600×1620×2300 | 4400 | 5035×1885×2450 | 5400	null	
+ban_ghi	wudong-wuxi	mat	engine	WD875		105	| WD875 | 875 | 700 | 963 | 770 | WD327TAD78 | WD634B | 4050×1950×2600 | 5500 | 6050×2435×2896(20HP) | 7000	null	
+ban_ghi	wudong-wuxi	mat	engine	WD900		105	| WD900 | 900 | 720 | 990 | 792 | WD327TAD82 | WD634D | 4050×1950×2600 | 7700 | 6050×2435×2896(20HP) | 9200	null	
+ban_ghi	wudong-wuxi	mat	engine	WD1000		105	| WD1000 | 1000 | 800 | 1100 | 880 | WD327TAD88 | WD634E | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	null	
+ban_ghi	wudong-wuxi	mat	engine	WD1125		105	| WD1125 | 1125 | 900 | 1375 | 1100 | WD327TAD100 | WD634F | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	null	
+ban_ghi	wudong-wuxi	mat	engine	WD1250		105	| WD1250 | 1250 | 1000 | 1513 | 1210 | WD360TAD110 | WD634G | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	null	
+ban_ghi	wudong-wuxi	mat	engine	WD1375		105	| WD1375 | 1375 | 1100 | 1650 | 1320 | WD360TAD120 | WD734B | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE563		105	| WDE563 | 563 | 450 | 619 | 495 | WD287E3TAD50 | WD544DL | 3600×1620×2300 | 4200 | >5035×1885×2450 | 5200	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE625		105	| WDE625 | 625 | 500 | 688 | 500 | WD287E3TAD56 | WD544FS | 3600×1620×2300 | 4400 | >5035×1885×2450 | 5400	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE650		105	| WDE650 | 650 | 520 | 715 | 572 | WD287E3TAD58 | WD544F | 3600×1620×2300 | 4400 | >5035×1885×2450 | 5400	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE688		105	| WDE688 | 688 | 550 | 756 | 605 | WD287E3TAD61 | WD634B | 3600×1620×2300 | 4400 | >5035×1885×2450 | 5400	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE750		105	| WDE750 | 750 | 600 | 825 | 660 | WX287E3TAD68 | WD634B | 3600×1620×2300 | 4400 | >5035×1885×2450 | 5400	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE750		105	| WDE750 | 750 | 600 | 825 | 660 | WD327E3TAD68 | WD634B | 3600×1620×2300 | 4400 | >5035×1885×2450 | 5400	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE800		105	| WDE800 | 800 | 640 | 880 | 704 | WX287E3TAD73 | WD634C | 3600×1620×2300 | 4400 | >5035×1885×2450 | 5400	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE800		105	| WDE800 | 800 | 640 | 880 | 704 | WD327E3TAD73 | WD634C | 4050×1950×2600 | 5500 | 6050×2435×2896(20HP) | 7000	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE875		105	| WDE875 | 875 | 700 | 963 | 770 | WD327E3TAD78 | WD634D | 4050×1950×2600 | 5500 | 6050×2435×2896(20HP) | 7000	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE900		105	| WDE900 | 900 | 720 | 990 | 792 | WD327E3TAD82 | WD634D | 4050×1950×2600 | 7700 | 6050×2435×2896(20HP) | 9200	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE1000		105	| WDE1000 | 1000 | 800 | 1100 | 880 | WD327E3TAD88 | WD634E | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE1000		105	| WDE1000 | 1000 | 800 | 1100 | 880 | WD327E3TAD92 | WD634E | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE1125		105	| WDE1125 | 1125 | 900 | 1238 | 990 | WD327E3TAD100 | WD634F | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE1250		105	| WDE1250 | 1250 | 1000 | 1375 | 1100 | WD360E3TAD110 | WD634G | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE1375		105	| WDE1375 | 1375 | 1100 | 1513 | 1210 | WD360E3TAD120 | WD734B | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE1500		105	| WDE1500 | 1500 | 1200 | 1650 | 320 | WD360E3TAD130 | WD734C | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE1875		105	| WDE1875 | 1875 | 1500 | 2063 | 1650 | WD628E3TWD168 | WD734E | 6500×2500×3060 | 16000 | 12192×2435×2896(40HP) | 18500	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE2062		105	| WDE2062 | 2062 | 1650 | 2268 | 1815 | WD628E3TWD182 | WD734F | 6500×2500×3060 | 16000 | 12192×2435×2896(40HP) | 18500	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE2250		105	| WDE2250 | 2250 | 1800 | 2475 | 1980 | WD628E3TWD201 | WD734G | 6500×2500×3060 | 16000 | 12192×2435×2896(40HP) | 18500	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE2500		105	| WDE2500 | 2500 | 2000 | 2750 | 2200 | WD708E3TWD222 | WD734H | 6500×2500×3060 | 16000 | 12192×2435×2896(40HP) | 18500	null	
+ban_ghi	wudong-wuxi	mat	engine	WDE2750		105	| WDE2750 | 2750 | 2200 | 3025 | 2420 | WD708E3TWD241 | WD734J | 6500×2500×3060 | 16000 | 12192×2435×2896(40HP) | 18500	null	
+ban_ghi	googol	them	engine	QTA20V-EG2950C	GPDG3300E	119	| GPDG3300E | 2640/3300 | 2400/3000 | QTA20V-EG2950C | 2950 | 2680 | V20 | GP3000-4P | 7250×2900×3300 | 20500	{"standby":{"kVA":3300,"kW":2640},"prime":{"kVA":3000,"kW":2400}}	GP3000-4P
+ban_ghi	googol	them	alternator	GP3000-4P	GPDG3300E	119	| GPDG3300E | 2640/3300 | 2400/3000 | QTA20V-EG2950C | 2950 | 2680 | V20 | GP3000-4P | 7250×2900×3300 | 20500	{"standby":{"kVA":3300,"kW":2640},"prime":{"kVA":3000,"kW":2400}}	QTA20V-EG2950C
+ban_ghi	googol	them	engine	QTA20V-EG3100C	GPDG3438E	119	| GPDG3438E | 2750/3438 | 2500/3125 | QTA20V-EG3100C | 3100 | 2810 | V20 | GP3125-4P | 7400×2900×3300 | 20800	{"standby":{"kVA":3438,"kW":2750},"prime":{"kVA":3125,"kW":2500}}	GP3125-4P
+ban_ghi	googol	them	alternator	GP3125-4P	GPDG3438E	119	| GPDG3438E | 2750/3438 | 2500/3125 | QTA20V-EG3100C | 3100 | 2810 | V20 | GP3125-4P | 7400×2900×3300 | 20800	{"standby":{"kVA":3438,"kW":2750},"prime":{"kVA":3125,"kW":2500}}	QTA20V-EG3100C
+ban_ghi	googol	them	engine	QTA20V-EG3200C	GPDG3575E	119	| GPDG3575E | 2860/3575 | 2600/3250 | QTA20V-EG3200C | 3200 | 2900 | V20 | GP3250-4P | 7400×2900×3300 | 21600	{"standby":{"kVA":3575,"kW":2860},"prime":{"kVA":3250,"kW":2600}}	GP3250-4P
+ban_ghi	googol	them	alternator	GP3250-4P	GPDG3575E	119	| GPDG3575E | 2860/3575 | 2600/3250 | QTA20V-EG3200C | 3200 | 2900 | V20 | GP3250-4P | 7400×2900×3300 | 21600	{"standby":{"kVA":3575,"kW":2860},"prime":{"kVA":3250,"kW":2600}}	QTA20V-EG3200C
+ban_ghi	googol	them	engine	QTA20V-EG3330C	GPDG3750E	119	| GPDG3750E | 3000/3750 | 2700/3375 | QTA20V-EG3330C | 3330 | 3010 | V20 | GP3500-4P | 7500×2900×3300 | 21600	{"standby":{"kVA":3750,"kW":3000},"prime":{"kVA":3375,"kW":2700}}	GP3500-4P
+ban_ghi	googol	them	alternator	GP3500-4P	GPDG3750E	119	| GPDG3750E | 3000/3750 | 2700/3375 | QTA20V-EG3330C | 3330 | 3010 | V20 | GP3500-4P | 7500×2900×3300 | 21600	{"standby":{"kVA":3750,"kW":3000},"prime":{"kVA":3375,"kW":2700}}	QTA20V-EG3330C
+ban_ghi	googol	them	engine	QTA20V-EG3600C	GPDG4125E	119	| GPDG4125E | 3300/4125 | 3000/3750 | QTA20V-EG3600C | 3600 | 3300 | V20 | GP3750-4P | 7600×2900×3300 | 21800	{"standby":{"kVA":4125,"kW":3300},"prime":{"kVA":3750,"kW":3000}}	GP3750-4P
+ban_ghi	googol	them	alternator	GP3750-4P	GPDG4125E	119	| GPDG4125E | 3300/4125 | 3000/3750 | QTA20V-EG3600C | 3600 | 3300 | V20 | GP3750-4P | 7600×2900×3300 | 21800	{"standby":{"kVA":4125,"kW":3300},"prime":{"kVA":3750,"kW":3000}}	QTA20V-EG3600C
+ban_ghi	googol	them	engine	QTA12V-EG1850C	GPDG2063E	123	| GPDG2063E | 1650/2063 | 1500/1875 | QTA12V-EG1850C | 1850 | 1680 | V12 | GP1875-4P | 5600×2600×2900 | 11500	{"standby":{"kVA":2063,"kW":1650},"prime":{"kVA":1875,"kW":1500}}	GP1875-4P
+ban_ghi	googol	them	alternator	GP1875-4P	GPDG2063E	123	| GPDG2063E | 1650/2063 | 1500/1875 | QTA12V-EG1850C | 1850 | 1680 | V12 | GP1875-4P | 5600×2600×2900 | 11500	{"standby":{"kVA":2063,"kW":1650},"prime":{"kVA":1875,"kW":1500}}	QTA12V-EG1850C
+ban_ghi	googol	them	engine	QTA12V-EG1990C	GPDG2250E	123	| GPDG2250E | 1800/2250 | 1640/2050 | QTA12V-EG1990C | 1990 | 1810 | V12 | GP2050-4P | 5600×2600×2900 | 11850	{"standby":{"kVA":2250,"kW":1800},"prime":{"kVA":2050,"kW":1640}}	GP2050-4P
+ban_ghi	googol	them	alternator	GP2050-4P	GPDG2250E	123	| GPDG2250E | 1800/2250 | 1640/2050 | QTA12V-EG1990C | 1990 | 1810 | V12 | GP2050-4P | 5600×2600×2900 | 11850	{"standby":{"kVA":2250,"kW":1800},"prime":{"kVA":2050,"kW":1640}}	QTA12V-EG1990C
+ban_ghi	googol	them	engine	QTA16V-EG2220C	GPDG2500E	124	| GPDG2500E | 2000/2500 | 1800/2250 | QTA16V-EG2220C | 2220 | 2000 | V16 | GP2250-4P | 6100×2600×2900 | 14150	{"standby":{"kVA":2500,"kW":2000},"prime":{"kVA":2250,"kW":1800}}	GP2250-4P
+ban_ghi	googol	them	alternator	GP2250-4P	GPDG2500E	124	| GPDG2500E | 2000/2500 | 1800/2250 | QTA16V-EG2220C | 2220 | 2000 | V16 | GP2250-4P | 6100×2600×2900 | 14150	{"standby":{"kVA":2500,"kW":2000},"prime":{"kVA":2250,"kW":1800}}	QTA16V-EG2220C
+ban_ghi	googol	them	engine	QTA16V-EG2440C	GPDG2750E	124	| GPDG2750E | 2200/2750 | 2000/2500 | QTA16V-EG2440C | 2440 | 2220 | V16 | GP2500-4P | 6450×2900×3300 | 14890	{"standby":{"kVA":2750,"kW":2200},"prime":{"kVA":2500,"kW":2000}}	GP2500-4P
+ban_ghi	googol	them	alternator	GP2500-4P	GPDG2750E	124	| GPDG2750E | 2200/2750 | 2000/2500 | QTA16V-EG2440C | 2440 | 2220 | V16 | GP2500-4P | 6450×2900×3300 | 14890	{"standby":{"kVA":2750,"kW":2200},"prime":{"kVA":2500,"kW":2000}}	QTA16V-EG2440C
+ban_ghi	googol	them	engine	QTA16V-EG2660C	GPDG3000E	124	| GPDG3000E | 2420/3025 | 2200/2750 | QTA16V-EG2660C | 2660 | 2440 | V16 | GP2750-4P | 6600×2900×3300 | 16770	{"standby":{"kVA":3025,"kW":2420},"prime":{"kVA":2750,"kW":2200}}	GP2750-4P
+ban_ghi	googol	them	alternator	GP2750-4P	GPDG3000E	124	| GPDG3000E | 2420/3025 | 2200/2750 | QTA16V-EG2660C | 2660 | 2440 | V16 | GP2750-4P | 6600×2900×3300 | 16770	{"standby":{"kVA":3025,"kW":2420},"prime":{"kVA":2750,"kW":2200}}	QTA16V-EG2660C
+ban_ghi	wudong-wuxi	them	engine	WD129TAD23	WD250	105	| WD250 | 250 | 200 | 275 | 220 | WD129TAD23 | WD274K | 3200×1100×1800 | 3000 | 4350×1650×1810 | 3600	{"prime":{"kVA":250,"kW":200},"standby":{"kVA":275,"kW":220}}	WD274K
+ban_ghi	wudong-wuxi	them	alternator	WD274K	WD250	105	| WD250 | 250 | 200 | 275 | 220 | WD129TAD23 | WD274K | 3200×1100×1800 | 3000 | 4350×1650×1810 | 3600	{"prime":{"kVA":250,"kW":200},"standby":{"kVA":275,"kW":220}}	WD129TAD23
+ban_ghi	wudong-wuxi	them	engine	WD129TAD25	WD275	105	| WD275 | 275 | 220 | 303 | 242 | WD129TAD25 | WD444D | 3200×1100×1800 | 3000 | 4350×1650×1810 | 3600	{"prime":{"kVA":275,"kW":220},"standby":{"kVA":303,"kW":242}}	WD444D
+ban_ghi	wudong-wuxi	them	alternator	WD444D	WD275	105	| WD275 | 275 | 220 | 303 | 242 | WD129TAD25 | WD444D | 3200×1100×1800 | 3000 | 4350×1650×1810 | 3600	{"prime":{"kVA":275,"kW":220},"standby":{"kVA":303,"kW":242}}	WD129TAD25
+ban_ghi	wudong-wuxi	them	engine	WD135TAD28	WD313	105	| WD313 | 313 | 250 | 344 | 275 | WD135TAD28 | WD4AAEc | 3250×1250×1800 | 3200 | 4350×1650×1950 | 3800	{"prime":{"kVA":313,"kW":250},"standby":{"kVA":344,"kW":275}}	WD4AAEc
+ban_ghi	wudong-wuxi	them	alternator	WD4AAEc	WD313	105	| WD313 | 313 | 250 | 344 | 275 | WD135TAD28 | WD4AAEc | 3250×1250×1800 | 3200 | 4350×1650×1950 | 3800	{"prime":{"kVA":313,"kW":250},"standby":{"kVA":344,"kW":275}}	WD135TAD28
+ban_ghi	wudong-wuxi	them	engine	WD145TAD30	WD350	105	| WD350 | 350 | 280 | 385 | 308 | WD145TAD30 | WD444E | 3250×1250×1800 | 3400 | 4350×1650×1950 | 4200	{"prime":{"kVA":350,"kW":280},"standby":{"kVA":385,"kW":308}}	WD444E
+ban_ghi	wudong-wuxi	them	alternator	WD444E	WD350	105	| WD350 | 350 | 280 | 385 | 308 | WD145TAD30 | WD444E | 3250×1250×1800 | 3400 | 4350×1650×1950 | 4200	{"prime":{"kVA":350,"kW":280},"standby":{"kVA":385,"kW":308}}	WD145TAD30
+ban_ghi	wudong-wuxi	them	engine	WD145TAD33L	WD375	105	| WD375 | 375 | 300 | 413 | 330 | WD145TAD33L | WD444FS | 3250×1250×1800 | 3400 | 4350×1650×1950 | 4200	{"prime":{"kVA":375,"kW":300},"standby":{"kVA":413,"kW":330}}	WD444FS
+ban_ghi	wudong-wuxi	them	alternator	WD444FS	WD375	105	| WD375 | 375 | 300 | 413 | 330 | WD145TAD33L | WD444FS | 3250×1250×1800 | 3400 | 4350×1650×1950 | 4200	{"prime":{"kVA":375,"kW":300},"standby":{"kVA":413,"kW":330}}	WD145TAD33L
+ban_ghi	wudong-wuxi	them	engine	WD145TAD35	WD400	105	| WD400 | 400 | 320 | 440 | 352 | WD145TAD35 | WD444F | 3250×1250×1800 | 3600 | 4350×1650×1950 | 4450	{"prime":{"kVA":400,"kW":320},"standby":{"kVA":440,"kW":352}}	WD444F
+ban_ghi	wudong-wuxi	them	alternator	WD444F	WD400	105	| WD400 | 400 | 320 | 440 | 352 | WD145TAD35 | WD444F | 3250×1250×1800 | 3600 | 4350×1650×1950 | 4450	{"prime":{"kVA":400,"kW":320},"standby":{"kVA":440,"kW":352}}	WD145TAD35
+ban_ghi	wudong-wuxi	them	engine	WD269TAD38	WD438	105	| WD438 | 438 | 350 | 481 | 385 | WD269TAD38 | WD544C | 3520×1550×2250 | 4000 | 5035×1885×2250 | 5000	{"prime":{"kVA":438,"kW":350},"standby":{"kVA":481,"kW":385}}	WD544C
+ban_ghi	wudong-wuxi	them	alternator	WD544C	WD438	105	| WD438 | 438 | 350 | 481 | 385 | WD269TAD38 | WD544C | 3520×1550×2250 | 4000 | 5035×1885×2250 | 5000	{"prime":{"kVA":438,"kW":350},"standby":{"kVA":481,"kW":385}}	WD269TAD38
+ban_ghi	wudong-wuxi	them	engine	WD269TAD41	WD450	105	| WD450 | 450 | 360 | 495 | 396 | WD269TAD41 | WD544C | 3520×1550×2250 | 4200 | 5035×1885×2250 | 5200	{"prime":{"kVA":450,"kW":360},"standby":{"kVA":495,"kW":396}}	WD544C
+ban_ghi	wudong-wuxi	them	alternator	WD544C	WD450	105	| WD450 | 450 | 360 | 495 | 396 | WD269TAD41 | WD544C | 3520×1550×2250 | 4200 | 5035×1885×2250 | 5200	{"prime":{"kVA":450,"kW":360},"standby":{"kVA":495,"kW":396}}	WD269TAD41
+ban_ghi	wudong-wuxi	them	engine	WD269TAD43	WD500	105	| WD500 | 500 | 400 | 550 | 440 | WD269TAD43 | WD544C | 3520×1550×2250 | 4200 | 5035×1885×2250 | 5200	{"prime":{"kVA":500,"kW":400},"standby":{"kVA":550,"kW":440}}	WD544C
+ban_ghi	wudong-wuxi	them	alternator	WD544C	WD500	105	| WD500 | 500 | 400 | 550 | 440 | WD269TAD43 | WD544C | 3520×1550×2250 | 4200 | 5035×1885×2250 | 5200	{"prime":{"kVA":500,"kW":400},"standby":{"kVA":550,"kW":440}}	WD269TAD43
+ban_ghi	wudong-wuxi	them	engine	WD269TAD48	WD525	105	| WD525 | 525 | 420 | 578 | 462 | WD269TAD48 | WD544D | 3600×1620×2300 | 4200 | 5035×1885×2450 | 5200	{"prime":{"kVA":525,"kW":420},"standby":{"kVA":578,"kW":462}}	WD544D
+ban_ghi	wudong-wuxi	them	alternator	WD544D	WD525	105	| WD525 | 525 | 420 | 578 | 462 | WD269TAD48 | WD544D | 3600×1620×2300 | 4200 | 5035×1885×2450 | 5200	{"prime":{"kVA":525,"kW":420},"standby":{"kVA":578,"kW":462}}	WD269TAD48
+ban_ghi	wudong-wuxi	them	engine	WD269TAD50	WD563	105	| WD563 | 563 | 450 | 619 | 495 | WD269TAD50 | WD544DL | 3600×1620×2300 | 4200 | 5035×1885×2450 | 5200	{"prime":{"kVA":563,"kW":450},"standby":{"kVA":619,"kW":495}}	WD544DL
+ban_ghi	wudong-wuxi	them	alternator	WD544DL	WD563	105	| WD563 | 563 | 450 | 619 | 495 | WD269TAD50 | WD544DL | 3600×1620×2300 | 4200 | 5035×1885×2450 | 5200	{"prime":{"kVA":563,"kW":450},"standby":{"kVA":619,"kW":495}}	WD269TAD50
+ban_ghi	wudong-wuxi	them	engine	WD269TAD56	WD625	105	| WD625 | 625 | 500 | 688 | 550 | WD269TAD56 | WD544FS | 3600×1620×2300 | 4400 | 5035×1885×2450 | 5400	{"prime":{"kVA":625,"kW":500},"standby":{"kVA":688,"kW":550}}	WD544FS
+ban_ghi	wudong-wuxi	them	alternator	WD544FS	WD625	105	| WD625 | 625 | 500 | 688 | 550 | WD269TAD56 | WD544FS | 3600×1620×2300 | 4400 | 5035×1885×2450 | 5400	{"prime":{"kVA":625,"kW":500},"standby":{"kVA":688,"kW":550}}	WD269TAD56
+ban_ghi	wudong-wuxi	them	engine	WD287TAD58	WD650	105	| WD650 | 650 | 520 | 715 | 572 | WD287TAD58 | WD544F | 3600×1620×2300 | 4400 | 5035×1885×2450 | 5400	{"prime":{"kVA":650,"kW":520},"standby":{"kVA":715,"kW":572}}	WD544F
+ban_ghi	wudong-wuxi	them	alternator	WD544F	WD650	105	| WD650 | 650 | 520 | 715 | 572 | WD287TAD58 | WD544F | 3600×1620×2300 | 4400 | 5035×1885×2450 | 5400	{"prime":{"kVA":650,"kW":520},"standby":{"kVA":715,"kW":572}}	WD287TAD58
+ban_ghi	wudong-wuxi	them	engine	WD287TAD61L	WD688	105	| WD688 | 688 | 550 | 756 | 605 | WD287TAD61L | WD634B | 3600×1620×2300 | 4400 | 5035×1885×2450 | 5400	{"prime":{"kVA":688,"kW":550},"standby":{"kVA":756,"kW":605}}	WD634B
+ban_ghi	wudong-wuxi	them	alternator	WD634B	WD688	105	| WD688 | 688 | 550 | 756 | 605 | WD287TAD61L | WD634B | 3600×1620×2300 | 4400 | 5035×1885×2450 | 5400	{"prime":{"kVA":688,"kW":550},"standby":{"kVA":756,"kW":605}}	WD287TAD61L
+ban_ghi	wudong-wuxi	them	engine	WX287TAD68	WD750	105	| WD750 | 750 | 600 | 825 | 660 | WX287TAD68 | WD634B | 3600×1620×2300 | 4400 | 5035×1885×2450 | 5400	{"prime":{"kVA":750,"kW":600},"standby":{"kVA":825,"kW":660}}	WD634B
+ban_ghi	wudong-wuxi	them	alternator	WD634B	WD750	105	| WD750 | 750 | 600 | 825 | 660 | WX287TAD68 | WD634B | 3600×1620×2300 | 4400 | 5035×1885×2450 | 5400	{"prime":{"kVA":750,"kW":600},"standby":{"kVA":825,"kW":660}}	WX287TAD68
+ban_ghi	wudong-wuxi	them	engine	WD327TAD78	WD875	105	| WD875 | 875 | 700 | 963 | 770 | WD327TAD78 | WD634B | 4050×1950×2600 | 5500 | 6050×2435×2896(20HP) | 7000	{"prime":{"kVA":875,"kW":700},"standby":{"kVA":963,"kW":770}}	WD634B
+ban_ghi	wudong-wuxi	them	alternator	WD634B	WD875	105	| WD875 | 875 | 700 | 963 | 770 | WD327TAD78 | WD634B | 4050×1950×2600 | 5500 | 6050×2435×2896(20HP) | 7000	{"prime":{"kVA":875,"kW":700},"standby":{"kVA":963,"kW":770}}	WD327TAD78
+ban_ghi	wudong-wuxi	them	engine	WD327TAD82	WD900	105	| WD900 | 900 | 720 | 990 | 792 | WD327TAD82 | WD634D | 4050×1950×2600 | 7700 | 6050×2435×2896(20HP) | 9200	{"prime":{"kVA":900,"kW":720},"standby":{"kVA":990,"kW":792}}	WD634D
+ban_ghi	wudong-wuxi	them	alternator	WD634D	WD900	105	| WD900 | 900 | 720 | 990 | 792 | WD327TAD82 | WD634D | 4050×1950×2600 | 7700 | 6050×2435×2896(20HP) | 9200	{"prime":{"kVA":900,"kW":720},"standby":{"kVA":990,"kW":792}}	WD327TAD82
+ban_ghi	wudong-wuxi	them	engine	WD327TAD88	WD1000	105	| WD1000 | 1000 | 800 | 1100 | 880 | WD327TAD88 | WD634E | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1000,"kW":800},"standby":{"kVA":1100,"kW":880}}	WD634E
+ban_ghi	wudong-wuxi	them	alternator	WD634E	WD1000	105	| WD1000 | 1000 | 800 | 1100 | 880 | WD327TAD88 | WD634E | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1000,"kW":800},"standby":{"kVA":1100,"kW":880}}	WD327TAD88
+ban_ghi	wudong-wuxi	them	engine	WD327TAD100	WD1125	105	| WD1125 | 1125 | 900 | 1375 | 1100 | WD327TAD100 | WD634F | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1125,"kW":900},"standby":{"kVA":1375,"kW":1100}}	WD634F
+ban_ghi	wudong-wuxi	them	alternator	WD634F	WD1125	105	| WD1125 | 1125 | 900 | 1375 | 1100 | WD327TAD100 | WD634F | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1125,"kW":900},"standby":{"kVA":1375,"kW":1100}}	WD327TAD100
+ban_ghi	wudong-wuxi	them	engine	WD360TAD110	WD1250	105	| WD1250 | 1250 | 1000 | 1513 | 1210 | WD360TAD110 | WD634G | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1250,"kW":1000},"standby":{"kVA":1513,"kW":1210}}	WD634G
+ban_ghi	wudong-wuxi	them	alternator	WD634G	WD1250	105	| WD1250 | 1250 | 1000 | 1513 | 1210 | WD360TAD110 | WD634G | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1250,"kW":1000},"standby":{"kVA":1513,"kW":1210}}	WD360TAD110
+ban_ghi	wudong-wuxi	them	engine	WD360TAD120	WD1375	105	| WD1375 | 1375 | 1100 | 1650 | 1320 | WD360TAD120 | WD734B | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1375,"kW":1100},"standby":{"kVA":1650,"kW":1320}}	WD734B
+ban_ghi	wudong-wuxi	them	alternator	WD734B	WD1375	105	| WD1375 | 1375 | 1100 | 1650 | 1320 | WD360TAD120 | WD734B | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1375,"kW":1100},"standby":{"kVA":1650,"kW":1320}}	WD360TAD120
+ban_ghi	wudong-wuxi	them	engine	WD287E3TAD50	WDE563	105	| WDE563 | 563 | 450 | 619 | 495 | WD287E3TAD50 | WD544DL | 3600×1620×2300 | 4200 | >5035×1885×2450 | 5200	{"prime":{"kVA":563,"kW":450},"standby":{"kVA":619,"kW":495}}	WD544DL
+ban_ghi	wudong-wuxi	them	alternator	WD544DL	WDE563	105	| WDE563 | 563 | 450 | 619 | 495 | WD287E3TAD50 | WD544DL | 3600×1620×2300 | 4200 | >5035×1885×2450 | 5200	{"prime":{"kVA":563,"kW":450},"standby":{"kVA":619,"kW":495}}	WD287E3TAD50
+ban_ghi	wudong-wuxi	them	engine	WD287E3TAD56	WDE625	105	| WDE625 | 625 | 500 | 688 | 500 | WD287E3TAD56 | WD544FS | 3600×1620×2300 | 4400 | >5035×1885×2450 | 5400	{"prime":{"kVA":625,"kW":500},"standby":{"kVA":688,"kW":500}}	WD544FS
+ban_ghi	wudong-wuxi	them	alternator	WD544FS	WDE625	105	| WDE625 | 625 | 500 | 688 | 500 | WD287E3TAD56 | WD544FS | 3600×1620×2300 | 4400 | >5035×1885×2450 | 5400	{"prime":{"kVA":625,"kW":500},"standby":{"kVA":688,"kW":500}}	WD287E3TAD56
+ban_ghi	wudong-wuxi	them	engine	WD287E3TAD58	WDE650	105	| WDE650 | 650 | 520 | 715 | 572 | WD287E3TAD58 | WD544F | 3600×1620×2300 | 4400 | >5035×1885×2450 | 5400	{"prime":{"kVA":650,"kW":520},"standby":{"kVA":715,"kW":572}}	WD544F
+ban_ghi	wudong-wuxi	them	alternator	WD544F	WDE650	105	| WDE650 | 650 | 520 | 715 | 572 | WD287E3TAD58 | WD544F | 3600×1620×2300 | 4400 | >5035×1885×2450 | 5400	{"prime":{"kVA":650,"kW":520},"standby":{"kVA":715,"kW":572}}	WD287E3TAD58
+ban_ghi	wudong-wuxi	them	engine	WD287E3TAD61	WDE688	105	| WDE688 | 688 | 550 | 756 | 605 | WD287E3TAD61 | WD634B | 3600×1620×2300 | 4400 | >5035×1885×2450 | 5400	{"prime":{"kVA":688,"kW":550},"standby":{"kVA":756,"kW":605}}	WD634B
+ban_ghi	wudong-wuxi	them	alternator	WD634B	WDE688	105	| WDE688 | 688 | 550 | 756 | 605 | WD287E3TAD61 | WD634B | 3600×1620×2300 | 4400 | >5035×1885×2450 | 5400	{"prime":{"kVA":688,"kW":550},"standby":{"kVA":756,"kW":605}}	WD287E3TAD61
+ban_ghi	wudong-wuxi	them	engine	WX287E3TAD68	WDE750	105	| WDE750 | 750 | 600 | 825 | 660 | WX287E3TAD68 | WD634B | 3600×1620×2300 | 4400 | >5035×1885×2450 | 5400	{"prime":{"kVA":750,"kW":600},"standby":{"kVA":825,"kW":660}}	WD634B
+ban_ghi	wudong-wuxi	them	alternator	WD634B	WDE750	105	| WDE750 | 750 | 600 | 825 | 660 | WX287E3TAD68 | WD634B | 3600×1620×2300 | 4400 | >5035×1885×2450 | 5400	{"prime":{"kVA":750,"kW":600},"standby":{"kVA":825,"kW":660}}	WX287E3TAD68
+ban_ghi	wudong-wuxi	them	engine	WD327E3TAD68	WDE750	105	| WDE750 | 750 | 600 | 825 | 660 | WD327E3TAD68 | WD634B | 3600×1620×2300 | 4400 | >5035×1885×2450 | 5400	{"prime":{"kVA":750,"kW":600},"standby":{"kVA":825,"kW":660}}	WD634B
+ban_ghi	wudong-wuxi	them	alternator	WD634B	WDE750	105	| WDE750 | 750 | 600 | 825 | 660 | WD327E3TAD68 | WD634B | 3600×1620×2300 | 4400 | >5035×1885×2450 | 5400	{"prime":{"kVA":750,"kW":600},"standby":{"kVA":825,"kW":660}}	WD327E3TAD68
+ban_ghi	wudong-wuxi	them	engine	WX287E3TAD73	WDE800	105	| WDE800 | 800 | 640 | 880 | 704 | WX287E3TAD73 | WD634C | 3600×1620×2300 | 4400 | >5035×1885×2450 | 5400	{"prime":{"kVA":800,"kW":640},"standby":{"kVA":880,"kW":704}}	WD634C
+ban_ghi	wudong-wuxi	them	alternator	WD634C	WDE800	105	| WDE800 | 800 | 640 | 880 | 704 | WX287E3TAD73 | WD634C | 3600×1620×2300 | 4400 | >5035×1885×2450 | 5400	{"prime":{"kVA":800,"kW":640},"standby":{"kVA":880,"kW":704}}	WX287E3TAD73
+ban_ghi	wudong-wuxi	them	engine	WD327E3TAD73	WDE800	105	| WDE800 | 800 | 640 | 880 | 704 | WD327E3TAD73 | WD634C | 4050×1950×2600 | 5500 | 6050×2435×2896(20HP) | 7000	{"prime":{"kVA":800,"kW":640},"standby":{"kVA":880,"kW":704}}	WD634C
+ban_ghi	wudong-wuxi	them	alternator	WD634C	WDE800	105	| WDE800 | 800 | 640 | 880 | 704 | WD327E3TAD73 | WD634C | 4050×1950×2600 | 5500 | 6050×2435×2896(20HP) | 7000	{"prime":{"kVA":800,"kW":640},"standby":{"kVA":880,"kW":704}}	WD327E3TAD73
+ban_ghi	wudong-wuxi	them	engine	WD327E3TAD78	WDE875	105	| WDE875 | 875 | 700 | 963 | 770 | WD327E3TAD78 | WD634D | 4050×1950×2600 | 5500 | 6050×2435×2896(20HP) | 7000	{"prime":{"kVA":875,"kW":700},"standby":{"kVA":963,"kW":770}}	WD634D
+ban_ghi	wudong-wuxi	them	alternator	WD634D	WDE875	105	| WDE875 | 875 | 700 | 963 | 770 | WD327E3TAD78 | WD634D | 4050×1950×2600 | 5500 | 6050×2435×2896(20HP) | 7000	{"prime":{"kVA":875,"kW":700},"standby":{"kVA":963,"kW":770}}	WD327E3TAD78
+ban_ghi	wudong-wuxi	them	engine	WD327E3TAD82	WDE900	105	| WDE900 | 900 | 720 | 990 | 792 | WD327E3TAD82 | WD634D | 4050×1950×2600 | 7700 | 6050×2435×2896(20HP) | 9200	{"prime":{"kVA":900,"kW":720},"standby":{"kVA":990,"kW":792}}	WD634D
+ban_ghi	wudong-wuxi	them	alternator	WD634D	WDE900	105	| WDE900 | 900 | 720 | 990 | 792 | WD327E3TAD82 | WD634D | 4050×1950×2600 | 7700 | 6050×2435×2896(20HP) | 9200	{"prime":{"kVA":900,"kW":720},"standby":{"kVA":990,"kW":792}}	WD327E3TAD82
+ban_ghi	wudong-wuxi	them	engine	WD327E3TAD88	WDE1000	105	| WDE1000 | 1000 | 800 | 1100 | 880 | WD327E3TAD88 | WD634E | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1000,"kW":800},"standby":{"kVA":1100,"kW":880}}	WD634E
+ban_ghi	wudong-wuxi	them	alternator	WD634E	WDE1000	105	| WDE1000 | 1000 | 800 | 1100 | 880 | WD327E3TAD88 | WD634E | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1000,"kW":800},"standby":{"kVA":1100,"kW":880}}	WD327E3TAD88
+ban_ghi	wudong-wuxi	them	engine	WD327E3TAD92	WDE1000	105	| WDE1000 | 1000 | 800 | 1100 | 880 | WD327E3TAD92 | WD634E | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1000,"kW":800},"standby":{"kVA":1100,"kW":880}}	WD634E
+ban_ghi	wudong-wuxi	them	alternator	WD634E	WDE1000	105	| WDE1000 | 1000 | 800 | 1100 | 880 | WD327E3TAD92 | WD634E | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1000,"kW":800},"standby":{"kVA":1100,"kW":880}}	WD327E3TAD92
+ban_ghi	wudong-wuxi	them	engine	WD327E3TAD100	WDE1125	105	| WDE1125 | 1125 | 900 | 1238 | 990 | WD327E3TAD100 | WD634F | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1125,"kW":900},"standby":{"kVA":1238,"kW":990}}	WD634F
+ban_ghi	wudong-wuxi	them	alternator	WD634F	WDE1125	105	| WDE1125 | 1125 | 900 | 1238 | 990 | WD327E3TAD100 | WD634F | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1125,"kW":900},"standby":{"kVA":1238,"kW":990}}	WD327E3TAD100
+ban_ghi	wudong-wuxi	them	engine	WD360E3TAD110	WDE1250	105	| WDE1250 | 1250 | 1000 | 1375 | 1100 | WD360E3TAD110 | WD634G | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1250,"kW":1000},"standby":{"kVA":1375,"kW":1100}}	WD634G
+ban_ghi	wudong-wuxi	them	alternator	WD634G	WDE1250	105	| WDE1250 | 1250 | 1000 | 1375 | 1100 | WD360E3TAD110 | WD634G | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1250,"kW":1000},"standby":{"kVA":1375,"kW":1100}}	WD360E3TAD110
+ban_ghi	wudong-wuxi	them	engine	WD360E3TAD120	WDE1375	105	| WDE1375 | 1375 | 1100 | 1513 | 1210 | WD360E3TAD120 | WD734B | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1375,"kW":1100},"standby":{"kVA":1513,"kW":1210}}	WD734B
+ban_ghi	wudong-wuxi	them	alternator	WD734B	WDE1375	105	| WDE1375 | 1375 | 1100 | 1513 | 1210 | WD360E3TAD120 | WD734B | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1375,"kW":1100},"standby":{"kVA":1513,"kW":1210}}	WD360E3TAD120
+ban_ghi	wudong-wuxi	them	engine	WD360E3TAD130	WDE1500	105	| WDE1500 | 1500 | 1200 | 1650 | 320 | WD360E3TAD130 | WD734C | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1500,"kW":1200}}	WD734C
+ban_ghi	wudong-wuxi	them	alternator	WD734C	WDE1500	105	| WDE1500 | 1500 | 1200 | 1650 | 320 | WD360E3TAD130 | WD734C | 4050×1950×2600 | 7900 | 6050×2435×2896(20HP) | 9400	{"prime":{"kVA":1500,"kW":1200}}	WD360E3TAD130
+ban_ghi	wudong-wuxi	them	engine	WD628E3TWD168	WDE1875	105	| WDE1875 | 1875 | 1500 | 2063 | 1650 | WD628E3TWD168 | WD734E | 6500×2500×3060 | 16000 | 12192×2435×2896(40HP) | 18500	{"prime":{"kVA":1875,"kW":1500},"standby":{"kVA":2063,"kW":1650}}	WD734E
+ban_ghi	wudong-wuxi	them	alternator	WD734E	WDE1875	105	| WDE1875 | 1875 | 1500 | 2063 | 1650 | WD628E3TWD168 | WD734E | 6500×2500×3060 | 16000 | 12192×2435×2896(40HP) | 18500	{"prime":{"kVA":1875,"kW":1500},"standby":{"kVA":2063,"kW":1650}}	WD628E3TWD168
+ban_ghi	wudong-wuxi	them	engine	WD628E3TWD182	WDE2062	105	| WDE2062 | 2062 | 1650 | 2268 | 1815 | WD628E3TWD182 | WD734F | 6500×2500×3060 | 16000 | 12192×2435×2896(40HP) | 18500	{"prime":{"kVA":2062,"kW":1650},"standby":{"kVA":2268,"kW":1815}}	WD734F
+ban_ghi	wudong-wuxi	them	alternator	WD734F	WDE2062	105	| WDE2062 | 2062 | 1650 | 2268 | 1815 | WD628E3TWD182 | WD734F | 6500×2500×3060 | 16000 | 12192×2435×2896(40HP) | 18500	{"prime":{"kVA":2062,"kW":1650},"standby":{"kVA":2268,"kW":1815}}	WD628E3TWD182
+ban_ghi	wudong-wuxi	them	engine	WD628E3TWD201	WDE2250	105	| WDE2250 | 2250 | 1800 | 2475 | 1980 | WD628E3TWD201 | WD734G | 6500×2500×3060 | 16000 | 12192×2435×2896(40HP) | 18500	{"prime":{"kVA":2250,"kW":1800},"standby":{"kVA":2475,"kW":1980}}	WD734G
+ban_ghi	wudong-wuxi	them	alternator	WD734G	WDE2250	105	| WDE2250 | 2250 | 1800 | 2475 | 1980 | WD628E3TWD201 | WD734G | 6500×2500×3060 | 16000 | 12192×2435×2896(40HP) | 18500	{"prime":{"kVA":2250,"kW":1800},"standby":{"kVA":2475,"kW":1980}}	WD628E3TWD201
+ban_ghi	wudong-wuxi	them	engine	WD708E3TWD222	WDE2500	105	| WDE2500 | 2500 | 2000 | 2750 | 2200 | WD708E3TWD222 | WD734H | 6500×2500×3060 | 16000 | 12192×2435×2896(40HP) | 18500	{"prime":{"kVA":2500,"kW":2000},"standby":{"kVA":2750,"kW":2200}}	WD734H
+ban_ghi	wudong-wuxi	them	alternator	WD734H	WDE2500	105	| WDE2500 | 2500 | 2000 | 2750 | 2200 | WD708E3TWD222 | WD734H | 6500×2500×3060 | 16000 | 12192×2435×2896(40HP) | 18500	{"prime":{"kVA":2500,"kW":2000},"standby":{"kVA":2750,"kW":2200}}	WD708E3TWD222
+ban_ghi	wudong-wuxi	them	engine	WD708E3TWD241	WDE2750	105	| WDE2750 | 2750 | 2200 | 3025 | 2420 | WD708E3TWD241 | WD734J | 6500×2500×3060 | 16000 | 12192×2435×2896(40HP) | 18500	{"prime":{"kVA":2750,"kW":2200},"standby":{"kVA":3025,"kW":2420}}	WD734J
+ban_ghi	wudong-wuxi	them	alternator	WD734J	WDE2750	105	| WDE2750 | 2750 | 2200 | 3025 | 2420 | WD708E3TWD241 | WD734J | 6500×2500×3060 | 16000 | 12192×2435×2896(40HP) | 18500	{"prime":{"kVA":2750,"kW":2200},"standby":{"kVA":3025,"kW":2420}}	WD708E3TWD241
+build_engines	aoke-yangzhou,eastern-lion-fuan,huatai-yangzhou,liangzi-yangzhou,sanq-power,shengfeng-fuan,taihai-taizhou,vantek-jiangsu,wintpower,wudong-wuxi,xingguang-jiangsu,zhengchi-power	doi	engines	WD269TAD50			uses 14→15; uses,specs		
+build_engines	aoke-yangzhou,eastern-lion-fuan,huatai-yangzhou,liangzi-yangzhou,sanq-power,shengfeng-fuan,taihai-taizhou,vantek-jiangsu,wintpower,wudong-wuxi,xingguang-jiangsu,zhengchi-power	doi	engines	WD269TAD56			uses 14→15; uses,specs		
+build_engines	aoke-yangzhou,eastern-lion-fuan,huatai-yangzhou,liangzi-yangzhou,sanq-power,taihai-taizhou,vantek-jiangsu,wintpower,world-power-fuzhou,wudong-wuxi,xingguang-jiangsu,zhengchi-power	doi	engines	WD145TAD30			uses 13→14; uses,specs		
+build_engines	aoke-yangzhou,eastern-lion-fuan,huatai-yangzhou,liangzi-yangzhou,sanq-power,shengfeng-fuan,taihai-taizhou,vantek-jiangsu,wintpower,wudong-wuxi,xingguang-jiangsu,zhengchi-power	doi	engines	WD287TAD61L			uses 16→17; makes,uses,suppliers,specs,makesAll		
+build_engines	aoke-yangzhou,eastern-lion-fuan,huatai-yangzhou,liangzi-yangzhou,sanq-power,shengfeng-fuan,taihai-taizhou,vantek-jiangsu,wintpower,wudong-wuxi,zhengchi-power	doi	engines	WD129TAD23			uses 12→13; uses,specs		
+build_engines	aoke-yangzhou,eastern-lion-fuan,huatai-yangzhou,liangzi-yangzhou,sanq-power,taihai-taizhou,vantek-jiangsu,wintpower,world-power-fuzhou,wudong-wuxi,xingguang-jiangsu,zhengchi-power	doi	engines	WD145TAD33L			uses 12→13; makes,uses,suppliers,specs,makesAll		
+build_engines	aoke-yangzhou,eastern-lion-fuan,huatai-yangzhou,liangzi-yangzhou,sanq-power,taihai-taizhou,vantek-jiangsu,wudong-wuxi,xingguang-jiangsu,zhengchi-power	doi	engines	WD327TAD88			uses 15→16; uses,specs		
+build_engines	aoke-yangzhou,eastern-lion-fuan,sanq-power,shengfeng-fuan,taihai-taizhou,vantek-jiangsu,wintpower,wudong-wuxi,xingguang-jiangsu,zhengchi-power	doi	engines	WD269TAD43			uses 12→13; uses,specs		
+build_engines	aoke-yangzhou,eastern-lion-fuan,huatai-yangzhou,liangzi-yangzhou,sanq-power,taihai-taizhou,vantek-jiangsu,wudong-wuxi,xingguang-jiangsu,zhengchi-power	doi	engines	WD327TAD78			uses 12→13; uses,specs		
+build_engines	aoke-yangzhou,eastern-lion-fuan,huatai-yangzhou,shengfeng-fuan,taihai-taizhou,vantek-jiangsu,wintpower,wudong-wuxi,xingguang-jiangsu,zhengchi-power	doi	engines	WD269TAD38			uses 11→12; uses,specs		
+build_engines	aoke-yangzhou,eastern-lion-fuan,huatai-yangzhou,liangzi-yangzhou,sanq-power,shengfeng-fuan,wintpower,wudong-wuxi,xingguang-jiangsu,zhengchi-power	doi	engines	WD269TAD48			uses 11→12; uses,specs		
+build_engines	eastern-lion-fuan,huatai-yangzhou,liangzi-yangzhou,sanq-power,shengfeng-fuan,wintpower,world-power-fuzhou,wudong-wuxi,xingguang-jiangsu	doi	engines	WD269TAD41			uses 12→13; uses,specs		
+build_engines	aoke-yangzhou,eastern-lion-fuan,huatai-yangzhou,liangzi-yangzhou,sanq-power,wudong-wuxi,xingguang-jiangsu,zhengchi-power	doi	engines	WD327TAD82			uses 11→12; uses,specs		
+build_engines	aoke-yangzhou,eastern-lion-fuan,sanq-power,shengfeng-fuan,wintpower,wudong-wuxi,xingguang-jiangsu,zhengchi-power	doi	engines	WD287TAD58			uses 10→11; uses,specs		
+build_engines	eastern-lion-fuan,huatai-yangzhou,liangzi-yangzhou,sanq-power,taihai-taizhou,vantek-jiangsu,wintpower,wudong-wuxi	doi	engines	WD135TAD28			uses 9→10; uses,specs		
+build_engines	aoke-yangzhou,eastern-lion-fuan,sanq-power,shengfeng-fuan,wintpower,wudong-wuxi,zhengchi-power	doi	engines	WD129TAD25			uses 10→11; uses,specs		
+build_engines	eastern-lion-fuan,huatai-yangzhou,liangzi-yangzhou,world-power-fuzhou,wudong-wuxi,xingguang-jiangsu	doi	engines	WD145TAD35			uses 8→9; uses,specs		
+build_engines	eastern-lion-fuan,sanq-power,wudong-wuxi,xingguang-jiangsu	doi	engines	WD327TAD100			uses 6→7; uses,specs,kva,kw		
+build_engines	eastern-lion-fuan,sanq-power,wudong-wuxi,xingguang-jiangsu	doi	engines	WD360TAD110			uses 6→7; uses,specs,kva,kw		
+build_engines	eastern-lion-fuan,sanq-power,wudong-wuxi,xingguang-jiangsu	doi	engines	WD360TAD120			uses 6→7; uses,specs,kva,kw		
+build_engines	eastern-lion-fuan,sanq-power,wudong-wuxi,xingguang-jiangsu	doi	engines	WX287TAD68			uses 5→6; uses,specs,kva,kw		
+build_engines	wudong-wuxi,xingguang-jiangsu	doi	engines	WD287E3TAD58			uses 2→3; makes,uses,specs,kva,kw,makesAll		
+build_engines	wudong-wuxi,xingguang-jiangsu	doi	engines	WD327E3TAD100			uses 2→3; makes,uses,specs,kva,kw,makesAll		
+build_engines	wudong-wuxi,xingguang-jiangsu	doi	engines	WD327E3TAD73			uses 2→3; makes,uses,specs,kva,kw,makesAll		
+build_engines	wudong-wuxi,xingguang-jiangsu	doi	engines	WD327E3TAD78			uses 2→3; makes,uses,specs,kva,kw,makesAll		
+build_engines	wudong-wuxi,xingguang-jiangsu	doi	engines	WD327E3TAD82			uses 2→3; makes,uses,specs,kva,kw,makesAll		
+build_engines	wudong-wuxi,xingguang-jiangsu	doi	engines	WD327E3TAD88			uses 2→3; makes,uses,specs,kva,kw,makesAll		
+build_engines	wudong-wuxi,xingguang-jiangsu	doi	engines	WD327E3TAD92			uses 2→3; makes,uses,specs,kva,kw,makesAll		
+build_engines	wudong-wuxi,xingguang-jiangsu	doi	engines	WD360E3TAD110			uses 2→3; makes,uses,specs,kva,kw,makesAll		
+build_engines	wudong-wuxi,xingguang-jiangsu	doi	engines	WD360E3TAD120			uses 2→3; makes,uses,specs,kva,kw,makesAll		
+build_engines	wudong-wuxi,xingguang-jiangsu	doi	engines	WX287E3TAD68			uses 2→3; makes,uses,specs,kva,kw,makesAll		
+build_engines	wudong-wuxi	mat	engines	WDE1000					
+build_engines	wudong-wuxi	mat	engines	WDE750					
+build_engines	wudong-wuxi	mat	engines	WDE800					
+build_engines	googol	mat	engines	GPDG2063E					
+build_engines	googol	mat	engines	GPDG2250E					
+build_engines	googol	mat	engines	GPDG2500E					
+build_engines	googol	mat	engines	GPDG2750E					
+build_engines	googol	mat	engines	GPDG3000E					
+build_engines	googol	mat	engines	GPDG3300E					
+build_engines	googol	mat	engines	GPDG3438E					
+build_engines	googol	mat	engines	GPDG3575E					
+build_engines	googol	mat	engines	GPDG3750E					
+build_engines	googol	mat	engines	GPDG4125E					
+build_engines	wudong-wuxi	mat	engines	WD1000					
+build_engines	wudong-wuxi	mat	engines	WD1125					
+build_engines	wudong-wuxi	mat	engines	WD1250					
+build_engines	wudong-wuxi	mat	engines	WD1375					
+build_engines	wudong-wuxi	mat	engines	WD250					
+build_engines	wudong-wuxi	mat	engines	WD275					
+build_engines	wudong-wuxi	doi	engines	WD287E3TAD50			uses 1→2; makes,uses,specs,kva,kw,makesAll		
+build_engines	wudong-wuxi	doi	engines	WD287E3TAD56			uses 1→2; makes,uses,specs,kva,kw,makesAll		
+build_engines	wudong-wuxi	doi	engines	WD287E3TAD61			uses 1→2; makes,uses,specs,kva,kw,makesAll		
+build_engines	wudong-wuxi	mat	engines	WD313					
+build_engines	wudong-wuxi	doi	engines	WD327E3TAD68			uses 1→2; makes,uses,specs,kva,kw,makesAll		
+build_engines	wudong-wuxi	mat	engines	WD350					
+build_engines	wudong-wuxi	doi	engines	WD360E3TAD130			uses 1→2; makes,uses,specs,kva,kw,makesAll		
+build_engines	wudong-wuxi	mat	engines	WD375					
+build_engines	wudong-wuxi	mat	engines	WD400					
+build_engines	wudong-wuxi	mat	engines	WD438					
+build_engines	wudong-wuxi	mat	engines	WD450					
+build_engines	wudong-wuxi	mat	engines	WD500					
+build_engines	wudong-wuxi	mat	engines	WD525					
+build_engines	wudong-wuxi	mat	engines	WD563					
+build_engines	wudong-wuxi	mat	engines	WD625					
+build_engines	wudong-wuxi	doi	engines	WD628E3TWD168			uses 1→2; uses,specs,kva,kw		
+build_engines	wudong-wuxi	doi	engines	WD628E3TWD182			uses 1→2; uses,specs,kva,kw		
+build_engines	wudong-wuxi	doi	engines	WD628E3TWD201			uses 1→2; uses,specs,kva,kw		
+build_engines	wudong-wuxi	mat	engines	WD650					
+build_engines	wudong-wuxi	mat	engines	WD688					
+build_engines	wudong-wuxi	doi	engines	WD708E3TWD222			uses 1→2; uses,specs,kva,kw		
+build_engines	wudong-wuxi	doi	engines	WD708E3TWD241			uses 1→2; uses,specs,kva,kw		
+build_engines	wudong-wuxi	mat	engines	WD750					
+build_engines	wudong-wuxi	mat	engines	WD875					
+build_engines	wudong-wuxi	mat	engines	WD900					
+build_engines	wudong-wuxi	mat	engines	WDE1125					
+build_engines	wudong-wuxi	mat	engines	WDE1250					
+build_engines	wudong-wuxi	mat	engines	WDE1375					
+build_engines	wudong-wuxi	mat	engines	WDE1500					
+build_engines	wudong-wuxi	mat	engines	WDE1875					
+build_engines	wudong-wuxi	mat	engines	WDE2062					
+build_engines	wudong-wuxi	mat	engines	WDE2250					
+build_engines	wudong-wuxi	mat	engines	WDE2500					
+build_engines	wudong-wuxi	mat	engines	WDE2750					
+build_engines	wudong-wuxi	mat	engines	WDE563					
+build_engines	wudong-wuxi	mat	engines	WDE625					
+build_engines	wudong-wuxi	mat	engines	WDE650					
+build_engines	wudong-wuxi	mat	engines	WDE688					
+build_engines	wudong-wuxi	mat	engines	WDE875					
+build_engines	wudong-wuxi	mat	engines	WDE900					
+build_engines	wudong-wuxi	doi	engines	WX287E3TAD73			uses 1→2; makes,uses,specs,kva,kw,makesAll		
+build_engines	googol	them	engines	QTA12V-EG1850C					
+build_engines	googol	them	engines	QTA12V-EG1990C					
+build_engines	googol	them	engines	QTA16V-EG2220C					
+build_engines	googol	them	engines	QTA16V-EG2440C					
+build_engines	googol	them	engines	QTA16V-EG2660C					
+build_engines	googol	them	engines	QTA20V-EG2950C					
+build_engines	googol	them	engines	QTA20V-EG3100C					
+build_engines	googol	them	engines	QTA20V-EG3200C					
+build_engines	googol	them	engines	QTA20V-EG3330C					
+build_engines	googol	them	engines	QTA20V-EG3600C					
+build_alternators	googol,honny-dongguan	doi	alternators	GP2050-4P			uses 5→6; uses,specs		
+build_alternators	googol,honny-dongguan	doi	alternators	GP2250-4P			uses 5→6; uses,specs		
+build_alternators	googol,honny-dongguan	doi	alternators	GP3000-4P			uses 4→5; uses,specs		
+build_alternators	googol,honny-dongguan	doi	alternators	GP1875-4P			uses 3→4; uses,specs		
+build_alternators	googol,honny-dongguan	doi	alternators	GP2500-4P			uses 3→4; uses,specs		
+build_alternators	googol,honny-dongguan	doi	alternators	GP2750-4P			uses 3→4; uses,specs,kva,kw		
+build_alternators	googol,honny-dongguan	doi	alternators	GP3125-4P			uses 3→4; uses,specs		
+build_alternators	googol,honny-dongguan	doi	alternators	GP3250-4P			uses 3→4; uses,specs		
+build_alternators	googol,honny-dongguan	doi	alternators	GP3500-4P			uses 2→3; uses,suppliers,specs		
+build_alternators	googol,honny-dongguan	doi	alternators	GP3750-4P			uses 2→3; uses,suppliers,specs		
+build_alternators	wudong-wuxi	them	alternators	WD634B					
+build_alternators	wudong-wuxi	them	alternators	WD544C					
+build_alternators	wudong-wuxi	them	alternators	WD634D					
+build_alternators	wudong-wuxi	them	alternators	WD634E					
+build_alternators	wudong-wuxi	them	alternators	WD544DL					
+build_alternators	wudong-wuxi	them	alternators	WD544F					
+build_alternators	wudong-wuxi	them	alternators	WD544FS					
+build_alternators	wudong-wuxi	them	alternators	WD634C					
+build_alternators	wudong-wuxi	them	alternators	WD634F					
+build_alternators	wudong-wuxi	them	alternators	WD634G					
+build_alternators	wudong-wuxi	them	alternators	WD734B					
+build_alternators	wudong-wuxi	them	alternators	WD274K					
+build_alternators	wudong-wuxi	them	alternators	WD444D					
+build_alternators	wudong-wuxi	them	alternators	WD444E					
+build_alternators	wudong-wuxi	them	alternators	WD444F					
+build_alternators	wudong-wuxi	them	alternators	WD444FS					
+build_alternators	wudong-wuxi	them	alternators	WD4AAEc					
+build_alternators	wudong-wuxi	them	alternators	WD544D					
+build_alternators	wudong-wuxi	them	alternators	WD734C					
+build_alternators	wudong-wuxi	them	alternators	WD734E					
+build_alternators	wudong-wuxi	them	alternators	WD734F					
+build_alternators	wudong-wuxi	them	alternators	WD734G					
+build_alternators	wudong-wuxi	them	alternators	WD734H					
+build_alternators	wudong-wuxi	them	alternators	WD734J
+ban_chuan		doi_truong		alternator-GP35004P-616711b9.json			.hash .suppliers		
+ban_chuan		doi_truong		alternator-GP37504P-dc7044c2.json			.hash .suppliers		
+ban_chuan		doi_truong		engine-WD145TAD33L-84c783eb.json			.hash .suppliers		
+ban_chuan		doi_truong		engine-WD287TAD61L-cd7e4822.json			.hash .suppliers		
+ban_chuan		doi_truong		genset-googol-54f49d66.json			.hash .models.GPDG2063E .models.GPDG2250E .models.GPDG2500E .models.GPDG2750E .models.GPDG3000E .models.GPDG3300E .models.GPDG3438E .models.GPDG3575E .models.GPDG3750E .models.GPDG2063E@QTA12VEG1850C .models.GPDG2063E@QTA12VEG1850D .models.GPDG2250E@QTA12VEG1990C .models.GPDG2250E@QTA12VEG1990D .models.GPDG2500E@QTA16VEG2220C .models.GPDG2500E@QTA16VEG2220D .models.GPDG2750E@QTA16VEG2440C .models.GPDG2750E@QTA16VEG2440D .models.GPDG3000E@QTA16VEG2660C .models.GPDG3000E@QTA16VEG2660D .models.GPDG3300E@QTA20VEG2950C .models.GPDG3300E@QTA20VEG2950D .models.GPDG3438E@QTA20VEG3100C .models.GPDG3438E@QTA20VEG3100D .models.GPDG3575E@QTA20VEG3200C .models.GPDG3575E@QTA20VEG3200D .models.GPDG3750E@QTA20VEG3330C .models.GPDG3750E@QTA20VEG3330D .models.GPDG4125E		
+ban_chuan		mat	engine	engine-GPDG2063E-d91ec101.json					
+ban_chuan		mat	engine	engine-GPDG2250E-988e571f.json					
+ban_chuan		mat	engine	engine-GPDG2500E-cf29a66c.json					
+ban_chuan		mat	engine	engine-GPDG2750E-1cb0c7c7.json					
+ban_chuan		mat	engine	engine-GPDG3000E-73a00a65.json					
+ban_chuan		mat	engine	engine-GPDG3300E-d3b0b12c.json					
+ban_chuan		mat	engine	engine-GPDG3438E-db2a51fc.json					
+ban_chuan		mat	engine	engine-GPDG3575E-71122aca.json					
+ban_chuan		mat	engine	engine-GPDG3750E-e108251d.json					
+ban_chuan		mat	engine	engine-GPDG4125E-6fd1a219.json					
+ban_chuan		mat	engine	engine-WD1000-2dcb8db6.json					
+ban_chuan		mat	engine	engine-WD1125-45750466.json					
+ban_chuan		mat	engine	engine-WD1250-89e8411e.json					
+ban_chuan		mat	engine	engine-WD1375-b3d35104.json					
+ban_chuan		mat	engine	engine-WD250-ee71161b.json					
+ban_chuan		mat	engine	engine-WD275-d15cd724.json					
+ban_chuan		mat	engine	engine-WD313-e92fd40d.json					
+ban_chuan		mat	engine	engine-WD350-3c1f4db0.json					
+ban_chuan		mat	engine	engine-WD375-4c805497.json					
+ban_chuan		mat	engine	engine-WD400-04e1e9a0.json					
+ban_chuan		mat	engine	engine-WD438-f5c2e32d.json					
+ban_chuan		mat	engine	engine-WD450-86575b93.json					
+ban_chuan		mat	engine	engine-WD500-d9a1d323.json					
+ban_chuan		mat	engine	engine-WD525-bddf3f7c.json					
+ban_chuan		mat	engine	engine-WD563-326677e5.json					
+ban_chuan		mat	engine	engine-WD625-a7c96aa6.json					
+ban_chuan		mat	engine	engine-WD650-30a4fbe5.json					
+ban_chuan		mat	engine	engine-WD688-85414cf8.json					
+ban_chuan		mat	engine	engine-WD750-77507d9d.json					
+ban_chuan		mat	engine	engine-WD875-a74461ea.json					
+ban_chuan		mat	engine	engine-WD900-efe336a2.json					
+ban_chuan		mat	engine	engine-WDE1000-b250a49c.json					
+ban_chuan		mat	engine	engine-WDE1125-0ce54572.json					
+ban_chuan		mat	engine	engine-WDE1250-d67021e8.json					
+ban_chuan		mat	engine	engine-WDE1375-102b6c34.json					
+ban_chuan		mat	engine	engine-WDE1500-34588081.json					
+ban_chuan		mat	engine	engine-WDE1875-b63bcc57.json					
+ban_chuan		mat	engine	engine-WDE2062-330631c4.json					
+ban_chuan		mat	engine	engine-WDE2250-213e6f24.json					
+ban_chuan		mat	engine	engine-WDE2500-95156e94.json					
+ban_chuan		mat	engine	engine-WDE2750-85d5bd0b.json					
+ban_chuan		mat	engine	engine-WDE563-5ce80571.json					
+ban_chuan		mat	engine	engine-WDE625-afbb66b3.json					
+ban_chuan		mat	engine	engine-WDE650-4ee6e336.json					
+ban_chuan		mat	engine	engine-WDE688-a91a81d3.json					
+ban_chuan		mat	engine	engine-WDE750-28706af3.json					
+ban_chuan		mat	engine	engine-WDE800-8be6005c.json					
+ban_chuan		mat	engine	engine-WDE875-724d2a63.json					
+ban_chuan		mat	engine	engine-WDE900-ed00b8bb.json					
+ban_chuan		them	alternator	alternator-WD274K-0bd25760.json					
+ban_chuan		them	alternator	alternator-WD444D-e6734064.json					
+ban_chuan		them	alternator	alternator-WD444E-e1d3a933.json					
+ban_chuan		them	alternator	alternator-WD444F-589d9b68.json					
+ban_chuan		them	alternator	alternator-WD444FS-23e2721a.json					
+ban_chuan		them	alternator	alternator-WD4AAEC-eea85d72.json					
+ban_chuan		them	alternator	alternator-WD544C-e6f63ee4.json					
+ban_chuan		them	alternator	alternator-WD544D-44e010d5.json					
+ban_chuan		them	alternator	alternator-WD544DL-28ba08fe.json					
+ban_chuan		them	alternator	alternator-WD544F-d53f0c7f.json					
+ban_chuan		them	alternator	alternator-WD544FS-455107de.json					
+ban_chuan		them	alternator	alternator-WD634B-d2956cbb.json					
+ban_chuan		them	alternator	alternator-WD634C-8cf92f72.json					
+ban_chuan		them	alternator	alternator-WD634D-5d283332.json					
+ban_chuan		them	alternator	alternator-WD634E-4fdf217e.json					
+ban_chuan		them	alternator	alternator-WD634F-b6954355.json					
+ban_chuan		them	alternator	alternator-WD634G-5fd3c55e.json					
+ban_chuan		them	alternator	alternator-WD734B-bb147648.json					
+ban_chuan		them	alternator	alternator-WD734C-6453f182.json					
+ban_chuan		them	alternator	alternator-WD734E-29f71357.json					
+ban_chuan		them	alternator	alternator-WD734F-581972e4.json					
+ban_chuan		them	alternator	alternator-WD734G-8add00b8.json					
+ban_chuan		them	alternator	alternator-WD734H-5e1727fb.json					
+ban_chuan		them	alternator	alternator-WD734J-0adcb413.json					
+ban_chuan		them	engine	engine-QTA12VEG1850C-f7086431.json					
+ban_chuan		them	engine	engine-QTA12VEG1990C-6e101907.json					
+ban_chuan		them	engine	engine-QTA16VEG2220C-f478ef43.json					
+ban_chuan		them	engine	engine-QTA16VEG2440C-2a7c4178.json					
+ban_chuan		them	engine	engine-QTA16VEG2660C-15f461a1.json					
+ban_chuan		them	engine	engine-QTA20VEG2950C-2f8a50f8.json					
+ban_chuan		them	engine	engine-QTA20VEG3100C-65aa2def.json					
+ban_chuan		them	engine	engine-QTA20VEG3200C-992091ab.json					
+ban_chuan		them	engine	engine-QTA20VEG3330C-8ac92104.json					
+ban_chuan		them	engine	engine-QTA20VEG3600C-0dc4b5cd.json					
+ban_chuan		them	genset	genset-wudong-wuxi-6ee3b6c8.json					
+ban_chuan		doi	alternator	alternator-GP35004P-616711b9.json					
+ban_chuan		doi	alternator	alternator-GP37504P-dc7044c2.json					
+ban_chuan		doi	engine	engine-WD145TAD33L-84c783eb.json					
+ban_chuan		doi	engine	engine-WD287TAD61L-cd7e4822.json					
+ban_chuan		doi	genset	genset-googol-54f49d66.json					
+top30_luot	thay_doi	ncc	dong_co	dau_phat	khoa_dong(cat 160)	hang_truoc	hang_sau
+top30	IB2200049662#0	ra	gb-power	GB12V138TAD		|GB500|550/440|500/400|GB12V138TAD|370*148*220|530*165*225|	30	
+top30	IB2200049662#0	vao	wudong-wuxi	WD287E3TAD50	WD544DL	|WDE563|563|450|619|495|WD287E3TAD50|WD544DL|3600×1620×2300|4200|>5035×1885×2450|5200		8
+top30	IB2200063776#0	ra	honny-dongguan	QTAA16VEG2440	GPH25004P	|HGM2750EAHV105|2750|2500|2200|2000|502|1374|QTAA16VEG2440|2440|2220|V16|185|200|86|15:1|GPH25004P|6650|2900|3300|17200	27	
+top30	IB2200063776#0	ra	kangwo-guangdong	QTAA4320G3		|GKW1800GF|1800|2250|3240|QTAA4320G3|16|170*195|708|194|5900*2500*2800|12000|获取	28	
+top30	IB2200063776#0	ra	liangzi-yangzhou	12M55D2020E31		|LZW1900|1900/2375|潍柴博杜安|12M55D2020E31|12|6565|280|≤195|6300*2400*3100|12000|详细参数	29	
+top30	IB2200063776#0	ra	kangwo-guangdong	QTAA4320G5		|GKW2000GF|2000|2500|3600|QTAA4320G5|16|170*195|708|194|5950*2500*2800|12300|获取	30	
+top30	IB2200063776#0	vao	googol	QTA16VEG2220C	GP22504P	|GPDG2500E|2000/2500|1800/2250|QTA16VEG2220C|2220|2000|V16|GP22504P|6100×2600×2900|14150		20
+top30	IB2200063776#0	vao	wudong-wuxi	WD628E3TWD201	WD734G	|WDE2250|2250|1800|2475|1980|WD628E3TWD201|WD734G|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		21
+top30	IB2200063776#0	vao	wudong-wuxi	WD708E3TWD222	WD734H	|WDE2500|2500|2000|2750|2200|WD708E3TWD222|WD734H|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		25
+top30	IB2200063776#0	vao	googol	QTA16VEG2440C	GP25004P	|GPDG2750E|2200/2750|2000/2500|QTA16VEG2440C|2440|2220|V16|GP25004P|6450×2900×3300|14890		26
+top30	IB2200093803#0	ra	honny-dongguan	QTAA16VEG2440	GPH25004P	|HGM2750EAHV105|2750|2500|2200|2000|502|1374|QTAA16VEG2440|2440|2220|V16|185|200|86|15:1|GPH25004P|6650|2900|3300|17200	28	
+top30	IB2200093803#0	ra	honny-dongguan	QTAA16VEG2660	GPH27504P	|HGM3000EAHV105|3000|2750|2400|2200|555|1512|QTAA16VEG2660|2660|2440|V16|185|200|86|15:1|GPH27504P|6750|2900|3300|17550	29	
+top30	IB2200093803#0	ra	wudong-wuxi	WP2000		|型号|WP680|WP730|WP1000|WP1100|WP1200|WP1300|WP2000|WP2200|标定转速|R/MIN|1500|1500|1500|1500|1500|1500|1500|1500|标定功率|KW|682|738|1038|1128|1238|1308|2018|2220|最大功率|	30	
+top30	IB2200093803#0	vao	wudong-wuxi	WD708E3TWD222	WD734H	|WDE2500|2500|2000|2750|2200|WD708E3TWD222|WD734H|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		25
+top30	IB2200093803#0	vao	googol	QTA16VEG2440C	GP25004P	|GPDG2750E|2200/2750|2000/2500|QTA16VEG2440C|2440|2220|V16|GP25004P|6450×2900×3300|14890		26
+top30	IB2200093803#0	vao	wudong-wuxi	WD708E3TWD241	WD734J	|WDE2750|2750|2200|3025|2420|WD708E3TWD241|WD734J|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		29
+top30	IB2200101576#0	ra	scania-engines	DC13506A		GROSSPOWER500500KVA	30	
+top30	IB2200101576#0	vao	wudong-wuxi	WD287E3TAD50	WD544DL	|WDE563|563|450|619|495|WD287E3TAD50|WD544DL|3600×1620×2300|4200|>5035×1885×2450|5200		23
+top30	IB2300005377#0	ra	biao-xiamen	UK777G3		|BA1100|800|1000|880|1100|UK777G3|1754|378|4450×1700×2360|8700	27	
+top30	IB2300005377#0	ra	agg-fuzhou	AS35000G31		|AS1100E5|1100/880|1000/800|AS35000G31|AGG	28	
+top30	IB2300005377#0	ra	agg-fuzhou	AS25000G3211		|AS1125E6|1125/900|1000/800|AS25000G3211|AGG	29	
+top30	IB2300005377#0	ra	gb-power	GB12V140TAD		|GB1000|1100/880|1000/800|GB12V140TAD|450*200*220|560*220*225|	30	
+top30	IB2300005377#0	vao	wudong-wuxi	WD327TAD88	WD634E	|WD1000|1000|800|1100|880|WD327TAD88|WD634E|4050×1950×2600|7900|6050×2435×2896(20HP)|9400		16
+top30	IB2300005377#0	vao	wudong-wuxi	WD327TAD100	WD634F	|WD1125|1125|900|1375|1100|WD327TAD100|WD634F|4050×1950×2600|7900|6050×2435×2896(20HP)|9400		17
+top30	IB2300005377#0	vao	wudong-wuxi	WD327E3TAD92	WD634E	|WDE1000|1000|800|1100|880|WD327E3TAD92|WD634E|4050×1950×2600|7900|6050×2435×2896(20HP)|9400		18
+top30	IB2300005377#0	vao	wudong-wuxi	WD327E3TAD88	WD634E	|WDE1000|1000|800|1100|880|WD327E3TAD88|WD634E|4050×1950×2600|7900|6050×2435×2896(20HP)|9400		19
+top30	IB2300119452#0	ra	mecca-power	QSK78G24		|MC3000C|2200|2750|2400|3000|QSK78G24|	27	
+top30	IB2300119452#0	ra	taihai-taizhou	QSK78G6		|TH2400GF|3000|2400|QSK78G6|16V|170/190|776|203|7158×2800×2900|25280|	28	
+top30	IB2300119452#0	ra	yanfa-yancheng	QSK78G6		|YC2600GF|2660|3325|2400|3000|QSK78G6|776|2790|592|7158|2251|2536|25280	29	
+top30	IB2300119452#0	ra	penlucky	YC16VC3300	LSA523L12	|PLY2750|2750|2500|YC16VC3300|LSA523L12|7290*3000*3760||VIEW	30	
+top30	IB2300119452#0	vao	wudong-wuxi	WD708E3TWD222	WD734H	|WDE2500|2500|2000|2750|2200|WD708E3TWD222|WD734H|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		7
+top30	IB2300119452#0	vao	googol	QTA16VEG2440C	GP25004P	|GPDG2750E|2200/2750|2000/2500|QTA16VEG2440C|2440|2220|V16|GP25004P|6450×2900×3300|14890		8
+top30	IB2300119452#0	vao	googol	QTA16VEG2660C	GP27504P	|GPDG3000E|2420/3025|2200/2750|QTA16VEG2660C|2660|2440|V16|GP27504P|6600×2900×3300|16770		10
+top30	IB2300119452#0	vao	wudong-wuxi	WD708E3TWD241	WD734J	|WDE2750|2750|2200|3025|2420|WD708E3TWD241|WD734J|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		11
+top30	IB2300146335#0	ra	fdk-energy	QSZ13G6	S4L1DE41	|CD400E/H1CONTACT|400KVA/320KW|350KVA/280KW|QSZ13G6|CUMMINS(CHINADONGFENG)|STAMFORDS4L1DE41|CLICKHERE|	30	
+top30	IB2300146335#0	vao	wudong-wuxi	WD145TAD30	WD444E	|WD350|350|280|385|308|WD145TAD30|WD444E|3250×1250×1800|3400|4350×1650×1950|4200		14
+top30	IB2300162912#1	ra	ettes-power	20V4000G23		|ET2750|2000|2500|2200|2750|20V4000G23|2420|20V|TBA|8300*2950*2550|20500|	8	
+top30	IB2300162912#1	ra	agg-fuzhou	AS76000G33		|AS2750E5|2750/2200|2500/2000|AS76000G33|AGG	30	
+top30	IB2300162912#1	vao	wudong-wuxi	WD708E3TWD222	WD734H	|WDE2500|2500|2000|2750|2200|WD708E3TWD222|WD734H|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		24
+top30	IB2300162912#1	vao	googol	QTA16VEG2440C	GP25004P	|GPDG2750E|2200/2750|2000/2500|QTA16VEG2440C|2440|2220|V16|GP25004P|6450×2900×3300|14890		25
+top30	IB2300188511#0	ra	byc-power	YCC105TA3300G31		|BYYC2750|2000|2500|2200|2750|YCC105TA3300G31|1500|2205|734H|2000	27	
+top30	IB2300188511#0	ra	rise-power	3516CHD		|3516C|2500|2000|2750|2200|3516CHD|N/A|16|7808|<5723|401|475|6994*2569*3174|22250	28	
+top30	IB2300188511#0	ra	meao-jiangsu	QSK78G6	LVSI804T	|MP2400GF|3300|2640|3000|2400|QSK78G6|LVSI804T|7158X2800X2900|25280	29	
+top30	IB2300188511#0	ra	rise-power	C17516		|C17516|2500|2000|2725|2180|C17516|N/A|16|8467|<6155|540|1080|7851*2729*3304|23601	30	
+top30	IB2300188511#0	vao	wudong-wuxi	WD708E3TWD222	WD734H	|WDE2500|2500|2000|2750|2200|WD708E3TWD222|WD734H|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		5
+top30	IB2300188511#0	vao	googol	QTA16VEG2440C	GP25004P	|GPDG2750E|2200/2750|2000/2500|QTA16VEG2440C|2440|2220|V16|GP25004P|6450×2900×3300|14890		6
+top30	IB2300188511#0	vao	googol	QTA16VEG2660C	GP27504P	|GPDG3000E|2420/3025|2200/2750|QTA16VEG2660C|2660|2440|V16|GP27504P|6600×2900×3300|16770		8
+top30	IB2300188511#0	vao	wudong-wuxi	WD708E3TWD241	WD734J	|WDE2750|2750|2200|3025|2420|WD708E3TWD241|WD734J|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		9
+top30	IB2300233670#0	ra	haifeng-taizhou	H16V190ZL		|HF1800GF|2250|1800|H16V190ZL|16V|190/215|9753|200|6200×1970×2900|15000	28	
+top30	IB2300233670#0	ra	vantek-jiangsu	H16V190ZL		|TPD1800GF|2250|1800|H16V190ZL|16V|190/215|200|6200×1970×2900|15000	29	
+top30	IB2300233670#0	ra	taihai-taizhou	H16V190ZL		|TH1800GF|2250|1800|H16V190ZL|16V|190/215|9753|200|6200×1970×2900|15000	30	
+top30	IB2300233670#0	vao	wudong-wuxi	WD628E3TWD182	WD734F	|WDE2062|2062|1650|2268|1815|WD628E3TWD182|WD734F|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		28
+top30	IB2300233670#0	vao	googol	QTA16VEG2220C	GP22504P	|GPDG2500E|2000/2500|1800/2250|QTA16VEG2220C|2220|2000|V16|GP22504P|6100×2600×2900|14150		29
+top30	IB2300233670#0	vao	wudong-wuxi	WD628E3TWD201	WD734G	|WDE2250|2250|1800|2475|1980|WD628E3TWD201|WD734G|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		30
+top30	IB2300248981#0	ra	aosif	QSK50G16B		|AC2200|2000/1600|2200/1760|QSK50G16B*|415|16V|503|	29	
+top30	IB2300248981#0	ra	rcg-power	R1640GE	R15004	|R1875D5/S|1875KVA/1500KW|2000KVA/1600KW|R1640GE|R15004|PDF	30	
+top30	IB2300248981#0	vao	wudong-wuxi	WD628E3TWD168	WD734E	|WDE1875|1875|1500|2063|1650|WD628E3TWD168|WD734E|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		28
+top30	IB2300248981#0	vao	googol	QTA12VEG1850C	GP18754P	|GPDG2063E|1650/2063|1500/1875|QTA12VEG1850C|1850|1680|V12|GP18754P|5600×2600×2900|11500		29
+top30	IB2300254479#0	ra	fdk-energy	M30G1210D		|O1025H1CONTACT|1025KVA/820KW|938KVA/750KW|M30G1210D|OMDT8504|OMD6110|CLICKHERE	28	
+top30	IB2300254479#0	ra	yanan-power	KT38G1B		|YN963C|963KVA|770KW|875KVA|700KW|KT38G1B|12|YN963C	29	
+top30	IB2300254479#0	vao	wudong-wuxi	WD327E3TAD78	WD634D	|WDE875|875|700|963|770|WD327E3TAD78|WD634D|4050×1950×2600|5500|6050×2435×2896(20HP)|7000		24
+top30	IB2300254479#0	vao	wudong-wuxi	WD327E3TAD82	WD634D	|WDE900|900|720|990|792|WD327E3TAD82|WD634D|4050×1950×2600|7700|6050×2435×2896(20HP)|9200		26
+top30	IB2400030643#0	ra	lister-petter	LP689G3		LP689G3230253224247200250220275255282249276220275242303ELECTRICSTAGEIISWITCHABLE$11,753	28	
+top30	IB2400030643#0	vao	wudong-wuxi	WD129TAD23	WD274K	|WD250|250|200|275|220|WD129TAD23|WD274K|3200×1100×1800|3000|4350×1650×1810|3600		26
+top30	IB2400100405#0	ra	elitech-power	QSK60G21		MODEL:EPS2500CUA3C|2500KVA|3PHASE|50HZ|POWER(KVA)|2500|ENGINEMODEL|QSK60G21|PHASE|3PHASE|FREQUENCY(HZ)|50HZ	27	
+top30	IB2400100405#0	ra	meao-jiangsu	QSK78G6	LVSI804T	|MP2400GF|3300|2640|3000|2400|QSK78G6|LVSI804T|7158X2800X2900|25280	28	
+top30	IB2400100405#0	ra	baifa-power	QSK78G15	LSA523UL16	|BFC3000QT2|3000|2750|QSK78G15||LSA523UL16|TIER2/CHINASTAGE3|UK	29	
+top30	IB2400100405#0	ra	mecca-power	QSK78G15		|MC3000C|2200|2750|2400|3000|QSK78G15|	30	
+top30	IB2400100405#0	vao	wudong-wuxi	WD708E3TWD222	WD734H	|WDE2500|2500|2000|2750|2200|WD708E3TWD222|WD734H|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		7
+top30	IB2400100405#0	vao	googol	QTA16VEG2440C	GP25004P	|GPDG2750E|2200/2750|2000/2500|QTA16VEG2440C|2440|2220|V16|GP25004P|6450×2900×3300|14890		8
+top30	IB2400100405#0	vao	googol	QTA16VEG2660C	GP27504P	|GPDG3000E|2420/3025|2200/2750|QTA16VEG2660C|2660|2440|V16|GP27504P|6600×2900×3300|16770		10
+top30	IB2400100405#0	vao	wudong-wuxi	WD708E3TWD241	WD734J	|WDE2750|2750|2200|3025|2420|WD708E3TWD241|WD734J|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		11
+top30	IB2400122841#0	ra	xingguang-jiangsu	G12V190ZL1		|XG1000GF|1000/1250|G12V190ZL1|TZHW或TFW|6200×1750×2800|13200	30	
+top30	IB2400122841#0	vao	wudong-wuxi	WD360TAD110	WD634G	|WD1250|1250|1000|1513|1210|WD360TAD110|WD634G|4050×1950×2600|7900|6050×2435×2896(20HP)|9400		30
+top30	IB2400216847#0	ra	agg-fuzhou	AS76000G31		|AS3300E5|3300/2640|3000/2400|AS76000G31|AGG	26	
+top30	IB2400216847#0	ra	fdk-energy	QSK60G23	S7L1DJ41	|CG2750EV1H1CONTACT|2750KVA/2200KW|2500KVA/2000KW|QSK60G23|CUMMINS(UK)|STAMFORDS7L1DJ41|CLICKHERE|DOWNLOAD	28	
+top30	IB2400216847#0	ra	kaihua-genset	16M55G0D3/5	LSA532M9	|HCBD3100|3125|2813|16M55G0D3/5|LSA532M9|||DOWNLOAD	29	
+top30	IB2400216847#0	ra	longkai-power	16M55G3300/5	LSA532M9	|LG2400WP|2640|3300|2400|3000|16M55G3300/5|LK734HG|LSA532M9|OP6500*2850*3290|40HQ*|	30	
+top30	IB2400216847#0	vao	wudong-wuxi	WD708E3TWD222	WD734H	|WDE2500|2500|2000|2750|2200|WD708E3TWD222|WD734H|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		15
+top30	IB2400216847#0	vao	googol	QTA16VEG2440C	GP25004P	|GPDG2750E|2200/2750|2000/2500|QTA16VEG2440C|2440|2220|V16|GP25004P|6450×2900×3300|14890		16
+top30	IB2400216847#0	vao	googol	QTA16VEG2660C	GP27504P	|GPDG3000E|2420/3025|2200/2750|QTA16VEG2660C|2660|2440|V16|GP27504P|6600×2900×3300|16770		18
+top30	IB2400216847#0	vao	wudong-wuxi	WD708E3TWD241	WD734J	|WDE2750|2750|2200|3025|2420|WD708E3TWD241|WD734J|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		19
+top30	IB2400236068#0	ra	agg-fuzhou	AS12800G310		|AS550E5|550/440|500/400|AS12800G310|AGG	30	
+top30	IB2400236068#0	vao	wudong-wuxi	WD287E3TAD50	WD544DL	|WDE563|563|450|619|495|WD287E3TAD50|WD544DL|3600×1620×2300|4200|>5035×1885×2450|5200		9
+top30	IB2400236068#1	ra	huatai-yangzhou	3012TAG2B		|572GF|572/715|3012TAG2B|3680*1406*2000|4233	29	
+top30	IB2400236068#1	ra	agg-fuzhou	AS25000G321		|AS825E6|825/660|750/600|AS25000G321|AGG	30	
+top30	IB2400236068#1	vao	wudong-wuxi	WD287E3TAD61	WD634B	|WDE688|688|550|756|605|WD287E3TAD61|WD634B|3600×1620×2300|4400|>5035×1885×2450|5400		5
+top30	IB2400236068#1	vao	wudong-wuxi	WD327E3TAD68	WD634B	|WDE750|750|600|825|660|WD327E3TAD68|WD634B|3600×1620×2300|4400|>5035×1885×2450|5400		7
+top30	IB2400333932#0	ra	baifa-power	16M55G2D2/5		|BFBD3125T2|3125|2813|16M55G2D2/5||TIER2|CHINA	27	
+top30	IB2400333932#0	ra	cgm-italia	QSK78G36		|3000CU|3000|2400|3300|2640|QSK78G36|E|0|450|0|B3000|21500|7100X2650X3200|SH40|27500|12192X2438X2591|70|QM3000|QA3000	28	
+top30	IB2400333932#0	ra	agg-fuzhou	AS76000G31		|AS3300E5|3300/2640|3000/2400|AS76000G31|AGG	29	
+top30	IB2400333932#0	ra	xinzhengfa	H16V190ZLL		|ZF2400GF|3000|2400|4320|50/1500|H16V190ZLL|6800×2200×2800|17000	30	
+top30	IB2400333932#0	vao	wudong-wuxi	WD708E3TWD222	WD734H	|WDE2500|2500|2000|2750|2200|WD708E3TWD222|WD734H|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		17
+top30	IB2400333932#0	vao	googol	QTA16VEG2440C	GP25004P	|GPDG2750E|2200/2750|2000/2500|QTA16VEG2440C|2440|2220|V16|GP25004P|6450×2900×3300|14890		18
+top30	IB2400333932#0	vao	googol	QTA16VEG2660C	GP27504P	|GPDG3000E|2420/3025|2200/2750|QTA16VEG2660C|2660|2440|V16|GP27504P|6600×2900×3300|16770		20
+top30	IB2400333932#0	vao	wudong-wuxi	WD708E3TWD241	WD734J	|WDE2750|2750|2200|3025|2420|WD708E3TWD241|WD734J|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		21
+top30	IB2400352866#0	ra	sdec	SC25G690D2		|SDSC500|400|440|SC25G690D2|459|ELECTRONICSPEEDCONTROLLER|722|1500|3548×1400×1992|4300	24	
+top30	IB2400352866#0	ra	bdadl-shanghai	SC25G610D2		|BDAS400|400/500|上柴股份|SC25G610D2|12|258|55|≤206|3530*1400*1990|3800	27	
+top30	IB2400352866#0	ra	eastern-lion-fuan	KP515	EL354D	|GFS556K|400|500|444|556|KP515|515|EL354D|400|MEBAY6120|DETAIL	28	
+top30	IB2400352866#0	vao	wudong-wuxi	WD269TAD43	WD544C	|WD500|500|400|550|440|WD269TAD43|WD544C|3520×1550×2250|4200|5035×1885×2250|5200		19
+top30	IB2400352866#0	vao	wudong-wuxi	WD269TAD48	WD544D	|WD525|525|420|578|462|WD269TAD48|WD544D|3600×1620×2300|4200|5035×1885×2450|5200		20
+top30	IB2400352866#0	vao	wudong-wuxi	WD269TAD50	WD544DL	|WD563|563|450|619|495|WD269TAD50|WD544DL|3600×1620×2300|4200|5035×1885×2450|5200		23
+top30	IB2400371783#0	ra	acepow-fuan	D11B1	314E	|APVM280|280|350|VMAN|D11B1|318|340|314E	28	
+top30	IB2400371783#0	ra	eastern-lion-fuan	G128ZLD22	EL314E	|GFS361K|260|325|289|361|G128ZLD22|330|EL314E|260|MEBAY6120|DETAIL	30	
+top30	IB2400371783#0	vao	wudong-wuxi	WD135TAD28	WD4AAEC	|WD313|313|250|344|275|WD135TAD28|WD4AAEC|3250×1250×1800|3200|4350×1650×1950|3800		23
+top30	IB2400371783#0	vao	wudong-wuxi	WD145TAD30	WD444E	|WD350|350|280|385|308|WD145TAD30|WD444E|3250×1250×1800|3400|4350×1650×1950|4200		25
+top30	IB2400377756#0	ra	changsong-weifang	changsong-weifang	3012TAG3A	||704GF|704/880|3012TAG3A|3680*1406*2000|5540	30	
+top30	IB2400377756#0	vao	wudong-wuxi	WX287E3TAD73	WD634C	|WDE800|800|640|880|704|WX287E3TAD73|WD634C|3600×1620×2300|4400|>5035×1885×2450|5400		26
+top30	IB2400573523#0	ra	mecca-power	BF8M1015CPLA		|MC523D|380|475|418|523|BF8M1015CPLA|	29	
+top30	IB2400573523#0	ra	biao-xiamen	UK555G5		|BA440|320|400|352|440|UK555G5|988|189|3400×1250×1970|3700	30	
+top30	IB2400573523#0	vao	wudong-wuxi	WD269TAD41	WD544C	|WD450|450|360|495|396|WD269TAD41|WD544C|3520×1550×2250|4200|5035×1885×2250|5200		8
+top30	IB2400573523#0	vao	wudong-wuxi	WD269TAD38	WD544C	|WD438|438|350|481|385|WD269TAD38|WD544C|3520×1550×2250|4000|5035×1885×2250|5000		9
+top30	IB2500102600#0	ra	kangwo-guangdong	QTAA5400G1		|GKW2200GF|2200|2750|3960|QTAA5400G1|20|170*195|885|195|8100*3470*3850|20600|获取	28	
+top30	IB2500102600#0	ra	kangwo-guangdong	QTAA5400G3		|GKW2400GF|2400|3000|4320|QTAA5400G3|20|170*195|885|194|8100*3470*3850|21318|	29	
+top30	IB2500102600#0	ra	cgm-italia	QKS60G23		|2500CU|2500|2000|2750|2200|QKS60G23|E|0|380|0|B3000|20500|7100X2650X3200|SH40|26500|12192X2438X2591|70|QM3000|QA3000	30	
+top30	IB2500102600#0	vao	wudong-wuxi	WD708E3TWD222	WD734H	|WDE2500|2500|2000|2750|2200|WD708E3TWD222|WD734H|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		22
+top30	IB2500102600#0	vao	googol	QTA16VEG2440C	GP25004P	|GPDG2750E|2200/2750|2000/2500|QTA16VEG2440C|2440|2220|V16|GP25004P|6450×2900×3300|14890		23
+top30	IB2500102600#0	vao	wudong-wuxi	WD708E3TWD241	WD734J	|WDE2750|2750|2200|3025|2420|WD708E3TWD241|WD734J|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		25
+top30	IB2500177769#0	ra	lister-petter	LP613G1		LP613G1339373324358300375330413368405353390320400352440ELECTRICSTAGEIISWITCHABLE$17,578	28	
+top30	IB2500177769#0	ra	acepow-fuan	D11B	314F	|APVM300|300|375|VMAN|D11B|342|390|314F	29	
+top30	IB2500177769#0	vao	wudong-wuxi	WD145TAD30	WD444E	|WD350|350|280|385|308|WD145TAD30|WD444E|3250×1250×1800|3400|4350×1650×1950|4200		23
+top30	IB2500177769#0	vao	wudong-wuxi	WD145TAD33L	WD444FS	|WD375|375|300|413|330|WD145TAD33L|WD444FS|3250×1250×1800|3400|4350×1650×1950|4200		26
+top30	IB2500364714#0	ra	changsong-weifang	changsong-weifang	3008TAG4	||440GF|440/550|3008TAG4|3500*1406*2000|4233	30	
+top30	IB2500364714#0	vao	wudong-wuxi	WD287E3TAD50	WD544DL	|WDE563|563|450|619|495|WD287E3TAD50|WD544DL|3600×1620×2300|4200|>5035×1885×2450|5200		18
+top30	IB2500372309#0	ra	bdadl-shanghai	6KTAA25G34		|BDAS600|600/750|上柴股份|6KTAA25G34(国三)|6|2518|55|≤195|3530*1400*1990|4000	18	
+top30	IB2500372309#0	ra	lister-petter	LP625EG4		LP625EG46226846006625607006127656226840600662560700612765ECUSTAGEIIICHANGEABLE$47,308	27	
+top30	IB2500372309#0	ra	lister-petter	LP625SG4		LP625SG46226846006625607006127656226840600662560700612765ECUSTAGEIIISWITCHABLE$43,798	28	
+top30	IB2500372309#0	ra	changsong-weifang	changsong-weifang	3012TAG2B	||572GF|572/715|3012TAG2B|3680*1406*2000|4233	29	
+top30	IB2500372309#0	ra	changsong-weifang	changsong-weifang	3012TAG2A	||600GF|600/750|3012TAG2A|3680*1406*2000|4233	30	
+top30	IB2500372309#0	vao	wudong-wuxi	WD287TAD58	WD544F	|WD650|650|520|715|572|WD287TAD58|WD544F|3600×1620×2300|4400|5035×1885×2450|5400		9
+top30	IB2500372309#0	vao	wudong-wuxi	WD287TAD61L	WD634B	|WD688|688|550|756|605|WD287TAD61L|WD634B|3600×1620×2300|4400|5035×1885×2450|5400		12
+top30	IB2500372309#0	vao	wudong-wuxi	WD287E3TAD58	WD544F	|WDE650|650|520|715|572|WD287E3TAD58|WD544F|3600×1620×2300|4400|>5035×1885×2450|5400		13
+top30	IB2500372309#0	vao	wudong-wuxi	WX287TAD68	WD634B	|WD750|750|600|825|660|WX287TAD68|WD634B|3600×1620×2300|4400|5035×1885×2450|5400		14
+top30	IB2500372309#0	vao	bdadl-shanghai	KTA38GA		|BDAC600|600/750|重庆康明斯|KTA38GA|12|38|135|≤213|4500*1800*2500|7500		18
+top30	IB2500394492#0	ra	rcg-power	YC6TH1070D30	WR634C	|RYC800D5S|800KVA/640KW|880KVA/704KW|YC6TH1070D30|WR634C|PDF	27	
+top30	IB2500394492#0	ra	xingguang-jiangsu	WD305TAD68		|XG660GF|660|825|600|750|WD305TAD68|PDF	28	
+top30	IB2500394492#0	ra	gordon-power	D221		|GDVM935|680|850|748|935|D221|1800|756|176|V12128×142|21927|343×140×202|510×170×243	29	
+top30	IB2500394492#0	ra	rcg-power	YC6TH1220D30	WR634D	|RYC900D5S|900KVA/720KW|990KVA/792KW|YC6TH1220D30|WR634D|PDF	30	
+top30	IB2500394492#0	vao	wudong-wuxi	WX287TAD68	WD634B	|WD750|750|600|825|660|WX287TAD68|WD634B|3600×1620×2300|4400|5035×1885×2450|5400		17
+top30	IB2500394492#0	vao	wudong-wuxi	WX287E3TAD68	WD634B	|WDE750|750|600|825|660|WX287E3TAD68|WD634B|3600×1620×2300|4400|>5035×1885×2450|5400		19
+top30	IB2500394492#0	vao	wudong-wuxi	WD327TAD78	WD634B	|WD875|875|700|963|770|WD327TAD78|WD634B|4050×1950×2600|5500|6050×2435×2896(20HP)|7000		20
+top30	IB2500394492#0	vao	wudong-wuxi	WD327TAD82	WD634D	|WD900|900|720|990|792|WD327TAD82|WD634D|4050×1950×2600|7700|6050×2435×2896(20HP)|9200		21
+top30	IB2500394492#1	ra	lister-petter	LP1258EG4		LP1258EG417201890TBDTBD1500187516502062////////ECUSTAGEIII/$212,941	29	
+top30	IB2500394492#1	ra	xinzhengfa	A12V190PZL		|ZF1300GF|1625|1300|2340|50/1500|A12V190PZL|5925×2050×2778|16000	30	
+top30	IB2500394492#1	vao	wudong-wuxi	WD628E3TWD168	WD734E	|WDE1875|1875|1500|2063|1650|WD628E3TWD168|WD734E|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		21
+top30	IB2500394492#1	vao	googol	QTA12VEG1850C	GP18754P	|GPDG2063E|1650/2063|1500/1875|QTA12VEG1850C|1850|1680|V12|GP18754P|5600×2600×2900|11500		22
+top30	IB2500448140#0	ra	biao-xiamen	UK555G6		|BA454|330|413|363|454|UK555G6|988|189|3400×1250×1970|3800	29	
+top30	IB2500448140#0	ra	fukangsi-yangzhou	PTAA780G5		|FKS400|400|486|720|PTAA780G5|6|128|166|128|108|2850|3150*1110*1555	30	
+top30	IB2500448140#0	vao	wudong-wuxi	WD269TAD41	WD544C	|WD450|450|360|495|396|WD269TAD41|WD544C|3520×1550×2250|4200|5035×1885×2250|5200		12
+top30	IB2500448140#0	vao	wudong-wuxi	WD269TAD38	WD544C	|WD438|438|350|481|385|WD269TAD38|WD544C|3520×1550×2250|4000|5035×1885×2250|5000		13
+top30	IB2500473200#0	ra	baifa-power	TWD1682GE	S5L1DE41	|BFV66060T4F|698|635|VOLVOPENTA|TWD1682GE|ECU|S5L1DE41||EPATIER4FINAL|SWEDEN||●	27	
+top30	IB2500473200#0	ra	sanq-power	D2842LE203	LVI634B	|SQN750|600/750|545/682|D2842LE203|LVI634B|196|3800|7000|3520×1600×2040|5000X1983X2371	28	
+top30	IB2500473200#0	ra	sanq-power	D2842LE201	LVI634B	|SQN770|616/770|560/700|D2842LE201|LVI634B|195|3800|7100|3520×1600×2040|6058X2438X2896	29	
+top30	IB2500473200#0	ra	sanq-power	KT38GA/G1	LVI634B	|SQC800|640/800|582/728|KT38GA/G1|LVI634B|225|6785|11985|4200×1805×2383|6058×2438×2896	30	
+top30	IB2500473200#0	vao	wudong-wuxi	WD287TAD58	WD544F	|WD650|650|520|715|572|WD287TAD58|WD544F|3600×1620×2300|4400|5035×1885×2450|5400		10
+top30	IB2500473200#0	vao	wudong-wuxi	WD287TAD61L	WD634B	|WD688|688|550|756|605|WD287TAD61L|WD634B|3600×1620×2300|4400|5035×1885×2450|5400		11
+top30	IB2500473200#0	vao	wudong-wuxi	WD287E3TAD58	WD544F	|WDE650|650|520|715|572|WD287E3TAD58|WD544F|3600×1620×2300|4400|>5035×1885×2450|5400		12
+top30	IB2500473200#0	vao	wudong-wuxi	WX287TAD68	WD634B	|WD750|750|600|825|660|WX287TAD68|WD634B|3600×1620×2300|4400|5035×1885×2450|5400		13
+top30	IB2600184587#0	ra	mecca-power	QSK78G16		|MC3000C|2200|2750|2400|3000|QSK78G16|	27	
+top30	IB2600184587#0	ra	kangwo-guangdong	QTAA4320G5		|GKW2000GF|2000|2500|3600|QTAA4320G5|16|170*195|708|194|5950*2500*2800|12300|获取	28	
+top30	IB2600184587#0	ra	kangwo-guangdong	QTAA4320G7		|GKW2200GF|2200|2750|3960|QTAA4320G7|16|170*195|708|194|6000*2560*2900|12800|获取	29	
+top30	IB2600184587#0	vao	wudong-wuxi	WD708E3TWD222	WD734H	|WDE2500|2500|2000|2750|2200|WD708E3TWD222|WD734H|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		23
+top30	IB2600184587#0	vao	googol	QTA16VEG2440C	GP25004P	|GPDG2750E|2200/2750|2000/2500|QTA16VEG2440C|2440|2220|V16|GP25004P|6450×2900×3300|14890		24
+top30	IB2600184587#0	vao	wudong-wuxi	WD708E3TWD241	WD734J	|WDE2750|2750|2200|3025|2420|WD708E3TWD241|WD734J|6500×2500×3060|16000|12192×2435×2896(40HP)|18500		27
