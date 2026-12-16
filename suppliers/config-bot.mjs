@@ -6144,7 +6144,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       // An "unclear" whose source has a line about it: the agent wrote "Nguồn không ghi" for the event log of a DSE8610
       // whose datasheet says "The event log records 250 events" (2026-11-03). The code does not judge the line; it
       // names it, the agent reads it (check prints it) and the web shows it.
-      const h = x.status === "unclear" && !x.byCode && hintFor(c, x);
+      // `govBoth` (govChecks lượt trước: NCC ghi cả hai kiểu điều tốc → "cần xác nhận khi đặt hàng") không là chưa rõ thật: dòng
+      // 6027 vừa trả "confirm" về "unclear", govChecks bên dưới đặt lại; gợi ý ở đây làm lượt check thứ hai khác lượt đầu (tecgen-to-sot).
+      const h = x.status === "unclear" && !x.byCode && !x.govBoth && hintFor(c, x);
       if (h) { x.hint = h; hints.push(`#${c.rank} ${x.item}: ${h.where} có dòng: ${JSON.stringify(h.line)}${h.factSrc ? ` — factSrc ${JSON.stringify(h.factSrc)}` : ""}`); }
     }
     // Q4: the modules (NCC chưa chào) that make the configuration's communication parts met; Q1: the other controllers the
@@ -9535,6 +9537,9 @@ export function govChecks(c, reqs, facts = []) {
       x.was = x.was || x.status;
       Object.assign(x, { status: "confirm", confirm: "order", govBoth: gs.both });
       if (!String(x.note || "").includes(why)) x.note = [x.note, why].filter(Boolean).join(" ");
+      // Lũy đẳng cả thứ tự khoá (tecgen-to-sot): lượt check sau, check() trả "confirm" về "unclear" và xoá `confirm` trước khi tới đây,
+      // nên Object.assign thêm lại nó SAU govBoth / note. Đưa các khoá của luật này về cuối theo một thứ tự cố định ở mọi lượt.
+      for (const k of ["was", "confirm", "govBoth", "note"]) if (Object.hasOwn(x, k)) { const v = x[k]; delete x[k]; x[k] = v; }
       continue;
     }
     if (gs.state === "e" && gs.fuel) {
@@ -9696,6 +9701,9 @@ export function otherNccChecks(c, reqs, facts = [], { row = null, sf = [], hsmtC
       byCode: true, rule: OTHER_NCC_RULE, otherNcc: src, ...(byOwn ? { ownNcc: true } : {}), note });
     if (!byOwn) delete x?.ownNcc;
     if (ours) { if (was === undefined) delete x.was; else x.was = was; if (!split) delete x.confirm; }
+    // Lũy đẳng cả thứ tự khoá (tecgen-to-sot): lượt sau check() xoá `confirm` trước khi tới đây, putCheck thêm lại nó ở cuối.
+    const y = (c.checks || []).find((z) => norm(z.item) === norm(r.item));
+    if (y) for (const k of ["was", "confirm", "byCode", "rule", "otherNcc", "ownNcc"]) if (Object.hasOwn(y, k)) { const v = y[k]; delete y[k]; y[k] = v; }
   }
   return c;
 }

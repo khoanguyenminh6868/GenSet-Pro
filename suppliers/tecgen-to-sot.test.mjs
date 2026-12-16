@@ -30,7 +30,10 @@ test("sheet-rows-tecgen.json: mọi mục vào SHEET_ROWS, mọi dòng khớp ng
 
 test("mã các tờ ghi khác nhau: giữ mọi số nguồn, không chọn", () => {
   assert.ok(vals("4B3.9-G1", "compr").includes("16.5:1") && vals("4B3.9-G1", "compr").includes("17.3:1"), vals("4B3.9-G1", "compr").join());
-  assert.ok(vals("1106A-70TG1", "compr").includes("16:1") && vals("1106A-70TG1", "compr").includes("18.2:1"), vals("1106A-70TG1", "compr").join());
+  // 1106A-70TG1: n804 ghi "| Cylinder | 4" (dòng hai cặp), các tờ khác 6 → cả hai.
+  assert.ok(vals("1106A-70TG1", "cyl").includes("4") && vals("1106A-70TG1", "cyl").includes("6"), vals("1106A-70TG1", "cyl").join());
+  // n735 nêu HAI mã ("| Engine Model | 1106A-70TG1 | 1106A-70TAG2") mà dòng "| Compression Ratio | 16:1" chỉ một ô: không biết của mã nào → không đọc.
+  assert.deepEqual(T.filter((f) => f.n === 735), []);
 });
 
 test("dòng hai cặp nhãn (pair) và nhiều cột cùng chữ (same): đúng ô", () => {
