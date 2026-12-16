@@ -1,0 +1,41 @@
+THAY	genmac|engine|ZEUS G800CO|QSK23G3|50	cũ 2052	mất: —	thêm: standby.kVA=860 cyl=6 speed=1500 weight=6710
+THAY	genmac|engine|GAMMA G180JO|6068HFU20|50	cũ 2062	mất: —	thêm: standby.kVA=200 cyl=6 disp=6800 speed=1500 weight=1600
+THAY	genmac|engine|ALPHA G60DO|BF4M2011C|50	cũ 2068	mất: —	thêm: standby.kVA=65 cyl=4 speed=1500 weight=750
+THAY	genmac|engine|EXPERT G250VO|TAD841GE|50	cũ 2074	mất: —	thêm: standby.kVA=275 cyl=6 speed=1500 weight=2640
+THAY	genmac|engine|EXPERT G300VO|TAD842GE|50	cũ 2075	mất: —	thêm: standby.kVA=334 cyl=6 speed=1500 weight=2850
+THAY	genmac|engine|EXPERT G330VO|TAD843GE|50	cũ 2076	mất: —	thêm: standby.kVA=359 cyl=6 speed=1500 weight=2900
+THAY	genmac|engine|EXPERT G350VO|TAD1342GE-B|50	cũ 2077	mất: —	thêm: standby.kVA=387 cyl=6 disp=12780 speed=1500 weight=3160
+THAY	genmac|engine|EXPERT G380VO|TAD1343GE-B|50	cũ 2078	mất: —	thêm: standby.kVA=414 cyl=6 disp=12780 speed=1500 weight=3300
+THAY	genmac|engine|EXPERT G400VO|TAD1344GE-B|50	cũ 2079	mất: —	thêm: standby.kVA=452 cyl=6 disp=12780 speed=1500 weight=3310
+THAY	genmac|engine|EXPERT G450VO|TAD1345GE-B|50	cũ 2080	mất: —	thêm: standby.kVA=500 cyl=6 disp=12780 speed=1500 weight=3250
+THAY	genmac|engine|EXPERT G505VO|TAD1346GE|50	cũ 2081	mất: —	thêm: standby.kVA=520 cyl=6 speed=1500 weight=3950
+THAY	genmac|engine|EXPERT G590VO|TAD1642GE-B|50	cũ 2082	mất: —	thêm: standby.kVA=651 cyl=6 disp=16120 speed=1500 weight=4240
+THAY	genmac|engine|EXPERT G650VO|TWD1644GE|50	cũ 2083	mất: —	thêm: standby.kVA=717 cyl=6 disp=16120 speed=1500 weight=4550
+THAY	genmac|engine|EXPERT G700VO|TWD1645GE|50	cũ 2084	mất: —	thêm: standby.kVA=770 cyl=6 disp=16120 speed=1500 weight=4770
+THAY	genmac|engine|EXPERT G750VO|TWD1744GE|50	cũ 2085	mất: —	thêm: standby.kVA=833 cyl=6 disp=17260 speed=1500 weight=5150
+THAY	genmac|engine|DUPLEX G15YO|3TNV88-BGMF|50	cũ 2086	mất: —	thêm: standby.kVA=15 cyl=3 speed=1500 weight=430
+THAY	genmac|engine|DUPLEX G20YO-E3|4TNV88-BGMF|50	cũ 2087	mất: —	thêm: standby.kVA=20 cyl=4 speed=1500 weight=459
+THAY	genmac|engine|ALPHA G30YO|4TNV98-GECS|50	cũ 2088	mất: —	thêm: standby.kVA=33 cyl=4 speed=1500 weight=620
+THAY	genmac|engine|ALPHA G35YO|4TNV98-GECS|50	cũ 2089	mất: —	thêm: standby.kVA=38 cyl=4 speed=1500 weight=630
+THAY	genmac|engine|ALPHA G40YO|4TNV98T-GECS|50	cũ 2090	mất: —	thêm: standby.kVA=44 cyl=4 speed=1500 weight=636
+THAY	genmac|engine|ALPHA G45YO|4TNV98T-GECS|50	cũ 2091	mất: —	thêm: standby.kVA=46 cyl=4 speed=1500 weight=660
+THAY	genmac|engine|EXPERT G308DSO|DP086CE|50	cũ 2129	mất: —	thêm: standby.kVA=340 cyl=6 speed=1500 weight=2670
+THAY	genmac|engine|EXPERT G450DSO|DP158LC|50	cũ 2130	mất: —	thêm: standby.kVA=500 cyl=8 disp=14618 speed=1500 weight=3500
+THAY	genmac|engine|EXPERT G500DSO|DP158LD|50	cũ 2131	mất: —	thêm: standby.kVA=550 cyl=8 disp=14618 speed=1500 weight=3500
+THAY	genmac|engine|EXPERT G635DSO|DP180LB|50	cũ 2132	mất: —	thêm: standby.kVA=708 cyl=10 disp=18273 speed=1500 weight=4200
+THAY	genmac|engine|EXPERT G750DSO|DP222LC|50	cũ 2133	mất: —	thêm: standby.kVA=830 cyl=12 disp=21927 speed=1500 weight=4640
+THAY	genmac|engine|EXPERT G800DSO|DP222CB|50	cũ 2134	mất: —	thêm: standby.kVA=860 cyl=12 speed=1500 weight=4900
+THAY	genmac|engine|DUPLEX G10PO-E3|403D-11G|50	cũ 2136	mất: —	thêm: standby.kVA=10 cyl=3 speed=1500 weight=358
+THAY	genmac|engine|DUPLEX G13PO-E3|403D-15G|50	cũ 2137	mất: —	thêm: standby.kVA=14 cyl=3 speed=1500 weight=424
+THAY	genmac|engine|DUPLEX G20PO-E3|404D-22G|50	cũ 2138	mất: —	thêm: standby.kVA=22 cyl=4 speed=1500 weight=474
+THAY	genmac|engine|BETA G80PO-E3|1104D-E44TAG1|50	cũ 2139	mất: —	thêm: standby.kVA=88 cyl=4 speed=1500 weight=1007
+THAY	genmac|engine|GAMMA G100PO-E3|1104D-E44TAG2|50	cũ 2140	mất: —	thêm: standby.kVA=110 cyl=4 speed=1500 weight=1176
+THAY	genmac|engine|GAMMA G130PO-E3|1106D-E70TAG2|50	cũ 2141	mất: —	thêm: standby.kVA=154 cyl=6 speed=1500 weight=1427
+THAY	genmac|engine|GAMMA G150PO-E3|1106D-E70TAG3|50	cũ 2142	mất: —	thêm: standby.kVA=173 cyl=6 disp=7010 speed=1500 weight=1530
+THAY	genmac|engine|DUPLEX G20YO-E3|4TNV88-BIECS|50	cũ 2152	mất: —	thêm: standby.kVA=20 cyl=4 speed=1500 weight=459
+THAY	genmac|engine|ALPHA G30YO-E3|4TNV98-IGECS|50	cũ 2153	mất: —	thêm: standby.kVA=33 cyl=4 speed=1500 weight=620
+THAY	genmac|engine|ALPHA G35YO-E3|4TNV98-IGECS|50	cũ 2154	mất: —	thêm: standby.kVA=38 cyl=4 speed=1500 weight=630
+THAY	genmac|engine|ALPHA G40YO-E3|4TNV98T-ZGECS|50	cũ 2155	mất: —	thêm: standby.kVA=44 cyl=4 speed=1500 weight=636
+THAY	genmac|engine|ALPHA G45YO-E3|4TNV98T-ZGECS|50	cũ 2156	mất: —	thêm: standby.kVA=46 cyl=4 speed=1500 weight=660
+CHỈ MẤT	genmac|engine|PYREX G141BS|4M10G4D0/S|50|cat	standby.kVA=150 prime.kVA=140 speed=1500 weight=2190 makes=Baudouin fuel=null
+ĐỔI	genmac|engine|ALPHA GU40IO|S8000 AM1|60|cat	{"p":{"prime":{"kW":27,"kVA":33},"standby":{"kW":29,"kVA":37}},"s":["cyl=4","weight=640"],"e":[],"m":["FPT"],"f":null,"o":null}	→	{"p":{"prime":{"kW":27,"kVA":33},"standby":{"kW":29,"kVA":37}},"s":["weight=640"],"e":[],"m":["FPT"],"f":null,"o":null}
