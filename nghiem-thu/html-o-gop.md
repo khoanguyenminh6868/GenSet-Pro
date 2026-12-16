@@ -18,8 +18,8 @@ của 22 model, 4 tổ máy 2400–3900GF…) nhưng có 12 ô khác số jichai
   chưa từng đọc ô lệch của các dòng này — "tiêu hao = 39.13" là cách đọc của agy lô 5, không có trên main).
 - Bản chuẩn: QUALITY_STD_LINE
 - verify 0 lỗi (439 bản ghi; one-source 236, 0 lỗi). Test mới `suppliers/html-o-gop.test.mjs` 10 / 10.
-  Test liên quan: TESTS_LINE
-- quality --check: QUALITY_LINE
+  Test liên quan (cao-lai-83, crawl, duong-kinh-hanh-trinh(-2), may-tau-phan-loai, mecca-specs, so-hang-tiep-c, tan-so-khoi-chua-chac, maker-pages, bang-ngang, spec-readers): pass hết (spec-readers fail 1 lần trong lô chạy chung do máy quá tải / timeout, chạy riêng 4 / 4).
+- quality --check: exit 1 "tank: thiếu enclosure 58% > mốc 54.6% + 2" — chạy cùng mã với jichai.json CŨ (bản main) ra y hệt → lỗi có sẵn trên main 2502a152, không do PR này (PR không đụng tank).
 - Bộ đọc mới trên MỌI tệp HTML có trên máy (2.586 tệp ở genbid-work + trang tải lượt này): 606 có ô gộp, chữ đổi 499,
   `tablesOf` đổi 403; dòng ngoài bảng đổi 0. Ghép được với 43 tệp nguồn đã lưu (trang hãng nạp bằng `--html`): 217 dòng sẽ
   khác NẾU đọc lại (183 đang ở bảng `cn/`), PR này không đọc lại → câu C2.

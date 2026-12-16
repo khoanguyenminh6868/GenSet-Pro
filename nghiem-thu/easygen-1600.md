@@ -1,6 +1,6 @@
 # easygen-1600: BĐK Woodward n1001, tách dòng ghép hai cột, dc_supply đủ câu (16/12/2026)
 
-**Kết luận:** xong. PR nháp #1813 (nhánh `easygen-1600-dc`, worktree `C:\Projects\GenSet Pro\wt-easygen-1600`). SHA đầu nhánh ghi ở `trang-thai/easygen-1600.md`.
+**Kết luận:** xong. PR nháp #1813 (nhánh `easygen-1600-dc`, worktree `C:\Projects\GenSet Pro\wt-easygen-1600`). SHA đầu nhánh 923d4f051c7bbc8423e642f3f1a2d11453e0fa1c (commit sửa 7770cbdc7 + commit sửa test).
 - Việc 1: đã tải PDF gốc n1001 (B37686A_H.pdf, curl trả 200, không cần Firecrawl) và xem ẢNH trang 2 (pdftoppm 150 dpi).
   - Cột trái "Power Supply" không ghi model nào, nên là của cả tờ (easYgen-1400 / 1600 / 1700 / 1800). Ô "Operating Voltage (Reverse polarity protected)" in "8.0 VDC to 35.0 VDC, Continuous Power Supply."
   - Cột phải là ô "Excitation current D+ (easYgen-1600, -1700 and -1800) | 110 mA (12 V); 230 mA (24 V)". Nhãn ô vỡ qua 4 dòng chữ: "Excitation current D+" ở dòng 67, rồi "(easYgen-1600, -1700", "and -", "1800)". Ô này không phải của 1400.
