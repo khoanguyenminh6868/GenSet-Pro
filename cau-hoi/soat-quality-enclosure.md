@@ -1,1 +1,2 @@
-- [ ] C1 | không chặn | #1799 đã ghi lại mốc quality nên `--check` hết đỏ; #1810 (nháp) chỉ còn tệp lý do `suppliers/quality-baseline-ly-do.md`. Giữ và merge làm ghi chép, hay đóng #1810? | Đề xuất: đóng #1810 (lý do đã có trong báo cáo `nghiem-thu/soat-quality-enclosure.md`); #1798 rebase lên main là hết đỏ.
+- [x] C1 | không chặn | #1799 đã ghi lại mốc quality nên `--check` hết đỏ; #1810 (nháp) chỉ còn tệp lý do `suppliers/quality-baseline-ly-do.md`. Giữ và merge làm ghi chép, hay đóng #1810? | Đề xuất: đóng #1810 (lý do đã có trong báo cáo `nghiem-thu/soat-quality-enclosure.md`); #1798 rebase lên main là hết đỏ.
+  - Khoa 16/12 13:30: duyệt ghi lại mốc → …RD8fDS gộp main mới + ghi lại mốc rồi merge.
