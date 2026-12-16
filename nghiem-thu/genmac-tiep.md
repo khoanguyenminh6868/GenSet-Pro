@@ -8,16 +8,12 @@
 - Đo (tự chạy): verify 0 lỗi; test suppliers 3.761 ca 0 hỏng (c9f22543; 3d47635e chạy lại `catalogue-genmac` 6 / 6); `quality --check` không chỉ số nào xấu; `tab-to-may-so` 0 lệch mọi mục; so theo NỘI DUNG mọi bản ghi `fromSupplier` của 439 NCC main ↔ nhánh: **chỉ genmac**, 39 thêm, 8 mất (bảng cũ, bản mới cùng số), +dung tích 258 khoá, −xi lanh 6, 0 khác; 3d47635e ↔ c9f22543: 0 khác (9 bảng bỏ không ra bản ghi).
 - spec-diff (ghép theo VỊ TRÍ): 146 đổi / 273 mất / 304 thêm / "fuel đổi 26" đều là giả do số "khối N" đánh lại + ô cm3 thêm vào dòng; đảo vai 0 → 0.
 - Bản chuẩn (spec-standard --out main ↔ nhánh): 133 / 11.736 doc đổi = 132 doc động cơ có máy genmac (genmac vào `ids` của giá trị sẵn có; 20 giá trị dung tích mới, phần lớn chỉ khác độ làm tròn: 4.09 ↔ 4.087, 1.86 ↔ 1.861; động cơ trước không có dung tích nay có: JD 3029 / 4045 / 6068, NEF45TE1P / TE2P, NEF67TE1PV / TE3PV / TE8P, CURSOR87TE1PV, CURSOR13TE7W, KDI2504TM; xi lanh bỏ 4 giá trị sai) + doc tổ máy genmac (416 → 447 model: 31 mới; 8 model bảng cũ thêm standby / tốc độ / kg). Đổi `web/catalog.js` → **sau merge phải đăng lại bản chuẩn** (dấu `readers`).
-- Top 30: xem mục 4 (TOP30_TOM_TAT).
+- **Top 30** (do-gop, cùng bidhist 990 gói / 1.129 lượt; main b56bf40e ↔ nhánh c9f22543 = 3d47635e về bản ghi): **26 lượt đổi** (4 chỉ đổi chỗ), 40 dòng vào / 40 ra, **0 dòng chưa giải thích**: 24 dòng genmac chấm nghìn mới vào (12 thay dòng bảng Tìm NCC cũ cùng máy), 10 dòng genmac ra đúng luật vì số mới (6068HFU20 6,8 L ×7 ở gói "≤ 5,9 / ≤ 5,89 / ≥ 8,8 / = 7,01 lít"; 3029HFU20 ×3 ở gói "4 xi lanh" sau khi bỏ ô "4" sai), 2 dòng genmac vào lấp chỗ, 17 dòng NCC khác cùng động cơ ra / vào (trần mỗi động cơ / NCC), 11 dòng ranh top 30. Chi tiết mục 4.
 - Câu hỏi: `cau-hoi/genmac-tiep.md` (C1 40 bảng cũ còn lại; C2 dòng PYREX G141BS nghi in nhầm động cơ; C3 S8000 AM1 4 ↔ tờ FPT 3 xi lanh; C4 mức chặt của luật cm3), đều không chặn.
 - Bẫy mới (ghi ở `suppliers/CLAUDE.md`): thêm dòng vào khối đổi số "khối N" của mọi bảng sau (dòng "n.a." từng cắt khối); chạy lại `catalog-text.mjs` ghi câu trích một dòng → đặt lại mọi dòng bảng; do-gop: lượt `--save-bidhist` không chạy tiếp được bằng `--bidhist` (container khởi động lại giữa chừng → lượt main chạy lại từ đầu).
 - Danh sách đủ: `nghiem-thu/genmac-tiep.tsv` (314 dòng: cham-nghin 40, cm3 211, xi-lanh 6, bang-cu-thay 17, bang-cu-giu 40). Top 30 từng dòng: `nghiem-thu/genmac-tiep-top30.tsv`.
 - Script tạm (không commit nhánh mã): `nghiem-thu/genmac-tiep-script/` (gen-t, judge, chk, cdiff, stddiff, mktsv, topcmp, gmrm/oldcov của catalogue-5-ncc).
 - Soát: tự viết mọi script so (không dùng script của tác giả #1785 ngoài gmrm / oldcov để xoá bảng cũ, kết quả kiểm lại bằng cdiff). Chưa có phiên soát độc lập.
--
--
--
--
 
 ## 1. (a) Dòng chấm hàng nghìn
 - 50 Hz: Perkins ZEUS / EXTREME G1000–G2250P (12), Cummins ZEUS / EXTREME G1010C / G1250C (4; ZEUS là dòng gộp "1500 diesel"), Baudouin ZEUS G1000–G2500BO + PLATINUM / EXTREME G1000–G1500BS (11; G1700BO / G2500BO có dòng "n.a." ngay dưới), Doosan EXPERT G900DSO (1, dòng gộp).
@@ -36,7 +32,13 @@
 - 4M10G4D0/S: PYREX G141BS "6 | 6750" (số của 6M11); tờ Baudouin 1008 "| N° of Cylinders | 4", 4M10G4D0/S 80 kWm / 88 kVA ESP → bỏ ô; công suất 150 / 140 kVA giữ như in (câu C2).
 
 ## 4. Top 30
-TOP30_CHI_TIET
+- Đo trên cloud: `NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs <code> <cn> <out> --bidhist <tệp>` (bidhist tải 16/12 00:34 UTC, lưu một tệp, hai lượt dùng chung). Nhánh đo ở c9f22543 (trước commit xoá 9 bảng không ra bản ghi; so nội dung bản ghi c9f22543 ↔ 3d47635e: 0 khác). So bằng `topcmp.mjs` (khoá dòng genmac nhánh bỏ ô cm3 để ghép đúng máy) + `topwhy.mjs` (điểm từng dòng ở hai bên, `all`), yêu cầu HSMT đọc từ bidhist. Danh sách đủ: `genmac-tiep-top30.tsv` (80 dòng).
+- A (24 vào): ZEUS G1000BO / G1150BO / G2500BO / G1700BO / G2000BO, ZEUS G1000PO / G1150PO / G2000PO, ZEUS G1010CO, ZEUS RGU1101PO ở các gói 1000–2500 kVA (IB2300080302, IB2300369012, IB2400446772, IB2500249901, IB2500400828, IB2500068145, IB2400385050, IB2400208175, IB2300077135).
+- B (12 ra): dòng bảng Tìm NCC cũ (chữ -layout, chỉ prime kVA) của ZEUS G1000BO / G1150BO / G2500BO / G2000PO — cùng máy với dòng A vào trong cùng lượt.
+- C ra (10): genmac 6068HFU20 GAMMA G150JO / G180JO (bảng cũ n2062) / G200JO ra ở IB2300230061 ("Dung tích xy-lanh: ≤ 5.9 lít"), IB2200004914 ("≤ 5.89 Lít"), IB2400362865 ("7.01 lít"), IB2500017038 / IB2600075436 / IB2600112737 / IB2600327799 ("≥ 8,8 lít"): động cơ nay có dung tích 6,8 L (ô "6800" khớp tờ John Deere "M 6.8L"; trước không nguồn nào ghi). genmac 3029HFU20 ALPHA G60JO ra ở IB2500386455 / IB2600020985 / IB2600092758 ("≥ 4 xy lanh" / "4 xi-lanh thẳng hàng"): ô "4" sai bị bỏ, 3029HFU20 còn 3 xi lanh (tờ JD "3 cyl."). C vào (2): genmac NEF45SM1F ALPHA G60IO-E3 (177 điểm, cả hai bên) lấp chỗ.
+- D (14 ra / 3 vào): NCC khác cùng động cơ với dòng genmac mới (voltgent 16M33G1900/5, welland / aj-power 4008TAG2A, genesal / powerco 4008-30TAG3, green-power / cgm / elcos 12M26 / 12M33 / 20M33, tecnogen KTA38G14) bị đẩy bởi trần mỗi động cơ / NCC; green-power / elcos 12M33G1250/5 vào khi dòng bảng cũ genmac cùng động cơ ra. Điểm các dòng này y nhau hai bên.
+- E (7 vào / 4 ra): ranh top 30 trong lượt có A–D (agg-power KTA38G5 / 4008-30TAG2, agg-fuzhou DP054CB, cgm S16RPTAA2, green-power QSK60G8, geko N45SM1F). 2 lượt không có dòng genmac vào / ra: IB2400493077 (tecnogen QSB5G3 vào, NEF45TE1F ra) và IB2500472394 (tecnogen 3029TFU70 vào, KDI2504TM ra): điểm mọi dòng y nhau trừ dòng genmac John Deere (4045TFU20 172 → 180; 3029DFU20 / 3029TFU20 +8) có dung tích mới → thứ tự xét đổi nên luật trần mỗi hãng / động cơ (`least` của `choose`) chọn dòng khác cùng điểm biên.
+- 4 lượt chỉ đổi chỗ (IB2500422009, IB2500531255#1, IB2600075436, IB2600112737): dòng genmac +8 điểm vượt dòng khác.
 
 ## 5. Lệnh / tệp
 - Chữ PDF: `pdf-dot-3/tai:pdf-dot-3/text/genmac/GENMAC_CG50Hz-Industrial.txt` / `…60Hz…` (+ `_index.tsv`), `node suppliers/catalog-text.mjs genmac --text <dir> --accessed 2026-12-13` rồi đặt câu trích n5001 / n5002 = mọi dòng bảng.
