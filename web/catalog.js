@@ -140,7 +140,10 @@
   const ENGINE_LBL = /engine|发动机|柴油机|引擎|motor\s*model|油机|动力型号|配套动力|\bmesin\b/i;
   const ALT_LBL = /alternator|generator\s*(model|type|brand)|发电机|电球|stamford|leroy|mecc|marathon|engga|alternador/i;
   const STROKE_VAL = /\b(4|four|2|two)[\s-]*(stroke|cycle)|[四二42]\s*冲程/i;
-  const GENSET_LBL =/genset|gen-set|generator\s*set|机组/i;
+  // "Type of the sets" / "Set model": the column of the SET's model (zichai n107–n109 "| Type of the sets | （r/min） Rated
+  // speed | （kW）rated power …", CCFJ…-W…GF; soat-zichai-to-may C1, Khoa 16/12/2026): an engine maker's table titled so is
+  // not its engine table.
+  const GENSET_LBL =/genset|gen-set|generator\s*set|机组|type\s+of\s+the\s+sets|set\s+model/i;
   const PRIME = /prime|\bprp\b|continuous|\bcop\b|常用|主用|liên tục/i;
   // The words that make a figure PRIME (PRP). Continuous / COP is another rating, neither prime nor standby (Khoa 20/11/2026,
   // the rule RATE_OTHER below already has; agg-fuzhou n115-118 "COP (kVA/kW)" and hosem-power n112 "Continuous Power" were
