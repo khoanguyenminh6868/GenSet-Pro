@@ -1,0 +1,264 @@
+loại	lượt	nhà cung cấp	động cơ	hạng gốc→PR	điểm gốc→PR	nguyên nhân
+VÀO	IB2200030282#0	longkai-power	6BG1ZL1	-→30	186→186	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (R6105ZDS)
+RA	IB2200030282#0	elitech-power	R6105ZDS	6→-	273→-19	điểm dòng đổi do fact gov
+VÀO	IB2200052716#1	sanq-power	3TNV84TGGE	-→26	252→260	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2200052716#1	kaihua-genset	404D22G	30→-	259→259	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL,4JA1F1,404D22GL)
+VÀO	IB2200062073#0	bobig-power	B490D18	-→24	201→201	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL,3TNV88GGE)
+VÀO	IB2200062073#0	jet-power	D1803	-→28	201→201	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL,3TNV88GGE)
+VÀO	IB2200062073#0	rise-power	CATC22	-→29	197→197	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL,3TNV88GGE)
+VÀO	IB2200062073#0	victory-generator	Y485BD	-→30	193→193	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL,3TNV88GGE)
+RA	IB2200062073#0	sr-genset	3TNV84TGGE	14→-	233→-59	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2200062073#0	bobig-power	3TNV84TGGE	21→-	217→-75	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2200062073#0	sanq-power	3TNV84TGGE	22→-	217→-75	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2200062073#0	acepow-fuan	Y480BD	26→-	205→205	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL,3TNV88GGE)
+VÀO	IB2200065469#0	sanq-power	QSB5G5	-→17	347→387	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2200065469#0	sr-genset	1104DE44TAG2	30→-	367→367	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (QSB5G5,YC6B180LD20,R6105ZDS,D1146T,…)
+VÀO	IB2200067367#0	kaihua-genset	1206AE70TTAG2	-→6	42→342	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2200067367#0	tecgen-fujian	1206AE70TTAG2	-→8	23→323	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2200067367#0	bobig-power	1206AE70TTAG2	-→13	-24→276	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2200067367#0	comappower	1106DE70TAG5	21→-	236→-64	điểm dòng đổi do fact gov+emission + bản chuẩn
+RA	IB2200067367#0	elitech-power	R6110ZLDS	29→-	213→213	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1106DE70TAG5,1506AE88TAG2L,N67TE2A,1206AE70TTAG2)
+RA	IB2200067367#0	kente-power	R6110ZLDS	30→-	213→213	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1106DE70TAG5,1506AE88TAG2L,N67TE2A,1206AE70TTAG2)
+VÀO	IB2200069185#0	mingbang-mbkl	YC6B180LD20	-→16	169→469	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2200069185#0	yunding-jiangsu	YC6B180LD20	-→17	169→469	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2200069185#0	jianghao-genset	YC6B180LD20	-→18	169→469	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2200069185#0	victory-generator	R6113AZLD	28→-	416→416	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (NEF67TM3AS500,YC6B180LD20)
+RA	IB2200069185#0	wintpower	WD129TD16	29→-	414→414	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (NEF67TM3AS500,YC6B180LD20)
+RA	IB2200069185#0	rise-power	CATC7.1	30→-	409→409	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (NEF67TM3AS500,YC6B180LD20)
+VÀO	IB2200104478#0	tecgen-fujian	WP6D132E200	-→19	392→392	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (YC6B180LD20,WP6D132E200,1106A70TG1,NEF67TM3AS500)
+VÀO	IB2200104478#0	tecgen-fujian	6HTAA65G32	-→25	372→372	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (YC6B180LD20,WP6D132E200,1106A70TG1,NEF67TM3AS500)
+VÀO	IB2200104478#0	rcg-power	6BT59G2	-→30	357→357	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (YC6B180LD20,WP6D132E200,1106A70TG1,NEF67TM3AS500)
+RA	IB2200104478#0	tecgen-fujian	WP6D132E200	10→-	397→357	điểm dòng đổi do fact gov
+RA	IB2200104478#0	tecgen-fujian	YC6B180LD20	20→-	392→352	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2200104478#0	dingbo	YC6B180LD20	21→-	389→349	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2300022380#0	acepow-fuan	YN48GBZ	-→29	409→409	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4TNV106TGGE,4TNV106GGE)
+VÀO	IB2300022380#0	wintpower	GWT415	-→30	406→406	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4TNV106TGGE,4TNV106GGE)
+RA	IB2300022380#0	wintpower	4TNV106TGGE	10→-	509→217	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2300022380#0	sr-genset	4TNV106TGGE	16→-	472→180	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2300030889#0	baifa-power	QSB5G5	-→20	257→297	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2300030889#0	kaihua-genset	YC4A140LD25	25→-	269→269	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (QSB5G5)
+VÀO	IB2300031541#0	sr-genset	2506DE15TAG2L	-→26	535→551	điểm dòng đổi do fact emission+gov + bản chuẩn
+RA	IB2300031541#0	victory-generator	2506DE15TAG1	30→-	549→549	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (2806CE18TAG1AL,2506DE15TAG2L,YC6TD780LD20,QSX15G9,…)
+VÀO	IB2300042675#0	sr-genset	1706AE93TAG1L	-→24	213→261	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2300042675#0	dingbo	BF6M1015G1A	30→-	229→229	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1706AE93TAG1L)
+VÀO	IB2300073418#0	elitech-power	R6105ZDS	-→30	273→281	điểm dòng đổi do fact gov
+RA	IB2300073418#0	kaihua-genset	D1146T	30→-	276→276	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (R6105ZDS)
+VÀO	IB2300092659#0	eastern-lion-fuan	2506DE15TAG2L	-→30	202→258	điểm dòng đổi do fact emission+gov + bản chuẩn
+RA	IB2300092659#0	kaihua-genset	DC16078A0241	30→-	257→257	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (2806CE18TAG1AL,2506DE15TAG2L,QSX15G9,YC6TD780LD20)
+VÀO	IB2300120176#0	sanq-power	3TNV84TGGE	-→30	247→255	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2300120176#0	uleengen	4DW8123D	30→-	250→250	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+VÀO	IB2300163186#0	landtop-fuzhou	N490D	-→30	199→199	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4JA1F1)
+RA	IB2300163186#0	plus-power	4JA1F1	30→-	202→-90	điểm dòng đổi do fact gov
+VÀO	IB2300165112#0	baifa-power	QSB5G5	-→20	257→297	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2300165112#0	voltgent	4M10G6D3/5	26→-	274→274	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (QSB5G5)
+VÀO	IB2300192935#0	dingbo	YC12VC1680D31	-→26	245→293	điểm dòng đổi do fact gov+disp+cyl + bản chuẩn
+VÀO	IB2300192935#0	wintpower	12V4000G23R	-→30	244→284	điểm dòng đổi do fact gov+disp + bản chuẩn
+RA	IB2300192935#0	westinpower	12V4000G14RF	29→-	280→280	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (12V4000G23R,YC12VC1680D31)
+RA	IB2300192935#0	comappower	KTA50G3	30→-	279→279	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (12V4000G23R,YC12VC1680D31)
+VÀO	IB2300193337#0	mingbang-mbkl	YC6B180LD20	-→21	169→469	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2300193337#0	yunding-jiangsu	YC6B180LD20	-→22	169→469	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2300193337#0	jianghao-genset	YC6B180LD20	-→23	169→469	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2300193337#0	sr-genset	NEF67TE1PV	28→-	774→774	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (NEF67TM3AS500,YC6B180LD20)
+RA	IB2300193337#0	mecca-power	NEF67TM3AA156	29→-	651→651	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (NEF67TM3AS500,YC6B180LD20)
+RA	IB2300193337#0	mecca-power	NEF67TM4A170	30→-	642→642	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (NEF67TM3AS500,YC6B180LD20)
+VÀO	IB2300232318#0	sanq-power	3TNV84TGGE	-→24	252→260	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2300232318#0	wintpower	JE493DB04	30→-	254→254	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL,404D22GL,4JA1F1)
+VÀO	IB2300232850#0	sanq-power	3TNV84TGGE	-→29	252→260	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2300232850#0	uleengen	4DW8123D	30→-	255→255	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+VÀO	IB2300233853#1	wintpower	YC6TD780LD20	-→29	264→272	điểm dòng đổi do fact gov+disp+cyl + bản chuẩn
+RA	IB2300233853#1	jet-power	SC27G755D2	28→-	273→273	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (YC6TD780LD20,YC6TD840LD20,QSX15G9,2806CE18TAG1AL,…)
+VÀO	IB2300236144#0	voltgent	4TNV106TGGE	-→26	205→213	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2300236144#0	elitech-power	4TNV106T	30→-	205→205	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4TNV106TGGE)
+VÀO	IB2300236743#1	longkai-power	JE493DB03	-→11	262→262	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4JA1F1,404D22GL)
+VÀO	IB2300236743#1	kaihua-genset	403D22TG	-→22	126→126	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4JA1F1,404D22GL)
+RA	IB2300236743#1	plus-power	4JA1F1	10→-	278→-14	điểm dòng đổi do fact gov
+RA	IB2300236743#1	sr-genset	404D22GL	14→-	221→-63	điểm dòng đổi do fact emission+gov + bản chuẩn
+VÀO	IB2300243355#0	rise-power	D1146	-→24	-31→269	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2300243355#0	elitech-power	YC6B180LD20	29→-	254→214	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2300245556#2	sanq-power	3TNV84TGGE	-→30	252→260	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2300245556#2	plus-power	4DW8123D	30→-	255→255	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+VÀO	IB2300252125#0	sr-genset	2206DE13TAG3L	-→15	325→381	điểm dòng đổi do fact emission+gov + bản chuẩn
+RA	IB2300252125#0	elitech-power	13E500D2	30→-	363→363	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (2206DE13TAG3L)
+VÀO	IB2300253227#0	meao-jiangsu	YC6B155LD21	-→30	251→251	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (YC6B180LD20,R6105ZDS,D1146T,D1146)
+RA	IB2300253227#0	elitech-power	YC6B180LD20	22→-	274→234	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2300266461#0	changchai	4G33TC	-→30	115→115	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4TNV106GGE)
+RA	IB2300266461#0	genlitec	4TNV106GGE	29→-	131→-169	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2300269124#0	westinpower	12V2000G45	-→21	289→329	điểm dòng đổi do fact gov+disp + bản chuẩn
+RA	IB2300269124#0	elitech-power	HC12V132ZLLAG2A	23→-	329→329	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (12V2000G45)
+VÀO	IB2300273061#0	sanq-power	QSB5G5	-→16	347→387	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2300273061#0	yongcai-elecmama	6BT59G2	6→-	407→407	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (QSB5G5,YC6B180LD20,R6105ZDS,D1146T,…)
+VÀO	IB2300356962#1	bobig-power	BFM3C	-→29	305→305	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4TNV106GGE,4BT39G2,N4105DS,JE493ZLDB01)
+VÀO	IB2300356962#1	bobig-power	Y4102ZD	-→30	305→305	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4TNV106GGE,4BT39G2,N4105DS,JE493ZLDB01)
+RA	IB2300356962#1	sanq-power	4TNV106GGE	27→-	306→6	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2300356962#1	wintpower	4TNV106GGE	29→-	306→6	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2300360864#0	jet-power	DM02VP	-→29	332→332	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4TNV106GGE,4TNV106TGGE,N4105DS,4BG1Z)
+VÀO	IB2300360864#0	fdk-energy	YCD4V33H675	-→30	329→329	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4TNV106GGE,4TNV106TGGE,N4105DS,4BG1Z)
+RA	IB2300360864#0	sanq-power	4TNV106GGE	17→-	367→67	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2300360864#0	wintpower	4TNV106GGE	18→-	367→67	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2300379454#0	sanq-power	3TNV84TGGE	-→27	243→251	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2300379454#0	yongcai-elecmama	N485D	30→-	244→244	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+VÀO	IB2300390432#0	longkai-power	4BG1Z	-→25	205→253	điểm dòng đổi do fact gov
+VÀO	IB2300390432#0	long-gen	1104D44TG1	-→26	213→253	điểm dòng đổi do fact emission+gov + bản chuẩn
+VÀO	IB2300390432#0	powerzoo	4TNV106TGGE	-→28	198→246	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2300390432#0	aosif	QSB39G35	28→-	213→213	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4TNV106TGGE,4BG1Z,1104D44TG1,1104DE44TG1,…)
+RA	IB2300390432#0	senci	QSB39G35	29→-	213→213	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4TNV106TGGE,4BG1Z,1104D44TG1,1104DE44TG1,…)
+RA	IB2300390432#0	rise-power	1104DE44TG1	30→-	213→-87	điểm dòng đổi do fact emission+gov + bản chuẩn
+VÀO	IB2400029771#0	comappower	QSK38G5A	-→30	163→163	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (YC12VC1680D31)
+RA	IB2400029771#0	sunkings	QSKTA38G5	11→-	237→-	RỜI all → dropped ["layout"] dòng ghi bộ điều khiển SmartGen HGM6120 ; bộ điều khiển có datasheet hãng ; xi lanh chữ V
+VÀO	IB2400064176#0	longkai-power	12M33D1210E311	-→29	165→165	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (YC12VC1680D31)
+RA	IB2400064176#0	sunkings	QSKTA38G5	15→-	237→-	RỜI all → dropped ["layout"] dòng ghi bộ điều khiển SmartGen HGM6120 ; bộ điều khiển có datasheet hãng ; xi lanh chữ V
+VÀO	IB2400078716#0	wintpower	4TNV106TGGE	-→20	258→306	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2400078716#0	plus-power	4BG1Z	-→23	246→294	điểm dòng đổi do fact gov
+VÀO	IB2400078716#0	acepow-fuan	4BG1Z	-→28	241→289	điểm dòng đổi do fact gov
+RA	IB2400078716#0	haitai-weifang	YC4D85ZD20	28→-	284→284	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4TNV106TGGE,4BG1Z,1104D44TG1,1104DE44TG1,…)
+RA	IB2400078716#0	acepow-fuan	YT4B2ZD	29→-	284→284	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4TNV106TGGE,4BG1Z,1104D44TG1,1104DE44TG1,…)
+RA	IB2400078716#0	koten-power	LR4B3ZD	30→-	281→281	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4TNV106TGGE,4BG1Z,1104D44TG1,1104DE44TG1,…)
+VÀO	IB2400111737#0	bobig-power	B490D18	-→28	180→180	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+VÀO	IB2400111737#0	bobig-power	4D8123D	-→29	180→180	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+VÀO	IB2400111737#0	victory-generator	3TNV84T	-→30	180→180	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+RA	IB2400111737#0	sr-genset	3TNV84TGGE	15→-	227→-65	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400111737#0	bobig-power	3TNV84TGGE	18→-	212→-80	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400111737#0	sanq-power	3TNV84TGGE	19→-	212→-80	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2400133175#0	victory-generator	LA290	-→27	165→165	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+VÀO	IB2400133175#0	minsun-motor	403A15G	-→28	161→161	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+VÀO	IB2400133175#0	xingguang-jiangsu	ZS1100	-→29	161→161	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+VÀO	IB2400133175#0	superwatt-power	D1703BG	-→30	148→148	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+RA	IB2400133175#0	bobig-power	3TNV84TGGE	13→-	212→-80	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400133175#0	sanq-power	3TNV84TGGE	14→-	212→-80	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400133175#0	sr-genset	3TNV84TGGE	26→-	177→-115	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400133175#0	sr-genset	403D15GL	29→-	167→-125	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2400134652#0	wintpower	4110/125Z09D	-→28	382→382	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1104D44TG1,4BG1Z,4TNV106TGGE,SA22470,…)
+VÀO	IB2400134652#0	wintpower	YC4A100ZD20	-→29	375→375	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1104D44TG1,4BG1Z,4TNV106TGGE,SA22470,…)
+VÀO	IB2400134652#0	fdk-energy	YC4A100ZD25	-→30	369→369	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1104D44TG1,4BG1Z,4TNV106TGGE,SA22470,…)
+RA	IB2400134652#0	long-gen	1104D44TG1	22→-	303→3	điểm dòng đổi do fact emission+gov + bản chuẩn
+RA	IB2400134652#0	longkai-power	4BG1Z	24→-	264→-28	điểm dòng đổi do fact gov
+RA	IB2400134652#0	previa-ningde	4BG1Z	29→-	159→-133	điểm dòng đổi do fact gov
+VÀO	IB2400156683#0	longkai-power	D1146	-→22	425→425	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (R6105ZDS,SA22470,SA22477)
+VÀO	IB2400156683#0	sr-genset	SA22477	-→28	413→421	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2400156683#0	elitech-power	R6105ZDS	-→29	413→421	điểm dòng đổi do fact gov
+RA	IB2400156683#0	tecgen-fujian	BF6L913	26→-	416→416	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (R6105ZDS,SA22470,SA22477)
+RA	IB2400156683#0	elitech-power	R6105IZLD	27→-	416→416	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (R6105ZDS,SA22470,SA22477)
+RA	IB2400156683#0	powerzoo	YC6B130ZD20	28→-	416→416	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (R6105ZDS,SA22470,SA22477)
+VÀO	IB2400183459#0	wintpower	YC6TD780LD20	-→29	264→272	điểm dòng đổi do fact gov+disp+cyl + bản chuẩn
+RA	IB2400183459#0	jet-power	SC27G755D2	28→-	273→273	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (YC6TD780LD20,YC6TD840LD20,QSX15G9,2806CE18TAG1AL,…)
+VÀO	IB2400215103#1	sanq-power	3TNV84TGGE	-→26	252→260	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400215103#1	kaihua-genset	404D22G	30→-	254→254	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL,4JA1F1,404D22GL)
+VÀO	IB2400298819#0	sr-genset	1706AE93TAG1L	-→21	243→291	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400298819#0	wintpower	S6BPTA2	30→-	243→243	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1706AE93TAG1L)
+VÀO	IB2400311120#0	victory-generator	LA290	-→27	165→165	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+VÀO	IB2400311120#0	minsun-motor	403A15G	-→28	161→161	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+VÀO	IB2400311120#0	xingguang-jiangsu	ZS1100	-→29	161→161	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+VÀO	IB2400311120#0	superwatt-power	D1703BG	-→30	148→148	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+RA	IB2400311120#0	sr-genset	3TNV84TGGE	12→-	227→-65	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400311120#0	bobig-power	3TNV84TGGE	15→-	212→-80	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400311120#0	sanq-power	3TNV84TGGE	16→-	212→-80	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400311120#0	sr-genset	403D15GL	29→-	167→-125	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2400325367#0	sr-genset	SA22470	-→26	263→311	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2400325367#0	sr-genset	SA22477	-→27	263→311	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400325367#0	cldj-fujian	SC4H95D2	29→-	299→299	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (SA22470,SA22477)
+RA	IB2400325367#0	rcg-power	4HTAA43G33	30→-	289→289	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (SA22470,SA22477)
+VÀO	IB2400378609#0	powerzoo	403A15G2	-→3	286→286	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (403A15G2,3TNV84TGGE)
+VÀO	IB2400378609#0	long-gen	4TNV88GGHWC	-→15	177→177	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (403A15G2,3TNV84TGGE)
+VÀO	IB2400378609#0	agestar	1003G	-→29	118→118	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (403A15G2,3TNV84TGGE)
+VÀO	IB2400378609#0	mecca-power	BFM3	-→30	107→107	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (403A15G2,3TNV84TGGE)
+RA	IB2400378609#0	sr-genset	403A15G2	2→-	381→81	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400378609#0	long-gen	3TNV84TGGE	5→-	215→-77	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400378609#0	tesla-fujian	3TNV84TGGE	18→-	153→-139	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400378609#0	mecca-power	3TNV84TGGE	20→-	151→-141	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2400429887#0	wintpower	6R1600G70F	-→27	184→232	điểm dòng đổi do fact gov+disp + bản chuẩn
+RA	IB2400429887#0	rise-power	CATC9	27→-	229→229	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1206AE70TTAG2,1106DE70TAG5,1506AE88TAG3L,QSNTG7,…)
+VÀO	IB2400433961#0	meao-jiangsu	YC6TD840LD20	-→30	290→338	điểm dòng đổi do fact gov+disp+cyl + bản chuẩn
+RA	IB2400433961#0	tesla-fujian	YC6TD900D31	30→-	335→335	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (2806CE18TAG1AL,YC6TD840LD20,QSK19G19,YC6TD780LD20)
+VÀO	IB2400438227#1	sanq-power	QSB5G5	-→29	313→353	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400438227#1	penlucky	YC4A140D30	30→-	353→353	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (QSB5G5,YC6B180LD20,R6105ZDS,D1146T,…)
+VÀO	IB2400439995#0	sr-genset	1706AE93TAG1L	-→21	243→291	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400439995#0	wintpower	S6BPTA2	30→-	243→243	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1706AE93TAG1L)
+VÀO	IB2400440994#0	sr-genset	4B39G11	-→19	273→313	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400440994#0	elitech-power	404D22G	30→-	289→289	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4B39G11,4JB1T,4JA1F1,ZH493D)
+VÀO	IB2400453359#0	victory-generator	LA290	-→27	165→165	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+VÀO	IB2400453359#0	minsun-motor	403A15G	-→28	161→161	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+VÀO	IB2400453359#0	xingguang-jiangsu	ZS1100	-→29	161→161	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+VÀO	IB2400453359#0	superwatt-power	D1703BG	-→30	148→148	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+RA	IB2400453359#0	bobig-power	3TNV84TGGE	13→-	212→-80	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400453359#0	sanq-power	3TNV84TGGE	14→-	212→-80	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400453359#0	sr-genset	3TNV84TGGE	26→-	177→-115	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400453359#0	sr-genset	403D15GL	29→-	167→-125	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2400459339#0	penlucky	WP4CD66E200	-→30	273→273	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4TNV106TGGE,4BG1Z,1104D44TG1,1104DE44TG1)
+RA	IB2400459339#0	wintpower	4TNV106TGGE	15→-	313→21	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2400496799#0	welland-power	QSB7G5	-→29	237→237	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1206AE70TTAG2,NEF67TM7S502)
+RA	IB2400496799#0	gfe-power	1106A70TAG4	12→-	307→307	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1206AE70TTAG2,NEF67TM7S502)
+VÀO	IB2400541628#0	eastern-lion-fuan	YC6TD1000D31	-→20	202→250	điểm dòng đổi do fact gov+disp+cyl + bản chuẩn
+VÀO	IB2400541628#0	kaihua-genset	YC6TD1000D31	-→27	197→245	điểm dòng đổi do fact gov+disp+cyl + bản chuẩn
+VÀO	IB2400541628#0	kaichen-jiangsu	YC6TD1000D31	-→28	197→245	điểm dòng đổi do fact gov+disp+cyl + bản chuẩn
+RA	IB2400541628#0	wintpower	YC6C1070LD20	28→-	242→242	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (YC6TD1000D31,12V2000G45,YC6C1220LD20,YC6TD840LD20)
+RA	IB2400541628#0	byc-power	YCTH281070G31	29→-	237→237	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (YC6TD1000D31,12V2000G45,YC6C1220LD20,YC6TD840LD20)
+RA	IB2400541628#0	longkai-power	SC33G1150D2	30→-	237→237	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (YC6TD1000D31,12V2000G45,YC6C1220LD20,YC6TD840LD20)
+VÀO	IB2400560854#0	sanq-power	QSB5G5	-→25	317→357	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2400560854#0	mpmc-powertech	QSB39G39	30→-	337→337	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (QSB5G5,YC6B180LD20,R6105ZDS,D1146T,…)
+VÀO	IB2400562787#0	jianghao-genset	1104D44TG1	-→22	255→295	điểm dòng đổi do fact emission+gov + bản chuẩn
+RA	IB2400562787#0	mingbang-mbkl	1104C44TG3	30→-	260→260	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4TNV106TGGE,4TNV106GGE,1104D44TG1,JE493ZLDC01)
+VÀO	IB2500042107#0	wintpower	YC6TD780LD20	-→30	282→330	điểm dòng đổi do fact gov+disp+cyl + bản chuẩn
+RA	IB2500042107#0	tecgen-fujian	YC6T660LD20	30→-	320→320	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (YC6TD780LD20,2506DE15TAG2L,2806CE18TAG1AL,QSX15G9,…)
+VÀO	IB2500173287#0	wintpower	8V1600G80F	-→26	675→683	điểm dòng đổi do fact gov+disp + bản chuẩn
+RA	IB2500173287#0	mingbang-mbkl	TAD1344GE	30→-	675→675	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (8V1600G70F,8V1600G80F,8V1600G70S,1706AE93TAG1L,…)
+VÀO	IB2500206907#0	sr-genset	1506AE88TAG3L	-→18	279→327	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2500206907#0	sr-genset	1706AE93TAG1L	-→24	243→291	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2500206907#0	powerzoo	DP086LA	24→-	287→287	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1506AE88TAG3L,1706AE93TAG1L,6R1600G70F,6R1600G80F,…)
+RA	IB2500206907#0	baifa-power	TAD882GE	25→-	279→279	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1506AE88TAG3L,1706AE93TAG1L,6R1600G70F,6R1600G80F,…)
+VÀO	IB2500211376#0	comappower	D1703E2BG	-→28	289→289	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (403A15G2,3TNV84TGGE,403D15GL)
+VÀO	IB2500211376#0	powerzoo	D1703E2BG	-→29	289→289	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (403A15G2,3TNV84TGGE,403D15GL)
+RA	IB2500211376#0	bobig-power	3TNV84TGGE	10→-	563→271	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2500211376#0	sr-genset	3TNV84TGGE	12→-	525→233	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2500266050#0	sanq-power	3TNV84TGGE	-→30	228→236	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2500266050#0	sanq-power	4TNV88GGE	26→-	245→245	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+VÀO	IB2500344346#0	kaihua-genset	12V4000G21R	-→11	372→412	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2500344346#0	kaihua-genset	12M33D1210E200	12→-	407→407	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (QSK38G3,12V4000G23R,12V4000G21R,YC12VC1680D31)
+VÀO	IB2500363751#1	sanq-power	3TNV84TGGE	-→27	243→251	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2500363751#1	yongcai-elecmama	N485D	30→-	244→244	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+VÀO	IB2500385135#1	sr-genset	404D22GL	-→25	245→301	điểm dòng đổi do fact emission+gov + bản chuẩn
+RA	IB2500385135#1	bobig-power	Y495D	30→-	295→295	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (4B39G11,404D22GL,ZH493D,4JA1F1)
+VÀO	IB2500410768#2	eastern-lion-fuan	1506AE88TAG2L	-→29	150→198	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2500410768#2	eastern-lion-fuan	WD129TAD23	30→-	190→190	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1506AE88TAG2L)
+VÀO	IB2500438703#0	victory-generator	6R1600G70F	-→24	179→227	điểm dòng đổi do fact gov+disp + bản chuẩn
+RA	IB2500438703#0	kaihua-genset	6R1600G10F	26→-	209→209	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1206AE70TTAG2,1106DE70TAG5,1506AE88TAG3L,QSNTG7,…)
+VÀO	IB2500503506#0	wintpower	8V1600G80F	-→22	184→232	điểm dòng đổi do fact gov+disp + bản chuẩn
+RA	IB2500503506#0	ettes-power	8V1600G20F	24→-	216→216	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (2206DE13TAG3L,8V1600G80F,8V1600G70S,8V1600G80S,…)
+VÀO	IB2500533266#0	sanq-power	QSB5G5	-→6	427→467	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2500533266#0	kaihua-genset	D1146T	-→19	-4→296	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2500533266#0	haifeng-taizhou	D1146T	-→20	-94→206	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2500533266#0	rise-power	D1146	-→30	-271→29	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2500533266#0	penlucky	QSB59G2	13→-	427→427	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (QSB5G5,D1146T,D1146)
+RA	IB2500533266#0	acepow-fuan	6BG1ZL1	22→-	228→228	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (QSB5G5,D1146T,D1146)
+RA	IB2500533266#0	elitech-power	D6BR	26→-	165→165	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (QSB5G5,D1146T,D1146)
+RA	IB2500533266#0	elitech-power	D6BT	29→-	145→145	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (QSB5G5,D1146T,D1146)
+VÀO	IB2500533266#1	wintpower	6R1600G70F	-→29	179→227	điểm dòng đổi do fact gov+disp + bản chuẩn
+RA	IB2500533266#1	ettes-power	6R1600G10F	28→-	211→211	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1206AE70TTAG2,1106DE70TAG5,1506AE88TAG3L,1706AE93TAG1L,…)
+RA	IB2500553750#0	legapower	N67TE2A	23→-	88→-	RỜI all → dropped ["disp"] dung tích 6.7 L < 9.726 L HSMT yêu cầu (bản chuẩn) ; điện áp 400/230V khớp HSMT 380 V ; điều tốc ECM đạt HSMT điện tử
+VÀO	IB2600072892#0	sr-genset	1506AE88TAG3L	-→18	279→327	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2600072892#0	sr-genset	1706AE93TAG1L	-→24	243→291	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2600072892#0	powerzoo	DP086LA	24→-	287→287	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1506AE88TAG3L,1706AE93TAG1L,6R1600G70F,6R1600G80F,…)
+RA	IB2600072892#0	baifa-power	TAD882GE	25→-	279→279	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1506AE88TAG3L,1706AE93TAG1L,6R1600G70F,6R1600G80F,…)
+VÀO	IB2600116950#0	fdk-energy	QSK60G7	-→8	308→348	điểm dòng đổi do fact gov+disp+cyl + bản chuẩn
+VÀO	IB2600116950#0	sanq-power	QSK60G7	-→16	303→343	điểm dòng đổi do fact gov+disp+cyl + bản chuẩn
+RA	IB2600116950#0	sunkings	QSK60G3	13→-	343→343	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (QSK60G7,QSK60G5)
+RA	IB2600116950#0	sanq-power	S16RPTA2C	17→-	343→343	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (QSK60G7,QSK60G5)
+VÀO	IB2600219527#0	sanq-power	QSB5G5	-→12	310→350	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2600219527#0	sr-genset	4BTAA39G3	20→-	330→330	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (QSB5G5,R6105ZDS,D1146T,D1146)
+VÀO	IB2600252022#0	kaihua-genset	D1146T	-→14	-64→236	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2600252022#0	longkai-power	D1146T	-→18	-70→230	điểm dòng đổi do fact gov + bản chuẩn
+VÀO	IB2600252022#0	kaichen-jiangsu	D1146T	-→19	-70→230	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2600252022#0	wintpower	LR4M3L15	28→-	170→170	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (YC6B180LD20,D1146T,D1146)
+RA	IB2600252022#0	eastern-lion-fuan	6105AZD	29→-	170→170	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (YC6B180LD20,D1146T,D1146)
+RA	IB2600252022#0	rcg-power	R95GE	30→-	165→165	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (YC6B180LD20,D1146T,D1146)
+RA	IB2600308125#0	elcos	C13TE2A	3→-	181→-	RỜI all → dropped ["disp"] NCC có dùng Deep Sea DSE7320 ;  ComAp AMF25 ;  ComAp IG-NTC-BB
+RA	IB2600308125#0	elcos	C13TE3A	5→-	167→-	RỜI all → dropped ["disp"] NCC có dùng Deep Sea DSE7320 ;  ComAp AMF25 ;  ComAp IG-NTC-BB
+VÀO	IB2600309163#0	bobig-power	3TNV84TGGE	-→15	217→225	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2600309163#0	sanq-power	4TNV88GGE	15→-	232→232	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (3TNV84TGGE,403D15GL)
+VÀO	IB2600327799#0	tecnogen	QSB5G5	-→27	139→179	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2600327799#0	denyo	BI4HK1X	30→-	165→165	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (QSB5G5)
+VÀO	IB2600457659#0	sr-genset	404D22GL	-→25	243→259	điểm dòng đổi do fact emission+gov + bản chuẩn
+RA	IB2600457659#0	bobig-power	YND490D	30→-	258→258	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (WP23CD25E200,404D22GL,4JA1F1,3TNV84TGGE)
+VÀO	IB2600470479#0	sr-genset	1506AE88TAG3L	-→21	249→297	điểm dòng đổi do fact gov + bản chuẩn
+RA	IB2600470479#0	baifa-power	TAD851GE	28→-	271→271	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (1506AE88TAG3L,1706AE93TAG1L,6R1600G70F,6R1600G80F,…)
+VÀO	IB2600478079#0	sr-genset	2206DE13TAG3L	-→26	263→279	điểm dòng đổi do fact emission+gov + bản chuẩn
+RA	IB2600478079#0	rise-power	TBD234V8B	30→-	266→266	điểm giữ, bị đẩy/kéo ở biên do dòng đổi điểm cùng lượt (2206DE13TAG3L,8V1600G80F,8V1600G70S,8V1600G80S,…)
