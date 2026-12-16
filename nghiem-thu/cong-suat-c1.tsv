@@ -1,0 +1,501 @@
+model	hang	loai_nguon_codex	url	tai	ket_qua	ly_do
+YC6C1020L-D20	Yuchai	licensed	https://www.yc-europe.com/g-drive-engines/yc6c/	curl 200	không nạp	như YC6A200L-D20 (cau-hoi C1)
+KTA50-G15A	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSNT-G7	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+D1146T	Doosan / Hyundai	maker	https://origin-ce.hd-infracore.com/en/equipment/wheel-loaders-detail/113/DL320-7M	curl 200	không nạp	origin-ce.hd-infracore.com: trang máy xúc lật DL320-7M
+D1146	Doosan / Hyundai	maker	https://origin-ce.hd-infracore.com/en/equipment/wheel-loaders-detail/213/DL250A-7M	curl 200	không nạp	origin-ce.hd-infracore.com: trang MÁY XÚC LẬT DL250A-7M (không phải động cơ phát điện); tên miền chưa xác nhận
+P158LE-1	Doosan / Hyundai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP4D100E200	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP4D66E200	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+KTA38-G5E	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+KTA38-G7E	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12M26D748E200	Baudouin / Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6M26D447E200	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+D226B-3D	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+KTA19-G8E	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TD226B-3D	Weichai	maker	https://www.weichaipower.com/investor_relations/sz_000338/old/2016/201612/P020161206858425287861.pdf#page=21	curl 404/exit0	không nạp	không tải được tệp (404/exit0; khong goi Firecrawl (401/404/429/khac)); không tải thêm theo brief
+WP10D360E201	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP2.3D41E201	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP4.1D113E200	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP4D108E200	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12M33D1108E310	Weichai	maker	https://m.en.weichai.com/products_and_service/our_business/powertrain/fddj/wcpp/202309/t20230913_96311.htm	firecrawl curl000/exit6;fc-	không nạp	không tải được tệp (curl000/exit6;fc-; Firecrawl khong tra noi dung); không tải thêm theo brief
+12M33D968E310	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+16M55G3300/6	Baudouin	maker	https://baudouin.com/wp-content/uploads/2022/05/10403_16M55_Spec_Sheet_revC_-1.pdf#page=2	curl 200	không nạp	brochure 16M55 revC (cột ESP / PRP / DCP + Hz): brochureRatings đọc 0 hàng; mã "^" ở 60 Hz (PRP chỉ tham khảo, bẫy 13)
+16V4000G24F	MTU	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3237761_PG_spec_16V4000DS2500_2360kVA_3B_NEA_50Hz.pdf/_jcr_content/renditions/original./3237761_PG_spec_16V4000DS2500_2360kVA_3B_NEA_50Hz.pdf#page=2	curl 200	không nạp	như 12V1600G10S
+6M33D633E201	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6M33D633E310	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+CA6DL1-27D	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12V4000G14F	MTU	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3238391_PG_spec_12V4000DS1750_1700kVA_3F_FC_50Hz.pdf#page=2	curl 200	không nạp	như 12V1600G10S
+12V4000G24F	MTU	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3238641_PG_spec_12V4000DS2000_1880kVA_3F_NEA_50Hz.pdf#page=2	curl 200	không nạp	như 12V1600G10S
+16V4000G14F	MTU	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3238571_PG_spec_16V4000DS2250_2160kVA_3E_NEA_50Hz.pdf#page=2	curl 200	không nạp	như 12V1600G10S
+20V4000G24F	MTU	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3237531_PG_spec_20V4000DS3100_2910kVA_3B_FC_50Hz.pdf/_jcr_content/renditions/original./3237531_PG_spec_20V4000DS3100_2910kVA_3B_FC_50Hz.pdf#page=2	curl 200	không nạp	như 12V1600G10S
+20V4000G34F	MTU	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3238931_PG_spec_20V4000DS3300_3130kVA_3F_NOx_50Hz.pdf/_jcr_content/renditions/original./3238931_PG_spec_20V4000DS3300_3130kVA_3F_NOx_50Hz.pdf#page=2	curl 200	không nạp	như 12V1600G10S
+DB58	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+F2L912	Deutz	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+KTA38-G2E	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK19-G19	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK19-G21	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK38-G10	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK38-G11	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK38-G15	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+YC12VC2070L-D20	Yuchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+20V4000G14F	MTU	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3238671_PG_spec_20V4000DS2750_2630kVA_3F_NEA_50Hz.pdf#page=2	curl 200	không nạp	như 12V1600G10S
+4DW81-28D	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+8M33G800/6	Baudouin	maker	https://us.baudouin.com/wp-content/uploads/2023/10/10707_8M33_Spec_Sheet_revE.pdf#page=3	curl 200	nạp	baudouin n7010 (us.baudouin.com 8M33 revE): ESP 909 / PRP 826 @1800; trùng số với weichai-power n1016
+F6L912T	Deutz	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+H16V190ZL	Jichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+KTA50-G3E	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK38-G9	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+SC13G280D2	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+YC12VC1680L-D20	Yuchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+YC6A200L-D20	Yuchai	licensed	https://www.yc-europe.com/g-drive-engines/yc6a/	curl 200	không nạp	yc-europe.com (YC-Europe GmbH, tổ chức bán hàng của Yuchai): tên miền chưa xác nhận (cau-hoi C1); trang có Prime / Standby power / Speed (kW/r/min) rõ mức
+CA4DF2-14D	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+F4L912T	Deutz	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+NTA855-GA	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSB3.9-G35	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSB3.9-G39	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK19-G18	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK38-G13	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK38-G14	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSL8.9-G30	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+YC12VC2270L-D20	Yuchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+YC12VC2510L-D20	Yuchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+YC6G245L-D20	Yuchai	licensed	https://www.yc-europe.com/g-drive-engines/yc6g/	curl 200	không nạp	như YC6A200L-D20 (cau-hoi C1)
+Z12V190B	Jichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12M26D792E201	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12M33G1320/6	Baudouin	maker	https://baudouin.com/fr/engine_product/12m33/	curl 200	không nạp	trang dòng máy baudouin.com/fr (quyết định agy-nap-lo5 không nạp); số Codex trích là DCP (không đọc làm prime / standby, bẫy 13)
+1606A-E93TAG5	Perkins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6M33D572E201	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6M33D710E201	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+F4L913	Deutz	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSB3.9-G31	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK19-G17	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK38-G12	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSL8.9-G33	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSL8.9-G34	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+SC13G310D2	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP13D385E310	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP4.6ND138E310	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+YC6M350L-D20	Yuchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12M55D1870E310	Baudouin / Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12M55D2020E310	Baudouin / Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12V4000G14RF	MTU	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+16M33D1400E310	Baudouin / Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+16M55D2750E310	Weichai	maker	https://www.weichaipower.com/product_business/dlny/fddj/weichaipp/202503/t20250326_113503.html	curl 404/exit0	không nạp	không tải được tệp (404/exit0; khong goi Firecrawl (401/404/429/khac)); không tải thêm theo brief
+4DX22-75D	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4JB1	Isuzu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4JB1T	Isuzu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4TNV98T	Yanmar	maker	https://www.yanmar.com/eu/industrial/product/engines/4tnv98t/	firecrawl curl403/exit0;fc-200	không nạp	yanmar.com: 0 dòng bảng; tiêu đề "64.1 kW" không ghi mức
+6M33D605E200	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+8M33G900/6	Baudouin	maker	https://us.baudouin.com/wp-content/uploads/2023/10/10707_8M33_Spec_Sheet_revE.pdf#page=3	curl 200	nạp	baudouin n7010 (us.baudouin.com 8M33 revE): ESP 1012 / PRP 910 @1800; trùng số với weichai-power n1016
+KT38-G1	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QC498D	Quanchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSB3.9-G33	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSB3.9-G37	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK19-G15	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK19-G16	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+SC12E500D3	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP4.1D66E310	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+YC12VC2170-D33	Yuchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+YC6T700L-D20	Yuchai	licensed	https://www.yc-europe.com/g-drive-engines/yc6tdyc6t/	curl 200	không nạp	như YC6A200L-D20 (cau-hoi C1)
+1106C-E66TAG4	Perkins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12M33D902E310	Baudouin / Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12M33G8D3/5	Baudouin	maker	https://en.weichaipower.com/eportal/ui?articleKey=4243a02d2d044b29bd88c598d5e3db9a&columnId=225fa9b2857b4f0cb27d5a67801ccbb5&pageId=c1ba1ab9217240e791deec19e8d9ac06	curl 200	nạp	weichai-power n1015 (trang 12M33 Series): Prime/Standby Power/Speed (kWm/rpm)
+12V135BZLD	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4008TAG	Perkins	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines/1000002699.html	firecrawl curl000/exit28;fc-200	không nạp	perkins.com: trang dòng 4008TAG1 / TAG2 / TAG1A, dải kVA / kWe "911-1035 kVA" (nhiều mã, tổ máy)
+4135D-1	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4TNV98	Yanmar	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6M33D572E310	Baudouin / Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6M33G6D3/5	Baudouin	maker	https://en.weichaipower.com/eportal/ui?articleKey=a16dbcbb4795450abd942d4dc01aefe9&columnId=225fa9b2857b4f0cb27d5a67801ccbb5&pageId=c1ba1ab9217240e791deec19e8d9ac06	curl 200	nạp	weichai-power n1019 (trang 6M33 Series, bảng Stage III có tốc độ): Prime/Standby Power/Speed (kWm/rpm)
+8190ZLC	Jichai	maker	https://www.cnpcjichai.com/8190-series-500/8190-series-marine.html	curl 200	không nạp	cnpcjichai.com 8190 Series Marine: máy thuỷ, 0 bảng pageSheets đọc được (ô gộp, chờ #1818)
+A12V190ZLD	Jichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+F6L913	Deutz	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+F8L413F	Deutz	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TCD13.0G1	Deutz	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TCD13.0G2	Deutz	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+V2203	Kubota	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP10D320E350	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP2.1D18E2	Deutz / Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP4.1D120E201	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+YC4FA55Z-D20	Yuchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+YC6K570-D30	Yuchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+YC6MJ500-D21	Yuchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+1106C-P6TAG2	Lovol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+1106C-P6TAG3	Lovol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12M33G10D3/5	Baudouin	maker	https://en.weichaipower.com/eportal/ui?articleKey=4243a02d2d044b29bd88c598d5e3db9a&columnId=225fa9b2857b4f0cb27d5a67801ccbb5&pageId=c1ba1ab9217240e791deec19e8d9ac06	curl 200	nạp	weichai-power n1015 (trang 12M33 Series): Prime/Standby Power/Speed (kWm/rpm)
+12M33G6D3/5	Baudouin	maker	https://en.weichaipower.com/eportal/ui?articleKey=4243a02d2d044b29bd88c598d5e3db9a&columnId=225fa9b2857b4f0cb27d5a67801ccbb5&pageId=c1ba1ab9217240e791deec19e8d9ac06	curl 200	nạp	weichai-power n1015 (trang 12M33 Series en.weichaipower.com, bảng Stage III): Prime/Standby Power/Speed (kWm/rpm)
+12M55D2420E311	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12V135AZD	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12V135AZLD	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12V135BZLD-2	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+16M33G8D3/5	Baudouin	maker	https://en.weichaipower.com/eportal/ui?articleKey=f1e76c15b80b455ba34b69841ecfceed&columnId=225fa9b2857b4f0cb27d5a67801ccbb5&pageId=c1ba1ab9217240e791deec19e8d9ac06	curl 200	nạp	weichai-power n1020 (trang 16M33 Series en.weichaipower.com): Prime/Standby Power/Speed (kWm/rpm)
+16M55D2960E311	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+16M55D3350E311	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+3TNV88	Yanmar	maker	https://www.yanmar.com/eu/industrial/product/engines/3tnv88/	firecrawl curl403/exit0;fc-200	không nạp	yanmar.com: 0 dòng bảng; tiêu đề "18.4 kW" không ghi mức
+4110/125Z-11D	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4BG1-Z	Isuzu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4DW93-50D	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4DX23-90D	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4JB1TA	Isuzu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6135AD	Tongchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6135AZD	Tongchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6135AZD-1	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6M31G825/5	Baudouin	maker	https://baudouin.com/engine_product/6m31/	curl 200	nạp	weichai-power n1017 (trang 6M31 Series, 680/1500 740/1500); URL Codex là trang dòng máy baudouin.com (không nạp, quyết định agy-nap-lo5)
+8M33D1012E311	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+8M33D845E201	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+8M33G2D3/5	Baudouin	maker	https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/power-generation/baudouin/diesel/2026091415490715881/index.html	curl 200	nạp	weichai-power n1016 (trang 8M33 Series): Prime/Standby Power/Speed (kWm/rpm)
+8M33G4D3/5	Baudouin	maker	https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/power-generation/baudouin/diesel/2026091415490715881/index.html	curl 200	nạp	weichai-power n1016 (trang 8M33 Series): Prime/Standby Power/Speed (kWm/rpm)
+8M33G770/6	Baudouin	maker	https://baudouin.com/engine_product/8m33/	curl 200	nạp	weichai-power n1016 (8M33 Series: 768/1800 prime, 845/1800 standby); trang baudouin.com Codex tìm ghi tiêu đề "ESP kWm | PRP kWm" mà ESP 768 < PRP 845 (tự mâu thuẫn) và là trang dòng máy: không nạp
+8V1600G70F	MTU	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+8V1600G80F	MTU	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+BF4L913	Deutz	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+BF8M1015CP	Deutz	maker	https://www.deutz.com/fileadmin/user_upload/produkte/datasheets/de/legacy/bfm_1015_mobile_machinery_de.pdf#page=2	curl 404/exit0	không nạp	không tải được tệp (404/exit0; khong goi Firecrawl (401/404/429/khac)); không tải thêm theo brief
+D905-E2BG	Kubota	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+DC13 320A 02-61	Scania	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+F3M 2011	Deutz	maker	https://www.deutz.com/fileadmin/user_upload/produkte/datasheets/en/legacy/BFM_2011_Mobile_machinery_EN.pdf#page=2	curl 200	không nạp	tờ BFM 2011 for mobile machinery (2800 rpm, không prime / standby); F3M 2011 có trong tờ genset cùng họ (cau-hoi C6)
+JE493ZLDC-02	Isuzu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+N490D	Quanchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+P222FE	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+P222LE-S	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK19-G3	Cummins	maker	https://incal.cummins.com/www/common/templatehtml/technicaldocument/SpecSheets/Gdrive/qsk19/QSK19-G3.pdf#page=1	curl 200	không nạp	incal.cummins.com: trang rỗng (1,3 KB), không có mã
+QSK38-G32	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+V3300	Kubota	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WD129TD16	Wudong	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WD129TD17	Wudong	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP10D288E201	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP4.1D105E310	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP4.1D84E310	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+Y480BD	Kofo	maker	https://en.kofopower.com/2020/Y-series_0117/48.html	curl 200	không nạp	kofopower.com (danh sách tên miền chưa đáp ở cau-hoi agy-nap-lo5 C1): bảng Y series ghi "标定功率 Rated output" không ghi prime / standby
+YC4FA40Z-D20	Yuchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+YC6B155L-D20	Yuchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+Z12V190BD7	Jichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+1106C-P6TAG4	Lovol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12M26D605E300NG	Weichai	maker	https://www.weichaipower.com/subsidiary/weichaipower/cn/products/energy-power/power-generation/weichai/gas/2026090122030032246/index.html	curl 200	không nạp	trang Weichai 12M26NG chỉ 2 dòng bảng: maker-datasheets --html từ chối (< 3 dòng); không lách (cau-hoi C5)
+12M33D748E310	Baudouin / Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12M33D792E310	Baudouin / Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12V1600G10S	MTU	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/23570_PG_Spec_12V1600DS550_500kW_3B_T2_60Hz.pdf/_jcr_content/renditions/original./23570_PG_Spec_12V1600DS550_500kW_3B_T2_60Hz.pdf#page=3	curl 200	không nạp	MTU: tờ TỔ MÁY (DS…, 3B / 3D / 3E / 3F là mức tổ máy); dòng động cơ "Max power: kWm" không ghi mức → không gán mức (bẫy 13); agy-nap-lo5-tiep cũng không nạp công suất tờ DS
+12V1600G20S	MTU	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/23572_PG_Spec_12V1600DS600_550kW_3B_T2_60Hz.pdf/_jcr_content/renditions/original./23572_PG_Spec_12V1600DS600_550kW_3B_T2_60Hz.pdf#page=3	curl 200	không nạp	như 12V1600G10S
+1306A-E87TAG6	Perkins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+1606A-E93TAG4	Perkins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+2806C-E18TAG2	Perkins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+404A-22G	Perkins	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines/1000002663.html	firecrawl curl000/exit56;fc-200	không nạp	perkins.com: Prime / Standby ghi kVA (công suất tổ máy), không có kWm động cơ
+4BD1-Z	Isuzu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4TNV106T	Yanmar	maker	https://www.yanmar.com/in/engine/products/diesel/v_watercooled/4tnv106t/	firecrawl curl403/exit0;fc-200	không nạp	Yanmar India: "Output 72.0 kW / 2200 rpm" (công nghiệp), không ghi prime / standby
+4TNV88	Yanmar	maker	https://www.yanmar.com/eu/industrial/product/engines/4tnv88/	firecrawl curl403/exit0;fc-200	không nạp	yanmar.com: 0 dòng bảng; tiêu đề "36.9 kW" không ghi mức
+4TNV98C-IYE	Yanmar	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4TNV98CT-IYE	Yanmar	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6135D-3	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6135ZD	Tongchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6ETAA12.8-G31.1	SDEC	maker	https://sdec.vn/2018/1-1-e-series-industrial-diesel-engine.html	curl 200	không nạp	sdec.vn: cột theo DẢI mã "6ETAA12.8 (G30-G32)", công suất dải "360-450" → bảng cả họ, không khớp đúng mã
+6M26D447E201	Weichai / Baudouin	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6M31G725/5	Baudouin	reseller			nạp	PR weichai: trang 6M31 Series en.weichaipower.com (n1017) có hàng 6M31G725/5 ghi Prime / Standby kWm/rpm (Codex chỉ tìm thấy reseller cho mã này; mã nằm trong bảng của chính trang n1017)
+6M31G900/5	Baudouin	maker	https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/power-generation/baudouin/diesel/2026091415490741518/index.html	curl 200	nạp	weichai-power n1017 (trang 6M31 Series): Prime/Standby Power/Speed (kWm/rpm)
+6M33D506E310	Baudouin / Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6R1600G70F	MTU	maker	https://www.mtu-solutions.com/content/dam/mtu/technical-information/operating-instructions/diesel/mtu-series-1600/powergen/MS15022_04E.pdf/_jcr_content/renditions/original./MS15022_04E.pdf#page=64	curl 200	không nạp	MTU MS15022_04E là sổ tay vận hành 6R1600 (cả họ Gx0x), không phải tờ công suất từng mã
+6R1600G80F	MTU	maker	https://www.mtu-solutions.com/content/dam/mtu/technical-information/operating-instructions/diesel/mtu-series-1600/powergen/MS15022_04E.pdf/_jcr_content/renditions/original./MS15022_04E.pdf#page=64	curl 200	không nạp	như 6R1600G70F
+8M21G660/5	Baudouin	maker	https://baudouin.com/wp-content/uploads/2021/05/10035_MB_ESP-PRP_8M21_Spec_Sheet_revE.pdf#page=2	curl 200	không nạp	brochure 8M21 revE: cột RPM đứng đầu hàng, brochureRatings bỏ cả 2 hàng ("tờ RPM đứng đầu hàng" chưa có bộ đọc)
+8M33D895E310	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+8M33D909E201	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+BF4M 2011	Deutz	maker	https://www.deutz.com/fileadmin/contents/global/produkte/datasheets/en/legacy/datenblatt_bfm_2011_gen_englisch.pdf#page=2	curl 200	không nạp	như F4M 2011 (cau-hoi C6)
+D22A2	Shanghai VMAN	maker	https://www.vman-engine.com/wp-content/uploads/engine-pdf/tech-docs/1.Technical%20documents%20-%20D%20Series%202021.pdf#page=10	curl 404/exit0	không nạp	không tải được tệp (404/exit0; khong goi Firecrawl (401/404/429/khac)); không tải thêm theo brief
+DC16 320A 02-63	Scania	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+F2M 2011	Deutz	maker	https://www.deutz.com/fileadmin/contents/global/produkte/datasheets/de/legacy/bfm_2011_genset_stage_ii_de.pdf#page=1	curl 200	không nạp	deutz.com BFM 2011 genset (bản tiếng Đức): bảng nhiều cột 5 model; bộ đọc Deutz (deutzAcross) chỉ nhận tờ FL 912 → cần mở bộ đọc (cau-hoi C6)
+F4M 2011	Deutz	maker	https://www.deutz.com/fileadmin/contents/global/produkte/datasheets/en/legacy/datenblatt_bfm_2011_gen_englisch.pdf#page=2	curl 200	không nạp	deutz.com BFM 2011 for generator sets: "Prime Power PRP 3) | kW | hp" 50 / 60 Hz rõ mức, nhưng bố cục chưa có bộ đọc (deutzAcross chỉ FL 912) (cau-hoi C6)
+G128ZLD	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+G128ZLD1	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+G12V190ZL1	Jichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+H12V190Z	Jichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+NT129LA21	Tongchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+P158FE	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+P158LE-S	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+P180FE	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+P222LE-1	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+P222LE-II	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK38-G31	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSKTAA19-G4	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+R4105ZDS	Kofo	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+SP173NA	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+SP244TA	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TAD1381GE	Volvo Penta	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TAD1382GE	Volvo Penta	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TAD582VE	Volvo Penta	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TAD941GE	Volvo Penta	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TD226B-6D	Deutz	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+V2003T	Kubota	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+V3300T	Kubota	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WD129D11	无锡动力	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WD150D15	无锡动力	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP10D200E300NG	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP13D317E300NG	Weichai	maker	https://service.weichai.com/group/product/cn/products/energy-power/power-generation/weichai/gas/2026042714064657322/index.html	curl 200	không nạp	trang service.weichai.com WP13NG chỉ 2 dòng bảng: maker-datasheets từ chối (cau-hoi C5)
+WP13D460E311	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP4.6ND120E310	Weichai	maker	https://cntest.weichai.com/group/product/cn/products/energy-power/power-generation/weichai/diesel/2026042714363321704/index.html	firecrawl curl000/exit6;fc-	không nạp	không tải được tệp (curl000/exit6;fc-; Firecrawl khong tra noi dung); không tải thêm theo brief
+WP6D132E300NG	Weichai	maker	https://product.weichai.com/eportal/ui?articleKey=eb20b86e836e4777b03787990fc686cd&columnId=f32139220e0b4cd3b2d97fe8c280a268&pageId=1476c73d1e184004843335ce4a2dc25b	curl 200	không nạp	trang product.weichai.com WP6NG chỉ 2 dòng bảng: maker-datasheets từ chối (cau-hoi C5)
+YC4D140-D30	Yuchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+YC6MJ500-D22	Yuchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12M33CD748E200	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+16M33G0D3/5	Baudouin	maker	https://en-product.weichai.com/group/product/en/products/power-generation/power-generation/baudouin/fuel/2026060415171311721/index.html	curl 200	nạp	weichai-power n1020 (cùng nội dung trang en-product.weichai.com Codex tìm; nạp một bản en.weichaipower.com): Prime/Standby Power/Speed (kWm/rpm)
+3TNM74F-NGGE	Yanmar	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+3TNV76	Yanmar	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+3TNV80F-NGGE	Yanmar	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+3TNV82A	Yanmar	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+3TNV88F-UGGE	Yanmar	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4012-46TWG2	Perkins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+495D10-1	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4JB1T-S	Isuzu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4M10G4D0/S	Baudouin	maker	https://baudouin.com/wp-content/uploads/2021/05/4M10_10403D_PK.S.308.EN_.06.22.pdf#page=2	curl 200	nạp	baudouin n7009 (brochure 4M10 PK.S.308 bản 2021/05): chỉ 60 Hz 95 / 85 @1800; hàng 50 Hz tờ tự mâu thuẫn (ESP 80 kWm ≤ 88 kWe) bị brochureRatings bỏ
+6127A-275DE	Kofo / Ricardo	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6BG1-Z1	Isuzu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6ETAA12.8-G32.1	SDEC	maker	https://sdec.vn/2018/1-1-e-series-industrial-diesel-engine.html	curl 200	không nạp	như 6ETAA12.8-G31.1
+6KTAA25-G36.1	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6M21G385/5	Baudouin	maker	https://baudouin.com/wp-content/uploads/2021/04/Fiche-A4-6M21-2020.pdf#page=1	curl 200	không nạp	đã có công suất trên main từ #1819 (Baudouin Fiche-A4-6M21-2020 n1024), lô này không nạp thêm
+6M21G8D0/S	Baudouin	maker	https://baudouin.com/wp-content/uploads/2023/10/6M21_10403E_PK.S.308.EN_.06.22.pdf#page=2	curl 200	không nạp	URL đã có trên main (baudouin n1011, bảng "Datasheet: 6M21 Spec. Sheet"); brochureRatings đọc được 24 số nhưng saveBrochures bỏ URL đã có: chờ Khoa (cau-hoi C3)
+6M26D506E201	Weichai / Baudouin	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+BF4M 2011 C	Deutz	maker	https://www.deutz.com/fileadmin/contents/global/produkte/datasheets/en/legacy/datenblatt_bfm_2011_gen_englisch.pdf#page=2	curl 200	không nạp	như F4M 2011; 60 Hz ghi "-" (cau-hoi C6)
+BF6L913ADG	Deutz	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+BF6L913CADG	Deutz	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+BF6M1015CP	Deutz	maker	https://www.deutz.com/fileadmin/user_upload/produkte/datasheets/en/legacy/bfm_1015_mobile_machinery_en.pdf#page=1	curl 200	không nạp	tờ BFM 1015 for mobile machinery: "Power output as per ISO 14396" (không prime / standby)
+CR13TE7W. S550	FPT	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+CR16TE1W.S550	FPT	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+D11A	Shanghai VMAN	maker	https://www.vman-engine.com/uploads/files/2024%20VMAN%20diesel%20engine%20catalog%201115-web.pdf_1.pdf#page=33	curl 404/exit0	không nạp	không tải được tệp (404/exit0; khong goi Firecrawl (401/404/429/khac)); không tải thêm theo brief
+D11A1	Shanghai VMAN	maker	https://www.vman-engine.com/uploads/20260318/2026%20VMAN%20Diesel%20Engine%20Catalog-web_69ba184b18d48.pdf#page=36	curl 200	không nạp	vman-engine.com: chưa có hồ sơ hãng Shanghai VMAN, tên miền chưa xác nhận (cau-hoi C8); catalog nhiều model
+D11A2	Shanghai VMAN	maker	https://www.vman-engine.com/uploads/files/2024%20VMAN%20diesel%20engine%20catalog%201115-web.pdf_1.pdf#page=28	curl 404/exit0	không nạp	không tải được tệp (404/exit0; khong goi Firecrawl (401/404/429/khac)); không tải thêm theo brief
+D15A	Shanghai VMAN	maker	https://www.vman-engine.com/wp-content/uploads/engine-pdf/tech-docs/1.Technical%20documents%20-%20D%20Series%202021.pdf#page=7	curl 404/exit0	không nạp	không tải được tệp (404/exit0; khong goi Firecrawl (401/404/429/khac)); không tải thêm theo brief
+D15A2	Shanghai VMAN	maker	https://www.vman-engine.com/wp-content/uploads/engine-pdf/tech-docs/1.Technical%20documents%20-%20D%20Series%202021.pdf#page=7	curl 404/exit0	không nạp	không tải được tệp (404/exit0; URL loi o dong truoc); không tải thêm theo brief
+D1703-E2BG-CHN-1	Kubota	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+D22	Shanghai VMAN	maker	https://www.vman-engine.com/uploads/files/2024%20VMAN%20diesel%20engine%20catalog%201115-web.pdf_1.pdf#page=41	curl 404/exit0	không nạp	không tải được tệp (404/exit0; khong goi Firecrawl (401/404/429/khac)); không tải thêm theo brief
+D22A	Shanghai VMAN	maker	https://www.vman-engine.com/uploads/files/2024%20VMAN%20diesel%20engine%20catalog%201115-web.pdf_1.pdf#page=41	curl 404/exit0	không nạp	không tải được tệp (404/exit0; URL loi o dong truoc); không tải thêm theo brief
+D30A1	Shanghai VMAN	maker	https://www.vman-engine.com/uploads/20250813/2025%20VMAN%20diesel%20engine%20catalog-web_689bf07f20310.pdf#page=44	curl 404/exit0	không nạp	không tải được tệp (404/exit0; khong goi Firecrawl (401/404/429/khac)); không tải thêm theo brief
+D30A2	Shanghai VMAN	maker	https://www.vman-engine.com/uploads/files/VMAN%20Generator%20Catalog-V0711.pdf_1.pdf#page=50	curl 200	không nạp	như D11A1 (VMAN Generator Catalog: catalog tổ máy)
+D30A3	Shanghai VMAN	maker	https://www.vman-engine.com/uploads/files/VMAN%20Generator%20Catalog-V0711.pdf_1.pdf#page=47	curl 200	không nạp	như D30A2
+DC13 093A 02-74	Scania	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+DC16 093A 02-51	Scania	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+DC16 320A 02-62	Scania	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+F36ETVP03.A85	FPT	maker	https://www.fptindustrial.com/-/media/FPT/Brochures/Engines/POWER-GEN/PG_G-Drive_Line_UP_EN_2025.pdf?rev=-1#page=2	curl 200	không nạp	FPT G-Drive Line UP 2025: brochure chưa có bộ đọc (MAKER_LISTS fpt chỉ pocket ITA / R24 / Unregulated; bẫy 9 cần ghép -bbox) (cau-hoi C7)
+F36ETVP03.A94	FPT	maker	https://www.fptindustrial.com/-/media/FPT/Brochures/Engines/POWER-GEN/PG_G-Drive_Line_UP_EN_2025.pdf?rev=-1#page=2	curl 200	không nạp	như F36ETVP03.A85
+G128ZLD2	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+J258ZA33	Tongchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+JE493DBE-01	Isuzu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+JE493DBE-03	Isuzu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+KDI 2504TCR	Kohler	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+LR4M3L-DA	YTO	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+MTA11-G3	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+N67TEVP05.00	FPT	maker	https://www.fptindustrial.com/-/media/FPT/Brochures/Engines/POWER-GEN/PG_G-Drive_Line_UP_EN_2025.pdf?rev=-1#page=2	curl 200	không nạp	như F36ETVP03.A85
+N67TEVP06.00	FPT	maker	https://www.fptindustrial.com/-/media/FPT/Brochures/Engines/POWER-GEN/PG_G-Drive_Line_UP_EN_2025.pdf?rev=-1#page=2	curl 200	không nạp	như F36ETVP03.A85
+NEF45SM3.S500	FPT	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+NEF45TM3.S500	FPT	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+NEF67TM4.S500	FPT	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+NT137LR22	Tongchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+NT151LU33	Tongchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+NT855-G1B	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+P180LE	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+P222LE	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+PTAA1120G3	Googol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK19-G34	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK78-G6	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QTA3240G5	Googol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QTA3240G7	Googol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QTA4320G3	Googol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QTA4320G5	Googol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+R6105AZLD-1	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+R6105IZLD7	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+R6105ZLD-1	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+S16R2-PTA-C	Mitsubishi	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+S6B-PTA2	Mitsubishi	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+SC8D250D2	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+SP103NA	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+SP103NE	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+SP173NC	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+SP224NA	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+SP224NC	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+SP244TC	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+SP344CC	Hyundai / Doosan	maker	https://origin-engine.hd-infracore.com/en/engine/generator	curl 200	không nạp	origin-engine.hd-infracore.com: 0 dòng bảng; tên miền chưa xác nhận
+TAD1380GE	Volvo Penta	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TAD1652GE	Volvo Penta	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TAD580VE	Volvo Penta	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TBD226B-6D	Weichai / Deutz	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TD226B-4D	Weichai / Deutz	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WD135TD19	无锡动力工程股份有限公司	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WD269TD35	Wudong	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP10D264E350	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP13D440E200	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP2.5D22E2	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP3.9D33E2	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP4D77E300NG	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+YC4D155-D30	Yuchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+YC4FA75L-D20	Yuchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+10V1600G20S	MTU	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+10V1600G70S	MTU	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+10V1600G80S	MTU	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12M33CD968E200	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12M55G2D3/5	Baudouin	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12V1600G70S	MTU	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/23569_PG_Spec_12V1600DS550_550kW_3D_T2_SCAQMD_60Hz.pdf#page=3	curl 200	không nạp	như 12V1600G10S
+12V1600G80S	MTU	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/23571_PG_Spec_12V1600DS600_600kW_3D_T2_SCAQMD_60Hz.pdf/_jcr_content/renditions/original./23571_PG_Spec_12V1600DS600_600kW_3D_T2_SCAQMD_60Hz.pdf#page=3	curl 200	không nạp	như 12V1600G10S
+12V190ZDT-2	CNPC Jichai	maker	https://www.cnpc.com.cn/cnpc/gcdx/201407/3d1ca82035b540389d892ccbf0bec73a/files/02df3685765c4bc4ac780b2e16f68de1.pdf#page=6	curl 200	không nạp	cnpc.com.cn (tập đoàn mẹ, chưa xác nhận là nguồn hãng jichai; cau-hoi C2); tờ cả họ 190 tiếng Trung
+12V2000G26F	MTU	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3239731_PG_spec_12V2000DS1000_800kVA_3E_FC_50Hz.pdf/_jcr_content/renditions/original./3239731_PG_spec_12V2000DS1000_800kVA_3E_FC_50Hz.pdf#page=2	curl 200	không nạp	như 12V1600G10S
+1306A-E87TAG4	Perkins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+1706A-E93TAG1 L	Perkins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+3TNV84T	Yanmar	maker	https://www.yanmar.com/eu/industrial/product/engines/3tnv84t/	firecrawl curl403/exit0;fc-200	không nạp	yanmar.com (Firecrawl rawHtml): 0 dòng bảng; tiêu đề "30.1 kW" không ghi mức
+4006-23TRS1	Perkins	maker	https://s7d2.scene7.com/is/content/Caterpillar/C10345540#page=1	curl 200	không nạp	scene7 C10345540 (Power selector cả họ): brochureRatings 0 hàng, makerSheet tiêu đề rác
+4006-23TRS2	Perkins	maker	https://s7d2.scene7.com/is/content/Caterpillar/C10345540#page=1	curl 200	không nạp	như 4006-23TRS1
+4008-30TRS1	Perkins	maker	https://s7d2.scene7.com/is/content/Caterpillar/C10345540#page=1	curl 200	không nạp	như 4006-23TRS1
+4008-30TRS2	Perkins	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20200226-19330-80b70#page=1	curl 200	không nạp	scene7 CM20200226 là tờ TỔ MÁY PG620B1 (khí), không phải tờ động cơ
+4016-61TRS1	Perkins	maker	https://s7d2.scene7.com/is/content/Caterpillar/C10345540#page=1	curl 200	không nạp	như 4006-23TRS1
+4016TAG	Perkins	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines/1000002717.html	firecrawl curl000/exit28;fc-200	không nạp	perkins.com: dải kVA "1844-2058 kVA" (tổ máy, nhiều mã)
+4105ZD	BL/潍坊 (unconfirmed)	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4135AD	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4DW92-45D-HMS20W	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4DX23-82D-YFD10W	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4M10G105/6	Baudouin	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4TNV106	Yanmar	maker	https://www.yanmar.com/in/engine/products/diesel/v_watercooled/4tnv106/	firecrawl curl403/exit0;fc-200	không nạp	Yanmar India: "Output | kW[hp]" ở 2200 rpm (công nghiệp), không ghi prime / standby
+4TNV84T	Yanmar	maker	https://www.yanmar.com/eu/industrial/product/engines/4tnv84t/	firecrawl curl403/exit0;fc-200	không nạp	yanmar.com: 0 dòng bảng; tiêu đề "42.7 kW" không ghi mức
+4TNV84T-BGGE	Yanmar	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6135AD-3	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6BG1-ZL1	Isuzu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6CDF2D-14D-YFD10W	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6DTAA8.9-G22	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6M31G580/6	Baudouin	maker	https://baudouin.com/engine_product/6m31/	curl 200	không nạp	trang Weichai 6M31 ghi 580/1500 cho mã /6 (bản 60 Hz theo trang baudouin.com mục "60Hz"): tốc độ trái tần số, bỏ 6 hàng /6 khỏi bảng n1017; trang baudouin.com là trang dòng máy và không ghi tốc độ
+6M31G600/6	Baudouin	maker	https://baudouin.com/engine_product/6m31/	curl 200	không nạp	như 6M31G580/6 (trang Weichai ghi 640/1500 cho mã /6)
+6M31G660/6	Baudouin	maker	https://baudouin.com/engine_product/6m31/	curl 200	không nạp	như 6M31G580/6 (trang Weichai ghi 680/1500 cho mã /6)
+6M33CD447E200	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6M33CD484E200	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+8M33D800E310	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+CA4F2-12D	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+CR13TE6W. S550	FPT	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+CURSOR13TE3A.S551	FPT	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+D1105-E2BG-CHN-1	Kubota	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+D15A1	Shanghai VMAN	maker	https://www.vman-engine.com/wp-content/uploads/engine-pdf/tech-docs/1.Technical%20documents%20-%20D%20Series%202021.pdf#page=7	curl 404/exit0	không nạp	không tải được tệp (404/exit0; URL loi o dong truoc); không tải thêm theo brief
+D22A3	Shanghai VMAN	maker	https://www.vman-engine.com/wp-content/uploads/engine-pdf/tech-docs/1.Technical%20documents%20-%20D%20Series%202021.pdf#page=10	curl 404/exit0	không nạp	không tải được tệp (404/exit0; URL loi o dong truoc); không tải thêm theo brief
+D30A	Shanghai VMAN	maker	https://www.vman-engine.com/wp-content/uploads/engine-pdf/tech-docs/1.Technical%20documents%20-%20D%20Series%202021.pdf#page=13	curl 404/exit0	không nạp	không tải được tệp (404/exit0; khong goi Firecrawl (401/404/429/khac)); không tải thêm theo brief
+DM02VP	Hyundai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+DP158LE	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+G12V190ZL	Jichai	maker	https://www.jichai.com/product/190_series_660kw2400kw/2000_series_660kw990kw.html	curl 200	không nạp	jichai.com 2000 Series: bảng HTML ô gộp lệch cột (bẫy 20); chờ PR #1818 html-o-gop
+JE493DBE-02	Isuzu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+JE493DBE-04	Isuzu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+JE493ZDBE-04	Isuzu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+JE493ZLDBE-02	Isuzu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+JE493ZLDC-01	Isuzu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+K490D	Ricardo	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+KPV510	Kaipu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+KTA50-G23	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+LR4A3L-D	YTO	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+NEF45TM2A.S500	FPT	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+NT151LU30	Tongchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+NT855-DM	Cummins	maker	https://mart.cummins.com/imagelibrary/data/assetfiles/0042536.pdf#page=1	curl 200	không nạp	mart.cummins.com 0042536: tờ cả họ NT/NTA855 máy thuỷ, cùng mã NT855-DM nhiều hàng prime khác số (209 / 231 / 242 kW @1500) → một mã nhiều mức
+NT855-G1	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+NT855-G1A	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+P086TI-I	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+P222FE-II	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+PHF4056ZD1	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+PO86TI	Doosan / Daewoo / Hyundai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+PTAA1340G3	Googol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+PTAA1340G5	Googol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+PTAA1780G5	Googol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+PTAA1780G7	Googol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+PTAA780G1	Googol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+PTAA780G3	Googol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QC4112D	Quanchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QC4112ZLD	Quanchai	maker	https://en.quanchai.com.cn/p_display.php?id=2288	firecrawl curl000/exit28;fc500	không nạp	không tải được tệp (curl000/exit28;fc500; The remote server returned an error: (500) Internal Server Error.); không tải thêm theo brief
+QN13H516	Baudouin	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK19-G33	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK38-G26	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK38-G27	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK38-G28	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK38-G29	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK38-G30	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK50-G24	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSK50G22	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QSKTA38-G5	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QTA3240G9	Googol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QTA4320G7	Googol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QTA5400G1	Googol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+QTA5400G5	Googol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+R38MSNS01.55A02	FPT	maker	https://cert2.ivecogroup.com/fptindustrial/-/media/FPT/Brochures/Engines/POWER-GEN/PG_G-Drive_Unregulated_Line_UP_EN_2025.pdf?rev=-1#page=2	curl 200	không nạp	cert2.ivecogroup.com (chưa xác nhận là tên miền FPT) bản Unregulated 2025; brochure chưa có bộ đọc (cau-hoi C7)
+R38MSNS01.66A02	FPT	maker	https://cert2.ivecogroup.com/fptindustrial/-/media/FPT/Brochures/Engines/POWER-GEN/PG_G-Drive_Unregulated_Line_UP_EN_2025.pdf?rev=-1#page=2	curl 200	không nạp	như R38MSNS01.55A02
+R4105D	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+R4105ZLDS	Kofo	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+S6B-PTA	Mitsubishi	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+SP244CA	Doosan	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TAD1653GE	Volvo Penta	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TAD581VE	Volvo Penta	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TBD226B-6D5	Weichai / Deutz	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TC283LW56	Tongchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TC283LW59	Tongchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TC283LW62	Tongchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TC296LM75	Tongchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+TD520GE	Volvo Penta	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+V2203-E2BG-CHN-1	Kubota	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+V3300-E2BG2-CHN-1	Kubota	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WD269TD38	Wudong	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP12D315E10	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP13D317E301NG	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP4.1D50E2	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP4.3D61E2	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP4.6D44E2	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP4.6ND148E310A	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP4D100E201	Weichai / Baudouin	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP4D118E201	Weichai / Baudouin	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP4D77E301NG	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP6D132E301NG	Weichai	maker	https://product.weichai.com/eportal/ui?articleKey=eb20b86e836e4777b03787990fc686cd&columnId=f32139220e0b4cd3b2d97fe8c280a268&pageId=1476c73d1e184004843335ce4a2dc25b	curl 200	không nạp	như WP6D132E300NG
+WP6D152E310	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+WP7D216E310	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+X1.3-G2	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+Y490PD	Yangdong	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+YC4D75-D34	Yuchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+YC6A200Z-D20	Yuchai	licensed	https://www.yc-europe.com/g-drive-engines/yc6a/	curl 200	không nạp	như YC6A200L-D20 (cau-hoi C1)
+YC6T600L-D20	Yuchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+1004TAG	Lovol	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+10V1600G10S	MTU	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+1106A-70TAG1	Perkins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12M33CD1100E200	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12M33CD902E200	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12M33G4D2/5	Baudouin	maker	https://baudouin.com/engine_product/12m33-stagev/	curl 200	không nạp	trang dòng máy baudouin.com 12M33 StageV (quyết định agy-nap-lo5 không nạp trang dòng máy Baudouin)
+12M33G6D2/5	Baudouin	maker	https://baudouin.com/engine_product/12m33-stagev/	curl 200	không nạp	như 12M33G4D2/5
+12M33G8D2/5	Baudouin	maker	https://baudouin.com/engine_product/12m33-stagev/	curl 200	không nạp	như 12M33G4D2/5
+12M55D1588A0NG	Weichai	maker	https://www.weichaipower.com/eportal/ui?articleKey=eded6f849713407a8d44a43b72d009ac&columnId=25008233b8344320abaaea7e20aa169d&pageId=829777433d50486ea5c023c4fa1af631	curl 200	không nạp	trang Weichai 12M55 khí chỉ 2 dòng bảng: maker-datasheets từ chối (cau-hoi C5)
+12M55D2200E310	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12V 1600 G21F	MTU	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12V 1600 G31F	MTU	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+12V1600G11F	MTU	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/16120987_PG_spec_12V1600DS825_750kVA_3B_50Hz.pdf/_jcr_content/renditions/original./16120987_PG_spec_12V1600DS825_750kVA_3B_50Hz.pdf#page=1	curl 200	không nạp	như 12V1600G10S (MTU tờ tổ máy, "Max power" không ghi mức)
+12VAZD	Kaipu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+1506C-E88TAG2	Perkins	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20141119-13537-40082#page=1	curl 200	không nạp	scene7 CM20141119 (Power selector cả họ 403A–1506): brochureRatings 0 hàng
+16KTA76-G31	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+20V4000G84F	MTU	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3237871_PG_spec_20V4000DS3300_3170kVA_3D_NEA_50Hz.pdf/_jcr_content/renditions/original./3237871_PG_spec_20V4000DS3300_3170kVA_3D_NEA_50Hz.pdf#page=2	curl 200	không nạp	như 12V1600G10S
+2V92	Chongqing Belon	name variant	https://belonpower.com/index.php?a=show&c=content&id=86	firecrawl curl000/exit60;fc500	không nạp	không tải được tệp (curl000/exit60;fc500; The remote server returned an error: (500) Internal Server Error.); không tải thêm theo brief
+2V95	Chongqing Belon	name variant	https://belonpower.com/index.php?a=show&c=content&id=86	firecrawl curl000/exit60;fc500	không nạp	không tải được tệp (curl000/exit60;fc500; URL loi o dong truoc); không tải thêm theo brief
+3TNV82A-BGGE	Yanmar	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+3TNV88-BGGE	Yanmar	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4016TAG2	Perkins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+403A-11G	Perkins	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines/1000002605.html	firecrawl curl000/exit28;fc-200	không nạp	perkins.com: Prime / Standby ghi kVA (công suất tổ máy), không có kWm động cơ; không quy đổi
+404J-E22TA	Perkins	maker	https://www.perkins.com/en_GB/products/new/perkins/industrial/industrial-diesel-engines/1000024060.html	firecrawl curl000/exit28;fc-200	không nạp	perkins.com: trang động cơ công nghiệp, 0 bảng đọc được (pageSheets)
+4102D	Quanchai	maker	https://en.quanchai.com.cn/p_display.php?id=2301	firecrawl curl000/exit28;fc500	không nạp	không tải được tệp (curl000/exit28;fc500; The remote server returned an error: (500) Internal Server Error.); không tải thêm theo brief
+4110/125z-11D-YFD10W	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4BTA3.9-G1	Cummins	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4DW81-28D-YFD10W	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4DW91-38D-YFD10W	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4DW92-42D-YFD10W	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4DW93-50D-YFD10W	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4DX21-53D-YFD10W	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4DX22-60D-YFD10W	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4H4.3-G21	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4H4.3-G22	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4JA1-F1	Isuzu	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4JR3AD-1	Quanchai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4M11G90/5	Baudouin	maker	https://baudouin.com/wp-content/uploads/2021/04/Fiche-A4-4M11-2020.pdf#page=2	curl 200	không nạp	Fiche-A4-4M11-2020: cột RPM, brochureRatings bỏ 5 hàng; cần mục Fiche MAKER_LISTS như #1819 (cau-hoi C4)
+4TNV88-GLE	Yanmar	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4TNV88-GTE	Yanmar	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4TNV98-ZGGE	Yanmar	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4TNV98C-GGE	Yanmar	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4TNV98CT-GGE	Yanmar	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4TNV98T-ZGECS	Yanmar	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+4TNV98T-ZGGE	Yanmar	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6126-42D	Ricardo	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6126-68D	Ricardo	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6135JZD	SDEC	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6CDF2D-14D	FAWDE	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6M31G1000/5	Baudouin	maker	https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/power-generation/baudouin/diesel/2026091415490741518/index.html	curl 200	nạp	weichai-power n1017 (trang 6M31 Series): Prime/Standby Power/Speed (kWm/rpm)
+6M31G1000/5^	Baudouin	maker	https://baudouin.com/wp-content/uploads/2025/04/Baudouin_RatingCard_Diesel_50Hz-0425-1.pdf#page=3	curl 200	không nạp	Rating Card 50 Hz 0425: brochureRatings 0 hàng; mã "^" chỉ ra standby (bẫy 13); main đã có Rating Card mới hơn n1005
+6M31G750/5	Baudouin	maker	https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/power-generation/baudouin/diesel/2026091415490741518/index.html	curl 200	nạp	weichai-power n1017 (trang 6M31 Series): Prime/Standby Power/Speed (kWm/rpm)
+6M33CD550E200	Weichai	reseller			không nạp	Codex chỉ tìm được nguồn đại lý / bên thứ ba (reseller), không có tờ hãng
+6M33G6D2/5	Baudouin	maker	https://en.weichaipower.com/eportal/ui?articleKey=7694b5f1f62843a1b5d5c363a753d983&columnId=225fa9b2857b4f0cb27d5a67801ccbb5&pageId=c1ba1ab9217240e791deec19e8d9ac06	curl 200	nạp	weichai-power n1018 (trang 6M33 EPA Tier II): Prime/Standby Power/Speed (kWm/rpm)
+6M33G8D2/5	Baudouin	maker	https://en.weichaipower.com/eportal/ui?articleKey=7694b5f1f62843a1b5d5c363a753d983&columnId=225fa9b2857b4f0cb27d5a67801ccbb5&pageId=c1ba1ab9217240e791deec19e8d9ac06	curl 200	nạp	weichai-power n1018 (trang 6M33 EPA Tier II): Prime/Standby Power/Speed (kWm/rpm)
+6M33G8D2/6	Baudouin	maker	https://en.weichaipower.com/eportal/ui?articleKey=7694b5f1f62843a1b5d5c363a753d983&columnId=225fa9b2857b4f0cb27d5a67801ccbb5&pageId=c1ba1ab9217240e791deec19e8d9ac06	curl 200	nạp	weichai-power n1018 (trang 6M33 EPA Tier II): 610/1800, 670/1800
