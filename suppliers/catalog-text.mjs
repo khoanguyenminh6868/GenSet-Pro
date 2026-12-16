@@ -323,9 +323,19 @@ SHAPES.tdReg = (c) => /^(\d{1,2}[LV]?|L\d)\/(NA|TC|TCA|TCW)$/.test(c);
 SHAPES.tdCtl = (c) => /^DSE\d{4}$/.test(c);
 const TD_LEAD = ["num", "num", "num", "num", "code", "tdReg", "tdCtl", "model"];
 const TD_MARK = ["| PRP | PRP", "| ESP | ESP", "| ENGINE | REG.", "| CONTROL | MODEL", "| kW | kVA"];
+// `borrow` (catalogue-tiep, điều phối duyệt 16/12/2026 theo cau-hoi/catalogue-5-ncc C4): pages 1–2 (FENOVA, no title line in the
+// text, the titles are a picture) are read under the titles of page 3 of the same file, the page the titles stand on, only when
+// EVERY row of the page passes `TD_ORDER`, the check that its eight cells stand in the order of page 3: the figure of the model is
+// the PRP kVA cell ("FB12-SA" ↔ 12), each kW is 0.8 × its kVA (within the PDF's rounding: 0.5 kW or 2 %), ESP above PRP. The same
+// check holds on every titled row (test). A row that fails is left out, listed.
+const TD_ORDER = (c) => {
+  const [pw, pa, ew, ea] = c.slice(0, 4).map(Number), m = String(c[7]).match(/\d+/);
+  const pf = (kw, kva) => Math.abs(kva * 0.8 - kw) <= Math.max(0.5, kw * 0.02);
+  return m && +m[0] === pa && pf(pw, pa) && pf(ew, ea) && ew > pw && ea > pa;
+};
 const tdFile = (file, freq) => ({ file, model: /^(FB|PC)-?\d+[A-Z0-9]*(-[A-Z0-9]+)?$/, known: false,
   lead: { freq, page: `${freq}Hz`, shape: TD_LEAD, keep: [7, 0, 1, 2, 3, 4, 5, 6], power: [0, 1, 2, 3], mark: TD_MARK,
-    header: "| MODEL | PRP kW | PRP kVA | ESP kW | ESP kVA | ENGINE | REG. | CONTROL PANEL" } });
+    header: "| MODEL | PRP kW | PRP kVA | ESP kW | ESP kVA | ENGINE | REG. | CONTROL PANEL", borrow: { pages: [1, 2], from: 3, order: TD_ORDER } } });
 CATALOG_TEXT["tide-power"] = [tdFile("50Hz-Diesel-Genset-Selector-Sheets-v2603", 50), tdFile("60Hz-Diesel-Genset-Selector-Sheets-v2603", 60)];
 
 const cellsOf = (l) => String(l).trim().replace(/^\|/, "").split("|").map((c) => c.trim());
@@ -341,18 +351,25 @@ function readLead(spec, text, base) {
     const body = lines.slice(at, starts[k + 1] ?? lines.length), title = `${base} — trang ${k + 1} (${p.freq}Hz)`;
     const first = body.findIndex(cand);
     if (first < 0) return;
-    const lacks = p.mark.filter((m) => !body.slice(0, first).includes(m));
+    let lacks = p.mark.filter((m) => !body.slice(0, first).includes(m));
+    // `borrow`: a listed page with no title line takes the titles of page `from` when that page has every one of them
+    const bw = p.borrow && lacks.length === p.mark.length && p.borrow.pages.includes(k + 1) ? p.borrow : null;
+    let lent = false;
+    if (bw) {
+      const fb = lines.slice(starts[bw.from - 1] ?? lines.length, starts[bw.from] ?? lines.length), ff = fb.findIndex(cand);
+      if (ff >= 0 && p.mark.every((m) => fb.slice(0, ff).includes(m))) { lacks = []; lent = true; }
+    }
     const rows = [];
     for (const l of body.filter(cand)) {
       const c = cellsOf(l), lead = c.slice(0, p.shape.length);
       const bad = c.length < p.shape.length ? [-1] : lead.map((x, i) => (SHAPES[p.shape[i]](x, spec) ? -1 : i)).filter((i) => i >= 0);
       const figs = p.power.map((j) => figOf(lead[j])).filter((v) => v != null);
-      const why = lacks.length ? `trang không có tiêu đề cột (${lacks.join(" / ")})` : bad.length ? `ô không đúng dạng cột: ${bad.map((i) => (i < 0 ? `${c.length} ô` : `${i + 1} "${lead[i]}"`)).join(", ")}` : !fits(lead[7], figs) ? `số trong model ${lead[7]} không khớp công suất ${figs.join(" / ")}` : null;
+      const why = lacks.length ? `trang không có tiêu đề cột (${lacks.join(" / ")})` : bad.length ? `ô không đúng dạng cột: ${bad.map((i) => (i < 0 ? `${c.length} ô` : `${i + 1} "${lead[i]}"`)).join(", ")}` : !fits(lead[7], figs) ? `số trong model ${lead[7]} không khớp công suất ${figs.join(" / ")}` : lent && !bw.order(lead) ? `trang không có tiêu đề cột: đọc theo tiêu đề trang ${bw.from} nhưng 8 ô không qua phép kiểm thứ tự cột` : null;
       if (why) { dropped.push({ section: title, line: l, why }); continue; }
       const row = `| ${p.keep.map((j) => lead[j]).join(" | ")}`;
       if (rows.includes(row)) dropped.push({ section: title, line: l, why: "dòng lặp" }); else rows.push(row);
     }
-    if (rows.length) tables.push({ title, header: [p.header], rows, freq: p.freq, file: spec.file });
+    if (rows.length) tables.push({ title: lent ? `${base} — trang ${k + 1}, tiêu đề cột theo trang ${bw.from} (${p.freq}Hz)` : title, header: [p.header], rows, freq: p.freq, file: spec.file });
   });
   return { tables, dropped, missing: starts.length ? [] : [`không thấy dòng trang "${p.page}"`] };
 }
