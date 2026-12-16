@@ -1,0 +1,12 @@
+import fs from "node:fs";
+const R=f=>fs.readFileSync(f,"utf8").trim();
+const out=[];
+const sec=(t,h,body)=>{out.push("## "+t);out.push(h);out.push(body);out.push("")};
+sec("A. #1825: 83 dòng bảng mới của sources/{saonon,senci} (mọi dòng) — khớp ô với dòng PDF liền kề cùng hoán vị cột của dòng cũ","kết quả\tNCC\ttệp\tsố dòng PDF ghép\tghi chú\tdòng",R("out/rows-1825.tsv").replace(/^KHÔNG(\tsaonon\t5009\.md\t\t\t)/gm,"OK-tay$1(S2250EC/S2500EC: ô 'S2500EC 2500' tách, chữ trang bỏ; so tay với chữ PDF)\t"));
+const isc=R("out/iscode.txt").split("\n").slice(2).filter(l=>l.includes("\tfalse\ttrue\t")).map(l=>l.split("\t")).filter(r=>r[1]==="").map(r=>[r[0],"main:false","nhánh:true",r[4]].join("\t"));
+sec("B. #1826: MỌI chữ (/\\d\\s?cc$/i trong cn/ + sources/ + chữ isCode thấy khi nạp 439 NCC, 261 chữ; bidhist 0 chữ khớp CAPS_CC) mà isCode đổi false→true: 23 chữ","chữ\ttrước\tsau\tNCC / tệp",isc.join("\n"));
+sec("C. #1825: top 30 gốc 2ac604a6 ↔ nhánh (gộp main) — dòng vào / ra","lượt\tloại\tdòng\tđiểm gốc\tđiểm nhánh\tlý do máy\tghi chú",R("out/top-25.tsv").split("\n").slice(1).join("\n"));
+sec("D. #1826: top 30 gốc 2ac604a6 ↔ nhánh (gộp main) — dòng vào / ra","lượt\tloại\tdòng\tđiểm gốc\tđiểm nhánh\tlý do máy\tghi chú",R("out/top-26.tsv").split("\n").slice(1).join("\n"));
+sec("E. #1825: bản ghi fromSupplier đổi (mọi NCC; chỉ saonon / senci)","dấu\tn/bảng/dòng\ttổ máy\tghi chú",R("out/rec-m-25.tsv"));
+sec("F. #1826: bản ghi fromSupplier đổi (mọi NCC)","dấu\tn/bảng/dòng\ttổ máy\tghi chú",R("out/rec-m-26.tsv"));
+fs.writeFileSync(process.argv[2],out.join("\n"));

@@ -1,0 +1,545 @@
+## A. #1825: 83 dòng bảng mới của sources/{saonon,senci} (mọi dòng) — khớp ô với dòng PDF liền kề cùng hoán vị cột của dòng cũ
+kết quả	NCC	tệp	số dòng PDF ghép	ghi chú	dòng
+OK	saonon	5001.md	2dòng	bỏ 0 ô đầu	| S2500EC | 2500 | 2000 | 2250 | 1800 | QSK60-G21 | PI734H | / | 6000*2660*2900 | 16500 | 
+OK	saonon	5001.md	2dòng	bỏ 0 ô đầu	| S2750EC | 2750 | 2200 | 2500 | 2000 | QSK78-G18 | LVSI804S | / | 7200*2900*3830 | 20000 
+OK	saonon	5001.md	2dòng	bỏ 0 ô đầu	| S3000EC | 3000 | 2400 | 2750 | 2200 | QSK78-G9 | LVSI804S | / | 7200*2900*3830 | 20000 |
+OK	saonon	5003.md	2dòng	bỏ 0 ô đầu	| S450CC | 450 | 360 | / | / | NTAA855-G7A | HCI444F | 87 | 3250×1120×1721 | 2880 | 4500×1
+OK	saonon	5003.md	2dòng	bỏ 0 ô đầu	| S650CC | 650 | 520 | / | / | KTA19-G8 | HCI544E | 126 | 3350×1280×1934 | 4150 | 4800×168
+OK	saonon	5003.md	2dòng	bỏ 0 ô đầu	| S688CC | 688 | 550 | / | / | KTAA19-G6A | HCI544FS | 128 | 3525×1550×2032 | 4220 | 5000×
+OK	saonon	5003.md	3dòng	bỏ 12 ô đầu	| S300HC | 300 | 240 | 275 | 220 | 6LTAA9.5-G3 | HCI444D | 58 | / | / | / | / | / | /
+OK	saonon	5003.md	1dòng	bỏ 0 ô đầu	| S688CC | 688 | 550 | 625 | 500 | KT38-G | HCI544FS | 140 | 4200×1805×2383 | 6785 | 6058×
+OK	saonon	5003.md	1dòng	bỏ 0 ô đầu	| S715CC | 713 | 570 | 650 | 520 | QSKTAA19-G4 NR2 | HCI544F | 145 | 3525×1550×2032 | 6600
+OK	saonon	5003.md	1dòng	bỏ 0 ô đầu	| S800CC | 800 | 640 | 725 | 580 | KT38-GA | LVI634B | 172 | 4200×1805×2383 | 6785 | 6058×
+OK	saonon	5003.md	2dòng	bỏ 16 ô đầu	| S400HC | 400 | 320 | 360 | 288 | QSZ13-G6 | HCI444FS | 82.1 | 3100×1360×2100 | 3460 | 50
+OK	saonon	5003.md	1dòng	bỏ 0 ô đầu	| S880CC | 880 | 705 | 800 | 640 | KTA38-G2B | HCI634G | 169 | 4200×1805×2383 | 7140 | 605
+OK	saonon	5003.md	2dòng	bỏ 16 ô đầu	| S450HC | 450 | 360 | 400 | 320 | QSZ13-G7 | HCI444F | 89.7 | 3200×1360×2100 | 3600 | 500
+OK	saonon	5003.md	2dòng	bỏ 0 ô đầu	| S1250CC | 1250 | 1000 | / | / | KTA38-G9 | HCI634K | 210 | 4350×2090×2178 | 8100 | 6058×
+OK	saonon	5003.md	2dòng	bỏ 0 ô đầu	| S500HC | 500 | 400 | 450 | 360 | QSZ13-G5 | HCI544C | 93.7 | 3250×1360×2100 | 3700 | 500
+OK	saonon	5003.md	3dòng	bỏ 0 ô đầu	| S88HC | 88 | 70 | 80 | 64 | QSB3.9-G3 | UCI224G | / | / | / | / | / | / | /
+OK	saonon	5003.md	3dòng	bỏ 0 ô đầu	| S138HC | 138 | 110 | 125 | 100 | QSB5.9-G3 | UCI274E | / | / | / | / | / | / | /
+OK	saonon	5003.md	2dòng	bỏ 0 ô đầu	| S1650CC | 1650 | 1320 | / | / | KTA50-G8 | PI734C | 289 | 5200×2260×2510 | 9522 | 12192×
+OK	saonon	5003.md	3dòng	bỏ 12 ô đầu	| S198HC | 198 | 158 | 180 | 144 | QSB6.7-G4 | UCI274G | / | / | / | / | / | / | /
+OK	saonon	5003.md	1dòng	bỏ 0 ô đầu	| S1650CC | 1650 | 1320 | 1500 | 1200 | KTA50-GS8 | PI734C | 309 | 5200×2260×2510 | 9900 |
+OK	saonon	5004.md	3dòng	bỏ 0 ô đầu	| S275JMI | 275 | 220 | 250 | 200 | S6B-PTA | UCDI274K | / | / | / | / | / | / | /
+OK	saonon	5004.md	3dòng	bỏ 0 ô đầu	| S330JMI | 330 | 264 | 300 | 240 | S6B-PTA2 | HCI444D | / | / | / | / | / | / | /
+OK	saonon	5004.md	2dòng	bỏ 0 ô đầu	| S415JMI | 413 | 330 | 375 | 300 | S6B3-PTA | HCI444FS | / | / | / | / | / | / | 50
+OK	saonon	5004.md	2dòng	bỏ 0 ô đầu	| S550JMI | 550 | 440 | 500 | 400 | S6A3-PTAA | HCI544C | / | / | / | / | / | / | 80
+OK	saonon	5004.md	2dòng	bỏ 0 ô đầu	| S650JMI | 650 | 520 | 575 | 460 | S6R-PTA | HCI544E | / | 3600×1610×2180 | 5300 | 5000×1
+OK	saonon	5004.md	2dòng	bỏ 0 ô đầu	| S2500JMI | 2500 | 2000 | 2250 | 1800 | S16R2-PTAW | PI734H | / | 5900×2200×2550 | 15900 
+OK	saonon	5005.md	2dòng	bỏ 0 ô đầu	| S480YC | / | / | 437.5 | 350 | YC6K570-D30 | HCI544C | 92.8 | 3500*1400*1800 | 3261 | 44
+OK	saonon	5007.md	2dòng	bỏ 0 ô đầu	| S275CC6 | 275 | 220 | / | / | NT855-GA | UCI274H | 60.4 | 3000×1054×1758 | 2485 | 4300×1
+OK	saonon	5007.md	2dòng	bỏ 0 ô đầu	| S750CC6 | 750 | 600 | / | / | KTAA19-G6A | HCI544E | 142 | 3525×1550×2032 | 4100 | 5000×
+OK	saonon	5007.md	2dòng	bỏ 0 ô đầu	| S375HC6 | 375 | 300 | 344 | 275 | QSM11-G2 | HCI444D | 77 | 2940×1000×1555 | 3090 | 4300
+OK	saonon	5007.md	1dòng	bỏ 3 ô đầu	| S1030CC6 | 1030 | 825 | 938 | 750 | KTA38-G2B | LVI634B | 206 | 4200×1805×2383 | 7130 | 
+OK	saonon	5007.md	2dòng	bỏ 0 ô đầu	| S440CC6 | 438 | 350 | 395 | 315 | QSZ13-G6 | HCI444ES | 89.2 | 3100×1360×2100 | 3460 | 5
+OK	saonon	5007.md	1dòng	bỏ 0 ô đầu	| S460HC6 | 460 | 368 | 450 | 360 | 6ZTAA13-G4 | HCI444FS | 95.2 | 3250×1360×2100 | 3600 |
+OK	saonon	5007.md	2dòng	bỏ 16 ô đầu	| S1375CC6 | 1375 | 1100 | / | / | KTA38-G9 | HCI634J | 255.3 | 4200×1805×2244 | 8610 | 60
+OK	saonon	5007.md	2dòng	bỏ 0 ô đầu	| S500HC6 | 500 | 400 | 450 | 360 | QSZ13-G2 | HCI444FS | 90.7 | 3200×1360×2100 | 3600 | 5
+OK	saonon	5007.md	1dòng	bỏ 3 ô đầu	| S1575CC6 | 1575 | 1260 | 1375 | 1100 | KTA50-G3 | HCI634K | 281.5 | 5000×1850×2343 | 915
+OK	saonon	5007.md	2dòng	bỏ 0 ô đầu	| S500HC6 | 500 | 400 | 450 | 360 | QSZ13-G7 | HCI444FS | 101.8 | 3200×1360×2100 | 3600 | 
+OK	saonon	5007.md	2dòng	bỏ 0 ô đầu	| S550HC6 | 550 | 440 | 500 | 400 | QSZ13-G3 | HCI444F | 104.8 | 3200×1360×2100 | 3600 | 5
+OK	saonon	5007.md	2dòng	bỏ 0 ô đầu	| S550HC6 | 550 | 440 | 500 | 400 | QSZ13-G5 | HCI444F | 102.7 | 3200×1360×2100 | 3600 | 5
+OK	saonon	5008.md	2dòng	bỏ 0 ô đầu	| S70EP6 | 70 | 56 | / | / | 1104D-44TG1 | LSA42.3M8 | 16.3 | 2240×850×1320 | 925 | 2500×1
+OK	saonon	5008.md	2dòng	bỏ 0 ô đầu	| S80EP6 | 80 | 64 | / | / | 1104D-E44TG1 | LSA42.3L9 | 18.7 | 2240×850×1320 | 940 | 2700×
+OK	saonon	5008.md	2dòng	bỏ 0 ô đầu	| S100EP6 | 100 | 80 | / | / | 1104D-E44TAG1 | LSA44.3S3 | 23.69 | 2240×850×1320 | 1014 | 
+OK	saonon	5008.md	2dòng	bỏ 0 ô đầu	| S125EP6 | 125 | 100 | / | / | 1104D-E44TAG2 | LSA44.3S4 | 27.77 | 2240×850×1320 | 1254 |
+OK	saonon	5008.md	2dòng	bỏ 0 ô đầu	| S438EP6 | 438 | 350 | / | / | 2206D-E13TAG2 | LSA46.3L10 | 90.3 | 3200×1206×1980 | 2955 
+OK	saonon	5008.md	2dòng	bỏ 0 ô đầu	| S500EP6 | 500 | 400 | / | / | 2206D-E13TAG3 | LSA46.3L11 | 94 | 3200×1206×1980 | 2985 | 
+OK	saonon	5008.md	2dòng	bỏ 0 ô đầu	| S550EP6 | 550 | 440 | / | / | 2506D-E15TAG1 | LSA47.2S4 | 97.8 | 3500×1540×1850 | 3375 |
+OK	saonon	5008.md	2dòng	bỏ 0 ô đầu	| S688EP6 | 688 | 550 | / | / | 2806C-E18TAG1A | LSA47.2M7 | 121.6 | 3500×1540×2050 | 3680
+OK	saonon	5008.md	2dòng	bỏ 0 ô đầu	| S750EP6 | 750 | 600 | / | / | 2806C-E18TAG3 | LSA47.2M8 | 139.7 | 3500×1540×2050 | 3769 
+OK	saonon	5009.md	3dòng	bỏ 14 ô đầu	| S650CC | 650 | 520 | / | / | KTA19-G8 | S5L1D-E4 | 126 | 3450*1380*1900 | 4000 | 4650*17
+OK	saonon	5009.md	3dòng	bỏ 11 ô đầu	| S688CC | 688 | 550 | / | / | KTAA19-G6A | S5L1D-F4 | 128 | 3650*1500*2105 | 4100 | 5000*
+OK	saonon	5009.md	3dòng	bỏ 14 ô đầu	| S1250CC | 1250 | 1000 | / | / | KTA38-G9 | S6L1D-F4 | 210 | 4350*2035*2320 | 7200 | 6400
+OK-tay	saonon	5009.md			(S2250EC/S2500EC: ô 'S2500EC 2500' tách, chữ trang bỏ; so tay với chữ PDF)	| S2250EC | 2250 | 1800 | 2000 | 1600 | QSK60-G4 | S7L1D-G4 | 434 | 6000*2500*3000 | 16000 | / | / | 60 | 16V | 280
+OK-tay	saonon	5009.md			(S2250EC/S2500EC: ô 'S2500EC 2500' tách, chữ trang bỏ; so tay với chữ PDF)	| S2500EC | 2500 | 2000 | 2250 | 1800 | QSK60-G8 | S7L1D-H4 | 449 | 6200*2500*3000 | 16500 | / | / | 60 | 16V | 280
+OK	saonon	5009.md	3dòng	bỏ 6 ô đầu	| S2750EC | 2750 | 2200 | 2500 | 2000 | QSK60-G23 | S7L1D-J4 | 497 | 6500*2568*2767 | 1700
+OK	saonon	5009.md	3dòng	bỏ 6 ô đầu	| S3000EC | 3000 | 2400 | 2750 | 2200 | QSK78-G9 | LVSI804S | 528 | 6950*2744*3318 | 22000
+OK	senci	5001.md	1dòng	bỏ 1 ô đầu	| SC438DCF | 375 | 350 | QSZ13-G2 | L6 | 13 | 3500*1350*2110 | 4200 | 4800*2100*2280 | 540
+OK	senci	5001.md	1dòng	bỏ 1 ô đầu	| SC450DCF | 400 | 360 | QSZ13-G5 | L6 | 13 | 3500*1350*2110 | 4300 | 4800*2100*2280 | 550
+OK	senci	5001.md	1dòng	bỏ 1 ô đầu	| SC900WCF | 800 | 720 | 8M33D890E200 | 8 | 26.14 | 4300*1800*2000 | 6200 | 5300*2200*2300
+OK	senci	5001.md	1dòng	bỏ 1 ô đầu	| SC900WCF | 800 | 720 | 12M26D902E200 | 12 | 31.8 | 4500*1800*2200 | 6700 | 5500*2200*245
+OK	senci	5001.md	1dòng	bỏ 1 ô đầu	| SC250PF | 220 | 200 | 1206A-E70TTAG3 | 6 | 7.01 | 2700*1100*1850 | 2300 | 3800*1300*2000
+OK	senci	5001.md	1dòng	bỏ 1 ô đầu	| SC306PF | 270 | 245 | 1706A-E93TAG1 | 6 | 9.3 | 2700*1100*1850 | 2700 | 4200*1500*2100 |
+OK	senci	5001.md	1dòng	bỏ 2 ô đầu	| SC500PF | 440 | 400 | 2506C-E15TAG2 | 6 | 15.2 | 3500*1250*2120 | 3840 | 4800*1700*2280 
+OK	senci	5001.md	1dòng	bỏ 2 ô đầu	| SC600PF | 528 | 480 | 2806C-E18TAG1A | 6 | 18.13 | 3500*1250*2120 | 3940 | 4800*1700*228
+OK	senci	5001.md	1dòng	bỏ 2 ô đầu	| SC650PF | 560 | 520 | 2806A-E18TAG2 | 6 | 18.13 | 3500*1250*2120 | 4150 | 4800*1700*2280
+OK	senci	5001.md	1dòng	bỏ 2 ô đầu	| SC750PF | 660 | 600 | 4006-23TAG2A | 6 | 22.921 | 4100*1750*2210 | 4750 | 5800*2250*2500
+OK	senci	5001.md	1dòng	bỏ 2 ô đầu	| SC800PF | 720 | 640 | 4006-23TAG3A | 6 | 22.921 | 4100*1750*2210 | 4800 | 5800*2250*2500
+OK	senci	5001.md	1dòng	bỏ 1 ô đầu	| SC100VF | 88 | 80 | TAD531GE | 4 | 4.76 | 2050*900*1600 | 1350 | 2800*1100*1800 | 1830
+OK	senci	5001.md	1dòng	bỏ 1 ô đầu	| SC150VF | 132 | 120 | TAD731GE | 6 | 7.15 | 2550*1050*1730 | 1800 | 3400*1100*1800 | 250
+OK	senci	5001.md	1dòng	bỏ 1 ô đầu	| SC188VF | 165 | 150 | TAD732GE | 6 | 7.15 | 2600*1050*1730 | 1850 | 3800*1300*2050 | 270
+OK	senci	5001.md	1dòng	bỏ 1 ô đầu	| SC463VF | 407 | 370 | TAD16SOGE | 6 | 16.12 | 3200*1100*1900 | 3530 | 4200*1500*2100 | 4
+OK	senci	5001.md	1dòng	bỏ 1 ô đầu	| SC600VF | 528 | 480 | TWD1652GE | 6 | 16.12 | 3350*1230*2300 | 3950 | 4800*1700*2280 | 5
+OK	senci	5001.md	1dòng	bỏ 2 ô đầu	| SC150VF | 132 | 120 | TAD88OVE | 6 | 7.7 | 2550*1050*1730 | 1800 | 3400x1100x1800 | 2500
+OK	senci	5001.md	1dòng	bỏ 2 ô đầu	| SC188VF | 165 | 150 | TAD882VE | 6 | 7.7 | 2600*1050*1730 | 1850 | 3800*1300*2050 | 2700
+OK	senci	5001.md	1dòng	bỏ 2 ô đầu	| SC250VF | 220 | 200 | TAD1181VE | 6 | 10.84 | 2660*1050*1730 | 2000 | 3800*1300*2050 | 2
+OK	senci	5001.md	1dòng	bỏ 2 ô đầu	| SC313VF | 275 | 250 | TAD1382VE | 6 | 12.78 | 3120*1150*1900 | 3270 | 4200*1500*2100 | 4
+OK	senci	5001.md	1dòng	bỏ 2 ô đầu	| SC394VF | 347 | 315 | TAD1385VE | 6 | 12.78 | 3120*1150*1900 | 3400 | 4200*1500*2100 | 4
+OK	senci	5001.md	1dòng	bỏ 2 ô đầu	| SC100VF | 86 | 80 | TAD58OVE | 4 | 5.13 | 2050*900*1600 | 1350 | 2800x1100*1800 | 1830
+OK	senci	5001.md	1dòng	bỏ 2 ô đầu	| SC119VF | 104 | 95 | TAD581VE | 4 | 5.13 | 2200*920*1600 | 1450 | 3200*1100*1800 | 2080
+OK	senci	5001.md	1dòng	bỏ 2 ô đầu	| SC135VF | 118 | 108 | TAD582VE | 4 | 5.13 | 2200*920*1600 | 1450 | 3200*1100*1800 | 2080
+OK	senci	5001.md	1dòng	bỏ 2 ô đầu	| SC150VF | 132 | 120 | TAD880GE | 6 | 7.7 | 2550*1050*1730 | 1800 | 3400*1100*1800 | 2500
+OK	senci	5001.md	1dòng	bỏ 2 ô đầu	| SC200VF | 176 | 160 | TAD881GE | 6 | 7.7 | 2600*1050*1730 | 1850 | 3800*1300*2050 | 2700
+OK	senci	5001.md	1dòng	bỏ 1 ô đầu	| SC250VF | 220 | 200 | TAD882GE | 6 | 7.7 | 2660*1050x1730 | 2000 | 3800*1300*2050 | 2940
+OK	senci	5001.md	1dòng	bỏ 1 ô đầu	| SC300VF | 264 | 240 | TAD1380GE | 6 | 12.78 | 3120x1150x1900 | 3270 | 4200*1500*2100 | 4
+
+## B. #1826: MỌI chữ (/\d\s?cc$/i trong cn/ + sources/ + chữ isCode thấy khi nạp 439 NCC, 261 chữ; bidhist 0 chữ khớp CAPS_CC) mà isCode đổi false→true: 23 chữ
+chữ	trước	sau	NCC / tệp
+D6CC	main:false	nhánh:true	elitech-power,elitech-power/10637.md,(isCode-seen)
+D8000CC	main:false	nhánh:true	xinhengxin-fujian,xinhengxin-fujian/102.md,(isCode-seen)
+SP344CC	main:false	nhánh:true	agg-fuzhou,aj-power,aosif,astra-fuan,haitai-weifang,jet-power …+77
+YCM1000CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM1100CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM1200CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM200CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/113.md,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM220CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/112.md,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM250CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM280CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM300CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM320CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM360CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM400CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM440CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM480CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM500CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM520CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM600CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM640CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM720CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM800CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+YCM900CC	main:false	nhánh:true	yongcai-elecmama,yongcai-elecmama/117.md,yongcai-elecmama/306.md,(isCode-seen)
+
+## C. #1825: top 30 gốc 2ac604a6 ↔ nhánh (gộp main) — dòng vào / ra
+lượt	loại	dòng	điểm gốc	điểm nhánh	lý do máy	ghi chú
+IB2200030282#0	VÀO	longkai-power|6BG1ZL1|||LG90I|125|100|113|90|6BG1ZL1|OP2250*880*1300|AT3288*1130*1850|	186	186	A3 có ở gốc, điểm bằng 186: được vào do dòng khác ra / nhường chỗ	NCC / động cơ khác
+IB2200030282#0	VÀO	longkai-power|6BG1Z1|||LG93I|128|102|116|93|6BG1Z1|OP2250*880*1300|AT3288*1130*1850|	184	184	A3 có ở gốc, điểm bằng 184: được vào do dòng khác ra / nhường chỗ	NCC / động cơ khác
+IB2200030282#0	RA	baifa-power|TAD581VE|UCI274D1||BFV130V|130|118|VOLVOPENTA|TAD581VE|ECU|UCI274D1|165|STAGEV|FRANCE|45MONTHS|●	232		B1 không còn trong ứng viên của nhánh (dòng bị xoá / đổi khoá / bị loại)	NCC / động cơ khác
+IB2200030282#0	RA	powerzoo|TAD581VE||MODEL:V115P5PRIMEPOWER(KW/KVA):92/115STANDBYPOWER(KW/KVA):100/125ENGINE:TAD581VEFREQUENCY:50HZFUELCONS100%(L/H):248ENGINEMODEL:TAD581VEPROTECTIONGRADE:IP23	216		B1 không còn trong ứng viên của nhánh (dòng bị xoá / đổi khoá / bị loại)	NCC / động cơ khác
+IB2200060818#0	VÀO	victory-generator|BF6L913D|||VD100F|60|90|1125|100|125|BF6L913D|228|ELECTRONIC|TURBOCHARGED|102*125|6128	179	179	A3 có ở gốc, điểm bằng 179: được vào do dòng khác ra / nhường chỗ	NCC / động cơ khác
+IB2200060818#0	RA	baifa-power|TAD581VE|UCI274D1||BFV130V|130|118|VOLVOPENTA|TAD581VE|ECU|UCI274D1|165|STAGEV|FRANCE|45MONTHS|●	183		B1 không còn trong ứng viên của nhánh (dòng bị xoá / đổi khoá / bị loại)	NCC / động cơ khác
+IB2300116009#0	VÀO	saonon|QSKTAA19G4NR2|HCI544F||S715CC|713|570|650|520|QSKTAA19G4NR2|HCI544F|145|3525×1550×2032|6600|5000×1983×2371|9000|1700|84		183	A1 dòng mới trong ứng viên của nhánh (không có ở gốc)	thuộc dữ liệu đổi
+IB2300116009#0	RA	elitech-power|12V1600G12F||MODEL:EPS625MTA3S|625KVA|3PHASE|50HZ|POWER(KVA)|625|ENGINEMODEL|12V1600G12F|PHASE|3PHASE|FREQUENCY(HZ)|50HZ	161	161	B3 vẫn có ở nhánh, điểm bằng 161: bị đẩy khỏi top	NCC / động cơ khác
+IB2300127113#0	VÀO	rcg-power|P158LE|TALA473A||RHD400D5S|400KVA/320KW|440KVA/352KW|P158LE|TALA473A|PDF	333	333	A3 có ở gốc, điểm bằng 333: được vào do dòng khác ra / nhường chỗ	NCC / động cơ khác
+IB2300127113#0	VÀO	saonon|S6B3PTA|HCI444FS||S415JMI|413|330|375|300|S6B3PTA|HCI444FS|/|/|/|/|/|/|50		330	A1 dòng mới trong ứng viên của nhánh (không có ở gốc)	thuộc dữ liệu đổi
+IB2300127113#0	RA	kaihua-genset|P158LE|||KH300GF|4125|330|375|300|P158LE|3120X1390X1690|2885	302	302	B3 vẫn có ở nhánh, điểm bằng 302: bị đẩy khỏi top	NCC / động cơ khác
+IB2300127113#0	RA	suneco-linyi|S6B3PTA|ECO413SL||ECO413SL|413KVA|330KW|375KVA|300KW|S6B3PTA|JAPAN|6|ECO413SL	277	277	B3 vẫn có ở nhánh, điểm bằng 277: bị đẩy khỏi top	NCC / động cơ khác
+IB2400100405#0	VÀO	saonon|QSK60G8|S7L1DH4||S2500EC|2500|2000|2250|1800|QSK60G8|S7L1DH4|449|6200*2500*3000|16500|/|/|60|16V|280		1079	A1 dòng mới trong ứng viên của nhánh (không có ở gốc)	thuộc dữ liệu đổi
+IB2400100405#0	RA	aksa-power|QSK60G8||400/23120000250018160022703609	1049	1049	B3 vẫn có ở nhánh, điểm bằng 1049: bị đẩy khỏi top	NCC / động cơ khác
+IB2400325367#0	VÀO	saonon|QSB39G3|UCI224G||S88HC|88|70|80|64|QSB39G3|UCI224G|/|/|/|/|/|/|/		377	A1 dòng mới trong ứng viên của nhánh (không có ở gốc)	thuộc dữ liệu đổi
+IB2400325367#0	RA	longkai-power|QSB39G3|||LG64C|88|70|80|64|QSB39G3|OP1850*800*1290|AT2538*1000*1550|DOWNLOAD	349	349	B3 vẫn có ở nhánh, điểm bằng 349: bị đẩy khỏi top	NCC / động cơ khác
+IB2400533611#0	chỉ đổi chỗ / điểm					
+IB2400596787#0	chỉ đổi chỗ / điểm					
+IB2500268545#0	VÀO	saonon|QSKTAA19G4NR2|HCI544F||S715CC|713|570|650|520|QSKTAA19G4NR2|HCI544F|145|3525×1550×2032|6600|5000×1983×2371|9000|1700|84		218	A1 dòng mới trong ứng viên của nhánh (không có ở gốc)	thuộc dữ liệu đổi
+IB2500268545#0	RA	elitech-power|12V1600G12F||MODEL:EPS660MTA3SB|660KVA|3PHASE|50HZ|POWER(KVA)|660|ENGINEMODEL|12V1600G12F|PHASE|3PHASE|FREQUENCY(HZ)|50HZ	160	160	B3 vẫn có ở nhánh, điểm bằng 160: bị đẩy khỏi top	NCC / động cơ khác
+IB2500291421#0	VÀO	saonon|S6RPTA|HCI544E||S650JMI|650|520|575|460|S6RPTA|HCI544E|/|3600×1610×2180|5300|5000×1900×2500|7000|1200|94		332	A1 dòng mới trong ứng viên của nhánh (không có ở gốc)	thuộc dữ liệu đổi
+IB2500291421#0	RA	jianghao-genset|S6RPTA|||JHSL500GF|500|625|900|S6RPTA|6|170*180|245|196|3600*1600*2300|5000|CLICK	235	235	B3 vẫn có ở nhánh, điểm bằng 235: bị đẩy khỏi top	NCC / động cơ khác
+IB2500371475#0	VÀO	saonon|S6A3PTAA|HCI544C||S550JMI|550|440|500|400|S6A3PTAA|HCI544C|/|/|/|/|/|/|80		247	A1 dòng mới trong ứng viên của nhánh (không có ở gốc)	thuộc dữ liệu đổi
+IB2500371475#0	RA	comappower|S6RPTA|||COM651SL|651KVA|521KW|593KVA|474KW|S6RPTA|JAPAN|6|COM651SL	230	230	B3 vẫn có ở nhánh, điểm bằng 230: bị đẩy khỏi top	NCC / động cơ khác
+IB2500473200#0	chỉ đổi chỗ / điểm					
+IB2500533266#1	VÀO	saonon|S6BPTA2|HCI444D||S330JMI|330|264|300|240|S6BPTA2|HCI444D|/|/|/|/|/|/|/		281	A1 dòng mới trong ứng viên của nhánh (không có ở gốc)	thuộc dữ liệu đổi
+IB2500533266#1	VÀO	wintpower|S6BPTA2|||WTMEE315|315/252|288/230|66|S6BPTA2|6L|1288|24|291|ELEC|3180*1350*1770|2858	238	238	A3 có ở gốc, điểm bằng 238: được vào do dòng khác ra / nhường chỗ	NCC / động cơ khác
+IB2500533266#1	RA	ettes-power|6R1600G10F|||ET300|220|275|240|300|6R1600G10F|274|6L|TBA|3120*1180*1800|2950|	211	211	B3 vẫn có ở nhánh, điểm bằng 211: bị đẩy khỏi top	NCC / động cơ khác
+IB2500533266#1	RA	victory-generator|6R1600G70F|||V240M|50|220|275|240|300|6R1600G70F|52|6L|3000*1450*1815|2760|4350*1500*2260|4870	179	179	B3 vẫn có ở nhánh, điểm bằng 179: bị đẩy khỏi top	NCC / động cơ khác
+IB2600252022#0	VÀO	yongcai-elecmama|QC4112ZD|||YCM80QC|110|88|100|80|QC4112ZD|ELECMAMA274C|2200|900|1450|1035	165	165	A3 có ở gốc, điểm bằng 165: được vào do dòng khác ra / nhường chỗ	NCC / động cơ khác
+IB2600252022#0	RA	baifa-power|TAD581VE|UCI274D1||BFV130V|130|118|VOLVOPENTA|TAD581VE|ECU|UCI274D1|165|STAGEV|FRANCE|45MONTHS|●	221		B1 không còn trong ứng viên của nhánh (dòng bị xoá / đổi khoá / bị loại)	NCC / động cơ khác
+IB2600513216#0	VÀO	saonon|QSK78G9|LVSI804S||S3000EC|3000|2400|2750|2200|QSK78G9|LVSI804S|/|7200*2900*3830|20000|13000*3500*4350|38000|3000|466		377	A1 dòng mới trong ứng viên của nhánh (không có ở gốc)	thuộc dữ liệu đổi
+IB2600513216#0	RA	aosif|QSK78G9||GENERALPERFORMANCEDATA|PRIMEPOWER|2750KVA/2200KW|BRAND|CUMMINSENGINE|STANDBYPOWER|3000KVA/2400KW|MODEL|QSK78G9|FREQUENCY/SPEED|50HZ/1500RPM|CONTROLMODULE|DEEPSEA7320|RATEDPOWERFACTOR(COSΦ)|08|RATEDCURRENT|3969A|STANDARDVOLTAGE|230V/400V|PHASES|3|STARTINGVOLTAGE|DC24V|FUELCONSUMPTION|STANDARDS|RATEDOUTPUT|FUELCONSUMPTIONRATE|ISO9001|ISO14001|100%STANDBY|0191KG/KWH|569L/H|ISO8528|ISO12100|100%PRIME|0195KG/KWH|528L/H|ISO13849|EN12601|75%PRIME|0200KG/KWH|406L/H|GB12786|GB/T2820|50%PRIME|0214KG/KWH|291L/H|25%PRIME|0234KG/KWH|158L/HENGINESPECIFICATION|MANUFACTURER|CUMMINS|NOOFCYLINDER|18|PRIMEPOWER|2304KWM/3088BHP|STANDBYPOWER|2539KWM/3404BHP|MAXBACKPRESSUREATSTANDBYPOWER|68KPA|BOREXSTROKE|170MM×190MM|DISPLACEMENT|776L|COOLANTCAPACITYENGINE|1666L|COMPRESSIONRATIO|155:1|MAXCOOLANTFRICTIONHEADEXTERNAL|TO|48KPAENGINE|COOLANTCAPACITY(ENGINEONLY)|1666L|MAXSTATICHEADOFCOOLANT|183M|CRANKINGMOTORVOLTAGE|DC24V|LUBRICATIONSYSTEM|AMBIENT|MINIMUMIDLESPEED|207KPA|GOVERNEDSPEED|414483KPA|MAXSTARTINGCIRCUITRESISTANCE|0002OHMALTERNATORSPECIFICATION|INSULATIONCLASS|H|POWERFACTOR(COSΦ)|08|PROTECTION|IP23|EXCITATIONSYSTEM|SELFEXCITED|VOLTAGEREGULATORTYPE|AVRCONTROLSYSTEMINTRODUCTION|DEEPSEA7320AUTOSTART&AUTOMAINS|KEYFEATURES:|GENERATOR,ITCANMONITORANDPROTECTTHEGENERATOR|OFGENERATOR|SHOWSTHESTATUSOFTHEENGINETHISCONTROLLERINCLUDE|●WITHHIERARCHICALLOADINGFUNCTION|SEVENINPUTSANDSIXOUTPUTSTHISCONTROLLERCANALSOBE|●MULTIPLESTART/STOPCYCLESCANBEPRESET|3POWERINDICATOR|●ENGINEPREHEAT|6VOLTAGEAND|FREQUENCY|7GOVERNOR|10RELAYSTANDARDCONTAINERTYPE:|BEAUTIFULANDANTIRUST,ANDCANFURTHERREDUCETHENOISE|ANDNOTEASYTORUST,ANDCANFURTHERREDUCETHENOISE|INSIDETOMEETREQUIREMENTSOFCONTINUOUSOPERATION|OPERATIONSCOPE:|ALTERNATOR|CONTROLSYSTEM|●EXTERNALDAILYFUELTANK|SEPARATOR|LUBOILSYSTEM|COOLINGSYSTEM|LUBOILHEATER|●ELECCOOLANTHEATER	334	334	B3 vẫn có ở nhánh, điểm bằng 334: bị đẩy khỏi top	NCC / động cơ khác
+
+## D. #1826: top 30 gốc 2ac604a6 ↔ nhánh (gộp main) — dòng vào / ra
+lượt	loại	dòng	điểm gốc	điểm nhánh	lý do máy	ghi chú
+IB2300201430#0	VÀO	sr-genset|SP344CC|TALA44C||875|70|80|64|SP344CC|ECM|TALA44C|SA22470|UCI224G|2268*1094*1576|3151*1142*1714		609	A1 dòng mới trong ứng viên của nhánh (không có ở gốc)	thuộc dữ liệu đổi
+IB2300201430#0	RA	kaihua-genset|1104A44TG2|UCI224G1||MODEL:HC88GF|400V|1500RPM|50HZ	562	562	B3 vẫn có ở nhánh, điểm bằng 562: bị đẩy khỏi top	NCC / động cơ khác
+IB2300340671#0	VÀO	rcg-power|R74GE|R644||R80D5/S|80KVA/64KW|88KVA/70KW|R74GE|R644|PDF	158	158	A3 có ở gốc, điểm bằng 158: được vào do dòng khác ra / nhường chỗ	NCC / động cơ khác
+IB2300340671#0	VÀO	rcg-power|RDC6N1|RC224F||R64N6|80KVA/64KW|88KVA/70KW|RDC6N1|RC224F|PDF	158	158	A3 có ở gốc, điểm bằng 158: được vào do dòng khác ra / nhường chỗ	NCC / động cơ khác
+IB2300340671#0	RA	sr-genset|SA22470|TALA44C||875|70|80|64|SP344CC|ECM|TALA44C|SA22470|UCI224G|2268*1094*1576|3151*1142*1714	496		B1 không còn trong ứng viên của nhánh (dòng bị xoá / đổi khoá / bị loại)	thuộc dữ liệu đổi
+IB2300340671#0	RA	sr-genset|SA22477|TALA44C||88|803|80|73|SP344CC|ECM|TALA44C|SA22477|UCI224F|2268*1094*1576|3151*1142*1714	496		B1 không còn trong ứng viên của nhánh (dòng bị xoá / đổi khoá / bị loại)	thuộc dữ liệu đổi
+IB2400156683#0	VÀO	longkai-power|D1146|||LG66DS|91|73|83|66|D1146|OP1900*800*1250|AT2688*1080*1450|	425	425	A3 có ở gốc, điểm bằng 425: được vào do dòng khác ra / nhường chỗ	thuộc dữ liệu đổi
+IB2400156683#0	RA	sr-genset|SA22470|TALA44C||875|70|80|64|SP344CC|ECM|TALA44C|SA22470|UCI224G|2268*1094*1576|3151*1142*1714	413		B1 không còn trong ứng viên của nhánh (dòng bị xoá / đổi khoá / bị loại)	thuộc dữ liệu đổi
+IB2400563426#1	VÀO	sr-genset|SP344CC|TALA44C||875|70|80|64|SP344CC|ECM|TALA44C|SA22470|UCI224G|2268*1094*1576|3151*1142*1714		315	A1 dòng mới trong ứng viên của nhánh (không có ở gốc)	thuộc dữ liệu đổi
+IB2400563426#1	RA	wintpower|R4105BZLDS|WT224G68||GENSETMODELNO|WTR83	313	313	B3 vẫn có ở nhánh, điểm bằng 313: bị đẩy khỏi top	NCC / động cơ khác
+IB2400584038#0	VÀO	sr-genset|SP344CC|TALA44C||875|70|80|64|SP344CC|ECM|TALA44C|SA22470|UCI224G|2268*1094*1576|3151*1142*1714		529	A1 dòng mới trong ứng viên của nhánh (không có ở gốc)	thuộc dữ liệu đổi
+IB2400584038#0	VÀO	powerzoo|SP344CC|||H80P5|64/80|70/875|SP344CC|VIEWDETAIL»		511	A1 dòng mới trong ứng viên của nhánh (không có ở gốc)	thuộc dữ liệu đổi
+IB2400584038#0	VÀO	sanq-power|NEF45SM3S500|UCI224G||SQFP88|70/88|64/80|NEF45SM3S500|UCI224G|4L|45	277	277	A3 có ở gốc, điểm bằng 277: được vào do dòng khác ra / nhường chỗ	NCC / động cơ khác
+IB2400584038#0	VÀO	longkai-power|4M10G88/5|LSA443S2||LG64BD|704|88|64|80|4M10G88/5|LK224F|LSA443S2|OP1900*870*1180|AT2688*1080*1450|	277	277	A3 có ở gốc, điểm bằng 277: được vào do dòng khác ra / nhường chỗ	thuộc dữ liệu đổi
+IB2400584038#0	RA	powerzoo|SP344CC||MODEL:H80P5PRIMEPOWER(KW/KVA):64/80STANDBYPOWER(KW/KVA):70/875ENGINE:SP344CCFREQUENCY:50HZFUELCONS100%(L/H):181ENGINEMODEL:SP344CCPROTECTIONGRADE:IP23	495	511	B2 vẫn có ở nhánh, điểm đổi 495→511	thuộc dữ liệu đổi
+IB2400584038#0	RA	sr-genset|SA22470|TALA44C||875|70|80|64|SP344CC|ECM|TALA44C|SA22470|UCI224G|2268*1094*1576|3151*1142*1714	473		B1 không còn trong ứng viên của nhánh (dòng bị xoá / đổi khoá / bị loại)	thuộc dữ liệu đổi
+IB2400584038#0	RA	sr-genset|SA22477|TALA44C||88|803|80|73|SP344CC|ECM|TALA44C|SA22477|UCI224F|2268*1094*1576|3151*1142*1714	473		B1 không còn trong ứng viên của nhánh (dòng bị xoá / đổi khoá / bị loại)	thuộc dữ liệu đổi
+IB2400584038#0	RA	long-gen|SP344CC|TALA44C||LGDO88|64|80|70|88|SP344CC|WHI224G|TALA44C|1850*800*1350|800|2280*950*1510|1150|DOWNLOAD	463	479	B2 vẫn có ở nhánh, điểm đổi 463→479	NCC / động cơ khác
+
+## E. #1825: bản ghi fromSupplier đổi (mọi NCC; chỉ saonon / senci)
+dấu	n/bảng/dòng	tổ máy	ghi chú
+saonon.json	+110	-7
+  +	5001/3/36	S2500EC	""
+  +	5001/3/36	S2500EC	""
+  +	5001/3/37	S2750EC	""
+  +	5001/3/37	S2750EC	""
+  +	5001/3/38	S3000EC	""
+  +	5001/3/38	S3000EC	""
+  +	5003/5/24	S450CC	""
+  +	5003/5/24	S450CC	""
+  +	5003/5/36	S650CC	""
+  +	5003/5/36	S650CC	""
+  +	5003/5/37	S688CC	""
+  +	5003/5/37	S688CC	""
+  +	5003/5/38	S300HC	""
+  +	5003/5/38	S300HC	""
+  +	5003/5/39	S688CC	""
+  +	5003/5/39	S688CC	""
+  +	5003/5/40	S715CC	""
+  +	5003/5/40	S715CC	""
+  +	5003/5/41	S800CC	""
+  +	5003/5/41	S800CC	""
+  +	5003/5/42	S400HC	""
+  +	5003/5/42	S400HC	""
+  +	5003/5/45	S880CC	""
+  +	5003/5/45	S880CC	""
+  +	5003/5/46	S450HC	""
+  +	5003/5/46	S450HC	""
+  +	5003/5/51	S1250CC	""
+  +	5003/5/51	S1250CC	""
+  +	5003/5/52	S500HC	""
+  +	5003/5/52	S500HC	""
+  +	5003/5/56	S88HC	""
+  +	5003/5/56	S88HC	""
+  +	5003/5/58	S138HC	""
+  +	5003/5/58	S138HC	""
+  +	5003/5/59	S1650CC	""
+  +	5003/5/59	S1650CC	""
+  +	5003/5/60	S198HC	""
+  +	5003/5/60	S198HC	""
+  +	5003/5/61	S1650CC	""
+  +	5003/5/61	S1650CC	""
+  +	5004/6/13	S275JMI	""
+  +	5004/6/13	S275JMI	""
+  +	5004/6/14	S330JMI	""
+  +	5004/6/14	S330JMI	""
+  +	5004/6/15	S415JMI	""
+  +	5004/6/15	S415JMI	""
+  +	5004/6/17	S550JMI	""
+  +	5004/6/17	S550JMI	""
+  +	5004/6/18	S650JMI	""
+  +	5004/6/18	S650JMI	""
+  +	5004/6/28	S2500JMI	""
+  +	5004/6/28	S2500JMI	""
+  +	5005/7/50	S480YC	""
+  +	5005/7/50	S480YC	""
+  +	5007/9/0	S275CC6	""
+  +	5007/9/0	S275CC6	""
+  +	5007/9/23	S750CC6	""
+  +	5007/9/23	S750CC6	""
+  +	5007/9/34	S375HC6	""
+  +	5007/9/34	S375HC6	""
+  +	5007/9/35	S1030CC6	""
+  +	5007/9/35	S1030CC6	""
+  +	5007/9/38	S440CC6	""
+  +	5007/9/38	S440CC6	""
+  +	5007/9/41	S460HC6	""
+  +	5007/9/41	S460HC6	""
+  +	5007/9/42	S1375CC6	""
+  +	5007/9/42	S1375CC6	""
+  +	5007/9/43	S500HC6	""
+  +	5007/9/43	S500HC6	""
+  +	5007/9/44	S1575CC6	""
+  +	5007/9/44	S1575CC6	""
+  +	5007/9/45	S500HC6	""
+  +	5007/9/45	S500HC6	""
+  +	5007/9/47	S550HC6	""
+  +	5007/9/47	S550HC6	""
+  +	5007/9/48	S550HC6	""
+  +	5007/9/48	S550HC6	""
+  +	5008/10/7	S70EP6	""
+  +	5008/10/7	S70EP6	""
+  +	5008/10/9	S80EP6	""
+  +	5008/10/9	S80EP6	""
+  +	5008/10/13	S100EP6	""
+  +	5008/10/13	S100EP6	""
+  +	5008/10/15	S125EP6	""
+  +	5008/10/15	S125EP6	""
+  +	5008/10/27	S438EP6	""
+  +	5008/10/27	S438EP6	""
+  +	5008/10/28	S500EP6	""
+  +	5008/10/28	S500EP6	""
+  +	5008/10/30	S550EP6	""
+  +	5008/10/30	S550EP6	""
+  +	5008/10/34	S688EP6	""
+  +	5008/10/34	S688EP6	""
+  +	5008/10/36	S750EP6	""
+  +	5008/10/36	S750EP6	""
+  +	5009/11/19	S650CC	""
+  +	5009/11/19	S650CC	""
+  +	5009/11/20	S688CC	""
+  +	5009/11/20	S688CC	""
+  +	5009/11/28	S1250CC	""
+  +	5009/11/28	S1250CC	""
+  +	5009/11/34	S2250EC	""
+  +	5009/11/34	S2250EC	""
+  +	5009/11/35	S2500EC	""
+  +	5009/11/35	S2500EC	""
+  +	5009/11/36	S2750EC	""
+  +	5009/11/36	S2750EC	""
+  +	5009/11/37	S3000EC	""
+  +	5009/11/37	S3000EC	""
+  -	2020/0/0	S650CC
+  -	2021/1/0	S688CC
+  -	2029/2/0	S1250CC
+  -	2036/4/0	S2250EC
+  -	2037/5/0	S2500EC
+  -	2038/6/0	S2750EC
+  -	2039/7/0	S3000EC
+senci.json	+28	-0
+  +	5001/10/20	SC438DCF	""
+  +	5001/10/21	SC450DCF	""
+  +	5001/12/20	SC900WCF	""
+  +	5001/12/22	SC900WCF	""
+  +	5001/14/21	SC250PF	""
+  +	5001/14/22	SC306PF	""
+  +	5001/14/27	SC500PF	""
+  +	5001/14/28	SC600PF	""
+  +	5001/14/29	SC650PF	""
+  +	5001/14/30	SC750PF	""
+  +	5001/14/31	SC800PF	""
+  +	5001/15/1	SC100VF	""
+  +	5001/15/3	SC150VF	""
+  +	5001/15/4	SC188VF	""
+  +	5001/15/31	SC463VF	""
+  +	5001/15/33	SC600VF	""
+  +	5001/15/38	SC150VF	""
+  +	5001/15/39	SC188VF	""
+  +	5001/15/40	SC250VF	""
+  +	5001/15/41	SC313VF	""
+  +	5001/15/42	SC394VF	""
+  +	5001/15/43	SC100VF	""
+  +	5001/15/44	SC119VF	""
+  +	5001/15/45	SC135VF	""
+  +	5001/15/46	SC150VF	""
+  +	5001/15/47	SC200VF	""
+  +	5001/15/48	SC250VF	""
+  +	5001/15/49	SC300VF	""
+
+## F. #1826: bản ghi fromSupplier đổi (mọi NCC)
+dấu	n/bảng/dòng	tổ máy	ghi chú
+agg-fuzhou.json	+4	-0
+  +	103/2/99	H88E5	""
+  +	103/2/107	H100E6	""
+  +	111/10/1	H88E5	""
+  +	111/10/27	H100E6	""
+aosif.json	+3	-1
+  +	104/3/1	AD88	""
+  +	115/14/8	AD98	""
+  +	1109/238/undefined		""
+  -	1109/238/undefined	264723127178.pdf
+elitech-power.json	+1	-0
+  +	10637/1306/undefined	EPS500HYA-3S	""
+haitai-weifang.json	+1	-1
+  +	105/9/1	SP344CC	""
+  -	105/9/1	
+jet-power.json	+2	-1
+  +	107/6/1	HD-100	""
+  +	107/6/1	HD-100	""
+  -	107/6/1	HD-100
+keypower.json	+1	-1
+  +	516/382/undefined	KP-H80P	""
+  -	516/382/undefined	KP-H80P
+longkai-power.json	+2	-0
+  +	123/17/7	LG65DS	""
+  +	123/19/11	LG74DS/I	""
+mamo-power.json	+2	-0
+  +	108/13/2	TD83	""
+  +	108/14/2	TD100	""
+mecca-power.json	+2	-0
+  +	129/21/1	MC88D	""
+  +	129/22/1	MC100D	""
+nenjo-generator.json	+2	-0
+  +	146/17/1	HJ64DS	""
+  +	146/18/1	HJ73DS	""
+powerzoo.json	+2	-1
+  +	194/102/1	H80P5	""
+  +	356/275/undefined	H80P5	""
+  -	356/275/undefined	H80P5
+previa-ningde.json	+2	-0
+  +	106/11/7	PR65DS	""
+  +	106/12/11	PR74DS/I	""
+sr-genset.json	+4	-4
+  +	2010/14/1		""
+  +	2010/14/1		""
+  +	2010/15/1		""
+  +	2010/15/1		""
+  -	2010/14/1	
+  -	2010/14/1	
+  -	2010/15/1	
+  -	2010/15/1	
+tide-power.json	+1	-0
+  +	5001/17/10	FB80-K	""
+waeta-fujian.json	+2	-0
+  +	106/10/1	WTA-DS88	""
+  +	106/11/1	WTA-DS100	""
+walter-yangzhou.json	+4	-0
+  +	105/8/39	WET-H90	""
+  +	105/9/34	WET-HD102	""
+  +	113/21/7	WET-72	""
+  +	113/22/8	WET-81	""
+xinhengxin-fujian.json	+1	-1
+  +	102/1/undefined	D8000CC	""
+  -	102/1/undefined	
+yongcai-elecmama.json	+80	-80
+  +	117/13/0	YCM200CC	""
+  +	117/13/0	YCM200CC	""
+  +	117/13/1	YCM220CC	""
+  +	117/13/1	YCM220CC	""
+  +	117/13/2	YCM250CC	""
+  +	117/13/2	YCM250CC	""
+  +	117/13/3	YCM280CC	""
+  +	117/13/3	YCM280CC	""
+  +	117/13/4	YCM300CC	""
+  +	117/13/4	YCM300CC	""
+  +	117/13/5	YCM320CC	""
+  +	117/13/5	YCM320CC	""
+  +	117/13/6	YCM360CC	""
+  +	117/13/6	YCM360CC	""
+  +	117/13/7	YCM400CC	""
+  +	117/13/7	YCM400CC	""
+  +	117/13/8	YCM440CC	""
+  +	117/13/8	YCM440CC	""
+  +	117/13/9	YCM480CC	""
+  +	117/13/9	YCM480CC	""
+  +	117/13/10	YCM500CC	""
+  +	117/13/10	YCM500CC	""
+  +	117/13/11	YCM520CC	""
+  +	117/13/11	YCM520CC	""
+  +	117/13/12	YCM600CC	""
+  +	117/13/12	YCM600CC	""
+  +	117/13/13	YCM640CC	""
+  +	117/13/13	YCM640CC	""
+  +	117/13/14	YCM720CC	""
+  +	117/13/14	YCM720CC	""
+  +	117/13/15	YCM800CC	""
+  +	117/13/15	YCM800CC	""
+  +	117/13/16	YCM900CC	""
+  +	117/13/16	YCM900CC	""
+  +	117/13/17	YCM1000CC	""
+  +	117/13/17	YCM1000CC	""
+  +	117/13/18	YCM1100CC	""
+  +	117/13/18	YCM1100CC	""
+  +	117/13/19	YCM1200CC	""
+  +	117/13/19	YCM1200CC	""
+  +	306/163/0	YCM200CC	""
+  +	306/163/0	YCM200CC	""
+  +	306/163/1	YCM220CC	""
+  +	306/163/1	YCM220CC	""
+  +	306/163/2	YCM250CC	""
+  +	306/163/2	YCM250CC	""
+  +	306/163/3	YCM280CC	""
+  +	306/163/3	YCM280CC	""
+  +	306/163/4	YCM300CC	""
+  +	306/163/4	YCM300CC	""
+  +	306/163/5	YCM320CC	""
+  +	306/163/5	YCM320CC	""
+  +	306/163/6	YCM360CC	""
+  +	306/163/6	YCM360CC	""
+  +	306/163/7	YCM400CC	""
+  +	306/163/7	YCM400CC	""
+  +	306/163/8	YCM440CC	""
+  +	306/163/8	YCM440CC	""
+  +	306/163/9	YCM480CC	""
+  +	306/163/9	YCM480CC	""
+  +	306/163/10	YCM500CC	""
+  +	306/163/10	YCM500CC	""
+  +	306/163/11	YCM520CC	""
+  +	306/163/11	YCM520CC	""
+  +	306/163/12	YCM600CC	""
+  +	306/163/12	YCM600CC	""
+  +	306/163/13	YCM640CC	""
+  +	306/163/13	YCM640CC	""
+  +	306/163/14	YCM720CC	""
+  +	306/163/14	YCM720CC	""
+  +	306/163/15	YCM800CC	""
+  +	306/163/15	YCM800CC	""
+  +	306/163/16	YCM900CC	""
+  +	306/163/16	YCM900CC	""
+  +	306/163/17	YCM1000CC	""
+  +	306/163/17	YCM1000CC	""
+  +	306/163/18	YCM1100CC	""
+  +	306/163/18	YCM1100CC	""
+  +	306/163/19	YCM1200CC	""
+  +	306/163/19	YCM1200CC	""
+  -	117/13/0	
+  -	117/13/0	
+  -	117/13/1	
+  -	117/13/1	
+  -	117/13/2	
+  -	117/13/2	
+  -	117/13/3	
+  -	117/13/3	
+  -	117/13/4	
+  -	117/13/4	
+  -	117/13/5	
+  -	117/13/5	
+  -	117/13/6	
+  -	117/13/6	
+  -	117/13/7	
+  -	117/13/7	
+  -	117/13/8	
+  -	117/13/8	
+  -	117/13/9	
+  -	117/13/9	
+  -	117/13/10	
+  -	117/13/10	
+  -	117/13/11	
+  -	117/13/11	
+  -	117/13/12	
+  -	117/13/12	
+  -	117/13/13	
+  -	117/13/13	
+  -	117/13/14	
+  -	117/13/14	
+  -	117/13/15	
+  -	117/13/15	
+  -	117/13/16	
+  -	117/13/16	
+  -	117/13/17	
+  -	117/13/17	
+  -	117/13/18	
+  -	117/13/18	
+  -	117/13/19	
+  -	117/13/19	
+  -	306/163/0	
+  -	306/163/0	
+  -	306/163/1	
+  -	306/163/1	
+  -	306/163/2	
+  -	306/163/2	
+  -	306/163/3	
+  -	306/163/3	
+  -	306/163/4	
+  -	306/163/4	
+  -	306/163/5	
+  -	306/163/5	
+  -	306/163/6	
+  -	306/163/6	
+  -	306/163/7	
+  -	306/163/7	
+  -	306/163/8	
+  -	306/163/8	
+  -	306/163/9	
+  -	306/163/9	
+  -	306/163/10	
+  -	306/163/10	
+  -	306/163/11	
+  -	306/163/11	
+  -	306/163/12	
+  -	306/163/12	
+  -	306/163/13	
+  -	306/163/13	
+  -	306/163/14	
+  -	306/163/14	
+  -	306/163/15	
+  -	306/163/15	
+  -	306/163/16	
+  -	306/163/16	
+  -	306/163/17	
+  -	306/163/17	
+  -	306/163/18	
+  -	306/163/18	
+  -	306/163/19	
+  -	306/163/19
