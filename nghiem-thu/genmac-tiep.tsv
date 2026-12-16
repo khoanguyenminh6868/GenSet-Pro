@@ -1,0 +1,315 @@
+loai	tep	mo_ta	quyet	can_cu	dong_nguyen_van
+cham-nghin	GENMAC_CG50Hz-Industrial	| ZEUS G1000PO | 1125 | 1035 | 4008-TAG2A | 1500 | diesel | 8 | 30560 | 400 | 3 | QTVA-7320 | 4900 | 2100 | 2300 | 8020	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS G1000PO | 1.125 | 1.035 | 4008-TAG2A | 1500 ⏎ | diesel | 8 | 30560 | 400 | 3 | QTVA-7320 | 4900 | 2100 | 2300 | 8020
+cham-nghin	GENMAC_CG50Hz-Industrial	| ZEUS G1150PO | 1250 | 1130 | 4008-30TAG3 | 1500 | diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 4810 | 2200 | 2100 | 8500	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS G1150PO | 1.250 | 1.130 | 4008-30TAG3 | 1500 ⏎ | diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 4810 | 2200 | 2100 | 8500
+cham-nghin	GENMAC_CG50Hz-Industrial	| ZEUS G1260PO | 1350 | 1253 | 4012-46TWG2A | 1500 | diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 5300 | 2050 | 2400 | 10500	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS G1260PO | 1.350 | 1.253 | 4012-46TWG2A | 1500 ⏎ | diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 5300 | 2050 | 2400 | 10500
+cham-nghin	GENMAC_CG50Hz-Industrial	| ZEUS G1500PO | 1656 | 1505 | 4012-46TAG2A | 1500 | diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 5300 | 2100 | 2400 | 12150	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS G1500PO | 1.656 | 1.505 | 4012-46TAG2A | 1500 ⏎ | diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 5300 | 2100 | 2400 | 12150
+cham-nghin	GENMAC_CG50Hz-Industrial	| ZEUS G1700PO | 1875 | 1705 | 4012-46TAG3A | 1500 | diesel | 12 | 45840 | 400 | 1 | QTV2A-7320 | 5300 | 2200 | 2400 | 12700	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS G1700PO | 1.875 | 1.705 | 4012-46TAG3A | 1500 ⏎ | diesel | 12 | 45840 | 400 | 1 | QTV2A-7320 | 5300 | 2200 | 2400 | 12700
+cham-nghin	GENMAC_CG50Hz-Industrial	| ZEUS G2000PO | 2250 | 2000 | 4016-61TRG2 | 1500 | diesel | 16 | 61120 | 400 | 1 | QTV2A-7320 | 6050 | 2150 | 2550 | 13920	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS G2000PO | 2.250 | 2.000 | 4016-61TRG2 | 1500 ⏎ | diesel | 16 | 61120 | 400 | 1 | QTV2A-7320 | 6050 | 2150 | 2550 | 13920
+cham-nghin	GENMAC_CG50Hz-Industrial	| ZEUS G2250PO | 2500 | 2250 | 4016-61TRG3 | 1500 | diesel | 16 | 61120 | 400 | 1 | QTV2A-7320 | 6400 | 2150 | 2550 | 16220	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS G2250PO | 2.500 | 2.250 | 4016-61TRG3 | 1500 ⏎ | diesel | 16 | 61120 | 400 | 1 | QTV2A-7320 | 6400 | 2150 | 2550 | 16220
+cham-nghin	GENMAC_CG50Hz-Industrial	| EXTREME G1000PS | 1125 | 1035 | 4008-TAG2A | 1500 | diesel | 8 | 30560 | 400 | 3 | QTVA-7320 | 8600 | 2200 | 3200 | 11450	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| EXTREME G1000PS | 1.125 | 1.035 | 4008-TAG2A | 1500 ⏎ | diesel | 8 | 30560 | 400 | 3 | QTVA-7320 | 8600 | 2200 | 3200 | 11450
+cham-nghin	GENMAC_CG50Hz-Industrial	| EXTREME G1150PS | 1250 | 1130 | 4008-30TAG3 | 1500 | diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14100	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| EXTREME G1150PS | 1.250 | 1.130 | 4008-30TAG3 | 1500 ⏎ | diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14100
+cham-nghin	GENMAC_CG50Hz-Industrial	| EXTREME G1260PS | 1350 | 1253 | 4012-46TWG2A | 1500 | diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14100	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| EXTREME G1260PS | 1.350 | 1.253 | 4012-46TWG2A | 1500 ⏎ | diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14100
+cham-nghin	GENMAC_CG50Hz-Industrial	| EXTREME G1500PS | 1656 | 1505 | 4012-46TAG2A | 1500 | diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 9380 | 2200 | 3400 | 14050	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| EXTREME G1500PS | 1.656 | 1.505 | 4012-46TAG2A | 1500 ⏎ | diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 9380 | 2200 | 3400 | 14050
+cham-nghin	GENMAC_CG50Hz-Industrial	| EXTREME G1700PS | 1875 | 1705 | 4012-46TAG3A | 1500 | diesel | 12 | 45840 | 400 | 1 | QTV2A-7320 | 9380 | 2900 | 3550 | 15500	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| EXTREME G1700PS | 1.875 | 1.705 | 4012-46TAG3A | 1500 ⏎ | diesel | 12 | 45840 | 400 | 1 | QTV2A-7320 | 9380 | 2900 | 3550 | 15500
+cham-nghin	GENMAC_CG50Hz-Industrial	| ZEUS G1010CO | 1100 | 1000 | KTA38G14 | 1500 | diesel | 12 | 37800 | 400 | 2 | QTVA-7320 | 5000 | 2200 | 2400 | 9000	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS G1010CO | 1.100 | 1.000 | KTA38G14 | 1500 diesel | 12 | 37800 | 400 | 2 | QTVA-7320 | 5000 | 2200 | 2400 | 9000
+cham-nghin	GENMAC_CG50Hz-Industrial	| ZEUS G1250CO | 1350 | 1260 | KTA50G3 | 1500 | diesel | 16 | 50300 | 400 | 2 | QTV2A-7320 | 5500 | 2200 | 2400 | 11200	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS G1250CO | 1.350 | 1.260 | KTA50G3 | 1500 diesel | 16 | 50300 | 400 | 2 | QTV2A-7320 | 5500 | 2200 | 2400 | 11200
+cham-nghin	GENMAC_CG50Hz-Industrial	| EXTREME G1010CS | 1100 | 1000 | KTA38G14 | 1500 | diesel | 12 | 37800 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 12300	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| EXTREME G1010CS | 1.100 | 1.000 | KTA38G14 | 1500 ⏎ | diesel | 12 | 37800 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 12300
+cham-nghin	GENMAC_CG50Hz-Industrial	| EXTREME G1250CS | 1350 | 1260 | KTA50G3 | 1500 | diesel | 16 | 50300 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14870	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| EXTREME G1250CS | 1.350 | 1.260 | KTA50G3 | 1500 ⏎ | diesel | 16 | 50300 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14870
+cham-nghin	GENMAC_CG50Hz-Industrial	| ZEUS G1000BO | 1100 | 1000 | 12M26G1100/5 | 1500 | diesel | 12 | 3180 | 400 | 3 | QTVA-7320 | 4100 | 2100 | 2000 | 6500	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS G1000BO | 1.100 | 1.000 | 12M26G1100/5 | 1500 ⏎ | diesel | 12 | 3180 | 400 | 3 | QTVA-7320 | 4100 | 2100 | 2000 | 6500
+cham-nghin	GENMAC_CG50Hz-Industrial	| ZEUS G1150BO | 1250 | 1150 | 12M33G1250/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2530 | 9000	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS G1150BO | 1.250 | 1.150 | 12M33G1250/5 | 1500 ⏎ | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2530 | 9000
+cham-nghin	GENMAC_CG50Hz-Industrial	| ZEUS G1250BO | 1350 | 1250 | 12M33G1400/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2530 | 9100	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS G1250BO | 1.350 | 1.250 | 12M33G1400/5 | 1500 ⏎ | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2530 | 9100
+cham-nghin	GENMAC_CG50Hz-Industrial	| ZEUS G1500BO | 1650 | 1500 | 12M33G1650/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2530 | 9300	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS G1500BO | 1.650 | 1.500 | 12M33G1650/5 | 1500 ⏎ | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2530 | 9300
+cham-nghin	GENMAC_CG50Hz-Industrial	| ZEUS G1700BO | 1900 | 1750 | 16M33G1900/5 | 1500 | diesel | 16 | 5230 | 400 | 2 | QTVA-7320 | 5400 | 2220 | 2700 | n.a.	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS G1700BO | 1.900 | 1.750 | 16M33G1900/5 | 1500 ⏎ | diesel | 16 | 5230 | 400 | 2 | QTVA-7320 | 5400 | 2220 | 2700 ⏎ n.a.
+cham-nghin	GENMAC_CG50Hz-Industrial	| ZEUS G2000BO | 2250 | 2080 | 20M33G2250/5 | 1500 | diesel | 20 | 6540 | 400 | 1 | QTVA-7320 | 5400 | 2220 | 2700 | 15930	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS G2000BO | 2.250 | 2.080 | 20M33G2250/5 | 1500 ⏎ | diesel | 20 | 6540 | 400 | 1 | QTVA-7320 | 5400 | 2220 | 2700 | 15930
+cham-nghin	GENMAC_CG50Hz-Industrial	| ZEUS G2500BO | 2750 | 2500 | 12M55G2750/5 | 1500 | diesel | 12 | 6565 | 400 | 1 | QTVA-7320 | n.a. | n.a. | n.a. | n.a.	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS G2500BO | 2.750 | 2.500 | 12M55G2750/5 | 1500 ⏎ | diesel | 12 | 6565 | 400 | 1 | QTVA-7320 ⏎ | n.a. | n.a. | n.a. | n.a.
+cham-nghin	GENMAC_CG50Hz-Industrial	| PLATINUM G1000BS | 1100 | 1000 | 12M26G1100/5 | 1500 | diesel | 12 | 3180 | 400 | 3 | QTVA-7320 | 5800 | 1940 | 2550 | 8800	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| PLATINUM G1000BS | 1.100 | 1.000 | 12M26G1100/5 | 1500 ⏎ | diesel | 12 | 3180 | 400 | 3 | QTVA-7320 | 5800 | 1940 | 2550 | 8800
+cham-nghin	GENMAC_CG50Hz-Industrial	| EXTREME G1150BS | 1250 | 1150 | 12M33G1250/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14000	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| EXTREME G1150BS | 1.250 | 1.150 | 12M33G1250/5 | 1500 ⏎ | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14000
+cham-nghin	GENMAC_CG50Hz-Industrial	| EXTREME G1250BS | 1350 | 1250 | 12M33G1400/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14000	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| EXTREME G1250BS | 1.350 | 1.250 | 12M33G1400/5 | 1500 ⏎ | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14000
+cham-nghin	GENMAC_CG50Hz-Industrial	| EXTREME G1500BS | 1650 | 1500 | 12M33G1650/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14500	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| EXTREME G1500BS | 1.650 | 1.500 | 12M33G1650/5 | 1500 ⏎ | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14500
+cham-nghin	GENMAC_CG50Hz-Industrial	| EXPERT G900DSO | 1000 | 910 | DP222CC | 1500 | diesel | 12 | 21927 | 900 | 7 | QTVA-7320 | 3640 | 1700 | 2440 | 5500	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| EXPERT G900DSO | 1.000 | 910 | DP222CC | 1500 diesel | 12 | 21927 | 900 | 7 | QTVA-7320 | 3640 | 1700 | 2440 | 5500
+cham-nghin	GENMAC_CG60Hz-Industrial	| ZEUS RGU1101PO | 796 | 995 | 878 | 1098 | 4008-TAG2 | Diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2300 | 8000	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS RGU1101PO | 796 | 995 | 878 | 1.098 | 4008-TAG2 ⏎ | Diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2300 | 8000
+cham-nghin	GENMAC_CG60Hz-Industrial	| ZEUS RGU1301PO | 1002 | 1253 | 1108 | 1385 | 4012-46TWG2A | Diesel | 12 | 45480 | 400 | 2 | QTV2A-7320 | 5300 | 2050 | 2400 | 10290	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS RGU1301PO | 1.002 1.253 | 1.108 1.385 | 4012-46TWG2A ⏎ | Diesel | 12 | 45480 | 400 | 2 | QTV2A-7320 | 5300 | 2050 | 2400 | 10290
+cham-nghin	GENMAC_CG60Hz-Industrial	| ZEUS GU1601PO | 1208 | 1510 | 1329 | 1661 | 4012-46TAG2A | Diesel | 12 | 45480 | 400 | 2 | QTV2A-7320 | 5230 | 2030 | 2352 | 12000	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS GU1601PO | 1.208 1.510 | 1.329 1.661 | 4012-46TAG2A ⏎ | Diesel | 12 | 45480 | 400 | 2 | QTV2A-7320 | 5230 | 2030 | 2352 | 12000
+cham-nghin	GENMAC_CG60Hz-Industrial	| EXTREME GU1101PS | 796 | 995 | 878 | 1098 | 4008-TAG2 | Diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3200 | 11450	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| EXTREME GU1101PS | 796 | 995 | 878 | 1.098 | 4008-TAG2 ⏎ | Diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3200 | 11450
+cham-nghin	GENMAC_CG60Hz-Industrial	| EXTREME RGU1301PS | 1002 | 1253 | 1108 | 1385 | 4012-46TWG2A | Diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 9380 | 2900 | 3550 | 14900	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| EXTREME RGU1301PS | 1.002 1.253 | 1.108 1.385 | 4012-46TWG2A ⏎ | Diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 9380 | 2900 | 3550 | 14900
+cham-nghin	GENMAC_CG60Hz-Industrial	| EXTREME GU1601PS | 1208 | 1510 | 1329 | 1661 | 4012-46TAG2A | Diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 9380 | 2900 | 3550 | 14970	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| EXTREME GU1601PS | 1.208 1.510 | 1.329 1.661 | 4012-46TAG2A ⏎ | Diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 9380 | 2900 | 3550 | 14970
+cham-nghin	GENMAC_CG60Hz-Industrial	| ZEUS GU1001CO | 727 | 909 | 800 | 1000 | QSK23G3 | Diesel | 6 | 23100 | 400 | 3 | QTVA-7320 | 4500 | 2200 | 2400 | 3770	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS | GU1001CO | 727 | 909 | 800 | 1.000 | QSK23G3 ⏎ | Diesel | 6 | 23100 | 400 | 3 | QTVA-7320 | 4500 | 2200 | 2400 | 3770
+cham-nghin	GENMAC_CG60Hz-Industrial	| ZEUS GU13011CO | 910 | 1138 | 1000 | 1250 | KTA38G14 | Diesel | 12 | 37800 | 400 | 2 | QTV2A-7320 | 5000 | 2200 | 2400 | 9000	bo	số trong model ZEUS GU13011CO không khớp công suất 910 / 1138 / 1000 / 1250	| ZEUS | GU13011CO | 910 | 1.138 | 1.000 1.250 | KTA38G14 ⏎ | Diesel | 12 | 37800 | 400 | 2 | QTV2A-7320 | 5000 | 2200 | 2400 | 9000
+cham-nghin	GENMAC_CG60Hz-Industrial	| ZEUS GU1601CO | 1135 | 1419 | 1280 | 1600 | KTA50G3 | Diesel | 16 | 50000 | 400 | 2 | QTV2A-7320 | 5500 | 2200 | 2400 | 11200	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| ZEUS | GU1601CO | 1.135 1.419 | 1.280 1.600 | KTA50G3 ⏎ | Diesel | 16 | 50000 | 400 | 2 | QTV2A-7320 | 5500 | 2200 | 2400 | 11200
+cham-nghin	GENMAC_CG60Hz-Industrial	| EXTREME GU1001CS | 727 | 909 | 800 | 1000 | QSK23G3 | Diesel | 6 | 23100 | 400 | 3 | QTVA-7320 | 5700 | 2200 | 3400 | 9600	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| EXTREME | GU1001CS | 727 | 909 | 800 | 1.000 | QSK23G3 ⏎ | Diesel | 6 | 23100 | 400 | 3 | QTVA-7320 | 5700 | 2200 | 3400 | 9600
+cham-nghin	GENMAC_CG60Hz-Industrial	| EXTREME GU1311CS | 910 | 1138 | 1000 | 1250 | KTA38G14 | Diesel | 12 | 37800 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 12540	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| EXTREME | GU1311CS | 910 | 1.138 | 1.000 1.250 | KTA38G14 ⏎ | Diesel | 12 | 37800 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 12540
+cham-nghin	GENMAC_CG60Hz-Industrial	| EXTREME GU1601CS | 1135 | 1419 | 1280 | 1600 | KTA50G3 | Diesel | 16 | 50000 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14870	doc	ngoại lệ GM_THOUSANDS (Khoa 16/12/2026)	| EXTREME | GU1601CS | 1.135 1.419 | 1.280 1.600 | KTA50G3 ⏎ | Diesel | 16 | 50000 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14870
+cm3	5001	P PERKINS | 403A-11G1 | xi lanh 3 | cm3 1131	doc	NCC 1.131×15 1.1×4 1.13×3 2.2×1 (khớp 18, khác 5); NCC xl 3×24 4×1	
+cm3	5001	P PERKINS | 403A-15G1 | xi lanh 3 | cm3 1496	doc	NCC 1.496×17 1.5×7 1.131×1 1.49×1 2.2×1 (khớp 24, khác 3); NCC xl 3×31 4×1	
+cm3	5001	P PERKINS | 403A-15G2 | xi lanh 3 | cm3 1496	doc	NCC 1.496×20 1.5×6 1.49×4 1.131×1 2.2×1 (khớp 26, khác 6); NCC xl 3×38 4×1	
+cm3	5001	P PERKINS | 404A-22G1 | xi lanh 4 | cm3 2216	doc	NCC 2.216×22 2.2×9 2.22×1 (khớp 31, khác 0); NCC xl 4×37	
+cm3	5001	P PERKINS | 1103A-33G | xi lanh 3 | cm3 3300	doc	NCC 3.3×41 (khớp 41, khác 0); NCC xl 3×51	
+cm3	5001	P PERKINS | 1103A-33TG1 | xi lanh 3 | cm3 3300	doc	NCC 3.3×47 (khớp 47, khác 0); NCC xl 3×54	
+cm3	5001	P PERKINS | 1103A-33TG2 | xi lanh 3 | cm3 3300	doc	NCC 3.3×42 (khớp 42, khác 0); NCC xl 3×49	
+cm3	5001	P PERKINS | 1104A-44TG2 | xi lanh 4 | cm3 4400	doc	NCC 4.4×40 4.41×1 (khớp 41, khác 0); NCC xl 4×52	
+cm3	5001	P PERKINS | 1104C-44TAG2 | xi lanh 4 | cm3 4400	doc	NCC 4.4×36 4.41×13 12.6×1 (khớp 45, khác 1); NCC xl 4×54	
+cm3	5001	P PERKINS | 1106A-70TG1 | xi lanh 6 | cm3 7010	doc	NCC 7.01×30 7×9 6.6×3 12.6×1 5.65×1 (khớp 38, khác 3); NCC xl 6×47	
+cm3	5001	P PERKINS | 1106A-70TAG2 | xi lanh 6 | cm3 7010	doc	NCC 7.01×34 7×7 6.6×2 (khớp 40, khác 2); NCC xl 6×53	
+cm3	5001	P PERKINS | 1106A-70TAG3 | xi lanh 6 | cm3 7010	doc	NCC 7.01×32 7×8 6.6×2 (khớp 38, khác 2); NCC xl 6×47	
+cm3	5001	P PERKINS | 1106A-70TAG4 | xi lanh 6 | cm3 7010	doc	NCC 7.01×31 7×9 9.7×2 (khớp 39, khác 2); NCC xl 6×49	
+cm3	5001	P PERKINS | 1206A-E70TTAG3 | xi lanh 6 | cm3 7010	doc	NCC 7.01×19 7×4 (khớp 23, khác 0); NCC xl 6×25	
+cm3	5001	P PERKINS | 1506A-E88TAG5 | xi lanh 6 | cm3 8800	doc	NCC 8.8×28 7.01×1 8.81×1 (khớp 29, khác 1); NCC xl 6×37	
+cm3	5001	P PERKINS | 2206A-E13TAG2 | xi lanh 6 | cm3 12500	doc	NCC 12.5×11 (khớp 11, khác 0); NCC xl 6×11	
+cm3	5001	P PERKINS | 2206A-E13TAG3 | xi lanh 6 | cm3 12500	doc	NCC 12.5×12 (khớp 12, khác 0); NCC xl 6×11	
+cm3	5001	P PERKINS | 2506A-E15TAG1 | xi lanh 6 | cm3 15000	bo	NCC 15.2×8 (khớp 0, khác 8); NCC xl 6×9	
+cm3	5001	P PERKINS | 2506A-E15TAG2 | xi lanh 6 | cm3 15000	bo	NCC 15.2×8 (khớp 0, khác 8); NCC xl 6×9	
+cm3	5001	P PERKINS | 2806A-E18TAG1A | xi lanh 6 | cm3 18100	doc	NCC 18.1×12 18.13×3 (khớp 14, khác 0); NCC xl 6×14	
+cm3	5001	P PERKINS | 2806A-E18TAG2 | xi lanh 6 | cm3 18130	doc	NCC 18.1×26 18.13×12 18×4 (khớp 41, khác 0); NCC xl 6×50	
+cm3	5001	P PERKINS | 4006-23TAG2A | xi lanh 6 | cm3 22900	doc	NCC 22.921×15 22.9×13 23×9 22.92×8 22.91×1 (khớp 40, khác 0); NCC xl 6×46	
+cm3	5001	P PERKINS | 4006-23TAG3A | xi lanh 6 | cm3 22900	doc	NCC 22.921×19 22.9×13 22.92×10 23×8 22.91×1 (khớp 44, khác 0); NCC xl 6×52	
+cm3	5001	P PERKINS | 4008-TAG2A | xi lanh 8 | cm3 30560	doc	NCC 30.561×17 30.6×7 30.56×6 30.5×5 30×1 31×1 (khớp 28, khác 5); NCC xl 8×39	
+cm3	5001	P PERKINS | 4008-30TAG3 | xi lanh 8 | cm3 30560	bo	NCC 30.561×16 30.5×6 30.6×2 30×1 30.56×1 (khớp 19, khác 7); NCC xl 8×32	
+cm3	5001	P PERKINS | 4012-46TWG2A | xi lanh 12 | cm3 45840	doc	NCC 45.842×20 45.8×16 45.84×8 46×4 45×1 45.482×1 (khớp 42, khác 1); NCC xl 12×47 12×2	
+cm3	5001	P PERKINS | 4012-46TAG2A | xi lanh 12 | cm3 45840	doc	NCC 45.842×23 45.8×15 45.84×8 46×4 (khớp 45, khác 0); NCC xl 12×49 12×2	
+cm3	5001	P PERKINS | 4012-46TAG3A | xi lanh 12 | cm3 45840	doc	NCC 45.842×24 45.8×13 45.84×10 46×4 (khớp 44, khác 0); NCC xl 12×47 12×2	
+cm3	5001	P PERKINS | 4016-61TRG2 | xi lanh 16 | cm3 61120	doc	NCC 61.123×7 61.1×4 61×1 (khớp 12, khác 0); NCC xl 16×14 16×1	
+cm3	5001	P PERKINS | 4016-61TRG3 | xi lanh 16 | cm3 61120	doc	NCC 61.123×25 61.1×10 61.12×6 61×3 61.2×2 (khớp 42, khác 1); NCC xl 16×46 16×2 12×1	
+cm3	5001	P PERKINS | 403A-15G2 | xi lanh 3 | cm3 1500	doc	NCC 1.496×20 1.5×6 1.49×4 1.131×1 2.2×1 (khớp 30, khác 2); NCC xl 3×38 4×1	
+cm3	5001	P PERKINS | 404A-22G1 | xi lanh 4 | cm3 2220	doc	NCC 2.216×22 2.2×9 2.22×1 (khớp 31, khác 0); NCC xl 4×37	
+cm3	5001	P PERKINS | 1206A-E70TAG3 | xi lanh 6 | cm3 8800	bo	không nguồn khác; NCC xl 	
+cm3	5001	I IVECO | R24MSFS01.31A01 | xi lanh 4 | cm3 2450	bo	NCC 2.4×1 (khớp 0, khác 1); NCC xl 4×1	
+cm3	5001	I IVECO | R24MSFS01.40A01 | xi lanh 4 | cm3 2400	bo	NCC 2.4×1 (khớp 1, khác 0); NCC xl 4×1	
+cm3	5001	I IVECO | NEF45AM2 | xi lanh 4 | cm3 4500	doc	tờ hãng 4.5 L, 4 xl [fpt-industrial n1001]; NCC xl 4×1	
+cm3	5001	I IVECO | R38MSNS01.55A02 | xi lanh 4 | cm3 3760	doc	NCC 3.76×2 (khớp 2, khác 0); NCC xl 4×2	
+cm3	5001	I IVECO | NEF45SM1A | xi lanh 4 | cm3 4500	doc	tờ hãng 4.5 L, 4 xl [fpt-industrial n1001]; NCC xl 4×1	
+cm3	5001	I IVECO | R38MSNS01.66A02 | xi lanh 4 | cm3 3760	doc	NCC 3.76×2 (khớp 2, khác 0); NCC xl 4×2	
+cm3	5001	I IVECO | NEF45SM3 | xi lanh 4 | cm3 4500	doc	tờ hãng 4.5 L, 4 xl [fpt-industrial n1001]; NCC xl 4×1	
+cm3	5001	I IVECO | NEF45TM3 | xi lanh 4 | cm3 4500	doc	tờ hãng 4.5 L, 4 xl [fpt-industrial n1001]; NCC xl 4×1	
+cm3	5001	I IVECO | NEF67TM4 | xi lanh 6 | cm3 6700	doc	tờ hãng 6.7 L, 6 xl [fpt-industrial n1001]; NCC xl 6×2	
+cm3	5001	I IVECO | NEF67TM7 | xi lanh 6 | cm3 6700	doc	tờ hãng 6.7 L, 6 xl [fpt-industrial n1001]; NCC xl 6×2	
+cm3	5001	I IVECO | NEF67TE8P | xi lanh 6 | cm3 6700	doc	tờ hãng 6.7 L, 6 xl [fpt-industrial n1001]; NCC xl 	
+cm3	5001	I IVECO | CURSOR87TE4 | xi lanh 6 | cm3 8700	doc	tờ hãng 8.7 L, 6 xl [fpt-industrial n1001]; NCC xl 6×3	
+cm3	5001	I IVECO | CURSOR13TE2A | xi lanh 6 | cm3 12900	doc	tờ hãng 12.9 L, 6 xl [fpt-industrial n1001]; NCC xl 6×2	
+cm3	5001	I IVECO | CURSOR13TE3A | xi lanh 6 | cm3 12900	doc	tờ hãng 12.9 L, 6 xl [fpt-industrial n1001]; NCC xl 6×2	
+cm3	5001	I IVECO | CURSOR13TE7W | xi lanh 6 | cm3 12900	doc	tờ hãng 12.9 L, 6 xl [fpt-industrial n1001]; NCC xl 6×1	
+cm3	5001	I IVECO | CURSOR16TE1W | xi lanh 6 | cm3 15900	doc	tờ hãng 15.9 L, 6 xl [fpt-industrial n1001]; NCC xl 6×2	
+cm3	5001	C CUMMINS | KTA38G14 | xi lanh 12 | cm3 37800	doc	NCC 37.8×2 (khớp 2, khác 0); NCC xl 12×2	
+cm3	5001	C CUMMINS | KTA50G3 | xi lanh 16 | cm3 50300	doc	tờ hãng 50.3 [cummins-engines]; NCC xl 16×50 12×6 16×2 10×1	
+cm3	5001	C CUMMINS | QSK23G3 | xi lanh 6 | cm3 23100	bo	NCC 23.1×4 23.15×3 23×1 23.2×1 (khớp 5, khác 3); NCC xl 6×9	
+cm3	5001	J JOHN DEERE | 3029DFU20 | xi lanh 3 | cm3 2900	doc	tờ hãng 2.9 L, 3 xl [john-deere-power n2001]; NCC xl 	
+cm3	5001	J JOHN DEERE | 3029TFU20 | xi lanh 3 | cm3 2900	doc	tờ hãng 2.9 L, 3 xl [john-deere-power n2001]; NCC xl 	
+cm3	5001	J JOHN DEERE | 3029HFU20 | xi lanh 4 | cm3 4500	bo	tờ hãng 2.9 L, 3 xl [john-deere-power n2001]; NCC xl 	
+cm3	5001	J JOHN DEERE | 4045TFU20 | xi lanh 4 | cm3 4500	doc	tờ hãng 4.5 L, 4 xl [john-deere-power n2001]; NCC xl 	
+cm3	5001	J JOHN DEERE | 4045HFU20 | xi lanh 4 | cm3 4500	doc	tờ hãng 4.5 L, 4 xl [john-deere-power n2001]; NCC xl 	
+cm3	5001	J JOHN DEERE | 6068HFU20 | xi lanh 6 | cm3 6800	doc	tờ hãng 6.8 L, 6 xl [john-deere-power n2001]; NCC xl 	
+cm3	5001	D DEUTZ | F2M2011 | xi lanh 2 | cm3 1600	bo	NCC 1.55×1 (khớp 0, khác 1); NCC xl 2×1	
+cm3	5001	D DEUTZ | F3M2011 | xi lanh 3 | cm3 2330	bo	NCC 2.33×1 (khớp 1, khác 0); NCC xl 3×1	
+cm3	5001	D DEUTZ | F4M2011 | xi lanh 4 | cm3 3108	bo	NCC 3.108×1 (khớp 1, khác 0); NCC xl 4×1	
+cm3	5001	D DEUTZ | BF4M2011 | xi lanh 4 | cm3 3108	bo	NCC 3.108×1 (khớp 1, khác 0); NCC xl 4×1	
+cm3	5001	D DEUTZ | BF4M2011C | xi lanh 4 | cm3 3108	bo	NCC 3.108×1 (khớp 1, khác 0); NCC xl 4×1	
+cm3	5001	D DEUTZ | BF4M2012C | xi lanh 4 | cm3 4040	doc	NCC 4.03×2 4.04×2 4.038×1 (khớp 3, khác 1); NCC xl 4×13	
+cm3	5001	D DEUTZ | BF4M1013EC | xi lanh 4 | cm3 4764	doc	NCC 4.764×3 4.76×1 (khớp 4, khác 0); NCC xl 4×13	
+cm3	5001	D DEUTZ | BF4M1013FC | xi lanh 4 | cm3 4764	doc	NCC 4.76×7 4.764×4 7.15×2 (khớp 11, khác 0); NCC xl 4×20	
+cm3	5001	D DEUTZ | BF6M1013EC | xi lanh 6 | cm3 7150	doc	NCC 7.146×3 7.15×2 (khớp 5, khác 0); NCC xl 6×14	
+cm3	5001	D DEUTZ | TCD2013L064V | xi lanh 6 | cm3 7150	bo	NCC 7.146×1 (khớp 1, khác 0); NCC xl 6×1	
+cm3	5001	V VOLVO | TAD841GE | xi lanh 6 | cm3 7150	bo	NCC 7.7×6 (khớp 0, khác 6); NCC xl 6×7	
+cm3	5001	V VOLVO | TAD842GE | xi lanh 6 | cm3 12780	bo	NCC 7.7×6 (khớp 0, khác 6); NCC xl 6×5	
+cm3	5001	V VOLVO | TAD843GE | xi lanh 6 | cm3 12780	bo	NCC 7.7×5 (khớp 0, khác 5); NCC xl 6×7	
+cm3	5001	V VOLVO | TAD1342GE-B | xi lanh 6 | cm3 12780	doc	NCC 12.78×6 12.1×1 (khớp 6, khác 1); NCC xl 6×9	
+cm3	5001	V VOLVO | TAD1343GE-B | xi lanh 6 | cm3 12780	doc	NCC 12.78×6 12.3×1 (khớp 6, khác 1); NCC xl 6×9	
+cm3	5001	V VOLVO | TAD1344GE-B | xi lanh 6 | cm3 12780	doc	NCC 12.78×6 12.1×1 (khớp 6, khác 1); NCC xl 6×9	
+cm3	5001	V VOLVO | TAD1345GE-B | xi lanh 6 | cm3 12780	doc	NCC 12.78×6 (khớp 6, khác 0); NCC xl 6×9	
+cm3	5001	V VOLVO | TAD1346GE | xi lanh 6 | cm3 16120	bo	NCC 12.78×5 (khớp 0, khác 5); NCC xl 6×4	
+cm3	5001	V VOLVO | TAD1642GE-B | xi lanh 6 | cm3 16120	doc	NCC 16.12×5 (khớp 5, khác 0); NCC xl 6×7	
+cm3	5001	V VOLVO | TWD1644GE | xi lanh 6 | cm3 16120	doc	NCC 16.12×8 (khớp 8, khác 0); NCC xl 6×7	
+cm3	5001	V VOLVO | TWD1645GE | xi lanh 6 | cm3 16120	doc	NCC 16.12×11 (khớp 11, khác 0); NCC xl 6×14	
+cm3	5001	V VOLVO | TWD1744GE | xi lanh 6 | cm3 17260	doc	NCC 17.26×5 (khớp 5, khác 0); NCC xl 6×3	
+cm3	5001	Y YANMAR | 3TNV88-BGMF | xi lanh 3 | cm3 1640	bo	không nguồn khác; NCC xl 	
+cm3	5001	Y YANMAR | 4TNV88-BGMF | xi lanh 4 | cm3 2190	bo	không nguồn khác; NCC xl 	
+cm3	5001	Y YANMAR | 4TNV98-GECS | xi lanh 4 | cm3 3320	bo	không nguồn khác; NCC xl 	
+cm3	5001	Y YANMAR | 4TNV98T-GECS | xi lanh 4 | cm3 3320	bo	không nguồn khác; NCC xl 	
+cm3	5001	K KOHLER | KDI1903M | xi lanh 3 | cm3 1649	bo	NCC 1.861×2 (khớp 0, khác 2); NCC xl 3×3	
+cm3	5001	K KOHLER | KDI2504M | xi lanh 3 | cm3 1861	bo	NCC 2.482×2 (khớp 0, khác 2); NCC xl 4×3	
+cm3	5001	K KOHLER | KDI2504TM-30 | xi lanh 4 | cm3 2480	bo	không nguồn khác; NCC xl 	
+cm3	5001	K KOHLER | KDI2504TM-40 | xi lanh 4 | cm3 2480	bo	NCC 2.482×1 (khớp 1, khác 0); NCC xl 4×2	
+cm3	5001	K KOHLER | KDI3404TM | xi lanh 4 | cm3 3359	bo	NCC 3.4×1 (khớp 0, khác 1); NCC xl 4×2	
+cm3	5001	K KOHLER | KDI1903M | xi lanh 3 | cm3 1860	doc	NCC 1.861×2 (khớp 2, khác 0); NCC xl 3×3	
+cm3	5001	K KOHLER | KDI2504M | xi lanh 4 | cm3 2480	doc	NCC 2.482×2 (khớp 2, khác 0); NCC xl 4×3	
+cm3	5001	B BAUDOUIN | 4M06G4D0/S | xi lanh 4 | cm3 2300	doc	tờ hãng 2.3 [baudouin]; tờ hãng xl 4 [baudouin]; NCC xl 4×2	
+cm3	5001	B BAUDOUIN | 4M06G8D0/S | xi lanh 4 | cm3 2300	doc	tờ hãng 2.3 [baudouin]; tờ hãng xl 4 [baudouin]; NCC xl 4×2	
+cm3	5001	B BAUDOUIN | 4M06G10D0/S | xi lanh 4 | cm3 2300	doc	tờ hãng 2.3 [baudouin]; tờ hãng xl 4 [baudouin]; NCC xl 4×2	
+cm3	5001	B BAUDOUIN | 4M10G4D0/S | xi lanh 4 | cm3 4090	doc	tờ hãng 4.1 [baudouin]; tờ hãng xl 4 [baudouin]; NCC xl 4×2	
+cm3	5001	B BAUDOUIN | 4M10G110/5 | xi lanh 4 | cm3 4090	doc	tờ hãng 4.087 [weichai-power]; NCC xl 4×12	
+cm3	5001	B BAUDOUIN | 6M11G2D0/S | xi lanh 6 | cm3 6750	doc	tờ hãng 6.75 [baudouin]; tờ hãng xl 6 [baudouin]; NCC xl 6×2	
+cm3	5001	B BAUDOUIN | 6M11G4D0/S | xi lanh 6 | cm3 6750	doc	tờ hãng 6.75 [baudouin]; tờ hãng xl 6 [baudouin]; NCC xl 6×2	
+cm3	5001	B BAUDOUIN | 6M16G220/5 | xi lanh 6 | cm3 9730	doc	tờ hãng 9.7 [baudouin]; tờ hãng xl 6 [baudouin]; NCC xl 6×13	
+cm3	5001	B BAUDOUIN | 6M16G250/5 | xi lanh 6 | cm3 9730	doc	NCC 9.726×4 9.73×1 (khớp 5, khác 0); NCC xl 6×11	
+cm3	5001	B BAUDOUIN | 6M16G275/5 | xi lanh 6 | cm3 9000	bo	NCC 9.726×6 9.72×1 9.73×1 (khớp 0, khác 8); NCC xl 6×14	
+cm3	5001	B BAUDOUIN | 6M16G350/5 | xi lanh 6 | cm3 9000	bo	tờ hãng 9.7 [baudouin]; tờ hãng xl 6 [baudouin]; NCC xl 6×15	
+cm3	5001	B BAUDOUIN | 6M21G440/5 | xi lanh 6 | cm3 1254	bo	tờ hãng 12.54 [baudouin]; tờ hãng xl 6 [baudouin]; NCC xl 6×14	
+cm3	5001	B BAUDOUIN | 6M21G500/5 | xi lanh 6 | cm3 1254	bo	NCC 12.54×8 (khớp 0, khác 8); NCC xl 6×13	
+cm3	5001	B BAUDOUIN | 6M21G550/5 | xi lanh 6 | cm3 1590	bo	NCC 12.54×9 (khớp 0, khác 9); NCC xl 6×14	
+cm3	5001	B BAUDOUIN | 6M33G660/5 | xi lanh 6 | cm3 1960	bo	NCC 19.6×6 (khớp 0, khác 6); NCC xl 6×11	
+cm3	5001	B BAUDOUIN | 6M33G715/5 | xi lanh 6 | cm3 1960	bo	tờ hãng 19.6 [baudouin]; tờ hãng xl 6 [baudouin]; NCC xl 6×15	
+cm3	5001	B BAUDOUIN | 6M33G825/5 | xi lanh 6 | cm3 1960	bo	tờ hãng 19.6 [baudouin]; tờ hãng xl 6 [baudouin]; NCC xl 6×11 8×1	
+cm3	5001	B BAUDOUIN | 12M26G900/5 | xi lanh 12 | cm3 3180	bo	tờ hãng 31.8 [baudouin]; tờ hãng xl 12 [baudouin]; NCC xl 12×10	
+cm3	5001	B BAUDOUIN | 12M26G1100/5 | xi lanh 12 | cm3 3180	bo	NCC 31.8×6 (khớp 0, khác 6); NCC xl 12×12	
+cm3	5001	B BAUDOUIN | 12M33G1250/5 | xi lanh 12 | cm3 3920	bo	tờ hãng 39.2 [baudouin]; tờ hãng xl 12 [baudouin]; NCC xl 12×16	
+cm3	5001	B BAUDOUIN | 12M33G1400/5 | xi lanh 12 | cm3 3920	bo	NCC 39.2×8 (khớp 0, khác 8); NCC xl 12×14	
+cm3	5001	B BAUDOUIN | 12M33G1650/5 | xi lanh 12 | cm3 3920	bo	tờ hãng 39.2 [baudouin]; tờ hãng xl 12 [baudouin]; NCC xl 12×15 16×1	
+cm3	5001	B BAUDOUIN | 16M33G1900/5 | xi lanh 16 | cm3 5230	bo	tờ hãng 52.3 [baudouin]; tờ hãng xl 16 [baudouin]; NCC xl 16×13	
+cm3	5001	B BAUDOUIN | 20M33G2250/5 | xi lanh 20 | cm3 6540	bo	tờ hãng 65.4 [baudouin,weichai-power]; tờ hãng xl 20 [baudouin]; NCC xl 20×7 16×1	
+cm3	5001	B BAUDOUIN | 12M55G2750/5 | xi lanh 12 | cm3 6565	bo	tờ hãng 65.6 [baudouin]; tờ hãng xl 12 [baudouin]; NCC xl 12×11	
+cm3	5001	B BAUDOUIN | 4M10G4D0/S | xi lanh 6 | cm3 6750	bo	tờ hãng 4.1 [baudouin]; tờ hãng xl 4 [baudouin]; NCC xl 4×2	
+cm3	5001	DS DOOSAN | DP222CC | xi lanh 12 | cm3 21927	doc	NCC 21.927×6 21.9×4 (khớp 9, khác 0); NCC xl 12×10	
+cm3	5001	DS DOOSAN | DP086CE | xi lanh 6 | cm3 11051	bo	tờ hãng 7.5 [hd-hyundai-infracore]; NCC xl 6×3	
+cm3	5001	DS DOOSAN | DP158LC | xi lanh 8 | cm3 14618	doc	NCC 14.618×10 14.6×6 14.62×1 (khớp 14, khác 0); NCC xl 8×17	
+cm3	5001	DS DOOSAN | DP158LD | xi lanh 8 | cm3 14618	doc	NCC 14.618×13 14.6×7 14.62×1 (khớp 17, khác 0); NCC xl 8×19	
+cm3	5001	DS DOOSAN | DP180LB | xi lanh 10 | cm3 18273	doc	NCC 18.273×10 18.3×4 18.237×2 18.27×1 (khớp 13, khác 2); NCC xl 10×17	
+cm3	5001	DS DOOSAN | DP222LC | xi lanh 12 | cm3 21927	doc	NCC 21.927×12 21.9×7 (khớp 17, khác 0); NCC xl 12×19	
+cm3	5001	P PERKINS | 403D-11G | xi lanh 3 | cm3 1130	bo	NCC 1.131×16 1.1×8 1.13×2 1.496×1 (khớp 18, khác 8); NCC xl 3×32	
+cm3	5001	P PERKINS | 403D-15G | xi lanh 3 | cm3 1490	bo	NCC 1.496×16 1.5×9 1.49×2 2.2×1 (khớp 11, khác 14); NCC xl 3×33	
+cm3	5001	P PERKINS | 404D-22G | xi lanh 4 | cm3 2210	bo	NCC 2.216×19 2.2×12 (khớp 12, khác 18); NCC xl 4×38	
+cm3	5001	P PERKINS | 1106D-E70TAG3 | xi lanh 6 | cm3 7010	doc	NCC 7.01×6 7×2 (khớp 8, khác 0); NCC xl 6×14	
+cm3	5001	I IVECO | NEF45SM1F | xi lanh 4 | cm3 4500	doc	tờ hãng 4.5 L, 4 xl [fpt-industrial n1001]; NCC xl 4×1	
+cm3	5001	I IVECO | NEF45TE1P | xi lanh 4 | cm3 4500	doc	tờ hãng 4.5 L, 4 xl [fpt-industrial n1001]; NCC xl 	
+cm3	5001	I IVECO | NEF45TE2P | xi lanh 4 | cm3 4500	doc	tờ hãng 4.5 L, 4 xl [fpt-industrial n1001]; NCC xl 	
+cm3	5001	I IVECO | NEF67TE1PV | xi lanh 6 | cm3 6700	doc	tờ hãng 6.7 L, 6 xl [fpt-industrial n1001]; NCC xl 	
+cm3	5001	I IVECO | NEF67TE3PV | xi lanh 6 | cm3 6700	doc	tờ hãng 6.7 L, 6 xl [fpt-industrial n1001]; NCC xl 	
+cm3	5001	I IVECO | CURSOR87TE1PV | xi lanh 6 | cm3 8700	doc	tờ hãng 8.7 L, 6 xl [fpt-industrial n1001]; NCC xl 	
+cm3	5001	I IVECO | CURSOR13TE2F | xi lanh 6 | cm3 1288	bo	tờ hãng 12.9 L, 6 xl [fpt-industrial n1001]; NCC xl 6×1	
+cm3	5001	Y YANMAR | 4TNV88-BIECS | xi lanh 4 | cm3 2190	bo	không nguồn khác; NCC xl 	
+cm3	5001	Y YANMAR | 4TNV98-IGECS | xi lanh 4 | cm3 3320	bo	không nguồn khác; NCC xl 	
+cm3	5002	P PERKINS | 403A-15G1 | xi lanh 3 | cm3 1496	doc	NCC 1.496×17 1.5×7 1.131×1 1.49×1 2.2×1 (khớp 24, khác 3); NCC xl 3×31 4×1	
+cm3	5002	P PERKINS | 403A-15G2 | xi lanh 3 | cm3 1496	doc	NCC 1.496×20 1.5×6 1.49×4 1.131×1 2.2×1 (khớp 26, khác 6); NCC xl 3×38 4×1	
+cm3	5002	P PERKINS | 404A-22G1 | xi lanh 4 | cm3 2210	bo	NCC 2.216×22 2.2×9 2.22×1 (khớp 9, khác 22); NCC xl 4×37	
+cm3	5002	P PERKINS | 1103A-33G | xi lanh 3 | cm3 3300	doc	NCC 3.3×41 (khớp 41, khác 0); NCC xl 3×51	
+cm3	5002	P PERKINS | 1103A-33TG1 | xi lanh 3 | cm3 3300	doc	NCC 3.3×47 (khớp 47, khác 0); NCC xl 3×54	
+cm3	5002	P PERKINS | 1103A-33TG2 | xi lanh 3 | cm3 3300	doc	NCC 3.3×42 (khớp 42, khác 0); NCC xl 3×49	
+cm3	5002	P PERKINS | 1104A-44TG2 | xi lanh 4 | cm3 4400	doc	NCC 4.4×40 4.41×1 (khớp 41, khác 0); NCC xl 4×52	
+cm3	5002	P PERKINS | 1104C-44TAG2 | xi lanh 4 | cm3 4400	doc	NCC 4.4×36 4.41×13 12.6×1 (khớp 45, khác 1); NCC xl 4×54	
+cm3	5002	P PERKINS | 1106A-70TG1 | xi lanh 6 | cm3 7010	doc	NCC 7.01×30 7×9 6.6×3 12.6×1 5.65×1 (khớp 38, khác 3); NCC xl 6×47	
+cm3	5002	P PERKINS | 1106A-70TAG2 | xi lanh 6 | cm3 7010	doc	NCC 7.01×34 7×7 6.6×2 (khớp 40, khác 2); NCC xl 6×53	
+cm3	5002	P PERKINS | 1106A-70TAG3 | xi lanh 6 | cm3 7010	doc	NCC 7.01×32 7×8 6.6×2 (khớp 38, khác 2); NCC xl 6×47	
+cm3	5002	P PERKINS | 1206A-E70TTAG3 | xi lanh 6 | cm3 7010	doc	NCC 7.01×19 7×4 (khớp 23, khác 0); NCC xl 6×25	
+cm3	5002	P PERKINS | 1506A-E88TAG5 | xi lanh 6 | cm3 8800	doc	NCC 8.8×28 7.01×1 8.81×1 (khớp 29, khác 1); NCC xl 6×37	
+cm3	5002	P PERKINS | 2206A-E13TAG2 | xi lanh 6 | cm3 12500	doc	NCC 12.5×11 (khớp 11, khác 0); NCC xl 6×11	
+cm3	5002	P PERKINS | 2206D-E13TAG3 | xi lanh 6 | cm3 12500	doc	NCC 12.5×10 (khớp 10, khác 0); NCC xl 6×9	
+cm3	5002	P PERKINS | 2506A-E15TAG1 | xi lanh 6 | cm3 15200	doc	NCC 15.2×8 (khớp 8, khác 0); NCC xl 6×9	
+cm3	5002	P PERKINS | 2506C-E15TAG3 | xi lanh 6 | cm3 15200	doc	NCC 15.2×9 (khớp 9, khác 0); NCC xl 6×10	
+cm3	5002	P PERKINS | 2506C-E15TAG4 | xi lanh 6 | cm3 12900	bo	NCC 15.2×6 (khớp 0, khác 6); NCC xl 6×7	
+cm3	5002	P PERKINS | 4006-23TAG2A | xi lanh 6 | cm3 22920	doc	NCC 22.921×15 22.9×13 23×9 22.92×8 22.91×1 (khớp 40, khác 0); NCC xl 6×46	
+cm3	5002	P PERKINS | 4006-23TAG3A | xi lanh 6 | cm3 22920	doc	NCC 22.921×19 22.9×13 22.92×10 23×8 22.91×1 (khớp 44, khác 0); NCC xl 6×52	
+cm3	5002	P PERKINS | 4008-TAG2 | xi lanh 8 | cm3 30560	doc	NCC 30.561×6 30.6×4 30.5×3 30.56×3 30×1 (khớp 13, khác 4); NCC xl 8×22	
+cm3	5002	P PERKINS | 4012-46TWG2A | xi lanh 12 | cm3 45480	bo	NCC 45.842×20 45.8×16 45.84×8 46×4 45×1 45.482×1 (khớp 1, khác 42); NCC xl 12×47 12×2	
+cm3	5002	P PERKINS | 4012-46TAG2A | xi lanh 12 | cm3 45480	bo	NCC 45.842×23 45.8×15 45.84×8 46×4 (khớp 0, khác 45); NCC xl 12×49 12×2	
+cm3	5002	P PERKINS | 2506C-E15TAG4 | xi lanh 6 | cm3 15200	doc	NCC 15.2×6 (khớp 6, khác 0); NCC xl 6×7	
+cm3	5002	P PERKINS | 4012-46TWG2A | xi lanh 12 | cm3 45840	doc	NCC 45.842×20 45.8×16 45.84×8 46×4 45×1 45.482×1 (khớp 42, khác 1); NCC xl 12×47 12×2	
+cm3	5002	P PERKINS | 4012-46TAG2A | xi lanh 12 | cm3 45840	doc	NCC 45.842×23 45.8×15 45.84×8 46×4 (khớp 45, khác 0); NCC xl 12×49 12×2	
+cm3	5002	I IVECO | S8000 AM1 | xi lanh 4 | cm3 3200	bo	tờ hãng 2.9 L, 3 xl [fpt-industrial n1001]; NCC xl 	
+cm3	5002	I IVECO | NEF45AM1A | xi lanh 4 | cm3 3200	bo	tờ hãng 4.5 L, 4 xl [fpt-industrial n1001]; NCC xl 4×1	
+cm3	5002	I IVECO | NEF45SM1A | xi lanh 4 | cm3 4500	doc	tờ hãng 4.5 L, 4 xl [fpt-industrial n1001]; NCC xl 4×1	
+cm3	5002	I IVECO | NEF45SM3 | xi lanh 4 | cm3 4500	doc	tờ hãng 4.5 L, 4 xl [fpt-industrial n1001]; NCC xl 4×1	
+cm3	5002	I IVECO | NEF45TM2A | xi lanh 4 | cm3 4500	doc	tờ hãng 4.5 L, 4 xl [fpt-industrial n1001]; NCC xl 4×2	
+cm3	5002	I IVECO | NEF45TM3 | xi lanh 4 | cm3 4500	doc	tờ hãng 4.5 L, 4 xl [fpt-industrial n1001]; NCC xl 4×1	
+cm3	5002	I IVECO | NEF67SM1 | xi lanh 6 | cm3 6700	doc	tờ hãng 6.7 L, 6 xl [fpt-industrial n1001]; NCC xl 6×1	
+cm3	5002	I IVECO | NEF67TM4 | xi lanh 6 | cm3 6700	doc	tờ hãng 6.7 L, 6 xl [fpt-industrial n1001]; NCC xl 6×2	
+cm3	5002	I IVECO | NEF67TM7 | xi lanh 6 | cm3 6700	doc	tờ hãng 6.7 L, 6 xl [fpt-industrial n1001]; NCC xl 6×2	
+cm3	5002	I IVECO | NEF67TE8P | xi lanh 6 | cm3 6700	doc	tờ hãng 6.7 L, 6 xl [fpt-industrial n1001]; NCC xl 	
+cm3	5002	I IVECO | CURSOR87TE4 | xi lanh 6 | cm3 8700	doc	tờ hãng 8.7 L, 6 xl [fpt-industrial n1001]; NCC xl 6×3	
+cm3	5002	I IVECO | CURSOR13TE2A | xi lanh 6 | cm3 12900	doc	tờ hãng 12.9 L, 6 xl [fpt-industrial n1001]; NCC xl 6×2	
+cm3	5002	I IVECO | CURSOR13TE3A | xi lanh 6 | cm3 12900	doc	tờ hãng 12.9 L, 6 xl [fpt-industrial n1001]; NCC xl 6×2	
+cm3	5002	I IVECO | CURSOR16TE1W | xi lanh 6 | cm3 15900	doc	tờ hãng 15.9 L, 6 xl [fpt-industrial n1001]; NCC xl 6×2	
+cm3	5002	I IVECO | NEF45TM2A | xi lanh 4 | cm3 4400	bo	tờ hãng 4.5 L, 4 xl [fpt-industrial n1001]; NCC xl 4×2	
+cm3	5002	I IVECO | NEF67TE8P | xi lanh 6 | cm3 8700	bo	tờ hãng 6.7 L, 6 xl [fpt-industrial n1001]; NCC xl 	
+cm3	5002	C CUMMINS | QSK23G3 | xi lanh 6 | cm3 23100	bo	NCC 23.1×4 23.15×3 23×1 23.2×1 (khớp 5, khác 3); NCC xl 6×9	
+cm3	5002	C CUMMINS | KTA50G3 | xi lanh 16 | cm3 50000	doc	tờ hãng 50.3 [cummins-engines]; NCC xl 16×50 12×6 16×2 10×1	
+cm3	5002	C CUMMINS | KTA38G14 | xi lanh 12 | cm3 37800	doc	NCC 37.8×2 (khớp 2, khác 0); NCC xl 12×2	
+cm3	5002	J JOHN DEERE | 3029DFU20 | xi lanh 3 | cm3 2900	doc	tờ hãng 2.9 L, 3 xl [john-deere-power n2001]; NCC xl 	
+cm3	5002	J JOHN DEERE | 3029TFU20 | xi lanh 3 | cm3 2900	doc	tờ hãng 2.9 L, 3 xl [john-deere-power n2001]; NCC xl 	
+cm3	5002	J JOHN DEERE | 3029HFU20 | xi lanh 3 | cm3 2900	doc	tờ hãng 2.9 L, 3 xl [john-deere-power n2001]; NCC xl 	
+cm3	5002	J JOHN DEERE | 4045TFU20 | xi lanh 4 | cm3 4500	doc	tờ hãng 4.5 L, 4 xl [john-deere-power n2001]; NCC xl 	
+cm3	5002	J JOHN DEERE | 4045HFU20 | xi lanh 4 | cm3 4500	doc	tờ hãng 4.5 L, 4 xl [john-deere-power n2001]; NCC xl 	
+cm3	5002	J JOHN DEERE | 4045HFU20 | xi lanh 6 | cm3 6800	bo	tờ hãng 4.5 L, 4 xl [john-deere-power n2001]; NCC xl 	
+cm3	5002	J JOHN DEERE | 6068HFU20 | xi lanh 6 | cm3 6800	doc	tờ hãng 6.8 L, 6 xl [john-deere-power n2001]; NCC xl 	
+cm3	5002	D DEUTZ | F3M2011 | xi lanh 3 | cm3 2330	bo	NCC 2.33×1 (khớp 1, khác 0); NCC xl 3×1	
+cm3	5002	D DEUTZ | F4M2011 | xi lanh 4 | cm3 3110	bo	NCC 3.108×1 (khớp 1, khác 0); NCC xl 4×1	
+cm3	5002	D DEUTZ | BF4M2011 | xi lanh 4 | cm3 3110	bo	NCC 3.108×1 (khớp 1, khác 0); NCC xl 4×1	
+cm3	5002	D DEUTZ | BF4M2011C | xi lanh 4 | cm3 3110	bo	NCC 3.108×1 (khớp 1, khác 0); NCC xl 4×1	
+cm3	5002	D DEUTZ | BF4M2012C | xi lanh 4 | cm3 4040	doc	NCC 4.03×2 4.04×2 4.038×1 (khớp 3, khác 1); NCC xl 4×13	
+cm3	5002	D DEUTZ | BF4M1013EC | xi lanh 4 | cm3 4760	doc	NCC 4.764×3 4.76×1 (khớp 4, khác 0); NCC xl 4×13	
+cm3	5002	D DEUTZ | BF4M1013FC | xi lanh 4 | cm3 4760	doc	NCC 4.76×7 4.764×4 7.15×2 (khớp 11, khác 0); NCC xl 4×20	
+cm3	5002	V VOLVO | TAD841GE | xi lanh 6 | cm3 7150	bo	NCC 7.7×6 (khớp 0, khác 6); NCC xl 6×7	
+cm3	5002	V VOLVO | TAD843GE | xi lanh 6 | cm3 7150	bo	NCC 7.7×5 (khớp 0, khác 5); NCC xl 6×7	
+cm3	5002	V VOLVO | TAD1342GE | xi lanh 6 | cm3 12780	doc	NCC 12.78×7 (khớp 7, khác 0); NCC xl 6×14	
+cm3	5002	V VOLVO | TAD1344GE | xi lanh 6 | cm3 12780	doc	NCC 12.78×9 12.13×4 (khớp 9, khác 3); NCC xl 6×16	
+cm3	5002	V VOLVO | TAD1641GE | xi lanh 6 | cm3 16120	doc	NCC 16.12×14 (khớp 14, khác 0); NCC xl 6×18	
+cm3	5002	V VOLVO | TAD1642GE | xi lanh 6 | cm3 16120	doc	NCC 16.12×14 (khớp 14, khác 0); NCC xl 6×18	
+cm3	5002	V VOLVO | TWD1645GE | xi lanh 6 | cm3 16120	doc	NCC 16.12×11 (khớp 11, khác 0); NCC xl 6×14	
+cm3	5002	Y YANMAR | 3TNV88-GMG | xi lanh 3 | cm3 1642	bo	không nguồn khác; NCC xl 	
+cm3	5002	Y YANMAR | 4TNV88-GMG | xi lanh 4 | cm3 2190	bo	không nguồn khác; NCC xl 	
+cm3	5002	Y YANMAR | 4TNV98-GECS | xi lanh 4 | cm3 3319	bo	không nguồn khác; NCC xl 	
+cm3	5002	Y YANMAR | 4TNV98T-GECS | xi lanh 4 | cm3 3319	bo	không nguồn khác; NCC xl 	
+cm3	5002	K KOHLER | KDW1404 | xi lanh 4 | cm3 1370	doc	NCC 1.372×2 (khớp 2, khác 0); NCC xl 4×3	
+cm3	5002	K KOHLER | KDI1903M | xi lanh 3 | cm3 1860	doc	NCC 1.861×2 (khớp 2, khác 0); NCC xl 3×3	
+cm3	5002	K KOHLER | KDI2504M | xi lanh 4 | cm3 2480	doc	NCC 2.482×2 (khớp 2, khác 0); NCC xl 4×3	
+cm3	5002	K KOHLER | KDI2504TM | xi lanh 4 | cm3 2480	doc	NCC 2.482×2 (khớp 2, khác 0); NCC xl 4×2	
+cm3	5002	K KOHLER | KDI2504TCR | xi lanh 4 | cm3 2480	bo	NCC 2.48×1 (khớp 1, khác 0); NCC xl 4×1	
+xi-lanh	5001	dropspec cyl	bo-o	john-deere-power 2001 "M 2.9L 3 cyl. 3029HFG20 3029HFU20"	| ALPHA G60JO | 65 | 59 | 3029HFU20 | 1500 | 4 | 4500 | 801
+xi-lanh	5001	dropspec cyl	bo-o	john-deere-power 2001	| KING G60JS | 65 | 59 | 3029HFU20 | 1500 | 4 | 4500 | 1390
+xi-lanh	5002	dropspec cyl	bo-o	john-deere-power 2001 "M 4.5L 4cyl. 4045HFG20 4045HFU20"	| GAMMA GU148JO | 107 | 134 | 118 | 148 | 4045HFU20 | 6 | 6800 | 1382
+xi-lanh	5002	dropspec cyl	bo-o	john-deere-power 2001	| QUEEN GU148JS | 107 | 134 | 118 | 148 | 4045HFU20 | 6 | 6800 | 1821
+xi-lanh	5001	dropspec cyl	bo-o	rehlko 1001 "| Cylinders | n. | 3 | 4" / "| Displacement | cm 3 | 1861 | 2482" (KDI 1903 M | KDI 2504 M)	| DUPLEX G26KO-E3 | 28 | 25 | KDI2504M | 1500 | 3 | 1861 | 550
+xi-lanh	5001	dropspec cyl	bo-o	baudouin 1008 "| N° of Cylinders | 4"; dòng in 150 / 140 kVA, tờ 4M10G4D0/S tối đa 88 kVA ESP	| PYREX G141BS | 150 | 140 | 4M10G4D0/S | 1500 | 6 | 6750 | 2190
+bang-cu-thay	2031	bảng Tìm NCC cũ, bản catalogue chứa trọn (cùng tổ máy + động cơ + tần số, mọi số cũ giống)	xoa	oldcov	
+bang-cu-thay	2032	bảng Tìm NCC cũ, bản catalogue chứa trọn (cùng tổ máy + động cơ + tần số, mọi số cũ giống)	xoa	oldcov	
+bang-cu-thay	2120	bảng Tìm NCC cũ, bản catalogue chứa trọn (cùng tổ máy + động cơ + tần số, mọi số cũ giống)	xoa	oldcov	
+bang-cu-thay	2121	bảng Tìm NCC cũ, bản catalogue chứa trọn (cùng tổ máy + động cơ + tần số, mọi số cũ giống)	xoa	oldcov	
+bang-cu-thay	2122	bảng Tìm NCC cũ, bản catalogue chứa trọn (cùng tổ máy + động cơ + tần số, mọi số cũ giống)	xoa	oldcov	
+bang-cu-thay	2123	bảng Tìm NCC cũ, bản catalogue chứa trọn (cùng tổ máy + động cơ + tần số, mọi số cũ giống)	xoa	oldcov	
+bang-cu-thay	2126	bảng Tìm NCC cũ, bản catalogue chứa trọn (cùng tổ máy + động cơ + tần số, mọi số cũ giống)	xoa	oldcov	
+bang-cu-thay	2135	bảng Tìm NCC cũ, bản catalogue chứa trọn (cùng tổ máy + động cơ + tần số, mọi số cũ giống)	xoa	oldcov	
+bang-cu-thay	2026	bảng Tìm NCC cũ không ra bản ghi; productLines trỏ (prime = PRP của dòng catalogue chấm nghìn), trỏ lại n5001	xoa	gmrm	
+bang-cu-thay	2027	bảng Tìm NCC cũ không ra bản ghi; productLines trỏ (prime = PRP của dòng catalogue chấm nghìn), trỏ lại n5001	xoa	gmrm	
+bang-cu-thay	2028	bảng Tìm NCC cũ không ra bản ghi; productLines trỏ (prime = PRP của dòng catalogue chấm nghìn), trỏ lại n5001	xoa	gmrm	
+bang-cu-thay	2029	bảng Tìm NCC cũ không ra bản ghi; productLines trỏ (prime = PRP của dòng catalogue chấm nghìn), trỏ lại n5001	xoa	gmrm	
+bang-cu-thay	2030	bảng Tìm NCC cũ không ra bản ghi; productLines trỏ (prime = PRP của dòng catalogue chấm nghìn), trỏ lại n5001	xoa	gmrm	
+bang-cu-thay	2053	bảng Tìm NCC cũ không ra bản ghi; productLines trỏ (prime = PRP của dòng catalogue chấm nghìn), trỏ lại n5001	xoa	gmrm	
+bang-cu-thay	2054	bảng Tìm NCC cũ không ra bản ghi; productLines trỏ (prime = PRP của dòng catalogue chấm nghìn), trỏ lại n5001	xoa	gmrm	
+bang-cu-thay	2124	bảng Tìm NCC cũ không ra bản ghi; productLines trỏ (prime = PRP của dòng catalogue chấm nghìn), trỏ lại n5001	xoa	gmrm	
+bang-cu-thay	2125	bảng Tìm NCC cũ không ra bản ghi; productLines trỏ (prime = PRP của dòng catalogue chấm nghìn), trỏ lại n5001	xoa	gmrm	
+bang-cu-giu	2052	GENMAC ZEUS G800CO - Cummins QSK23G3 - 810 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 14 ô / không đúng dạng cột (cần 5)	| ZEUS G800CO | 860 | 810 | QSK23G3 | 1500 diesel | 6 | 23100 | 400 | 3 | QTVA-7320 | 4500 | 2200 | 2400 | 6710
+bang-cu-giu	2062	GENMAC GAMMA G180JO - John Deere 6068HFU20 - 182 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng sau 10 ô / không đúng dạng cột (cần 10)	| GAMMA G180JO | 200 | 182 | 6068HFU20 | 1500 ⏎ | diesel | 6 | 6800 | 270 | 8,6 | QT2A-G4500 | 2388 | 1020 | 1700 | 1600
+bang-cu-giu	2068	GENMAC ALPHA G60DO - Deutz BF4M2011C - 62 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng sau 10 ô / không đúng dạng cột (cần 10)	| ALPHA G60DO | 65 | 62 | BF4M2011C | 1500 ⏎ | diesel | 4 | 3108 | 115 | 11,5 | QFIA-G4500 | 1680 | 723 | 1360 | 750
+bang-cu-giu	2074	GENMAC EXPERT G250VO - Volvo TAD841GE - 250 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 6 ô / không đúng dạng cột (cần 5)	| EXPERT | G250VO | 275 | 250 | TAD841GE | 1500 ⏎ | diesel | 6 | 7150 | 900 | 21 | QTVA-7320 | 3000 | 1300 | 1950 | 2640
+bang-cu-giu	2075	GENMAC EXPERT G300VO - Volvo TAD842GE - 303 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 6 ô / không đúng dạng cột (cần 5)	| EXPERT | G300VO | 334 | 303 | TAD842GE | 1500 ⏎ | diesel | 6 | 12780 | 900 | 21 | QTVA-7320 | 3000 | 1300 | 1950 | 2850
+bang-cu-giu	2076	GENMAC EXPERT G330VO - Volvo TAD843GE - 326 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 6 ô / không đúng dạng cột (cần 5)	| EXPERT | G330VO | 359 | 326 | TAD843GE | 1500 ⏎ | diesel | 6 | 12780 | 900 | 17 | QTVA-7320 | 3000 | 1300 | 1950 | 2900
+bang-cu-giu	2077	GENMAC EXPERT G350VO - Volvo TAD1342GE-B - 352 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 6 ô / không đúng dạng cột (cần 5)	| EXPERT | G350VO | 387 | 352 | TAD1342GE-B | 1500 ⏎ | diesel | 6 | 12780 | 900 | 17 | QTVA-7320 | 3000 | 1300 | 2030 | 3160
+bang-cu-giu	2078	GENMAC EXPERT G380VO - Volvo TAD1343GE-B - 378 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 6 ô / không đúng dạng cột (cần 5)	| EXPERT | G380VO | 414 | 378 | TAD1343GE-B | 1500 ⏎ | diesel | 6 | 12780 | 900 | 16 | QTVA-7320 | 3138 | 1275 | 2020 | 3300
+bang-cu-giu	2079	GENMAC EXPERT G400VO - Volvo TAD1344GE-B - 412 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 6 ô / không đúng dạng cột (cần 5)	| EXPERT | G400VO | 452 | 412 | TAD1344GE-B | 1500 ⏎ | diesel | 6 | 12780 | 900 | 14 | QTVA-7320 | 3140 | 1280 | 2020 | 3310
+bang-cu-giu	2080	GENMAC EXPERT G450VO - Volvo TAD1345GE-B - 450 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 6 ô / không đúng dạng cột (cần 5)	| EXPERT | G450VO | 500 | 450 | TAD1345GE-B | 1500 ⏎ | diesel | 6 | 12780 | 900 | 13 | QTVA-7320 | 3220 | 1280 | 2020 | 3250
+bang-cu-giu	2081	GENMAC EXPERT G505VO - Volvo TAD1346GE - 500 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 6 ô / không đúng dạng cột (cần 5)	| EXPERT | G505VO | 520 | 500 | TAD1346GE | 1500 ⏎ | diesel | 6 | 16120 | 900 | 12 | QTVA-7320 | 3300 | 1300 | 2250 | 3950
+bang-cu-giu	2082	GENMAC EXPERT G590VO - Volvo TAD1642GE-B - 591 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 6 ô / không đúng dạng cột (cần 5)	| EXPERT | G590VO | 651 | 591 | TAD1642GE-B | 1500 ⏎ | diesel | 6 | 16120 | 900 | 10 | QTVA-7320 | 3600 | 1390 | 2300 | 4240
+bang-cu-giu	2083	GENMAC EXPERT G650VO - Volvo TWD1644GE - 650 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 6 ô / không đúng dạng cột (cần 5)	| EXPERT | G650VO | 717 | 650 | TWD1644GE | 1500 ⏎ | diesel | 6 | 16120 | 900 | 9 | QTVA-7320 | 3530 | 1350 | 2300 | 4550
+bang-cu-giu	2084	GENMAC EXPERT G700VO - Volvo TWD1645GE - 700 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 6 ô / không đúng dạng cột (cần 5)	| EXPERT | G700VO | 770 | 700 | TWD1645GE | 1500 ⏎ | diesel | 6 | 16120 | 900 | 8 | QTVA-7320 | 3620 | 1350 | 2300 | 4770
+bang-cu-giu	2085	GENMAC EXPERT G750VO - Volvo TWD1744GE - 758 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 6 ô / không đúng dạng cột (cần 5)	| EXPERT | G750VO | 833 | 758 | TWD1744GE | 1500 ⏎ | diesel | 6 | 17260 | 900 | 8 | QTVA-7320 | 3580 | 1390 | 2300 | 5150
+bang-cu-giu	2086	GENMAC DUPLEX G15YO - Yanmar 3TNV88-BGMF - 13 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 14 ô / không đúng dạng cột (cần 5)	| DUPLEX G15YO | 15 | 13 | 3TNV88-BGMF | 1500 diesel | 3 | 1640 | 100 | 37 | QFIA-G4500 | 1400 | 660 | 1360 | 430
+bang-cu-giu	2087	GENMAC DUPLEX G20YO-E3 - Yanmar 4TNV88-BGMF - 18 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 14 ô / không đúng dạng cột (cần 5)	| DUPLEX G20YO-E3 | 20 | 18 | 4TNV88-BGMF | 1500 diesel | 4 | 2190 | 100 | 28 | QFIA-G4500 | 1400 | 660 | 1360 | 459
+bang-cu-giu	2088	GENMAC ALPHA G30YO - Yanmar 4TNV98-GECS - 30 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 14 ô / không đúng dạng cột (cần 5)	| ALPHA G30YO | 33 | 30 | 4TNV98-GECS | 1500 diesel | 4 | 3320 | 115 | 18 | QFIA-G4500 | 1650 | 700 | 1360 | 620
+bang-cu-giu	2089	GENMAC ALPHA G35YO - Yanmar 4TNV98-GECS - 34 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 14 ô / không đúng dạng cột (cần 5)	| ALPHA G35YO | 38 | 34 | 4TNV98-GECS | 1500 diesel | 4 | 3320 | 115 | 18 | QFIA-G4500 | 1650 | 700 | 1360 | 630
+bang-cu-giu	2090	GENMAC ALPHA G40YO - Yanmar 4TNV98T-GECS - 40 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 13 ô / không đúng dạng cột (cần 5)	| ALPHA G40YO | 44 | 40 | 4TNV98T-GECS 1500 diesel | 4 | 3320 | 115 | 15 | QFIA-G4500 | 1650 | 700 | 1360 | 636
+bang-cu-giu	2091	GENMAC ALPHA G45YO - Yanmar 4TNV98T-GECS - 42 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 13 ô / không đúng dạng cột (cần 5)	| ALPHA G45YO | 46 | 42 | 4TNV98T-GECS 1500 diesel | 4 | 3320 | 115 | 15 | QFIA-G4500 | 1650 | 700 | 1360 | 660
+bang-cu-giu	2097	GENMAC INFINITY G11KS-M5 - Kohler KWD1404 - 11 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 4 ô / không đúng dạng cột (cần 5)	| INFINITY G11KS-M5 12 | 11 | KWD1404 | 1500 ⏎ | diesel | 4 | 1370 | 50 | 19 | QFIA-G4500 | 1802 | 752 | 1130 | 540
+bang-cu-giu	2129	GENMAC EXPERT G308DSO - Doosan DP086CE - 308 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 14 ô / không đúng dạng cột (cần 5)	| EXPERT G308DSO | 340 | 308 | DP086CE | 1500 diesel | 6 | 11051 | 900 | 19 | QTVA-7320 | 3000 | 1250 | 2000 | 2670
+bang-cu-giu	2130	GENMAC EXPERT G450DSO - Doosan DP158LC - 450 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 14 ô / không đúng dạng cột (cần 5)	| EXPERT G450DSO | 500 | 450 | DP158LC | 1500 diesel | 8 | 14618 | 900 | 12 | QTVA-7320 | 3010 | 1410 | 2110 | 3500
+bang-cu-giu	2131	GENMAC EXPERT G500DSO - Doosan DP158LD - 500 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 14 ô / không đúng dạng cột (cần 5)	| EXPERT G500DSO | 550 | 500 | DP158LD | 1500 diesel | 8 | 14618 | 900 | 11 | QTVA-7320 | 3110 | 1410 | 2110 | 3500
+bang-cu-giu	2132	GENMAC EXPERT G635DSO - Doosan DP180LB - 640 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 14 ô / không đúng dạng cột (cần 5)	| EXPERT G635DSO | 708 | 640 | DP180LB | 1500 diesel | 10 | 18273 | 900 | 9 | QTVA-7320 | 3440 | 1410 | 2150 | 4200
+bang-cu-giu	2133	GENMAC EXPERT G750DSO - Doosan DP222LC - 750 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 14 ô / không đúng dạng cột (cần 5)	| EXPERT G750DSO | 830 | 750 | DP222LC | 1500 diesel | 12 | 21927 | 900 | 8 | QTVA-7320 | 3630 | 1410 | 2370 | 4640
+bang-cu-giu	2134	GENMAC EXPERT G800DSO - Doosan DP222CB - 800 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 14 ô / không đúng dạng cột (cần 5)	| EXPERT G800DSO | 860 | 800 | DP222CB | 1500 diesel | 12 | 21927 | 900 | 7 | QTVA-7320 | 3640 | 1700 | 2440 | 4900
+bang-cu-giu	2136	GENMAC DUPLEX G10PO-E3 - Perkins 403D-11G - 9 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 14 ô / không đúng dạng cột (cần 5)	| DUPLEX G10PO-E3 | 10 | 9 | 403D-11G | 1500 diesel | 3 | 1130 | 100 | 47 | QFIA-G4500 | 1400 | 660 | 1360 | 358
+bang-cu-giu	2137	GENMAC DUPLEX G13PO-E3 - Perkins 403D-15G - 13 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 14 ô / không đúng dạng cột (cần 5)	| DUPLEX G13PO-E3 | 14 | 13 | 403D-15G | 1500 diesel | 3 | 1496 | 100 | 36 | QFIA-G4500 | 1400 | 660 | 1360 | 424
+bang-cu-giu	2138	GENMAC DUPLEX G20PO-E3 - Perkins 404D-22G - 20 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 14 ô / không đúng dạng cột (cần 5)	| DUPLEX G20PO-E3 | 22 | 20 | 404D-22G | 1500 diesel | 4 | 2216 | 100 | 25 | QFIA-G4500 | 1400 | 660 | 1360 | 474
+bang-cu-giu	2139	GENMAC BETA G80PO-E3 - Perkins 1104D-E44TAG1 - 80 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 13 ô / không đúng dạng cột (cần 5)	| BETA G80PO-E3 | 88 | 80 | 1104D-E44TAG1 1500 diesel | 4 | 4400 | 150 | 9 | QT2A-G4500 | 2250 | 1020 | 1521 | 1007
+bang-cu-giu	2140	GENMAC GAMMA G100PO-E3 - Perkins 1104D-E44TAG2 - 100 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 13 ô / không đúng dạng cột (cần 5)	| GAMMA G100PO-E3 | 110 | 100 | 1104D-E44TAG2 1500 diesel | 4 | 4400 | 270 | 14 | QT2A-G4500 | 2250 | 1020 | 1601 | 1176
+bang-cu-giu	2141	GENMAC GAMMA G130PO-E3 - Perkins 1106D-E70TAG2 - 140 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 13 ô / không đúng dạng cột (cần 5)	| GAMMA G130PO-E3 | 154 | 140 | 1106D-E70TAG2 1500 diesel | 6 | 7010 | 270 | 10 | QT2A-G4500 | 2250 | 1020 | 1538 | 1427
+bang-cu-giu	2142	GENMAC GAMMA G150PO-E3 - Perkins 1106D-E70TAG3 - 150 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 14 ô / không đúng dạng cột (cần 5)	| GAMMA G150PO-E3 | 173 | 150 | 1106D-E70TAG3 | 1500 diesel | 6 | 7010 | 270 | 9 | QT2A-G4500 | 2274 | 1020 | 1601 | 1530
+bang-cu-giu	2152	GENMAC DUPLEX G20YO-E3 - Yanmar 4TNV88-BIECS - 18 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 14 ô / không đúng dạng cột (cần 5)	| DUPLEX G20YO-E3 | 20 | 18 | 4TNV88-BGMF | 1500 diesel | 4 | 2190 | 100 | 28 | QFIA-G4500 | 1400 | 660 | 1360 | 459
+bang-cu-giu	2153	GENMAC ALPHA G30YO-E3 - Yanmar 4TNV98-IGECS - 30 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 14 ô / không đúng dạng cột (cần 5)	| ALPHA G30YO-E3 | 33 | 30 | 4TNV98-IGECS | 1500 diesel | 4 | 3320 | 115 | 18 | QFIA-G4500 | 1650 | 700 | 1360 | 620
+bang-cu-giu	2154	GENMAC ALPHA G35YO-E3 - Yanmar 4TNV98-IGECS - 34 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 14 ô / không đúng dạng cột (cần 5)	| ALPHA G35YO-E3 | 38 | 34 | 4TNV98-IGECS | 1500 diesel | 4 | 3320 | 115 | 18 | QFIA-G4500 | 1650 | 700 | 1360 | 630
+bang-cu-giu	2155	GENMAC ALPHA G40YO-E3 - Yanmar 4TNV98T-ZGECS - 40 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 13 ô / không đúng dạng cột (cần 5)	| ALPHA G40YO-E3 | 44 | 40 | 4TNV98T-ZGECS 1500 diesel | 4 | 3320 | 115 | 15 | QFIA-G4500 | 1650 | 700 | 1360 | 636
+bang-cu-giu	2156	GENMAC ALPHA G45YO-E3 - Yanmar 4TNV98T-ZGECS - 42 kVA PRP (catalogue Industrial 50Hz 01-2026)	giu	dòng catalogue bị bỏ: dòng model 13 ô / không đúng dạng cột (cần 5)	| ALPHA G45YO-E3 | 46 | 42 | 4TNV98T-ZGECS 1500 diesel | 4 | 3320 | 115 | 15 | QFIA-G4500 | 1650 | 700 | 1360 | 660
