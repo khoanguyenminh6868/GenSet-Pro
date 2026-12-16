@@ -497,6 +497,56 @@ export const GM_THOUSANDS = {
     ["| EXTREME | GU1601CS | 1.135 1.419 | 1.280 1.600 | KTA50G3", "| Diesel | 16 | 50000 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14870", "| EXTREME GU1601CS | 1135 | 1419 | 1280 | 1600 | KTA50G3 | Diesel | 16 | 50000 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14870"],
   ],
 };
+// Ngoại lệ TƯỜNG MINH thứ hai (genmac-tiep-2, Khoa 16/12/2026, cau-hoi genmac-tiep C1): dòng catalogue 50 Hz của các máy mà bảng Tìm NCC
+// cũ còn giữ (bộ đọc bỏ vì dạng chữ PDF, không vì số). Cùng cách ghi GM_THOUSANDS (mọi dòng nguyên văn, phần tử cuối là dòng ghi),
+// chỉ: (2) tách ô gộp "1500 diesel" (RPM + nhiên liệu) và "4TNV98T-GECS 1500 diesel" (mã động cơ + RPM + nhiên liệu), (3) nối model
+// gãy hai ô ("| EXPERT | G250VO |"), (6) ô "h" (giờ chạy, không ghi vào bảng) in phẩy thập phân: chỉ đúng ô ở GM_H_COMMA được qua
+// dạng ô. "INFINITY G11KS-M5 12 | 11" (model dính số) KHÔNG đọc (Khoa). Không nới dạng ô chung; dòng vẫn qua `fits`.
+export const GM_ROWS = {
+  "GENMAC_CG50Hz-Industrial": [
+    ["| ZEUS G800CO | 860 | 810 | QSK23G3 | 1500 diesel | 6 | 23100 | 400 | 3 | QTVA-7320 | 4500 | 2200 | 2400 | 6710", "| ZEUS G800CO | 860 | 810 | QSK23G3 | 1500 | diesel | 6 | 23100 | 400 | 3 | QTVA-7320 | 4500 | 2200 | 2400 | 6710"],
+    ["| GAMMA G180JO | 200 | 182 | 6068HFU20 | 1500", "| diesel | 6 | 6800 | 270 | 8,6 | QT2A-G4500 | 2388 | 1020 | 1700 | 1600", "| GAMMA G180JO | 200 | 182 | 6068HFU20 | 1500 | diesel | 6 | 6800 | 270 | 8,6 | QT2A-G4500 | 2388 | 1020 | 1700 | 1600"],
+    ["| ALPHA G60DO | 65 | 62 | BF4M2011C | 1500", "| diesel | 4 | 3108 | 115 | 11,5 | QFIA-G4500 | 1680 | 723 | 1360 | 750", "| ALPHA G60DO | 65 | 62 | BF4M2011C | 1500 | diesel | 4 | 3108 | 115 | 11,5 | QFIA-G4500 | 1680 | 723 | 1360 | 750"],
+    ["| EXPERT | G250VO | 275 | 250 | TAD841GE | 1500", "| diesel | 6 | 7150 | 900 | 21 | QTVA-7320 | 3000 | 1300 | 1950 | 2640", "| EXPERT G250VO | 275 | 250 | TAD841GE | 1500 | diesel | 6 | 7150 | 900 | 21 | QTVA-7320 | 3000 | 1300 | 1950 | 2640"],
+    ["| EXPERT | G300VO | 334 | 303 | TAD842GE | 1500", "| diesel | 6 | 12780 | 900 | 21 | QTVA-7320 | 3000 | 1300 | 1950 | 2850", "| EXPERT G300VO | 334 | 303 | TAD842GE | 1500 | diesel | 6 | 12780 | 900 | 21 | QTVA-7320 | 3000 | 1300 | 1950 | 2850"],
+    ["| EXPERT | G330VO | 359 | 326 | TAD843GE | 1500", "| diesel | 6 | 12780 | 900 | 17 | QTVA-7320 | 3000 | 1300 | 1950 | 2900", "| EXPERT G330VO | 359 | 326 | TAD843GE | 1500 | diesel | 6 | 12780 | 900 | 17 | QTVA-7320 | 3000 | 1300 | 1950 | 2900"],
+    ["| EXPERT | G350VO | 387 | 352 | TAD1342GE-B | 1500", "| diesel | 6 | 12780 | 900 | 17 | QTVA-7320 | 3000 | 1300 | 2030 | 3160", "| EXPERT G350VO | 387 | 352 | TAD1342GE-B | 1500 | diesel | 6 | 12780 | 900 | 17 | QTVA-7320 | 3000 | 1300 | 2030 | 3160"],
+    ["| EXPERT | G380VO | 414 | 378 | TAD1343GE-B | 1500", "| diesel | 6 | 12780 | 900 | 16 | QTVA-7320 | 3138 | 1275 | 2020 | 3300", "| EXPERT G380VO | 414 | 378 | TAD1343GE-B | 1500 | diesel | 6 | 12780 | 900 | 16 | QTVA-7320 | 3138 | 1275 | 2020 | 3300"],
+    ["| EXPERT | G400VO | 452 | 412 | TAD1344GE-B | 1500", "| diesel | 6 | 12780 | 900 | 14 | QTVA-7320 | 3140 | 1280 | 2020 | 3310", "| EXPERT G400VO | 452 | 412 | TAD1344GE-B | 1500 | diesel | 6 | 12780 | 900 | 14 | QTVA-7320 | 3140 | 1280 | 2020 | 3310"],
+    ["| EXPERT | G450VO | 500 | 450 | TAD1345GE-B | 1500", "| diesel | 6 | 12780 | 900 | 13 | QTVA-7320 | 3220 | 1280 | 2020 | 3250", "| EXPERT G450VO | 500 | 450 | TAD1345GE-B | 1500 | diesel | 6 | 12780 | 900 | 13 | QTVA-7320 | 3220 | 1280 | 2020 | 3250"],
+    ["| EXPERT | G505VO | 520 | 500 | TAD1346GE | 1500", "| diesel | 6 | 16120 | 900 | 12 | QTVA-7320 | 3300 | 1300 | 2250 | 3950", "| EXPERT G505VO | 520 | 500 | TAD1346GE | 1500 | diesel | 6 | 16120 | 900 | 12 | QTVA-7320 | 3300 | 1300 | 2250 | 3950"],
+    ["| EXPERT | G590VO | 651 | 591 | TAD1642GE-B | 1500", "| diesel | 6 | 16120 | 900 | 10 | QTVA-7320 | 3600 | 1390 | 2300 | 4240", "| EXPERT G590VO | 651 | 591 | TAD1642GE-B | 1500 | diesel | 6 | 16120 | 900 | 10 | QTVA-7320 | 3600 | 1390 | 2300 | 4240"],
+    ["| EXPERT | G650VO | 717 | 650 | TWD1644GE | 1500", "| diesel | 6 | 16120 | 900 | 9 | QTVA-7320 | 3530 | 1350 | 2300 | 4550", "| EXPERT G650VO | 717 | 650 | TWD1644GE | 1500 | diesel | 6 | 16120 | 900 | 9 | QTVA-7320 | 3530 | 1350 | 2300 | 4550"],
+    ["| EXPERT | G700VO | 770 | 700 | TWD1645GE | 1500", "| diesel | 6 | 16120 | 900 | 8 | QTVA-7320 | 3620 | 1350 | 2300 | 4770", "| EXPERT G700VO | 770 | 700 | TWD1645GE | 1500 | diesel | 6 | 16120 | 900 | 8 | QTVA-7320 | 3620 | 1350 | 2300 | 4770"],
+    ["| EXPERT | G750VO | 833 | 758 | TWD1744GE | 1500", "| diesel | 6 | 17260 | 900 | 8 | QTVA-7320 | 3580 | 1390 | 2300 | 5150", "| EXPERT G750VO | 833 | 758 | TWD1744GE | 1500 | diesel | 6 | 17260 | 900 | 8 | QTVA-7320 | 3580 | 1390 | 2300 | 5150"],
+    ["| DUPLEX G15YO | 15 | 13 | 3TNV88-BGMF | 1500 diesel | 3 | 1640 | 100 | 37 | QFIA-G4500 | 1400 | 660 | 1360 | 430", "| DUPLEX G15YO | 15 | 13 | 3TNV88-BGMF | 1500 | diesel | 3 | 1640 | 100 | 37 | QFIA-G4500 | 1400 | 660 | 1360 | 430"],
+    ["| DUPLEX G20YO-E3 | 20 | 18 | 4TNV88-BGMF | 1500 diesel | 4 | 2190 | 100 | 28 | QFIA-G4500 | 1400 | 660 | 1360 | 459", "| DUPLEX G20YO-E3 | 20 | 18 | 4TNV88-BGMF | 1500 | diesel | 4 | 2190 | 100 | 28 | QFIA-G4500 | 1400 | 660 | 1360 | 459"],
+    ["| ALPHA G30YO | 33 | 30 | 4TNV98-GECS | 1500 diesel | 4 | 3320 | 115 | 18 | QFIA-G4500 | 1650 | 700 | 1360 | 620", "| ALPHA G30YO | 33 | 30 | 4TNV98-GECS | 1500 | diesel | 4 | 3320 | 115 | 18 | QFIA-G4500 | 1650 | 700 | 1360 | 620"],
+    ["| ALPHA G35YO | 38 | 34 | 4TNV98-GECS | 1500 diesel | 4 | 3320 | 115 | 18 | QFIA-G4500 | 1650 | 700 | 1360 | 630", "| ALPHA G35YO | 38 | 34 | 4TNV98-GECS | 1500 | diesel | 4 | 3320 | 115 | 18 | QFIA-G4500 | 1650 | 700 | 1360 | 630"],
+    ["| ALPHA G40YO | 44 | 40 | 4TNV98T-GECS 1500 diesel | 4 | 3320 | 115 | 15 | QFIA-G4500 | 1650 | 700 | 1360 | 636", "| ALPHA G40YO | 44 | 40 | 4TNV98T-GECS | 1500 | diesel | 4 | 3320 | 115 | 15 | QFIA-G4500 | 1650 | 700 | 1360 | 636"],
+    ["| ALPHA G45YO | 46 | 42 | 4TNV98T-GECS 1500 diesel | 4 | 3320 | 115 | 15 | QFIA-G4500 | 1650 | 700 | 1360 | 660", "| ALPHA G45YO | 46 | 42 | 4TNV98T-GECS | 1500 | diesel | 4 | 3320 | 115 | 15 | QFIA-G4500 | 1650 | 700 | 1360 | 660"],
+    ["| EXPERT G308DSO | 340 | 308 | DP086CE | 1500 diesel | 6 | 11051 | 900 | 19 | QTVA-7320 | 3000 | 1250 | 2000 | 2670", "| EXPERT G308DSO | 340 | 308 | DP086CE | 1500 | diesel | 6 | 11051 | 900 | 19 | QTVA-7320 | 3000 | 1250 | 2000 | 2670"],
+    ["| EXPERT G450DSO | 500 | 450 | DP158LC | 1500 diesel | 8 | 14618 | 900 | 12 | QTVA-7320 | 3010 | 1410 | 2110 | 3500", "| EXPERT G450DSO | 500 | 450 | DP158LC | 1500 | diesel | 8 | 14618 | 900 | 12 | QTVA-7320 | 3010 | 1410 | 2110 | 3500"],
+    ["| EXPERT G500DSO | 550 | 500 | DP158LD | 1500 diesel | 8 | 14618 | 900 | 11 | QTVA-7320 | 3110 | 1410 | 2110 | 3500", "| EXPERT G500DSO | 550 | 500 | DP158LD | 1500 | diesel | 8 | 14618 | 900 | 11 | QTVA-7320 | 3110 | 1410 | 2110 | 3500"],
+    ["| EXPERT G635DSO | 708 | 640 | DP180LB | 1500 diesel | 10 | 18273 | 900 | 9 | QTVA-7320 | 3440 | 1410 | 2150 | 4200", "| EXPERT G635DSO | 708 | 640 | DP180LB | 1500 | diesel | 10 | 18273 | 900 | 9 | QTVA-7320 | 3440 | 1410 | 2150 | 4200"],
+    ["| EXPERT G750DSO | 830 | 750 | DP222LC | 1500 diesel | 12 | 21927 | 900 | 8 | QTVA-7320 | 3630 | 1410 | 2370 | 4640", "| EXPERT G750DSO | 830 | 750 | DP222LC | 1500 | diesel | 12 | 21927 | 900 | 8 | QTVA-7320 | 3630 | 1410 | 2370 | 4640"],
+    ["| EXPERT G800DSO | 860 | 800 | DP222CB | 1500 diesel | 12 | 21927 | 900 | 7 | QTVA-7320 | 3640 | 1700 | 2440 | 4900", "| EXPERT G800DSO | 860 | 800 | DP222CB | 1500 | diesel | 12 | 21927 | 900 | 7 | QTVA-7320 | 3640 | 1700 | 2440 | 4900"],
+    ["| DUPLEX G10PO-E3 | 10 | 9 | 403D-11G | 1500 diesel | 3 | 1130 | 100 | 47 | QFIA-G4500 | 1400 | 660 | 1360 | 358", "| DUPLEX G10PO-E3 | 10 | 9 | 403D-11G | 1500 | diesel | 3 | 1130 | 100 | 47 | QFIA-G4500 | 1400 | 660 | 1360 | 358"],
+    ["| DUPLEX G13PO-E3 | 14 | 13 | 403D-15G | 1500 diesel | 3 | 1496 | 100 | 36 | QFIA-G4500 | 1400 | 660 | 1360 | 424", "| DUPLEX G13PO-E3 | 14 | 13 | 403D-15G | 1500 | diesel | 3 | 1496 | 100 | 36 | QFIA-G4500 | 1400 | 660 | 1360 | 424"],
+    ["| DUPLEX G20PO-E3 | 22 | 20 | 404D-22G | 1500 diesel | 4 | 2216 | 100 | 25 | QFIA-G4500 | 1400 | 660 | 1360 | 474", "| DUPLEX G20PO-E3 | 22 | 20 | 404D-22G | 1500 | diesel | 4 | 2216 | 100 | 25 | QFIA-G4500 | 1400 | 660 | 1360 | 474"],
+    ["| BETA G80PO-E3 | 88 | 80 | 1104D-E44TAG1 1500 diesel | 4 | 4400 | 150 | 9 | QT2A-G4500 | 2250 | 1020 | 1521 | 1007", "| BETA G80PO-E3 | 88 | 80 | 1104D-E44TAG1 | 1500 | diesel | 4 | 4400 | 150 | 9 | QT2A-G4500 | 2250 | 1020 | 1521 | 1007"],
+    ["| GAMMA G100PO-E3 | 110 | 100 | 1104D-E44TAG2 1500 diesel | 4 | 4400 | 270 | 14 | QT2A-G4500 | 2250 | 1020 | 1601 | 1176", "| GAMMA G100PO-E3 | 110 | 100 | 1104D-E44TAG2 | 1500 | diesel | 4 | 4400 | 270 | 14 | QT2A-G4500 | 2250 | 1020 | 1601 | 1176"],
+    ["| GAMMA G130PO-E3 | 154 | 140 | 1106D-E70TAG2 1500 diesel | 6 | 7010 | 270 | 10 | QT2A-G4500 | 2250 | 1020 | 1538 | 1427", "| GAMMA G130PO-E3 | 154 | 140 | 1106D-E70TAG2 | 1500 | diesel | 6 | 7010 | 270 | 10 | QT2A-G4500 | 2250 | 1020 | 1538 | 1427"],
+    ["| GAMMA G150PO-E3 | 173 | 150 | 1106D-E70TAG3 | 1500 diesel | 6 | 7010 | 270 | 9 | QT2A-G4500 | 2274 | 1020 | 1601 | 1530", "| GAMMA G150PO-E3 | 173 | 150 | 1106D-E70TAG3 | 1500 | diesel | 6 | 7010 | 270 | 9 | QT2A-G4500 | 2274 | 1020 | 1601 | 1530"],
+    ["| DUPLEX G20YO-E3 | 20 | 18 | 4TNV88-BIECS | 1500 diesel | 4 | 2190 | 100 | 26 | QFIA-G4500 | 1400 | 660 | 1360 | 459", "| DUPLEX G20YO-E3 | 20 | 18 | 4TNV88-BIECS | 1500 | diesel | 4 | 2190 | 100 | 26 | QFIA-G4500 | 1400 | 660 | 1360 | 459"],
+    ["| ALPHA G30YO-E3 | 33 | 30 | 4TNV98-IGECS | 1500 diesel | 4 | 3320 | 115 | 18 | QFIA-G4500 | 1650 | 700 | 1360 | 620", "| ALPHA G30YO-E3 | 33 | 30 | 4TNV98-IGECS | 1500 | diesel | 4 | 3320 | 115 | 18 | QFIA-G4500 | 1650 | 700 | 1360 | 620"],
+    ["| ALPHA G35YO-E3 | 38 | 34 | 4TNV98-IGECS | 1500 diesel | 4 | 3320 | 115 | 18 | QFIA-G4500 | 1650 | 700 | 1360 | 630", "| ALPHA G35YO-E3 | 38 | 34 | 4TNV98-IGECS | 1500 | diesel | 4 | 3320 | 115 | 18 | QFIA-G4500 | 1650 | 700 | 1360 | 630"],
+    ["| ALPHA G40YO-E3 | 44 | 40 | 4TNV98T-ZGECS 1500 diesel | 4 | 3320 | 115 | 15 | QFIA-G4500 | 1650 | 700 | 1360 | 636", "| ALPHA G40YO-E3 | 44 | 40 | 4TNV98T-ZGECS | 1500 | diesel | 4 | 3320 | 115 | 15 | QFIA-G4500 | 1650 | 700 | 1360 | 636"],
+    ["| ALPHA G45YO-E3 | 46 | 42 | 4TNV98T-ZGECS 1500 diesel | 4 | 3320 | 115 | 15 | QFIA-G4500 | 1650 | 700 | 1360 | 660", "| ALPHA G45YO-E3 | 46 | 42 | 4TNV98T-ZGECS | 1500 | diesel | 4 | 3320 | 115 | 15 | QFIA-G4500 | 1650 | 700 | 1360 | 660"],
+  ],
+};
+// (6) ô "h" (dòng sau, ô 5) phẩy thập phân được qua dạng ô: CHỈ model này với đúng chữ này
+export const GM_H_COMMA = { "GAMMA G180JO": "8,6", "ALPHA G60DO": "11,5" };
 CATALOG_TEXT.genmac = [
   { file: "GENMAC_CG50Hz-Industrial", model: GM_MODEL, known: false,
     pairs: { freq: 50, first: GM_FIRST50, second: GM_SECOND, keep: [0, 1, 2, 3, 4, 6, 7, 14], power: [1, 2],
@@ -513,14 +563,15 @@ function readPairs(spec, text, base) {
   const dropped = [], blocks = [];
   // GM_THOUSANDS: a listed entry whose lines stand word for word from line i on is one row (its written cells); "n.a." (from the
   // line under it, listed) passes the figure shape of the size / kg cells only, and is not read (no figure)
-  const listed = GM_THOUSANDS[spec.file] || [];
-  const naOk = (cells, shape) => cells.length === shape.length && cells.every((c, i) => SHAPES[shape[i]](c, spec) || (c === "n.a." && i >= 6 && shape[i] === "num"));
+  // GM_ROWS (genmac-tiep-2): the same, for the rows of other forms; GM_H_COMMA: the one "h" cell of that model passes as printed
+  const listed = [...(GM_THOUSANDS[spec.file] || []), ...(GM_ROWS[spec.file] || [])];
+  const naOk = (cells, shape, model) => cells.length === shape.length && cells.every((c, i) => SHAPES[shape[i]](c, spec) || (c === "n.a." && i >= 6 && shape[i] === "num") || (i === 4 && GM_H_COMMA[model] === c));
   let cur = null;
   for (let i = 0; i < lines.length; i++) {
     const hit = listed.find((x) => x.slice(0, -1).every((l, j) => lines[i + j] === l));
     if (hit) {
       const c = cellsOf(hit[hit.length - 1]), a = c.slice(0, p.first.length), b = c.slice(p.first.length);
-      const why = !ok(a, p.first) ? `dòng model (ngoại lệ chấm nghìn) không đúng dạng cột` : !naOk(b, p.second) ? `dòng sau (ngoại lệ chấm nghìn) không đúng dạng cột` : null;
+      const why = !ok(a, p.first) ? `dòng model (ngoại lệ tường minh) không đúng dạng cột` : !naOk(b, p.second, a[0]) ? `dòng sau (ngoại lệ tường minh) không đúng dạng cột` : null;
       if (!cur || cur.end !== i) blocks.push((cur = { start: i, end: i, rows: [] }));
       cur.rows.push({ cells: c, line: hit.slice(0, -1).join(" ⏎ "), why, listed: true });
       cur.end = i + hit.length - 1;
