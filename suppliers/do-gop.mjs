@@ -1,5 +1,5 @@
 // Đo top 30 "Gợi ý cấu hình" cho mọi gói thầu máy phát trong bidhist (bản đo "gộp" gốc chạy trên máy Khoa, chép sang để chạy được trên cloud).
-//   node suppliers/do-gop.mjs <thư mục code> <thư mục cn dữ liệu> <out.json> [--bidhist <tệp>] [--save-bidhist <tệp>] [--text bot|bidhist] [--hsmt <tệp>] [--save-hsmt <tệp>] [--fresh]
+//   node suppliers/do-gop.mjs <thư mục code> <thư mục cn dữ liệu> <out.json> [--bidhist <tệp>] [--save-bidhist <tệp>] [--text bot|bidhist] [--size bot|bidhist] [--hsmt <tệp>] [--save-hsmt <tệp>] [--fresh]
 // Không --bidhist: đọc bidhist qua API của bot (cùng điểm cuối với config-bot.mjs allDocs mà gaps.mjs dùng); --save-bidhist lưu bản vừa tải để gốc và
 // nhánh dùng CHUNG một bản. Tệp bidhist là chữ HSMT: KHÔNG commit (repo công khai), lưu ngoài repo.
 // Phần tính giữ nguyên bản gốc để so được với kết quả trên máy; chỉ phần nạp dữ liệu đổi. Metadata (commit code, số gói, thời điểm
@@ -15,6 +15,10 @@
 // `configmatch.result.extra` vào `hintsOf`); gói không có chữ HSMT nào thì lấy lại chữ bidhist (meta `chu.goiThay`). `--text bidhist` =
 // kiểu cũ (chữ `bidhist.config.text`, không tải kho; tệp kết quả + dấu chạy tiếp y như trước). Danh sách gói, `kvas`, ngữ cảnh của
 // `sizesOf` vẫn từ bidhist ở cả hai kiểu. Xem suppliers/hsmt-run-text.mjs.
+// Cỡ máy của lượt (do-gop-co-may, 16/12/2026): mặc định `--size bot` = như bot thật (`sizesFor` từ Phân tích `generatorCapacity`, không
+// có thì tên gói; `partSizesOf` theo chữ lượt; một cỡ: cap = `prepCapOf` = tên, Phân tích, `hsmt.capacity`, dòng công suất Phân tích);
+// kho thêm `analysis` (+ `hsmt`). `--size bidhist` = kiểu cũ (`sizesOf` của `config.kvas` + tên, ngữ cảnh chữ bidhist; cap một cỡ = tên +
+// kvas): kết quả, meta, dấu chạy tiếp y #1783. Kiểu cỡ máy ghi ở meta `coMay` (chỉ kiểu bot).
 import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
@@ -25,11 +29,12 @@ const BOOL_FLAGS = new Set(["fresh"]);
 const flag = (n) => { const i = process.argv.indexOf("--" + n); return i > 0 ? process.argv[i + 1] : null; };
 const pos = []; for (let i = 2; i < process.argv.length; i++) { if (process.argv[i].startsWith("--")) { if (!BOOL_FLAGS.has(process.argv[i].slice(2))) i++; } else pos.push(process.argv[i]); }
 const [WT, CN, OUT] = pos;
-const USAGE = "dùng: node suppliers/do-gop.mjs <thư mục code> <thư mục cn> <out.json> [--bidhist <tệp>] [--save-bidhist <tệp>] [--text bot|bidhist] [--hsmt <tệp>] [--save-hsmt <tệp>] [--fresh]";
+const USAGE = "dùng: node suppliers/do-gop.mjs <thư mục code> <thư mục cn> <out.json> [--bidhist <tệp>] [--save-bidhist <tệp>] [--text bot|bidhist] [--size bot|bidhist] [--hsmt <tệp>] [--save-hsmt <tệp>] [--fresh]";
 if (!WT || !CN || !OUT) { console.error(USAGE); process.exit(2); }
 const BIDHIST = flag("bidhist"), SAVE = flag("save-bidhist"), FRESH = process.argv.includes("--fresh");
 const MODE = flag("text") || "bot", HSMT = flag("hsmt"), SAVE_HSMT = flag("save-hsmt");
-if (!["bot", "bidhist"].includes(MODE)) { console.error(USAGE); process.exit(2); }
+const SIZE = flag("size") || "bot";
+if (!["bot", "bidhist"].includes(MODE) || !["bot", "bidhist"].includes(SIZE)) { console.error(USAGE); process.exit(2); }
 const sha = (x) => crypto.createHash("sha256").update(x).digest("hex");
 process.env.GENBID_SPEC_NORM = "1";
 const B = await import(pathToFileURL(path.join(WT, "suppliers", "config-bot.mjs")).href);
@@ -76,18 +81,23 @@ const blocked = RF ? RF.blockedRows(sups, {}) : null;
 console.error(`blocked: ${blocked ? blocked.size : "không có"} (${Date.now() - t0} ms)`);
 const hist = Object.values(docs).map((x) => x.d).filter((d) => d && BP.isGensetName(d.bidName) && BP.bidKind(d.bidName) === "supply" && d.config?.text);
 console.error(`code: ${commit}\nbidhist tải lúc: ${fetchedAt} (${Object.keys(docs).length} doc)\ngói: ${hist.length}, NCC: ${sups.length}`);
-// Kho chữ HSMT của kiểu "bot" (một lần cho mọi cây đo, như bidhist).
+// Kho chữ HSMT của kiểu "bot" (chữ và / hoặc cỡ máy; một lần cho mọi cây đo, như bidhist).
 let store = null, hsmtHash = null, hsmtAt = null;
-if (MODE === "bot") {
+const COLLS = [...new Set([...(MODE === "bot" ? HT.HSMT_COLLS : []), ...(SIZE === "bot" ? HT.SIZE_COLLS : [])])];
+if (COLLS.length) {
   if (HSMT) { const raw = fs.readFileSync(HSMT); hsmtHash = sha(raw); const hj = JSON.parse(raw.toString("utf8")); store = hj.docs; hsmtAt = hj.fetchedAt || null; }
   else {
     hsmtAt = new Date().toISOString();
-    store = await HT.fetchHsmtStore(get, [...new Set(hist.map((d) => d.notifyNo))]);
+    store = await HT.fetchHsmtStore(get, [...new Set(hist.map((d) => d.notifyNo))], COLLS);
     if (SAVE_HSMT) fs.writeFileSync(SAVE_HSMT, JSON.stringify({ fetchedAt: hsmtAt, docs: store }));
     hsmtHash = sha(JSON.stringify(store));
   }
-  console.error(`chữ HSMT: kiểu bot (hsmtTextOf), kho tải lúc ${hsmtAt}: ${HT.HSMT_COLLS.map((c) => `${c} ${Object.keys(store[c] || {}).length}`).join(", ")}`);
-} else console.error("chữ HSMT: kiểu cũ (bidhist config.text)");
+  const miss = COLLS.filter((c) => !store?.[c]);
+  if (miss.length) { console.error(`kho ${HSMT} thiếu ${miss.join(", ")}: tải lại bằng --save-hsmt (kho cũ của #1783 không có analysis; hoặc --size bidhist)`); process.exit(2); }
+  console.error(`kho tải lúc ${hsmtAt}: ${COLLS.map((c) => `${c} ${Object.keys(store[c] || {}).length}`).join(", ")}`);
+}
+console.error(MODE === "bot" ? "chữ HSMT: kiểu bot (hsmtTextOf)" : "chữ HSMT: kiểu cũ (bidhist config.text)");
+console.error(SIZE === "bot" ? "cỡ máy: kiểu bot (sizesFor từ Phân tích, prepCapOf)" : "cỡ máy: kiểu cũ (bidhist config.kvas)");
 const full = CAT.build(sups), cn = B.cnSuppliers(sups), cache = new Map();
 // Cờ GENBID_STD_ENGINE (bước 5, buoc-5-goi-y-doc-chuan): candidates đọc 3 nhóm số động cơ từ bản chuẩn DỰNG TẠI CHỖ bằng
 // spec-standard.mjs của cùng cây code, trên cùng `sups` (không mạng). Bật / tắt theo `stdEngineOn` của CHÍNH cây code đo (như bot
@@ -112,7 +122,7 @@ function catFor(origin, sync, partsOnly, brand, gs = origin) {
 const rowKey = (r) => `${r.u.supplierId}|${r.e.key}|${r.a?.key || ""}|${CAT.keyOf(r.u.line || (r.u.lines?.rows || []).join(" "))}`;
 const out = {};
 // ---- lưu tiến độ / chạy tiếp (xem đầu tệp) ----
-const PART = `${OUT}.part.jsonl`, FP = { v: 1, commit, dirty, cn: cnHash, bidhist: bidHash, ...(stdMap ? { std: 1 } : {}), ...(MODE === "bot" ? { text: "bot", hsmt: hsmtHash } : {}) };
+const PART = `${OUT}.part.jsonl`, FP = { v: 1, commit, dirty, cn: cnHash, bidhist: bidHash, ...(stdMap ? { std: 1 } : {}), ...(MODE === "bot" ? { text: "bot" } : {}), ...(store ? { hsmt: hsmtHash } : {}), ...(SIZE === "bot" ? { size: "bot" } : {}) };
 const done = new Map(); let resumes = 0, partReason = "", resumed = false;
 function loadPart() {
   if (FRESH) return "--fresh";
@@ -122,7 +132,7 @@ function loadPart() {
   if (!head?.fp) return "tệp phần cũ không có dòng nhận dạng hợp lệ";
   // Hợp khoá hai bên: tệp phần kiểu bot (có `text` / `hsmt`) không được nhận cho lần chạy kiểu cũ và ngược lại.
   const diff = [...new Set([...Object.keys(FP), ...Object.keys(head.fp)])].filter((k) => head.fp[k] !== FP[k]);
-  if (diff.length) return `khác ${diff.map((k) => ({ commit: "commit code", dirty: "thay đổi chưa commit của code", cn: "thư mục cn", bidhist: "bidhist", v: "phiên bản định dạng", std: "bản chuẩn", text: "kiểu chữ HSMT", hsmt: "kho chữ HSMT" })[k]).join(", ")}`;
+  if (diff.length) return `khác ${diff.map((k) => ({ commit: "commit code", dirty: "thay đổi chưa commit của code", cn: "thư mục cn", bidhist: "bidhist", v: "phiên bản định dạng", std: "bản chuẩn", text: "kiểu chữ HSMT", hsmt: "kho chữ HSMT", size: "kiểu cỡ máy" })[k]).join(", ")}`;
   let valid = lines[0] + "\n";
   for (const l of lines.slice(1)) {
     if (!l) continue;
@@ -148,6 +158,7 @@ if (!resumed) {
 const partFd = fs.openSync(PART, "a");
 let pending = [], lastFlush = Date.now(), skipped = 0, computed = 0, rssMax = 0, computedG = 0, lastTick = Date.now();
 const chuSrc = { hsmttext: 0, "bidhist-thay": 0 }, chuThay = [], chuExtra = [];
+const coSrc = { "phan-tich": 0, ten: 0 }, coTen = [], coKhongCs = [], coNhieu = [];
 const flush = () => { if (!pending.length) return; fs.writeSync(partFd, pending.join("")); fs.fsyncSync(partFd); pending = []; lastFlush = Date.now(); };
 const mb = (b) => Math.round(b / 1048576) + " MB";
 const rssNow = () => { const r = process.memoryUsage.rss(); if (r > rssMax) rssMax = r; return r; };
@@ -167,9 +178,19 @@ for (let gi = 0; gi < hist.length; gi++) {
   if (MODE === "bot") { chuSrc[T.src]++; if (T.extra) chuExtra.push(key); if (T.src !== "hsmttext") chuThay.push(key); }
   // The HSMT text tells what each bare figure of `kvas` is (standby, maximum, engine): sizesOf context. `kvas` là của bản trích bidhist
   // nên ngữ cảnh là chữ bidhist ở cả hai kiểu (cùng tập cỡ máy gốc ↔ nhánh).
-  const found = B.sizesOf([kvaText, d.bidName], d.bidName, d.config.text);
-  // Parts of one size that ask differently are runs of their own (runsOf / partSizesOf, Khoa 13/12/2026); a code without it: by size.
-  const runs = B.runsOf ? B.runsOf(found, text, () => B.capacity([d.bidName, kvaText])) : found.length > 1 ? found.slice(0, B.MAX_SIZES).map((s) => ({ cap: s.cap, sizing: { size: s, sizes: found } })) : [{ cap: B.capacity([d.bidName, kvaText]), sizing: null }];
+  // Kiểu bot (mặc định): cỡ máy như bot thật (hsmt-run-text.mjs botSizesOf). Kiểu cũ: dưới đây.
+  let runs;
+  if (SIZE === "bot") {
+    const S = await HT.botSizesOf(B, d, store, text);
+    runs = S.runs; coSrc[S.src]++;
+    if (S.src === "ten") coTen.push(key);
+    if (S.noPower) coKhongCs.push(key);
+    if (runs.length > 1) coNhieu.push(key);
+  } else {
+    const found = B.sizesOf([kvaText, d.bidName], d.bidName, d.config.text);
+    // Parts of one size that ask differently are runs of their own (runsOf / partSizesOf, Khoa 13/12/2026); a code without it: by size.
+    runs = B.runsOf ? B.runsOf(found, text, () => B.capacity([d.bidName, kvaText])) : found.length > 1 ? found.slice(0, B.MAX_SIZES).map((s) => ({ cap: s.cap, sizing: { size: s, sizes: found } })) : [{ cap: B.capacity([d.bidName, kvaText]), sizing: null }];
+  }
   runs.forEach((rn, ri) => {
     if (!rn.cap) return;
     const id = `${gi}:${key}#${ri}`;
@@ -198,6 +219,8 @@ fs.writeFileSync(OUT, JSON.stringify(out));
 const secs = Math.round((Date.now() - t0) / 1000), errs = Object.values(out).filter((v) => v.error).length;
 // Kiểu bot: nguồn chữ từng gói (gói lấy lại chữ bidhist, gói có "Yêu cầu khác"); kiểu cũ: meta y như trước.
 const chu = MODE === "bot" ? { chu: { kieu: "bot", hsmtFetchedAt: hsmtAt, hsmttext: chuSrc.hsmttext, bidhistThay: chuSrc["bidhist-thay"], goiThay: chuThay, yeuCauKhac: chuExtra } } : {};
+// Kiểu cỡ máy bot: số gói cỡ từ Phân tích / từ tên gói, gói tên lẫn Phân tích không nêu công suất (bot bỏ yêu cầu Sync tự động), gói nhiều lượt.
+if (SIZE === "bot") chu.coMay = { kieu: "bot", hsmtFetchedAt: hsmtAt, phanTich: coSrc["phan-tich"], theoTen: coSrc.ten, goiTheoTen: coTen, khongCongSuat: coKhongCs, nhieuLuot: coNhieu };
 fs.writeFileSync(`${OUT}.meta.json`, JSON.stringify({ commit, bidhistFetchedAt: fetchedAt, goi: hist.length, ncc: sups.length, luot: Object.keys(out).length, luotLoi: errs, giay: secs, ...chu }, null, 1));
 const peakKB = process.resourceUsage().maxRSS;   // KB trên Linux: đỉnh thật của tiến trình
 rssNow();
