@@ -392,3 +392,4 @@ Danh sách đầy đủ trong bản lưu (mục cùng tên). Gần nhất:
 - 17/12 00:55: merged #1835 baudouin (7346dbf2), #1827 ncc-5-bdk (2ec7c436, soát lần 2 ĐẠT). #1834 đặt lại lên main (86638011, diff giống bản soát) → chờ CI đủ rồi merge. Đóng soat-1834-1835, soat-1827-lan2, tác giả ncc-5-bdk.
 - 17/12 01:10: merged #1834 weichai Baudouin (18dc8cda; CI suppliers + server xanh, chỉ đổi suppliers/). Bản chuẩn: workflow "Supplier publish" tự đăng sau mỗi merge (đều success, bản huỷ là bị lượt sau thay) → KHÔNG cần đăng tay. Còn mở: #1820 bobig (chờ Khoa C6), #1783 (merge sau cùng).
 - 17/12 01:20: merged #1783 do-gop chữ HSMT bot (8a2db8e3, soát ĐẠT 0ace4e7f, C1/C2 Khoa đã duyệt). Từ nay do-gop mặc định --text bot (so lượt cũ dùng --text bidhist). Đóng …R9GjZG. Chờ giao (4) cỡ máy theo Phân tích nay giao được. Còn mở: #1820 (chờ Khoa C6).
+- 17/12 01:25: giao Chờ giao (4) do-gop-co-may (session_011tAj4Rt6Czx9o1KKWaVQts, opus).
