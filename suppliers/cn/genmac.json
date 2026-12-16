@@ -835,11 +835,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2026
+          5001
         ]
       },
       "src": [
-        2026
+        5001
       ]
     },
     {
@@ -858,11 +858,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2027
+          5001
         ]
       },
       "src": [
-        2027
+        5001
       ]
     },
     {
@@ -881,11 +881,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2028
+          5001
         ]
       },
       "src": [
-        2028
+        5001
       ]
     },
     {
@@ -904,11 +904,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2029
+          5001
         ]
       },
       "src": [
-        2029
+        5001
       ]
     },
     {
@@ -927,11 +927,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2030
+          5001
         ]
       },
       "src": [
-        2030
+        5001
       ]
     },
     {
@@ -1456,11 +1456,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2053
+          5001
         ]
       },
       "src": [
-        2053
+        5001
       ]
     },
     {
@@ -1479,11 +1479,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2054
+          5001
         ]
       },
       "src": [
-        2054
+        5001
       ]
     },
     {
@@ -3089,11 +3089,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2124
+          5001
         ]
       },
       "src": [
-        2124
+        5001
       ]
     },
     {
@@ -3112,11 +3112,11 @@
         "unit": "kVA",
         "rating": "prime",
         "src": [
-          2125
+          5001
         ]
       },
       "src": [
-        2125
+        5001
       ]
     },
     {
@@ -3889,66 +3889,6 @@
       "official": true
     },
     {
-      "n": 2026,
-      "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
-      "accessedAt": "2026-11-14",
-      "tier": "A",
-      "quote": [
-        "ZEUS G1000PO            1.125                   1.035        4008-TAG2A             1500    diesel               8          30560        400     3      QTVA-7320      4900  2100         2300  8020",
-        "EXTREME G1000PS             1.125               1.035        4008-TAG2A      1500               diesel           8  30560           400     3   QTVA-7320             8600  2200          3200  11450"
-      ],
-      "file": "sources/genmac/2026.md",
-      "official": true
-    },
-    {
-      "n": 2027,
-      "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
-      "accessedAt": "2026-11-14",
-      "tier": "A",
-      "quote": [
-        "ZEUS G1150PO            1.250                   1.130        4008-30TAG3            1500    diesel               8          30560        400     2      QTVA-7320      4810  2200         2100  8500",
-        "EXTREME G1150PS             1.250               1.130        4008-30TAG3     1500               diesel           8  30560           400     2   QTVA-7320             8600  2200          3400  14100"
-      ],
-      "file": "sources/genmac/2027.md",
-      "official": true
-    },
-    {
-      "n": 2028,
-      "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
-      "accessedAt": "2026-11-14",
-      "tier": "A",
-      "quote": [
-        "ZEUS G1260PO            1.350                   1.253        4012-46TWG2A           1500    diesel               12         45840        400     2      QTV2A-7320     5300  2050         2400  10500",
-        "EXTREME G1260PS             1.350               1.253        4012-46TWG2A    1500               diesel       12     45840           400     2   QTV2A-7320            8600  2200          3400  14100"
-      ],
-      "file": "sources/genmac/2028.md",
-      "official": true
-    },
-    {
-      "n": 2029,
-      "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
-      "accessedAt": "2026-11-14",
-      "tier": "A",
-      "quote": [
-        "ZEUS G1500PO            1.656                   1.505        4012-46TAG2A           1500    diesel               12         45840        400     2      QTV2A-7320     5300  2100         2400  12150",
-        "EXTREME G1500PS             1.656               1.505        4012-46TAG2A    1500               diesel       12     45840           400     2   QTV2A-7320            9380  2200          3400  14050"
-      ],
-      "file": "sources/genmac/2029.md",
-      "official": true
-    },
-    {
-      "n": 2030,
-      "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
-      "accessedAt": "2026-11-14",
-      "tier": "A",
-      "quote": [
-        "ZEUS G1700PO            1.875                   1.705        4012-46TAG3A           1500    diesel               12         45840        400     1      QTV2A-7320     5300  2200         2400  12700",
-        "EXTREME G1700PS             1.875               1.705        4012-46TAG3A    1500               diesel       12     45840           400     1   QTV2A-7320            9380  2900          3550  15500"
-      ],
-      "file": "sources/genmac/2030.md",
-      "official": true
-    },
-    {
       "n": 2052,
       "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
       "accessedAt": "2026-11-14",
@@ -3958,30 +3898,6 @@
         "EXTREME G800CS              860          810          QSK23G3      1500               diesel     6       23100        400        3      QTVA-7320      5700    2200    3400      9550"
       ],
       "file": "sources/genmac/2052.md",
-      "official": true
-    },
-    {
-      "n": 2053,
-      "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
-      "accessedAt": "2026-11-14",
-      "tier": "A",
-      "quote": [
-        "ZEUS G1010CO                1.100        1.000        KTA38G14     1500 diesel                12         37800     400        2         QTVA-7320      5000    2200    2400          9000",
-        "EXTREME G1010CS             1.100        1.000        KTA38G14     1500               diesel  12         37800        400        2      QTVA-7320      8600    2200    3400      12300"
-      ],
-      "file": "sources/genmac/2053.md",
-      "official": true
-    },
-    {
-      "n": 2054,
-      "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
-      "accessedAt": "2026-11-14",
-      "tier": "A",
-      "quote": [
-        "ZEUS G1250CO                1.350        1.260        KTA50G3      1500 diesel                16         50300     400        2     QTV2A-7320         5500    2200    2400      11200",
-        "EXTREME G1250CS             1.350        1.260        KTA50G3      1500               diesel  16         50300        400        2      QTV2A-7320     8600    2200    3400      14870"
-      ],
-      "file": "sources/genmac/2054.md",
       "official": true
     },
     {
@@ -4234,28 +4150,6 @@
         "INFINITY G11KS-M5 12                     11           KWD1404       1500               diesel     4       1370        50         19  QFIA-G4500         1802       752   1130          540"
       ],
       "file": "sources/genmac/2097.md",
-      "official": true
-    },
-    {
-      "n": 2124,
-      "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
-      "accessedAt": "2026-11-14",
-      "tier": "A",
-      "quote": [
-        "ZEUS G1700BO            1.900        1.750        16M33G1900/5  1500           diesel  16         5230     400     2      QTVA-7320      5400       2220       2700         n.a."
-      ],
-      "file": "sources/genmac/2124.md",
-      "official": true
-    },
-    {
-      "n": 2125,
-      "url": "https://www.genmac.it/media/GENMAC_CG50Hz-Industrial.pdf",
-      "accessedAt": "2026-11-14",
-      "tier": "A",
-      "quote": [
-        "ZEUS G2000BO            2.250        2.080        20M33G2250/5  1500           diesel  20         6540     400     1      QTVA-7320      5400       2220       2700     15930"
-      ],
-      "file": "sources/genmac/2125.md",
       "official": true
     },
     {
@@ -4909,61 +4803,6 @@
   "checkedBy": "discover-bot (Claude)",
   "specTables": [
     {
-      "n": 2026,
-      "title": "GENMAC ZEUS G1000PO - Perkins 4008-TAG2A - 1.035 kVA PRP (catalogue Industrial 50Hz 01-2026)",
-      "header": [
-        "MODEL                                                        ENGINE                                                                                     CONTROL"
-      ],
-      "rows": [
-        "ZEUS G1000PO            1.125                   1.035        4008-TAG2A             1500    diesel               8          30560        400     3      QTVA-7320      4900  2100         2300  8020",
-        "EXTREME G1000PS             1.125               1.035        4008-TAG2A      1500               diesel           8  30560           400     3   QTVA-7320             8600  2200          3200  11450"
-      ]
-    },
-    {
-      "n": 2027,
-      "title": "GENMAC ZEUS G1150PO - Perkins 4008-30TAG3 - 1.130 kVA PRP (catalogue Industrial 50Hz 01-2026)",
-      "header": [
-        "MODEL                                                        ENGINE                                                                                     CONTROL"
-      ],
-      "rows": [
-        "ZEUS G1150PO            1.250                   1.130        4008-30TAG3            1500    diesel               8          30560        400     2      QTVA-7320      4810  2200         2100  8500",
-        "EXTREME G1150PS             1.250               1.130        4008-30TAG3     1500               diesel           8  30560           400     2   QTVA-7320             8600  2200          3400  14100"
-      ]
-    },
-    {
-      "n": 2028,
-      "title": "GENMAC ZEUS G1260PO - Perkins 4012-46TWG2A - 1.253 kVA PRP (catalogue Industrial 50Hz 01-2026)",
-      "header": [
-        "MODEL                                                        ENGINE                                                                                     CONTROL"
-      ],
-      "rows": [
-        "ZEUS G1260PO            1.350                   1.253        4012-46TWG2A           1500    diesel               12         45840        400     2      QTV2A-7320     5300  2050         2400  10500",
-        "EXTREME G1260PS             1.350               1.253        4012-46TWG2A    1500               diesel       12     45840           400     2   QTV2A-7320            8600  2200          3400  14100"
-      ]
-    },
-    {
-      "n": 2029,
-      "title": "GENMAC ZEUS G1500PO - Perkins 4012-46TAG2A - 1.505 kVA PRP (catalogue Industrial 50Hz 01-2026)",
-      "header": [
-        "MODEL                                                        ENGINE                                                                                     CONTROL"
-      ],
-      "rows": [
-        "ZEUS G1500PO            1.656                   1.505        4012-46TAG2A           1500    diesel               12         45840        400     2      QTV2A-7320     5300  2100         2400  12150",
-        "EXTREME G1500PS             1.656               1.505        4012-46TAG2A    1500               diesel       12     45840           400     2   QTV2A-7320            9380  2200          3400  14050"
-      ]
-    },
-    {
-      "n": 2030,
-      "title": "GENMAC ZEUS G1700PO - Perkins 4012-46TAG3A - 1.705 kVA PRP (catalogue Industrial 50Hz 01-2026)",
-      "header": [
-        "MODEL                                                        ENGINE                                                                                     CONTROL"
-      ],
-      "rows": [
-        "ZEUS G1700PO            1.875                   1.705        4012-46TAG3A           1500    diesel               12         45840        400     1      QTV2A-7320     5300  2200         2400  12700",
-        "EXTREME G1700PS             1.875               1.705        4012-46TAG3A    1500               diesel       12     45840           400     1   QTV2A-7320            9380  2900          3550  15500"
-      ]
-    },
-    {
       "n": 2052,
       "title": "GENMAC ZEUS G800CO - Cummins QSK23G3 - 810 kVA PRP (catalogue Industrial 50Hz 01-2026)",
       "header": [
@@ -4972,28 +4811,6 @@
       "rows": [
         "ZEUS G800CO                 860          810          QSK23G3      1500 diesel                6          23100     400        3         QTVA-7320      4500    2200    2400          6710",
         "EXTREME G800CS              860          810          QSK23G3      1500               diesel     6       23100        400        3      QTVA-7320      5700    2200    3400      9550"
-      ]
-    },
-    {
-      "n": 2053,
-      "title": "GENMAC ZEUS G1010CO - Cummins KTA38G14 - 1.000 kVA PRP (catalogue Industrial 50Hz 01-2026)",
-      "header": [
-        "MODEL                                                 ENGINE                                                                            CONTROL"
-      ],
-      "rows": [
-        "ZEUS G1010CO                1.100        1.000        KTA38G14     1500 diesel                12         37800     400        2         QTVA-7320      5000    2200    2400          9000",
-        "EXTREME G1010CS             1.100        1.000        KTA38G14     1500               diesel  12         37800        400        2      QTVA-7320      8600    2200    3400      12300"
-      ]
-    },
-    {
-      "n": 2054,
-      "title": "GENMAC ZEUS G1250CO - Cummins KTA50G3 - 1.260 kVA PRP (catalogue Industrial 50Hz 01-2026)",
-      "header": [
-        "MODEL                                                 ENGINE                                                                            CONTROL"
-      ],
-      "rows": [
-        "ZEUS G1250CO                1.350        1.260        KTA50G3      1500 diesel                16         50300     400        2     QTV2A-7320         5500    2200    2400      11200",
-        "EXTREME G1250CS             1.350        1.260        KTA50G3      1500               diesel  16         50300        400        2      QTV2A-7320     8600    2200    3400      14870"
       ]
     },
     {
@@ -5225,26 +5042,6 @@
       ],
       "rows": [
         "INFINITY G11KS-M5 12                     11           KWD1404       1500               diesel     4       1370        50         19  QFIA-G4500         1802       752   1130          540"
-      ]
-    },
-    {
-      "n": 2124,
-      "title": "GENMAC ZEUS G1700BO - Baudouin 16M33G1900/5 - 1.750 kVA PRP (catalogue Industrial 50Hz 01-2026)",
-      "header": [
-        "MODEL                                             ENGINE                                                                  CONTROL"
-      ],
-      "rows": [
-        "ZEUS G1700BO            1.900        1.750        16M33G1900/5  1500           diesel  16         5230     400     2      QTVA-7320      5400       2220       2700         n.a."
-      ]
-    },
-    {
-      "n": 2125,
-      "title": "GENMAC ZEUS G2000BO - Baudouin 20M33G2250/5 - 2.080 kVA PRP (catalogue Industrial 50Hz 01-2026)",
-      "header": [
-        "MODEL                                             ENGINE                                                                  CONTROL"
-      ],
-      "rows": [
-        "ZEUS G2000BO            2.250        2.080        20M33G2250/5  1500           diesel  20         6540     400     1      QTVA-7320      5400       2220       2700     15930"
       ]
     },
     {

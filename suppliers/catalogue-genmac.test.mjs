@@ -1,7 +1,7 @@
 // node --test suppliers/catalogue-genmac.test.mjs — genmac (catalogue-5-ncc, 15/12/2026): hai catalogue "Industrial" (50 Hz 01-2026,
 // 60 Hz 1-2024) đọc từ chữ đã lưu bằng `pairs` của catalog-text.mjs (mỗi model hai dòng cố định), n5001 / n5002; 97 bảng Tìm NCC
 // n2003–2156 cùng URL 50 Hz mà bản mới chứa trọn (cùng tổ máy + động cơ + tần số, mọi số cũ giống) bị thay, 57 bảng còn lại giữ.
-// genmac-tiep (Khoa 16/12/2026): dòng chấm hàng nghìn ≥ 1000 kVA đọc theo danh sách GM_THOUSANDS, thay nốt 8 bảng cũ (còn 49).
+// genmac-tiep (Khoa 16/12/2026): dòng chấm hàng nghìn ≥ 1000 kVA đọc theo danh sách GM_THOUSANDS, thay nốt 17 bảng cũ (còn 40).
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -27,9 +27,10 @@ test("genmac: bảng lưu = bộ đọc đọc lại chữ PDF đã lưu; 97 b�
     assert.ok(decodeURIComponent(S.sources.find((s) => s.n === n).url).endsWith(`/${FILES[n]}.pdf`));
   }
   assert.deepEqual([5001, 5002].map((n) => S.specTables.filter((t) => t.n === n).reduce((a, t) => a + t.rows.length, 0)), [260, 151]);
-  // genmac-tiep: 8 bảng cũ của máy ≥ 1000 kVA (nay đọc nhờ GM_THOUSANDS) bị thay nốt; 49 còn lại là máy bộ đọc bỏ vì lý do khác
-  assert.equal(S.specTables.filter((t) => t.n >= 2003 && t.n < 5000).length, 49);
-  for (const n of [2031, 2032, 2120, 2121, 2122, 2123, 2126, 2135]) assert.ok(!S.sources.some((s) => s.n === n), `n${n}`);
+  // genmac-tiep: 17 bảng cũ của máy ≥ 1000 kVA (nay đọc nhờ GM_THOUSANDS) bị thay nốt (8 bản mới chứa trọn + 9 bảng không ra bản
+  // ghi mà productLines trỏ, số prime của productLines = PRP của dòng catalogue); 40 còn lại là máy bộ đọc bỏ vì lý do khác
+  assert.equal(S.specTables.filter((t) => t.n >= 2003 && t.n < 5000).length, 40);
+  for (const n of [2026, 2027, 2028, 2029, 2030, 2031, 2032, 2053, 2054, 2120, 2121, 2122, 2123, 2124, 2125, 2126, 2135]) assert.ok(!S.sources.some((s) => s.n === n), `n${n}`);
   // bảng cũ còn lại: không bản ghi nào trùng tổ máy + động cơ + tần số với bản ghi catalogue (bộ đọc mới bỏ dòng đó)
   const key = (o) => [C.keyOf(o.genset || ""), C.keyOf(o.model), o.freq].join("|");
   const neu = new Set(recs.filter((o) => o.n >= 5001).map(key));
