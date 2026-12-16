@@ -33,6 +33,8 @@ const SHAPES = {
   kw: (c) => /^\d+(\.\d+)?kW$/.test(c),
   // bore × stroke in one cell (deman "105/120", "100*115")
   bs: (c) => /^\d{2,3}\s*[/*×xX]\s*\d{2,3}$/.test(c),
+  // a code that may print "*" for its "-" (senci Yuchai 60 Hz "YC4V35*D21"), copied as printed
+  codeStar: (c) => /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z0-9.\-/()* ]{3,}$/.test(c),
   // cylinders as the saonon 2023 catalogue prints them ("4L", "6L", "12V", "16V")
   cyl: (c) => /^\d{1,2}[LV]$/.test(c),
   // a figure that may carry the catalogue's note mark "*" (saonon 2023 "242*": "вместимостью только двигателя")
@@ -76,9 +78,9 @@ export const CATALOG_TEXT = {
 // (open model, soundproof model, ESP kW, PRP kW, engine, cylinders, displacement L, open dimensions mm / weight kg, soundproof
 // dimensions / weight; the titles are bilingual and scattered over the lines of the marker). `keep`: the soundproof model is not
 // written (read as the engine). The page's frequency is its heading ("| DCEC | 50Hz") and its footer note ("rotating speed
-// 1500RPM, frequency 50Hz …"). Not read: the pages of TWO tables side by side ("| DCEC | 50Hz" + "| DCEC | 60Hz", DCEC 03–04,
-// YUCHAI, SDEC): the text does not tell which half is which (rows of the left half end with the 60 Hz note, the right half with
-// 50 Hz rows of other names), listed in the report; the Pangu (other columns), gas and NG / LPG pages. These rows were the old
+// 1500RPM, frequency 50Hz …"). The pages of TWO tables side by side ("| DCEC | 50Hz" + "| DCEC | 60Hz", DCEC, YUCHAI, SDEC): the
+// text does not tell which half is which, the page images do (catalogue-tiep-2 C5: the sections at the end, `single`). Not read:
+// the Pangu (other columns), gas and NG / LPG pages. These rows were the old
 // one-cell tables n2001 (the `-layout` text, 12 tables, 0 records): the tables are removed, the source n2001 stays (its quote,
 // `productLines`, `controllers`).
 const SC_SHAPE = ["model", "model", "num", "num", "code", "any", "num", "dims", "num", "dims", "num"];
@@ -86,7 +88,19 @@ const SC_HEADER = "| Model (Open Type) | ESP kW | PRP kW | Engine Model | Cyl | 
 // WEICHAI 60Hz: five rows print the cylinder count of another engine (6M33… "8", 8M33… "12"), every other supplier writes 6 / 8 for
 // the same code (jet-power "6L" / "8L", uleengen, wiseke…, aosif): left out, listed (`drop`, the row as printed); no cell is changed.
 const SC_CYL = (row, cyl) => ({ line: row, why: `ô xi lanh "${cyl}" khác mọi NCC khác ghi cho cùng mã động cơ` });
+// DCEC 50 Hz of page 05 (soát #1801 C1, Khoa duyệt 16/12/2026): the left table prints its first block of models again twice;
+// three models + engines come back with OTHER figures (ESP 112 ↔ 110, 120 ↔ 110; enclosure / weights of SC188DCF) — both rows
+// of each pair are left out, no row chosen (the 16 rows printed again word for word stay "dòng lặp").
+const SC_TWIN_PAIR = "PDF in hai dòng cùng model + động cơ khác số";
 const SC_DROP = {
+  "DCEC trái | phải (trang 05–06)": [
+    "| SC125DCF | SC125DCE | 112 | 100 | QSB5.9-G3 | L6 | 5.9 | 2350*950*1500 | 1280 | 2800*1100*1480 | 1700",
+    "| SC125DCF | SC125DCE | 110 | 100 | QSB5.9-G3 | L6 | 5.9 | 2350*950*1500 | 1280 | 2800*1100*1480 | 1700",
+    "| SC125DCF | SC125DCE | 120 | 100 | QSB5.9-G31 | L6 | 5.9 | 2350*950*1500 | 1280 | 2800*1100*1480 | 1700",
+    "| SC125DCF | SC125DCE | 110 | 100 | QSB5.9-G31 | L6 | 5.9 | 2350*950*1500 | 1280 | 2800*1100*1480 | 1700",
+    "| SC188DCF | SC188DCE | 165 | 150 | QSB6.7-G32 | L6 | 6.7 | 2400*950*1570 | 1680 | 2800*1100*1800 | 2300",
+    "| SC188DCF | SC188DCE | 165 | 150 | QSB6.7-G32 | L6 | 6.7 | 2400*950*1570 | 1650 | 2800*1100*1700 | 2250",
+  ].map((line) => ({ line, why: SC_TWIN_PAIR })),
   "WEICHAI 60Hz": [
     SC_CYL("| SC718WCF | SC718WCE | 633 | 575 | 6M33D710E201 | 8 | 19.6 | 3800*1600*1900 | 6000 | 5300*2200*2300 | 7100", 8),
     SC_CYL("| SC750WCF | SC750WCE | 660 | 600 | 6M33D740E311 | 8 | 19.6 | 3800*1600*1900 | 6200 | 5300*2200*2300 | 7300", 8),
@@ -96,6 +110,10 @@ const SC_DROP = {
   ],
 };
 const sc = (label, freq, head, end) => ({ label, freq, start: head[0], head, header: SC_HEADER, shape: SC_SHAPE, power: [2, 3], kwOnly: true, above: [2, 3], keep: [0, 2, 3, 4, 5, 6, 7, 8, 9, 10], drop: SC_DROP[label] || [], ...(end ? { end } : {}) });
+// Marker of the pages of two tables (catalogue-tiep-2 C5): every heading line of the page, word for word.
+const SC_H_DCEC = ["| DCEC | 50Hz","| DCEC | 60Hz","| 技术参数 Technical Parameters | 技术参数 Technical Parameters","| Open | Soundproof","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | Soundproof","| Weight | Open","| Soundproof | Engine","| Cyl | Displacement","| Open TypeDimention | Weight","| Soundproof | Weight","| Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","| 重量 | Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","重量","| 开架机型 | 静音机型","| 备用 | 常用","| 动力型号 | 数","| 静音尺寸 | 备用","| 常用 | 静音尺寸","| kW | kW","| L | mm","| Kg | mm","| Kg | 开架机型","| 静音机型 | kW | kW","| 动力型号 | 数","| L | mm","| Kg | mm","Kg"];
+const SC_H_YUCHAI = ["| YUCHAI | 50Hz","| YUCHAI | 60Hz","| 技术参数 Technical Parameters | 技术参数 Technical Parameters","| Open | Soundproof","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | Soundproof","| Open | Soundproof","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | Soundproof","Weight","| Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","| Weight 重量 | Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","重量","| 开架机型 | 静音机型","| 备用 | 常用","| 动力型号 | 数","| 静音尺寸 | 开架机型","| 静音机型 | 备用","| 常用 | 动力型号","| 数 | 静音尺寸","| kW | kW","| L | mm","| Kg | mm","| Kg | kW | kW","| L | mm","| Kg | mm","Kg"];
+const SC_H_SDEC = ["| SDEC | 50Hz","| SDEC | 60Hz","| 技术参数 Technical Parameters | 技术参数 Technical Parameters","| Open | Soundproof","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | Soundproof","| Weight | Open","| Soundproof | Engine","| Cyl | Displacement","| Open TypeDimention | Weight","| Soundproof | Weight","| Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","| 重量 | Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","重量","| 开架机型 | 静音机型","| 备用 | 常用","| 动力型号 | 数","| 静音尺寸 | 开架机型","| 静音机型 | 备用","| 常用 | 动力型号","| 数 | 静音尺寸","| kW | kW","| L | mm","| Kg | mm","| Kg | kW | kW","| L | mm","| Kg | mm","Kg"];
 CATALOG_TEXT.senci = [{
   file: "202504287584",
   model: /^SC\d+[A-Z]+$/,
@@ -106,6 +124,15 @@ CATALOG_TEXT.senci = [{
     sc("WEICHAI 60Hz", 60, ["| WEICHAI | 60Hz","| 技术参数 Technical Parameters | SDEC SERIES","| Open | Soundproof","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | Soundproof","| Weight | 上柴系列","| Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","重量","| 开架机型 | 静音机型","| 备用 | 常用","| 动力型号 | 数","静音尺寸","| kW | kW","| L | mm","| Kg | mm","Kg"], "| SDEC | 50Hz"),
     sc("PERKINS 50Hz", 50, ["| PERKINS SERIES | PERKINS | 50Hz","技术参数 Technical Parameters","| 珀金斯系列 | Open","| Soundproof | Engine","| Cyl | Displacement","| Open TypeDimention | Weight","| Soundproof | Weight","| Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","重量","| 开架机型 | 静音机型","| 备用 | 常用","| 动力型号 | 数","静音尺寸","| kW | kW","| L | mm","| Kg | mm","Kg"]),
     sc("VOLVO PENTA 50Hz (trang 17–18)", 50, ["| 17. | .18","| Open | Soundproof","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | Soundproof","Weight","| Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","重量","| 开架机型 | 静音机型","| 备用 | 常用","| 动力型号 | 数","静音尺寸","| kW | kW","| L | mm","| Kg | mm","Kg"], "| PANGU SERIES | PANGU | 50Hz"),
+    // Pages of TWO tables 50 | 60 Hz (catalogue-tiep-2 C5, Khoa 16/12/2026 "theo đề xuất"; read from the page images rendered on
+    // Actions, PDF pages 5 / 7 / 10 = printed 05–06, 09–10, 15–16): each page prints "50Hz" over the LEFT table (its note "rotating
+    // speed 1500RPM, frequency 50Hz") and "60Hz" over the RIGHT one (Chinese note "转速为1800RPM，频率60Hz"; the SDEC English note
+    // prints "1500RPM, frequency 60Hz"): `twin` left 50 / right 60. A line of one row only (`single`) is a row of the table the
+    // image shows running on alone: DCEC and SDEC the left (50 Hz; DCEC's left also has rows where the right has none), YUCHAI the
+    // right (60 Hz, 40 rows beside 25). Yuchai 60 Hz prints "*" for "-" in its engine codes ("YC4V35*D21"): copied as printed.
+    { ...sc("DCEC trái | phải (trang 05–06)", 50, SC_H_DCEC), nth: 2, twin: 60, single: { half: 0, at: { 11: 0, 12: 0, 14: 0 } } },
+    { ...sc("YUCHAI trái | phải (trang 09–10)", 50, SC_H_YUCHAI), twin: 60, shape: SC_SHAPE.map((x, i) => (i === 4 ? "codeStar" : x)), single: { half: 1, at: { 11: 0, 12: 1 } } },
+    { ...sc("SDEC trái | phải (trang 15–16)", 50, SC_H_SDEC), twin: 60, single: { half: 0, at: { 12: 0 } } },
   ],
 }];
 
@@ -587,11 +614,16 @@ export function readCatalog(spec, text, base) {
       // `parts` (saonon 2023 SSM | SYM): two tables of DIFFERENT widths side by side, each its own section over the same heading;
       // { <cells of the line>: [offset of this section's row] } — [] = a row of the other section only (passed over, the other
       // section reads or lists it); a line of a width not named is left out and listed.
+      // `single` (senci pages of two tables 50 | 60 Hz, catalogue-tiep-2 C5): a line that holds ONE row (the other table has no row
+      // at that height, or ended) — { half, at: { <cells of the line>: offset of the row } }; the half is the one the PAGE IMAGE shows
+      // (soát mắt ảnh trang trên Actions: every such line of the page is a row of that table), the offset passes over a note cell
+      // printed on the same line ("以上技术参数…", "Mecc Alte, Marathon…"). A line of another width is left out and listed.
       if (s.parts && s.parts[cells.length] && !s.parts[cells.length].length) continue;
-      const blocks = s.parts ? (s.parts[cells.length] || []).length : s.side && cells.length === 2 * n ? 2 : halves;
-      if (s.parts ? !blocks : cells.length !== n * blocks) { dropped.push({ section: s.label, line: l, why: `${cells.length} ô, tiêu đề ${n * halves} cột${s.side ? ` (hoặc ${2 * n} ô: hai dòng cạnh nhau)` : ""}${s.parts ? ` (dòng ${Object.keys(s.parts).join(" / ")} ô)` : ""}` }); continue; }
+      const one = s.twin && s.single && cells.length !== 2 * n ? s.single.at[cells.length] : undefined;
+      const blocks = one != null ? 1 : s.parts ? (s.parts[cells.length] || []).length : s.side && cells.length === 2 * n ? 2 : halves;
+      if (one == null && (s.parts ? !blocks : cells.length !== n * blocks)) { dropped.push({ section: s.label, line: l, why: `${cells.length} ô, tiêu đề ${n * halves} cột${s.side ? ` (hoặc ${2 * n} ô: hai dòng cạnh nhau)` : ""}${s.parts ? ` (dòng ${Object.keys(s.parts).join(" / ")} ô)` : ""}` }); continue; }
       for (let h = 0; h < blocks; h++) {
-        const at0 = s.parts ? s.parts[cells.length][h] : h * n, part = cells.slice(at0, at0 + n);
+        const at0 = one != null ? one : s.parts ? s.parts[cells.length][h] : h * n, part = cells.slice(at0, at0 + n);
         const bad = part.map((c, i) => (SHAPES[shape[i]](c, spec) ? -1 : i)).filter((i) => i >= 0);
         if (bad.length) { dropped.push({ section: s.label, line: l, why: `ô không đúng dạng cột: ${bad.map((i) => `${i + 1} "${part[i]}"`).join(", ")}` }); continue; }
         let figs = (s.power || []).map((i) => figOf(part[i])).filter((v) => v != null);
@@ -605,7 +637,7 @@ export function readCatalog(spec, text, base) {
         const dr = (s.drop || []).find((d) => (d.model ? d.model.test(part[0]) : d.line === `| ${part.join(" | ")}`));
         if (dr) { dropped.push({ section: s.label, line: `| ${part.join(" | ")}`, why: dr.why }); continue; }
         // `keep` (saonon): the cells written, in the order of the header written (the others are only checked for shape)
-        const row = `| ${(s.keep ? s.keep.map((i) => part[i]) : part).join(" | ")}`, g = s.twin ? h : 0;
+        const row = `| ${(s.keep ? s.keep.map((i) => part[i]) : part).join(" | ")}`, g = s.twin ? (one != null ? s.single.half : h) : 0;
         groups[g].rows.push(row);
         last = { g, row, line: l };
       }
