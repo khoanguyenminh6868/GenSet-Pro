@@ -1,0 +1,161 @@
+model_BDK	NCC	ketqua_nhanh_3141a3be	dong_bang (110 ky tu dau)
+AMF20	comap	false	AMF 20
+AMF20	long-gen	false	| LGKS-11 | 8 | 10 | 8.8 | 11 | D1105-E2BG-CHN-1 | 9.5 | S0L1-H1 | 10 | AMF20 | download
+AMF20	tecgen-fujian	false	| Model | AMF20
+AMF25	cgm-italia	false	| E | 0 | 38 | 250 | B300 | 2115 | 2800 x 1310 x 1800 | C300 | 2780 | 3700 x 1400 x 2250 | 69 | QA250AMF25 | Q
+AMF25	comap	false	AMF 25
+AMF25	tecgen-fujian	false	| Model | IL-AMF 25
+AMF25	voltgent	false	|  Control Module-AMF 25 |  | Slots for plug-in modules for 4G, Ethernet,
+MRS16	comap	false	MRS 16
+HGM6110	hengtong-jiangsu	false	型号：HGM6110U
+HGM6110	hosem-power	false	| Controller | Smarten HGM6110N
+HGM6110	koten-power	false	| Control Panel | Smartgen HGM6110N
+HGM6110	smartgen	false	(HGM6110N/6120N/6110NC/6120NC/6110CAN/6120CAN)
+HGM6110	sunkings	false	| SHX-1250-3 | 1375 | 1100 | 1250 | 1000 | KTA50-G3 | FLD634G | HGM6110N
+HGM6110	tecgen-fujian	false	| Controller Panel | Smartgen HGM6110N
+HGM6120	bauer-generator	false	Modellname HGM 6120N
+HGM6120	genlitec	false	| Controller | SMARTGEN HGM6120N
+HGM6120	hosem-power	false	| Controller | Smartgen HGM6120N
+HGM6120	long-gen	false	| ● Controller | HGM6120NC
+HGM6120	smartgen	false	Fixed HGM6110CAN, HGM6120NC application diagram error;
+HGM6120	sunkings	false	| SCF-175 | 193 | 154 | 175 | 140 | 6BTAA5.9-G12 | SK-112-L | HGM6120N
+HGM6120	tecgen-fujian	false	| Model | HGM6120N
+HGM6120	wintpower	false	Generating Set Control System HGM6120NC
+HGM6120N	long-gen	false	| ● Controller | HGM6120NC
+HGM6120N	smartgen	false	Fixed HGM6110CAN, HGM6120NC application diagram error;
+HGM6120N	wintpower	false	Generating Set Control System HGM6120NC
+PowerCommand 1.2	ade-power	false	| Control Panel | Cummins PowerCommand 1.2
+PowerCommand 2.2	ade-power	false	| Control Panel | Cummins PowerCommand 2.2
+PowerCommand 3.3	ade-power	false	| Control Panel | Cummins PowerCommand 3.3
+PowerCommand 1.1	ade-power	false	| Control Panel | Cummins PowerCommand 1.1
+PowerStart 0600	ade-power	false	| Control Panel | Cummins PowerStart 0600
+TG350	aurora-generators	false	| DynaGen Controller | TG350
+TG350	changsong-weifang	false	| 484GF | 484/605 | 3012TG | 3500*1406*2000 | 4500
+TG350	genmac	false	EXPERT  G350VO          387          352          TAD1342GE-B  1500       diesel  6          12780     900    
+TG350	huatai-yangzhou	false	| 484GF | 484/605 | 3012TG | 3500*1406*2000 | 4500
+TG350	plus-power	false	UK PERKINS 1106A-70TG3 50Hz 180kVA 200kVA Power UK Perkins Diesel genset
+TG350	taylor-power	false	| TG350 kW: 350 Engine: Doosan, 18.3L, Turbocharged, Air Cooled V-10 Download Spec | TG350 | 350 | Doosan, 18.
+TG350	tecgen-fujian	false	| TG350B | 320 | 256 | 350 | 280 | 6M16G350/5 | 320 | 6L | Elec | TGI314S256 | 71.5 | 3100x1100x1850 | 3530x11
+TG350	xinzhengfa	false	| ZF484GF | 484/605 | 3012TG | 3500*1406*2000 | 4500
+IG1000	avs-aggregatebau	false	| Steuerung | ComAp Touch 15 + IG1000
+IG1000	elcos	false	CONTROLLER:  ComAp IG-1000 + IV5.2
+HGM6120U	smartgen	false	HGM6120UC Panel Indicators
+InteliGen	comap	false	InteliGen NT
+InteliGen 500	comap	false	InteliGen 500 G2
+InteliGen NT	comap	false	InteliGenNTC
+InteliGen NTC	comap	false	Note: InteliGen NT can be mounted into panel doors as a standalone unit using provided metal holders. The
+InteliLite	comap	false	InteliLite 4
+InteliLite	voltgent	false	| The InteliLite AMF 25 offers: | 
+InteliLite 4	comap	false	| | InteliLite 4 AMF 25 Datasheet | | Related HW ver: 1.3.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2
+InteliMains	comap	false	| | InteliMains NTC BaseBox Datasheet | Related HW ver: 2.0 | | Related SW ver: 3.4.0 | | Date of issue: 5/4/2
+InteliNano	comap	false	InteliNano AMF 5
+InteliNano	voltgent	false	ComAp InteliNano AMF 5
+InteliSys NT	comap	false	InteliSysNTC
+PS0600	cummins-china-investment	false	    C33D5        33    26   30   24   X3.3-G1            —                            S0L2-P1               PS
+DSE6010	krauter	false	K-KRN-022  20     22     KDI1903M           2055x1000x1535    1100    180            60          ECP28-M    ST
+DSE6010 MKII	krauter	false	K-KRN-022  20     22     KDI1903M           2055x1000x1535    1100    180            60          ECP28-M    ST
+AGC-150	aosif	false	| AGC1500 | 1500 | 1200 | K50N-G12H | 232.7 | 16 | 50
+AGC-150	deif	false	| AGC 150 | 4921240618-J
+easYgen-3500XT	woodward	false	| load share capabilities. The easYgen-3500XT is available in two packages, P1 and P2, both are compatible to 
+IG-NTC-BB	comap	true	Order code: IG-NTC-BB
+IG-NTC-BB	elcos	true	CONTROLLER:  ComAp IG-NTC-BB (sync,
+IG-1000	avs-aggregatebau	false	| Steuerung | ComAp Touch 15 + IG1000
+IG-1000	elcos	false	CONTROLLER:  ComAp IG-1000 + IV5.2
+AMF 25	cgm-italia	false	| E | 0 | 38 | 250 | B300 | 2115 | 2800 x 1310 x 1800 | C300 | 2780 | 3700 x 1400 x 2250 | 69 | QA250AMF25 | Q
+AMF 25	comap	false	AMF 25
+AMF 25	tecgen-fujian	false	| Model | IL-AMF 25
+AMF 25	voltgent	false	|  Control Module-AMF 25 |  | Slots for plug-in modules for 4G, Ethernet,
+AUT-MP12	electra-molins	false	Tipo de cuadro de control                                                                                  AUT
+AUT-MP15	electra-molins	false	Tipo de cuadro de control                                                                                  AUT
+RGK420SA	lovato-electric	false	RGK420SA
+HGM6110N	smartgen	true	NOTE1: HGM6110NC/6120NC has RS485 port, HGM6110N/6120N without.
+HGM9510	smartgen	false	HGM9510N/HGM9530N
+InteliDrive DCU Marine	comap	true	| | InteliDrive DCU Marine - 3.8.0 Data- | | Related HW ver: 2.0.1 | | Related SW ver: 3.8.0 | | Date of issue
+DSE G4500	deep-sea-electronics	false	| DSEG4500 | Compact Single Genset Controller | G4500-01
+IG500	comap	false	| IG500 G2 Suite | A bundle of features including large PLC capacity, shared signals over CAN line and more. |
+HGM6110U	smartgen	true	Note1: HGM6110UC/6120UC has RS485 port, HGM6110U/6120U without.
+HGM7110	smartgen	false	(HGM7110N/7120N)
+HGM7210	smartgen	false	Fig.9 HGM7210CAN Typical Application Diagram
+InteliSys	comap	false	InteliSysNTC
+DSE 6010 MKII	krauter	false	K-KRN-022  20     22     KDI1903M           2055x1000x1535    1100    180            60          ECP28-M    ST
+DSE 334	deep-sea-electronics	false	| DSE334 | Auto Transfer Switch Control Module | 0334-01
+APM303	leton-power	false	| 科勒 | KD3500 | 3500 kW | 带涡轮增压的高马力发动机 | 极低的油耗 | APM3030 | 增强性能，降低成本
+APM403	rehlko-controls	false	different backup system setups. It is available in 2 different models. The APM403S is specially
+6110K	genlitec	false	| | GPC138S6 | 110kW/138kVA | 120kW/150kVA | 6BTA5.9-G2 | 31L/H | View Models
+6110K	longhong-foshan	false	| 4、LONGHONG控制系统6110K
+6110K	mingbang-mbkl	false	| Power | 106/110 KW
+6110K	pauway-tianjin	false	| 400/230 | 50 | 3 | 0.8 | 216 | 110kW | 120kW
+HGM420	genlitec	false	| Control system | SMARTGEN HGM420N
+HGM9320	smartgen	false	| This manual is suitable for HGM9310MPU, HGM9320MPU, | HGM9310CAN
+PLC-920	powerlink-shanghai	false	Model                                  PLC-920
+PLC-500	penlucky	false	| PLC500DQ | 500 | 450 | QSZ13-G10 | HCI544F-S | 3400*1258*2050 | 4630*1660*2250 | view
+PLC-500	powerlink-shanghai	false	•  Microprocessor control module PLC-500                       Dimensions L×W×H...........................1219
+SGC-420	deif	false	| SGC 420 | Mk
+SGC-420	tecgen-fujian	false	| Model | SGC-420
+SGC-420	westinpower	false	Model: SGC 420
+AGC150	aosif	false	| AGC1500 | 1500 | 1200 | K50N-G12H | 232.7 | 16 | 50
+AGC150	deif	false	| AGC 150 | 4921240618-J
+HGM9530	smartgen	false	HGM9510N/HGM9530N
+GC315Plus	sices	false	| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insu
+GC310	camda-generator	false	| KDGC310S | 385 | 310 | 350 | 280 | NTA855-G2A | HCI444E | 3000×1054×1758 | 3120
+GC350	agestar	false	| GC-350(S) | 350 | 280 | 313 | 250 | NTA855-G1B | 94 | Electrical | 13 | ASG444D | 4300*1430*2160 | 3700
+GC350	world-power-fuzhou	false	| WDPG-C350 | 280 | 350 | 310 | 388 | NTA855-G4 | 6 | E |
+DST4602Evolution	sices	true	DST4602Evolution
+GC600	agestar	false	| GC-600(S) | 600 | 480 | 550 | 440 | KTAA19-G5 | 151 | Electrical | 18.9 | ASG544E | 4800*1830*2500 | 5050
+GC600	camda-generator	false	| KDGC600S1 | 750 | 600 | 682 | 546 | KTAA19-G6A | HCI544E | 3525×1550×2032 | 4100
+GC600	sices	false	GC600
+GC600	world-power-fuzhou	false	| WDPG-C600 | / | / | 520 | 650 | KTA19-G8 | 6 | E |
+GC400	camda-generator	false	| KDGC400SQ | 500 | 400 | 450 | 360 | QSZ13-G2 | HCI544C | 3250×1360×2100 | 3700
+GC400	sices	false	GC315-GC400
+GC400	world-power-fuzhou	false	| WDPG-C400 | / | / | 360 | 450 | NTAA855-G7A | 6 | E |
+GC315	camda-generator	false	| KDGC315S | 394 | 315 | 350 | 280 | NTA855-G4 | HCI444E | 3000×1054×1758 | 3280
+GC315	sices	false	GC315
+HGM6120NC	long-gen	false	| ● Controller | LGHGM6120NC
+HGM9310	smartgen	false	| This manual is suitable for HGM9310MPU, HGM9320MPU, | HGM9310CAN
+HGM9420	smartgen	false	HGM9420N_HGM9420LT
+HGM9520	smartgen	false	| 32 | Remote Start (Island) | (Only available for HGM9520N.)
+HGM9610	smartgen	false	5.6.2HGM9610 SWITCH CONTROL PROCEDURES
+HGM7220	smartgen	false	| Fig.10 HGM7220CAN | Typical
+HGM9310MPU	smartgen	false	HGM9310 MPU(CAN), used for single automation systems, auto start/stop of the unit are
+HGM9320MPU	smartgen	false	HGM9320 MPU(CAN), has all functions of HGM9310 MPU(CAN) as well as automatic
+HGM9420LT	smartgen	false	HGM9420N_HGM9420LT
+IG200	powgen-argentina	false	El 21 de junio del 2025, POWGEN instaló un Grupo electrógeno a Gas Natural de 500kVA con motor Scania OC16, al
+InteliLITE	comap	false	InteliLite 4
+InteliLITE	voltgent	false	| The InteliLite AMF 25 offers: | 
+HGM1790	smartgen	false	HGM1790N
+easYgen-100	woodward	false	The Woodward easYgen-1000 series is designed for a single-generator set used in critical stand-by or prime
+HGM1100E	honny-dongguan	false	| HGM1100EHV10.5 | 1100 | 1000 | 880 | 800 | 212 | 55.0 | PTAA16V-EG980 | 980 | 893 | V16 | 135 | 145 | 33 | 1
+HGM1250E	honny-dongguan	false	| HGM1250EHV10.5 | 1250 | 1125 | 1000 | 900 | 238 | 61.9 | PTAA16V-EG1120 | 1120 | 1010 | V16 | 135 | 145 | 33
+HGM1375	honny-dongguan	false	| HGM1375EBHV10.5 | 1375 | 1250 | 1100 | 1000 | 264 | 68.7 | PTAA16V-EG1225 | 1225 | 1115 | V16 | 135 | 145 | 
+HGM1500EB	honny-dongguan	false	| HGM1500EBHV10.5 | 1500 | 1375 | 1200 | 1100 | 291 | 75.6 | PTAA20V-EG1345 | 1345 | 1225 | V16 | 135 | 145 | 
+HGM1650EB	honny-dongguan	false	| HGM1650EBHV10.5 | 1650 | 1500 | 1320 | 1200 | 319 | 82.5 | PTAA20V-EG1480 | 1480 | 1345 | V16 | 134 | 145 | 
+HGM1500EA	honny-dongguan	false	| HGM1500EAHV10.5 | 1500 | 1375 | 1200 | 1100 | 284 | 75.6 | QTAA8V-EG1350 | 1350 | 1230 | V8 | 185 | 200 | 43
+HGM1500E	honny-dongguan	false	| HGM1500EB | 1500 | 1375 | 1200 | 1100 | 291 | 1984 | PTAA20V-EG1345 | 1345 | 1225 | V20 | 135 | 145 | 42 | 1
+HGM1650EA	honny-dongguan	false	| HGM1650EAHV10.5 | 1650 | 1500 | 1320 | 1200 | 313 | 82.5 | QTAA8V-EG1490 | 1490 | 1345 | V8 | 185 | 200 | 43
+HGM1650E	honny-dongguan	false	| HGM1650EB | 1650 | 1500 | 1320 | 1200 | 319 | 2165 | PTAA20V-EG1480 | 1480 | 1345 | V20 | 135 | 145 | 42 | 1
+HGM1875	honny-dongguan	false	| HGM1875EAHV10.5 | 1875 | 1688 | 1500 | 1350 | 344 | 92.8 | QTAA10V-EG1670 | 1670 | 1520 | V10 | 185 | 200 | 
+HGM2063EA	honny-dongguan	false	| HGM2063EAHV10.5 | 2063 | 1875 | 1650 | 1500 | 391 | 103.1 | QTAA10V-EG1850 | 1850 | 1680 | V10 | 185 | 200 |
+HGM2063E	honny-dongguan	false	| HGM2063EA | 2063 | 1875 | 1650 | 1500 | 391 | 2706 | QTAA10V-EG1850 | 1850 | 1680 | V10 | 185 | 200 | 54 | 1
+HGM2200EA	honny-dongguan	false	| HGM2200EAHV10.5 | 2200 | 2000 | 1760 | 1600 | 407 | 110 | QTAA12V-EG1960 | 1832 | 1650 | V12 | 185 | 200 | 6
+HGM2200E	honny-dongguan	false	| HGM2200EA | 2200 | 2000 | 1760 | 1600 | 407 | 2886 | QTAA12V-EG1960 | 1960 | 4780 | V12 | 185 | 200 | 65 | 1
+HGM2250EA	honny-dongguan	false	| HGM2250EAHV10.5 | 2250 | 2050 | 1800 | 1640 | 419 | 112.7 | QTAA12V-EG1990 | 1990 | 1810 | V12 | 185 | 200 |
+HGM2250E	honny-dongguan	false	| HGM2250EA | 2250 | 2050 | 1800 | 1640 | 419 | 2959 | QTAA12V-EG1990 | 1990 | 1810 | V12 | 185 | 200 | 65 | 1
+HGM2500EC	honny-dongguan	false	| HGM2500ECHV10.5 | 2500 | 2250 | 2000 | 1800 | 463 | 123.7 | QTAA12V-EG2210 | 2210 | 2010 | V12 | 185 | 200 |
+HGM2500EB	honny-dongguan	false	| HGM2500EBHV10.5 | 2500 | 2250 | 2000 | 1800 | 463 | 123.7 | QTA12V-EG2210 | 2210 | 2010 | V12 | 185 | 200 | 
+HGM2500EA	honny-dongguan	false	| HGM2500EAHV10.5 | 2500 | 2250 | 2000 | 1800 | 450 | 123.7 | QTAA16V-EG2220 | 2200 | 2000 | V16 | 185 | 200 |
+HGM2500E	honny-dongguan	false	| HGM2500EC | 2500 | 2250 | 2000 | 1800 | 463 | 3247 | QTAA12V-EG2210 | 2210 | 2010 | V12 | 185 | 200 | 65 | 1
+HGM2750EA	honny-dongguan	false	| HGM2750EAHV10.5 | 2750 | 2500 | 2200 | 2000 | 502 | 137.4 | QTAA16V-EG2440 | 2440 | 2220 | V16 | 185 | 200 |
+HGM2750E	honny-dongguan	false	| HGM2750EA | 2750 | 2500 | 2200 | 2000 | 502 | 3608 | QTAA16V-EG2440 | 2440 | 2200 | V16 | 185 | 200 | 86 | 1
+HGM3000EA	honny-dongguan	false	| HGM3000EAHV10.5 | 3000 | 2750 | 2400 | 2200 | 555 | 151.2 | QTAA16V-EG2660 | 2660 | 2440 | V16 | 185 | 200 |
+HGM3000E	honny-dongguan	false	| HGM3000EA | 3000 | 2750 | 2400 | 2200 | 555 | 3969 | QTAA16V-EG2660 | 2660 | 2440 | V16 | 185 | 200 | 86 | 1
+HGM3300EB	honny-dongguan	false	| HGM3300EBHV10.5 | 3300 | 3000 | 2640 | 2400 | 610 | 164.9 | QTAA16V-EG2940 | 2940 | 2675 | V16 | 185 | 200 |
+HGM3300EA	honny-dongguan	false	| HGM3300EAHV10.5 | 3300 | 3000 | 2640 | 2400 | 610 | 164.9 | QTA16V-EG2940 | 2940 | 2676 | V16 | 185 | 200 | 
+HGM3300E	honny-dongguan	false	| HGM3300EB | 3300 | 3000 | 2640 | 2400 | 610 | 4330 | QTAA16V-EG2940 | 2940 | 2675 | V16 | 185 | 200 | 86 | 1
+HGM3438EA	honny-dongguan	false	| HGM3438EAHV10.5 | 3438 | 3125 | 2750 | 2500 | 635 | 171.8 | QTAA20V-EG3100 | 3100 | 2810 | V20 | 185 | 200 |
+HGM3438E	honny-dongguan	false	| HGM3438EA | 3438 | 3125 | 2750 | 2500 | 635 | 4510 | QTAA20V-EG3100 | 3100 | 2810 | V20 | 185 | 200 | 108 | 
+HGM3575	honny-dongguan	false	| HGM3575E | 3575 | 3250 | 2860 | 2600 | 659 | 4690 | QTA20V-EG3200D | 3200 | 2900 | V20 | 185 | 200 | 108 | 1
+HGM3575E	honny-dongguan	false	| HGM3575 EA | 3575 | 3250 | 2860 | 2600 | 659 | 4690 | QTAA20V-EG3200 | 3200 | 2900 | V20 | 185 | 200 | 108 |
+HGM3750EA	honny-dongguan	false	| HGM3750EAHV10.5 | 3750 | 3375 | 3000 | 2700 | 682 | 185.6 | QTAA20V-EG3330 | 3330 | 3010 | V20 | 185 | 200 |
+HGM3750E	honny-dongguan	false	| HGM3750EA | 3750 | 3375 | 3000 | 2700 | 682 | 4871 | QTAA20V-EG3330 | 3330 | 3010 | V20 | 185 | 200 | 108 | 
+HGM4125EA	honny-dongguan	false	| HGM4125EAHV10.5 | 4125 | 3750 | 3300 | 3000 | 758 | 206.2 | QTAA20V-EG3600 | 3600 | 3300 | V20 | 185 | 200 |
+HGM4125E	honny-dongguan	false	| HGM4125EA | 4125 | 3750 | 3300 | 3000 | 758 | 5412 | QTAA20V-EG3600 | 3600 | 3300 | V20 | 185 | 200 | 108 | 

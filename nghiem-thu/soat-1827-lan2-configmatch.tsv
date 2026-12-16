@@ -1,0 +1,89 @@
+cfg	n_ncc	bdk	thu_tu_main	thu_tu_nhanh	dong_ghi_BDK_nhanh	dong_ghi_BDK_ban_dau_282fce7a
+IB2600574589/configs#1	3		jet-power,mecca-power,minsun-motor	jet-power,mecca-power,minsun-motor		
+IB2600574589/configs#2	3		eastern-lion-fuan,fdk-energy,westinpower	eastern-lion-fuan,fdk-energy,westinpower		
+IB2600574589/configs#3	3		wintpower,dingbo,eastern-lion-fuan	wintpower,dingbo,eastern-lion-fuan		
+IB2600574589/configs#4	3		dingbo,wintpower,mecca-power	dingbo,wintpower,mecca-power		
+IB2600574589/configs#5	3		jet-power,fdk-energy,victory-generator	jet-power,fdk-energy,victory-generator		
+IB2600581294/configs#1	3		jet-power,kente-power,longkai-power	jet-power,kente-power,longkai-power		
+IB2600581294/configs#2	3		jet-power,longkai-power,fdk-energy	jet-power,longkai-power,fdk-energy		
+IB2600581294/configs#3	3		jet-power,voltgent,long-gen	jet-power,voltgent,long-gen		
+IB2600581294/configs#4	2		bobig-power,longkai-power	bobig-power,longkai-power		
+IB2600581294/configs#5	1		byc-power	byc-power		
+IB2600581294/configs#6	3		eastern-lion-fuan,mamo-power,longkai-power	eastern-lion-fuan,mamo-power,longkai-power		
+IB2600581294/configs#7	3		eastern-lion-fuan,awt-aiweite,longkai-power	eastern-lion-fuan,awt-aiweite,longkai-power		
+IB2600581294/configs#8	2		dingbo,mamo-power	dingbo,mamo-power		
+IB2600581977/configs#1	3	HGM6120N	jet-power,dingbo,rise-power	jet-power,dingbo,rise-power		
+IB2600581977/configs#2	1	HGM6120N	jet-power	jet-power		
+IB2600581977/configs#3	3	HGM6120U	bobig-power,jet-power,longkai-power	bobig-power,jet-power,longkai-power		
+IB2600581977/configs#4	1	DSE8610	sanq-power	sanq-power		
+IB2600581977/configs#5	3	HGM6120N	jet-power,victory-generator,liangzi-yangzhou	jet-power,victory-generator,liangzi-yangzhou		
+IB2600586587/configs#1	3	HGM6120CAN	fdk-energy,wintpower,mecca-power	fdk-energy,wintpower,mecca-power		
+IB2600586587/configs#2	3	HGM6120CAN	fdk-energy,yanan-power,mecca-power	fdk-energy,yanan-power,mecca-power		
+IB2600586587/configs#3	3	HGM6120CAN	fdk-energy,dingbo,rise-power	fdk-energy,dingbo,rise-power		
+IB2600586587/configs#4	3	HGM6120N	jet-power,koten-power,landtop-fuzhou	jet-power,koten-power,landtop-fuzhou		
+IB2600586587/configs#5	3	HGM6120N	tecgen-fujian,jet-power,fdk-energy	tecgen-fujian,jet-power,fdk-energy		
+IB2600586587/configs#6	3	HGM6120N	jet-power,rise-power,comappower	jet-power,rise-power,comappower		
+IB2600592658/configs#1	1		depco-power	depco-power		
+IB2600592684/sizes[0]#1	3	DSE7320	fdk-energy,long-gen,mecca-power	fdk-energy,long-gen,mecca-power		
+IB2600592684/sizes[0]#2	3	Deepsea 6120	aosif,longkai-power,voltgent	aosif,longkai-power,voltgent		
+IB2600592684/sizes[0]#3	1	DSE6120	longkai-power	longkai-power		
+IB2600592684/sizes[0]#4	1	HGM6110	byc-power	byc-power		
+IB2600592684/sizes[0]#5	1	DSE6120	longkai-power	longkai-power		
+IB2600592684/sizes[0]#6	1	DSE6020	jet-power	jet-power		
+IB2600592684/sizes[1]#1	3	DSE6120	uleengen,kaihua-genset,superwatt-power	uleengen,kaihua-genset,superwatt-power		
+IB2600592684/sizes[1]#2	3	DSE6120	bobig-power,kaihua-genset,superwatt-power	bobig-power,kaihua-genset,superwatt-power		
+IB2600594596/sizes[0]#1	2	PowerCommand 1.2	ade-power,cummins-inc	ade-power,cummins-inc		
+IB2600594596/sizes[0]#2	3	HGM6120CAN	fdk-energy,dingbo,longkai-power	fdk-energy,dingbo,longkai-power		
+IB2600594596/sizes[0]#3	3	HGM6120CAN	fdk-energy,victory-generator,koten-power	fdk-energy,victory-generator,koten-power		
+IB2600594596/sizes[0]#4	3	HGM6120CAN	fdk-energy,longkai-power,mecca-power	fdk-energy,longkai-power,mecca-power		
+IB2600594596/sizes[0]#5	3	HGM6120N	jet-power,uleengen,kaichen-jiangsu	jet-power,uleengen,kaichen-jiangsu		
+IB2600594596/sizes[0]#6	3	HGM6120N	jet-power,longkai-power,rise-power	jet-power,longkai-power,rise-power		
+IB2600594596/sizes[1]#1	1	APM403	rehlko	rehlko		
+IB2600594596/sizes[1]#2	1	APM403	rehlko	rehlko		
+IB2600595853/configs#1	1		depco-power	depco-power		
+IB2600601812/configs#1	1	AMF9	hyundai-power-products	hyundai-power-products	hyundai-power-products	hyundai-power-products
+IB2600601812/configs#2	3	HGM6120CAN	fdk-energy,westinpower,comappower	fdk-energy,westinpower,comappower		
+IB2600601812/configs#3	3	HGM6120CAN	fdk-energy,westinpower,voltgent	fdk-energy,westinpower,voltgent		
+IB2600601812/configs#4	3	AMF25	tecgen-fujian,jet-power,fdk-energy	tecgen-fujian,jet-power,fdk-energy		
+IB2600601812/configs#5	2	DSE7320	uleengen,koten-power	uleengen,koten-power		
+IB2600601812/configs#6	3	DSE7320	jet-power,rise-power,comappower	jet-power,rise-power,comappower		
+IB2600601829/configs#1	1	DSE4520 MKII	green-power-generators	green-power-generators		
+IB2600601829/configs#2	1	DSE7320	aksa-power	aksa-power		
+IB2600601829/configs#3	1	DSE4520 MKII	tecnogen	tecnogen		
+IB2600601829/configs#4	1	DSE7320	genmac	genmac		
+IB2600601829/configs#5	1	DSE4520 MKII	cgm-italia	cgm-italia		
+IB2600601829/configs#6	1	DSE7320	genmac	genmac		
+IB2600602880/configs#1	3	DSE6120	longkai-power,aosif,voltgent	longkai-power,aosif,voltgent		
+IB2600603983/configs#1	3	DSE7320 MKII	weichai-power,weichai-heavy-machinery,voltgent	weichai-power,weichai-heavy-machinery,voltgent		
+IB2600603983/configs#2	3	DSE7320 MKII	generatordieselchina,tide-power,yunding-jiangsu	generatordieselchina,tide-power,yunding-jiangsu		
+IB2600603983/configs#3	3	DSE7320 MKII	stone-power,mecca-power,eastpower-genset	stone-power,mecca-power,eastpower-genset		
+IB2600603983/configs#4	3	DSE6120	weichai-power,weichai-heavy-machinery,voltgent	weichai-power,weichai-heavy-machinery,voltgent		
+IB2600603983/configs#5	3	DSE7320 MKII	rise-power,jianghao-genset,jiuan-power	rise-power,jianghao-genset,jiuan-power		
+IB2600603983/configs#6	3	DSE7320 MKII	voltgent,weichai-power,weichai-heavy-machinery	voltgent,weichai-power,weichai-heavy-machinery		
+IB2600604739/sizes[0]#1	3	InteliGen	kaihua-genset,agg-fuzhou,mecca-power	kaihua-genset,agg-fuzhou,mecca-power		
+IB2600604739/sizes[0]#2	3	InteliGen	kaihua-genset,meao-jiangsu,world-power-fuzhou	kaihua-genset,meao-jiangsu,world-power-fuzhou		
+IB2600604739/sizes[1]#1	3	DSE8610	generatordieselchina,wintpower,comappower	generatordieselchina,wintpower,comappower		
+IB2600604739/sizes[1]#2	2		mingbang-mbkl,wintpower	mingbang-mbkl,wintpower		
+IB2600609805/configs#1	1	DSE6120MK3	longkai-power	longkai-power		
+IB2600609805/configs#2	1	DSE6120	acepow-fuan	acepow-fuan		
+IB2600609805/configs#3	1	DSE6120	bobig-power	bobig-power		
+IB2600612866/configs#1	1	DSE7320	rise-power	rise-power		
+IB2600612866/configs#2	2	AMF25	wintpower,agestar	wintpower,agestar		
+IB2600612866/configs#3	1	InteliLite 4 MRS16	denyo	denyo		
+IB2600612866/configs#4	3	DSE7320	jet-power,fdk-energy,uleengen	jet-power,fdk-energy,uleengen		
+IB2600612866/configs#5	3	AMF25	wintpower,voltgent,mecca-power	wintpower,voltgent,mecca-power		
+IB2600613475/configs#1	3	Deepsea 7320	kaihua-genset,fdk-energy,jet-power	kaihua-genset,fdk-energy,jet-power		
+IB2600613475/configs#2	3	DSE7320	acepow-fuan,uleengen,rcg-power	acepow-fuan,uleengen,rcg-power		
+IB2600613475/configs#3	3	DSE7320	acepow-fuan,hosem-power,excel-power-ningde	acepow-fuan,hosem-power,excel-power-ningde		
+IB2600613475/configs#4	3	HGM6120N	genlitec,landtop-fuzhou,kaihua-genset	genlitec,landtop-fuzhou,kaihua-genset		
+IB2600613475/configs#5	3	HGM6120N	tecgen-fujian,acepow-fuan,comappower	tecgen-fujian,acepow-fuan,comappower		
+IB2600617747/configs#1	1	HGM9510	googol	googol		
+IB2600617747/configs#2	2	HGM9510	googol,honny-dongguan	googol,honny-dongguan		
+IB2600617747/configs#3	3	DSE8610	westinpower,comappower,mecca-power	westinpower,comappower,mecca-power		
+IB2600617747/configs#4	3	DSE8610 MKII	mecca-power,agg-fuzhou,xingguang-jiangsu	mecca-power,agg-fuzhou,xingguang-jiangsu		
+IB2600617747/configs#5	3	DSE8610 MKII	longkai-power,mecca-power,walter-yangzhou	longkai-power,mecca-power,walter-yangzhou		
+IB2600617747/configs#6	3	HGM9510	fdk-energy,comappower,superwatt-swt	fdk-energy,comappower,superwatt-swt		
+IB2600620458/configs#1	1	DSE6120 MKIII	elcos	elcos		
+IB2600620458/configs#2	1	DSE6120 MKIII	elcos	elcos		
+IB2600620458/configs#3	1	DSE6120 MKIII	fg-wilson	fg-wilson		
+IB2600620458/configs#4	3	DSE6120 MKIII	genmac,cgm-italia,green-power-generators	genmac,cgm-italia,green-power-generators		

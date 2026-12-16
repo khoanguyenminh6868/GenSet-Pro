@@ -1,0 +1,1536 @@
+model_BDK	NCC	dong_bang (200 ky tu dau)
+MRS16	comap	MRS 16
+MRS16	comap	Order code: IL4MRS16BAA, IL4MRS16BLA
+MRS16	comap	| Built-in USB host/device, CAN, RS485 interfaces | Available in low temperature version (order code: IL4MRS16BLA)
+MRS16	comap	| | InteliLite 4 MRS 16 Datasheet | | Related HW ver: 1.2.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+MRS16	comap	| InteliLite 4 MRS 16 Datasheet | 2
+MRS16	comap	| InteliLite 4 MRS 16 Datasheet | 3
+AMF20	comap	AMF 20
+AMF20	comap	Order code: IL4AMF20BAA
+AMF20	comap	| | InteliLite 4 AMF 20 Datasheet | | Related HW ver: 1.3.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+AMF20	comap	| InteliLite 4 AMF 20 Datasheet | 2
+AMF20	comap	| InteliLite 4 AMF 20 Datasheet | 3
+AMF20	long-gen	| LGKS-11 | 8 | 10 | 8.8 | 11 | D1105-E2BG-CHN-1 | 9.5 | S0L1-H1 | 10 | AMF20 | download
+AMF20	long-gen	| LGKS-14 | 10 | 13 | 11 | 14 | V1505-E2BG-CHN-1 | 12.5 | S0L1-L1 | 12.5 | AMF20 | download
+AMF20	long-gen	| LGKS-17 | 12 | 15 | 13 | 17 | D1703-E2BG-CHN-1 | 15 | S0L1-P1 | 15 | AMF20 | download
+AMF20	long-gen	| LGKS-22 | 16 | 20 | 18 | 22 | V2203-E2BG-CHN-1 | 20 | S0L2-G1 | 20 | AMF20 | download
+AMF20	long-gen	| LGKS-25 | 20 | 25 | 22 | 28 | V2003-T-E2BG-CHN-1 | 22.5 | S0L2-M1 | 25 | AMF20 | download
+AMF20	long-gen	| LGKS-33 | 24 | 30 | 26 | 33 | V3300-E2BG2-CHN-1 | 29 | SOL2-P1 | 30 | AMF20 | download
+AMF20	long-gen	| LGKS-38 | 27 | 34 | 30 | 37 | V3300-T-E2BG2-CHN-1 | 35.5 | S1L2-J1 | 35 | AMF20 | download
+AMF20	tecgen-fujian	| Model | AMF20
+AMF25	cgm-italia	| E | 0 | 38 | 250 | B300 | 2115 | 2800 x 1310 x 1800 | C300 | 2780 | 3700 x 1400 x 2250 | 69 | QA250AMF25 | QA250AMF25 | 350F | 350 | 280 | 385 | 308 | CURSOR13 TE2A
+AMF25	cgm-italia	| E | 0 | 41,5 | 250 | B300 | 2115 | 2800 x 1310 x 1800 | C300 | 2780 | 3700 x 1400 x 2250 | 69 | QA250AMF25 | QA250AMF25 | 400F | 400 | 320 | 440 | 352 | CURSOR13 TE3A
+AMF25	cgm-italia	| E | V | 10,9 | 120 | B100 | 945 | 2100x1000x1800 | C100 | 1200 | 2300x1050x1590 | 69 | QM100AMF25 | QA100AMF25
+AMF25	cgm-italia	| E | V | 15,7 | 400 | B100 | 1450 | 2100x1000x1800 | C100+ | 1700 | 2800x1150x1785 | 69 | QM100AMF25 | QA100AMF25
+AMF25	cgm-italia	| E | V | 17,6 | 400 | B100 | 1475 | 2100x1000x1800 | C100+ | 1725 | 2800x1150x1785 | 69 | QM100AMF25 | QA100AMF25
+AMF25	cgm-italia	| E | V | 24,6 | 250 | B200 | 1900 | 2400x1100x2000 | C200+ | 3070 | 3600x1200x2300 | 69 | QM100AMF25 | QA100AMF25
+AMF25	cgm-italia	| E | V | 31,4 | 250 | B200 | 2020 | 2400x1100x2000 | C200+ | 3200 | 3600x1200x2300 | 69 | QM100AMF25 | QA100AMF25
+AMF25	cgm-italia	| E | V | 39,6 | 250 | B300 | 2770 | 2800x1310x1800 | C300 | 3330 | 3700x1400x2250 | 69 | QA250AMF25 | QA250AMF25
+AMF25	cgm-italia	| E | V | 39,8 | 250 | B300 | 2500 | 2800x1310x1800 | C300 | 3000 | 3700x1400x2250 | 69 | QA250AMF25 | QA250AMF25
+AMF25	comap	AMF 25
+AMF25	comap	Order code: IL4AMF25BAA, IL4AMF25BLA
+AMF25	comap	| Extendable options including 4G/GPS, Ethernet and RS485/RS232 | Available in low temperature version (order code: IL4AMF25BLA)
+AMF25	comap	| | InteliLite 4 AMF 25 Datasheet | | Related HW ver: 1.3.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+AMF25	comap	| InteliLite 4 AMF 25 Datasheet | 2
+AMF25	comap	| InteliLite 4 AMF 25 Datasheet | 3
+AMF25	tecgen-fujian	| Model | IL-AMF 25
+AMF25	voltgent	|  Control Module-AMF 25 |  | Slots for plug-in modules for 4G, Ethernet,
+AMF25	voltgent	| The InteliLite AMF 25 offers: | 
+AMF25	voltgent	| ◼ Control Module-AMF 25 | ➢ | Slots for plug-in modules for 4G, Ethernet,
+AMF25	voltgent	| The InteliLite AMF 25 offers: | ➢
+AMF25	voltgent	| The InteliLite AMF 25 offers: | Dual mutual stand-by and prime
+HGM6120	bauer-generator	Modellname HGM 6120N
+HGM6120	genlitec	| Controller | SMARTGEN HGM6120N
+HGM6120	genlitec	| Control system | SMARTGEN HGM6120N
+HGM6120	hosem-power,tecgen-fujian	| Controller | Smartgen HGM6120N
+HGM6120	long-gen	| ● Controller | HGM6120NC
+HGM6120	long-gen	| ● Controller | LGHGM6120NC
+HGM6120	smartgen	Fixed HGM6110CAN, HGM6120NC application diagram error;
+HGM6120	smartgen	| HGM6120N/6120NC/6120CAN: Based on HGM6110N/6110NC/6110CAN, it | adds mains
+HGM6120	smartgen	NOTE1: The value in first line of “Number” column is for HGM6120CAN and the value in brackets is for
+HGM6120	smartgen	column is for HGM6120N, and the value in brackets is for HGM6110N.
+HGM6120	smartgen	| Fig.6 – HGM6120NC Typical | Application
+HGM6120	smartgen	| Fig.8 – HGM6120CAN Typical | Application
+HGM6120	smartgen	HGM6120U/6120UC: Based on HGM6110U/6110UC, it adds mains AC monitoring
+HGM6120	smartgen	HGM6120UC Panel Indicators
+HGM6120	smartgen	1) HGM6120UC: When mains is abnormal (over/under voltage, lack of phase), enter
+HGM6120	smartgen	1) HGM6120UC: during normal running, if mains normal, genset will enter into “Mains
+HGM6120	smartgen	| 1) | HGM6120UC, Auto Mode is active when press
+HGM6120	smartgen	| Compared with HGM6120UC, | HGM6110UC doesn’t have 3-phase input terminal of
+HGM6120	smartgen	| mains voltage. The back panel | of HGM6110UC and HGM6120UC is as below.
+HGM6120	smartgen	| HGM6120UC | Typical
+HGM6120	sunkings	| SCF-175 | 193 | 154 | 175 | 140 | 6BTAA5.9-G12 | SK-112-L | HGM6120N
+HGM6120	sunkings	| SHX-1100 | 1100 | 880 | 1000 | 800 | Cummins | Farrand | HGM6120N
+HGM6120	tecgen-fujian	| Model | HGM6120N
+HGM6120	tecgen-fujian	| Controller | HGM6120N
+HGM6120	tecgen-fujian	| Controller Model: | HGM6120N
+HGM6120	tecgen-fujian	| Controller | Smartgen HGM6120N | Delivery Time | 10 Working Days
+HGM6120	tecgen-fujian	| Controller Model | HGM6120N | Options | ATS / Water Heater
+HGM6120	tecgen-fujian	Controller Model: HGM6120N
+HGM6120	tecgen-fujian	| Controller Model | HGM6120N | Frequency | 50Hz@1500rpm Or 60Hz@1800rpm
+HGM6120	tecgen-fujian	| Alternator Type | Brushless, Self Excited Or PMG Optional | Controller Model | HGM6120N
+HGM6120	tecgen-fujian	| Controller Model | Smartgen HGM6120N | ATS | 160A Wall-mounted ATS Box
+HGM6120	tecgen-fujian	Controller Model: Smartgen HGM6120N
+HGM6120	tecgen-fujian	| Engine Model | R6105AZD | Controller Model | HGM6120N
+HGM6120	tecgen-fujian	| Governor | MECH | Controller | Smartgen HGM6120N
+HGM6120	tecgen-fujian	| Controller Model | HGM6120N | Alternator Insulation | IP21 ~ IP23
+HGM6120	tecgen-fujian	| Controller Model | HGM6120N | Engine Brand | Ricardo
+HGM6120	tecgen-fujian	| Controller Model | HGM6120N | Genset Type | Open / Silent
+HGM6120	tecgen-fujian	| Controller | Smartgen HGM6120N | Genset Output | Standby 352kW
+HGM6120	tecgen-fujian	| Alternator Model | TGI274S120 | Controller | HGM6120N Smartgen
+HGM6120	tecgen-fujian	| Alternator Model | TGI274S80 | Controller | HGM6120N Smartgen
+HGM6120	tecgen-fujian	| Controller Model | HGM6120N | Alternator Type | Brushless, Self Excited Or PMG Optional
+HGM6120	tecgen-fujian	| Alternator Model | TGI224S34 | Controller | Smartgen HGM6120N
+HGM6120	tecgen-fujian	| Controller | Smartgen HGM6120N | Noise Level | 68dB(A)
+HGM6120	tecgen-fujian	| Alternator Brand | Tecgen (Copy Stamford) | Controller | Smartgen HGM6120N
+HGM6120	tecgen-fujian	| Controller | Smartgen HGM6120N (ATS Controller) | Fuel Tank Capacity | 8 Operation Hours
+HGM6120	tecgen-fujian	| Controller | Smartgen HGM6120N | Fuel Tank Capacity | 8 Hours Operation Time
+HGM6120	wintpower	Generating Set Control System HGM6120NC
+HGM6120N	long-gen	| ● Controller | HGM6120NC
+HGM6120N	long-gen	| ● Controller | LGHGM6120NC
+HGM6120N	smartgen	Fixed HGM6110CAN, HGM6120NC application diagram error;
+HGM6120N	smartgen	| Fig.6 – HGM6120NC Typical | Application
+HGM6120N	wintpower	Generating Set Control System HGM6120NC
+InteliLite 4	comap	| | InteliLite 4 AMF 25 Datasheet | | Related HW ver: 1.3.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+InteliLite 4	comap	| InteliLite 4 AMF 25 Datasheet | 2
+InteliLite 4	comap	| InteliLite 4 AMF 25 Datasheet | 3
+InteliLite 4	comap	| | InteliLite 4 AMF 20 Datasheet | | Related HW ver: 1.3.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+InteliLite 4	comap	| InteliLite 4 AMF 20 Datasheet | 2
+InteliLite 4	comap	| InteliLite 4 AMF 20 Datasheet | 3
+InteliLite 4	comap	| | InteliLite 4 MRS 16 Datasheet | | Related HW ver: 1.2.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+InteliLite 4	comap	| InteliLite 4 MRS 16 Datasheet | 2
+InteliLite 4	comap	| InteliLite 4 MRS 16 Datasheet | 3
+InteliLite 4	comap	| | InteliLite 4 AMF 8 Datasheet | | Related HW ver: 1.1.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+InteliLite 4	comap	| InteliLite 4 AMF 8 Datasheet | 2
+InteliLite 4	comap	| InteliLite 4 AMF 8 Datasheet | 3
+InteliLite 4	comap	| | InteliLite 4 AMF 9 Datasheet | | Related HW ver: 1.1.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+InteliLite 4	comap	| InteliLite 4 AMF 9 Datasheet | 2
+InteliLite 4	comap	| InteliLite 4 AMF 9 Datasheet | 3
+InteliGen NT	comap	InteliGenNTC
+InteliGen NT	comap	| | InteliGen NTC Datasheet | | Related HW ver: 2.0 | | Related SW ver: 3.3.0 | | Date of issue: 6/13/2023
+InteliGen NT	comap	| Note: InteliGen NTC can be mounted into panel doors as a standalone unit using provided metal | holders.
+InteliGen NT	comap	| InteliGen NTC Datasheet | 2
+InteliGen NT	comap	| InteliGen NTC Datasheet | 3
+InteliGen NT	comap	| ② | InteliGen-NT-BaseBox
+InteliGen NT	comap	combinationwithInteliVision8uses fourscrews providedintheInteliGenNT BaseBox package.
+InteliGen NT	comap	InteliGen NTC
+InteliGen NT	comap	| | InteliGen NTC BaseBox Datasheet | | Related HW ver: 2.0 | | Related SW ver: 3.3.0 | | Date of issue: 5/4/2022
+InteliGen NT	comap	| InteliGen NTC BaseBox Datasheet | 2
+InteliGen NT	comap	② InteliGenNTC-BaseBox
+InteliGen NT	comap	Note: InteliGenNTC BaseBox can be mounted on a standard DIN rail or, in combination with InteliVision 5 or
+InteliGen NT	comap	combination with InteliVision 8 uses four screws provided in the InteliGenNTC BaseBox package.
+InteliGen NT	comap	| InteliGen NTC BaseBox Datasheet | 3
+InteliGen NTC	comap	Note: InteliGen NT can be mounted into panel doors as a standalone unit using provided metal holders. The
+InteliGen NTC	comap	| | InteliGen NTC BaseBox Datasheet | | Related HW ver: 2.0 | | Related SW ver: 3.3.0 | | Date of issue: 5/4/2022
+InteliGen NTC	comap	| InteliGen NTC BaseBox Datasheet | 2
+InteliGen NTC	comap	② InteliGenNTC-BaseBox
+InteliGen NTC	comap	Note: InteliGenNTC BaseBox can be mounted on a standard DIN rail or, in combination with InteliVision 5 or
+InteliGen NTC	comap	combination with InteliVision 8 uses four screws provided in the InteliGenNTC BaseBox package.
+InteliGen NTC	comap	| InteliGen NTC BaseBox Datasheet | 3
+InteliGen	comap	InteliGen NT
+InteliGen	comap	| | InteliGen NT Datasheet | | Related HW ver: 2.0 | | Related SW ver: 3.3.0 | | Date of issue: 6/13/2023
+InteliGen	comap	| InteliGen NT Datasheet | 2
+InteliGen	comap	Note: InteliGen NT can be mounted into panel doors as a standalone unit using provided metal holders. The
+InteliGen	comap	| InteliGen NT Datasheet | 3
+InteliGen	comap	InteliGenNTC
+InteliGen	comap	| | InteliGen NTC Datasheet | | Related HW ver: 2.0 | | Related SW ver: 3.3.0 | | Date of issue: 6/13/2023
+InteliGen	comap	| Note: InteliGen NTC can be mounted into panel doors as a standalone unit using provided metal | holders.
+InteliGen	comap	| InteliGen NTC Datasheet | 2
+InteliGen	comap	| InteliGen NTC Datasheet | 3
+InteliGen	comap	| |InteliGenNT BaseBoxDatasheet | | Related HW ver: 2.0 | | Related SW ver: 3.1.0 | | Date of issue: 6/24/2020
+InteliGen	comap	| InteliGenNT BaseBoxDatasheet | 2
+InteliGen	comap	Note: InteliGenNT BaseBox canbemountedonastandardDIN rail or, incombinationwithInteliVision5or
+InteliGen	comap	combinationwithInteliVision8uses fourscrews providedintheInteliGenNT BaseBox package.
+InteliGen	comap	| InteliGenNT BaseBoxDatasheet | 3
+InteliGen	comap	InteliGen NTC
+InteliGen	comap	| | InteliGen NTC BaseBox Datasheet | | Related HW ver: 2.0 | | Related SW ver: 3.3.0 | | Date of issue: 5/4/2022
+InteliGen	comap	| InteliGen NTC BaseBox Datasheet | 2
+InteliGen	comap	② InteliGenNTC-BaseBox
+InteliGen	comap	Note: InteliGenNTC BaseBox can be mounted on a standard DIN rail or, in combination with InteliVision 5 or
+InteliGen	comap	combination with InteliVision 8 uses four screws provided in the InteliGenNTC BaseBox package.
+InteliGen	comap	| InteliGen NTC BaseBox Datasheet | 3
+InteliGen	comap	InteliGen 500 G2
+InteliGen	comap	| | InteliGen 500 G2 Datasheet | | Related HW ver: 01.02.00 | | Related SW ver: 2.5.1 | | Date of issue: 7/17/2026
+InteliGen	comap	| InteliGen 500 G2 Datasheet | 2
+InteliGen	comap	| InteliGen 500 G2 Datasheet | 3
+InteliGen	comap	InteliGen4 200
+InteliGen	comap	| InteliGen4 200 is a diesel gen-set control unit for common paralleling | User-defined protections and setpoints on top of default
+InteliGen	comap	| | InteliGen4 200 Datasheet | | Related HW ver: 2.0 | | Related SW ver: 2.2 | | Date of issue: 1/30/2025
+InteliGen	comap	| InteliGen4 200 Datasheet | 2
+InteliGen	comap	| InteliGen4 200 Datasheet | 3
+InteliGen	comap	| InteliGen 1000 is the most advanced gen-set controller for | Compliant with international grid codes
+InteliGen	comap	| | InteliGen 1000 4.1.0 Datasheet | | Related HW ver: 1.1.1 | | Related SW ver: 4.1.0 | | Date of issue: 9/4/2026
+InteliGen	comap	| InteliGen 1000 4.1.0 Datasheet | 2
+InteliGen	comap	| InteliGen 1000 4.1.0 Datasheet | 3
+InteliGen	comap	| InteliGen 1000 + IV 5.2 | Portable simulator with a InteliGen 1000 gen-set controller and one InteliVision | SM4IG1K5BAB
+InteliGen	comap	| Mounting bracket | The door panel mounting bracket for InteliGen 1000 and InteliVision 5.2 | OT1MNT01AXX
+InteliGen	comap	| InteliVision | 8 | Marine Approved 8" Colour Display Unit for InteliGen NT/InteliSys NT and | InteliVision 8 Marine
+InteliGen	comap	InteliGen 500
+InteliGen	comap	| | InteliGen 500 Datasheet | | Related HW ver: 1.0 | | Date of issue: 6/8/2020
+InteliGen	comap	| InteliGen 500 Datasheet | 2
+InteliGen	comap	| InteliGen 500 Datasheet | 3
+InteliLite	comap	InteliLite 4
+InteliLite	comap	| Great flexibility and wide range of application support | Remote Display support via RS485 (special RD FW for InteliLite 4 controllers)
+InteliLite	comap	| | InteliLite 4 AMF 25 Datasheet | | Related HW ver: 1.3.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+InteliLite	comap	| InteliLite 4 AMF 25 Datasheet | 2
+InteliLite	comap	| InteliLite 4 AMF 25 Datasheet | 3
+InteliLite	comap	| Modbus client for InteliLite 4 | SKMODCLI03
+InteliLite	comap	| PLC Package for InteliLite 4 Engine | application | SKPLCILX01
+InteliLite	comap	| 400 Hz for InteliLite 4 | SK400HZX01
+InteliLite	comap	Remote Display support via RS485 (special RD FW for InteliLite 4 controllers)
+InteliLite	comap	| | InteliLite 4 AMF 20 Datasheet | | Related HW ver: 1.3.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+InteliLite	comap	| InteliLite 4 AMF 20 Datasheet | 2
+InteliLite	comap	| InteliLite 4 AMF 20 Datasheet | 3
+InteliLite	comap	| Key benefits | Remote Display support via RS485 (special RD FW for InteliLite 4 controllers)
+InteliLite	comap	| | InteliLite 4 MRS 16 Datasheet | | Related HW ver: 1.2.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+InteliLite	comap	| InteliLite 4 MRS 16 Datasheet | 2
+InteliLite	comap	| InteliLite 4 MRS 16 Datasheet | 3
+InteliLite	comap	| | InteliLite 4 AMF 8 Datasheet | | Related HW ver: 1.1.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+InteliLite	comap	| InteliLite 4 AMF 8 Datasheet | 2
+InteliLite	comap	| InteliLite 4 AMF 8 Datasheet | 3
+InteliLite	comap	| | InteliLite 4 AMF 9 Datasheet | | Related HW ver: 1.1.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+InteliLite	comap	| InteliLite 4 AMF 9 Datasheet | 2
+InteliLite	comap	| InteliLite 4 AMF 9 Datasheet | 3
+InteliLite	voltgent	| The InteliLite AMF 25 offers: | 
+InteliLite	voltgent	| The InteliLite AMF 25 offers: | ➢
+InteliLite	voltgent	| The InteliLite AMF 25 offers: | Dual mutual stand-by and prime
+InteliMains	comap	| | InteliMains NTC BaseBox Datasheet | Related HW ver: 2.0 | | Related SW ver: 3.4.0 | | Date of issue: 5/4/2022
+InteliMains	comap	| InteliMains NTC BaseBox Datasheet | 2
+InteliMains	comap	| ② | InteliMainsNTC BaseBox
+InteliMains	comap	| Note: InteliMainsNTC BaseBox can be mounted on a standard DIN rail or, in combination with InteliVision 5 | or
+InteliMains	comap	combination with InteliVision 8 uses four screws provided in the InteliMainsNTC BaseBox package.
+InteliMains	comap	| InteliMains NTC BaseBox Datasheet | 3
+InteliSys NT	comap	InteliSysNTC
+InteliSys NT	comap	| | InteliSys NTC BaseBox Datasheet | | Related HW ver: 2.0 | | Related SW ver: 3.3.0 | | Date of issue: 5/4/2022
+InteliSys NT	comap	| InteliSys NTC BaseBox Datasheet | 2
+InteliSys NT	comap	② InteliSysNTC BaseBox
+InteliSys NT	comap	Note: InteliSysNTC BaseBox can be mounted on a standard DIN rail or, in combination with InteliVision 5 or
+InteliSys NT	comap	combination with InteliVision 8 uses four screws provided in the InteliSysNTC BaseBox package.
+InteliSys NT	comap	| InteliSys NTC BaseBox Datasheet | 3
+InteliNano	comap	InteliNano AMF 5
+InteliNano	comap	| | InteliNano AMF 5 Datasheet | | Related HW ver: 2.0 | | Related SW ver: 1.3.0 | | Date of issue: 7/10/2026
+InteliNano	comap	| InteliNano AMF 5 Datasheet | 2
+InteliNano	comap	| InteliNano AMF 5 Datasheet | 3
+InteliNano	voltgent	ComAp InteliNano AMF 5
+InteliGen 500	comap	InteliGen 500 G2
+InteliGen 500	comap	| | InteliGen 500 G2 Datasheet | | Related HW ver: 01.02.00 | | Related SW ver: 2.5.1 | | Date of issue: 7/17/2026
+InteliGen 500	comap	| InteliGen 500 G2 Datasheet | 2
+InteliGen 500	comap	| InteliGen 500 G2 Datasheet | 3
+DSE6010	krauter	K-KRN-022  20     22     KDI1903M           2055x1000x1535    1100    180            60          ECP28-M    STD                           DSE  6010  MKII
+DSE6010	krauter	K-KRN-030  27     30     KDI2504M           2055x1000x1535    1180    180            60          ECP28-VL   STD                           DSE  6010  MKII
+DSE6010	krauter	K-KRN-035  30     33     KDI 2504 TM30-TA   2055x1000x1535    1200    180            60          ECP28-VL   STD                           DSE  6010  MKII
+DSE6010	krauter	K-KRN-042  38     42     KDI2504TM-40EU     2555x1140x1645    1380    250            60          ECP32-3S   STD                           DSE  6010  MKII
+DSE6010	krauter	K-KRN-066  60     66     KDI3404TMCAC       2555x1140x1645    1620    250            60          ECP32-2L   STD                           DSE  6010  MKII
+DSE6010 MKII	krauter	K-KRN-022  20     22     KDI1903M           2055x1000x1535    1100    180            60          ECP28-M    STD                           DSE  6010  MKII
+DSE6010 MKII	krauter	K-KRN-030  27     30     KDI2504M           2055x1000x1535    1180    180            60          ECP28-VL   STD                           DSE  6010  MKII
+DSE6010 MKII	krauter	K-KRN-035  30     33     KDI 2504 TM30-TA   2055x1000x1535    1200    180            60          ECP28-VL   STD                           DSE  6010  MKII
+DSE6010 MKII	krauter	K-KRN-042  38     42     KDI2504TM-40EU     2555x1140x1645    1380    250            60          ECP32-3S   STD                           DSE  6010  MKII
+DSE6010 MKII	krauter	K-KRN-066  60     66     KDI3404TMCAC       2555x1140x1645    1620    250            60          ECP32-2L   STD                           DSE  6010  MKII
+AGC-150	aosif	| AGC1500 | 1500 | 1200 | K50N-G12H | 232.7 | 16 | 50
+AGC-150	aosif	| AGC1500 | 1500 | 1200 | K50N-G12SH | 253.5 | 16 | 50
+AGC-150	deif	| AGC 150 | 4921240618-J
+AGC-150	deif	| 1. | AGC 150 Generator, Mains, and BTB
+AGC-150	deif	| 2. | AGC 150 Generator controller
+AGC-150	deif	| 3. | AGC 150 Mains controller
+AGC-150	deif	| 4. | AGC 150 BTB controller
+AGC-150	deif	5.8 Remote display: AGC 150.............................................................................................................................................................................
+AGC-150	deif	1. AGC 150 Generator, Mains, and BTB
+AGC-150	deif	| The AGC 150 Generator (Genset), | AGC | 150
+AGC-150	deif	| AGC | 150
+AGC-150	deif	In the simplest applications, you can use one AGC 150 Generator controller to control one genset. You can also use AGC 150
+AGC-150	deif	Several AGC 150 controllers can work together to make a power management system (PMS). These applications include
+AGC-150	deif	The AGC 150 Generator controller contains all the functions needed to protect and control a genset and the genset breaker.
+AGC-150	deif	The AGC 150 Mains controller protects and controls a mains breaker and a tie breaker.
+AGC-150	deif	The AGC 150 BTB controller protects and controls a bus tie breaker. The PMS manages the busbar sections.
+AGC-150	deif	The AGC 150 is a compact, all-in-one controller. Each AGC 150 contains all necessary 3-phase measuring circuits.
+AGC-150	deif	AGC 150 Stand-alone Data sheet).
+AGC-150	deif	| You can have up to 32 | AGC 150 and
+AGC-150	deif	| AGC 150 in | power
+AGC-150	deif	| NOTE | You can use AGC 150 generator, mains, and bus tie breaker controllers for power management in a hybrid system.
+AGC-150	deif	However, the AGC 150 genset hybrid controller cannot be used in a power management application. To control the
+AGC-150	deif	an energy/power management system with AGC 150 controllers that have Core software.
+AGC-150	deif	AGC 150 PMS lite: For simple load sharing and power management over CANshare, for up to 256 generators and/or BTBs.
+AGC-150	deif	You can also use iE 150 PMS lite and AGC-4 Mk II generator controllers for PMS lite. See the AGC 150 PMS lite Data sheet.
+AGC-150	deif	AGC 150 DG Hybrid: For a system that includes gensets, up to 16 inverters, and a mains connection. If there is a mains,
+AGC-150	deif	synchronising gensets. See the AGC 150 Hybrid Data sheet.
+AGC-150	deif	| controllers from other suppliers. You can use AGC 150 Generator controllers as external | gensets.
+AGC-150	deif	| AGC 150 includes an emulation | tool
+AGC-150	deif	• AGC 150 Generator, Mains, and BTB *
+AGC-150	deif	You can also use iE 150 Generator, AGC 150 Generator, AGC-4 Mk II Genset, and/or AGC-4 Genset as external gensets.
+AGC-150	deif	| 5.8 | Remote display: AGC 150
+AGC-150	deif	| The remote display is an AGC 150 that only has a power supply and an Ethernet connection to an AGC 150 controller. | The
+AGC-150	deif	See www.deif.com/products/agc-150-remote-display
+AGC-150	deif	This document is based on AGC 150 software version 1.35.
+AGC-150	deif	AGC-4 Mk II can also be combined with AGC-4, iE 150 and/or AGC 150 (up to 32), ASC 150 (Solar and/or Storage), ASC-4
+AGC-150	deif	For CANshare, you can have a mix of AGC-4 Mk II, iE 150, and AGC 150 generator controllers.
+AGC-150	deif	| For PMS lite, you can have a mix of AGC-4 Mk II, iE 150, and | AGC | 150
+AGC-150	deif	II, iE 150, and AGC 150 controllers. PMS lite cannot be used in a standard power management system.
+AGC-150	deif	◦ These can be AGC-4 Mk II, iE 150, and/or AGC 150 controllers.
+AGC-150	deif	| The Touch Display Unit (TDU) is a plug-and-play touch screen for DEIF's iE 150, ASC 150, | AGC | 150, | AGC-4
+AGC-150	deif	• AGC 150 Generator, Mains and BTB
+HGM6110	hengtong-jiangsu	型号：HGM6110U
+HGM6110	hosem-power	| Controller | Smarten HGM6110N
+HGM6110	koten-power	| Control Panel | Smartgen HGM6110N
+HGM6110	smartgen	(HGM6110N/6120N/6110NC/6120NC/6110CAN/6120CAN)
+HGM6110	smartgen	Fixed HGM6110CAN, HGM6120NC application diagram error;
+HGM6110	smartgen	| HGM6110N/6110NC/6110CAN: Automatic Start Module, it controls generator | to start/stop
+HGM6110	smartgen	| HGM6120N/6120NC/6120CAN: Based on HGM6110N/6110NC/6110CAN, it | adds mains
+HGM6110	smartgen	NOTE1: HGM6110NC/6120NC has RS485 port, HGM6110N/6120N without.
+HGM6110	smartgen	HGM6110CAN/6120CAN has CAN port, HGM6110N/6120N and HGM6110NC/6120NC without.
+HGM6110	smartgen	| 92(87) | Mains PT Ratio | (0-1) | 0 | secondary can be set. HGM6110N is reserved
+HGM6110	smartgen	HGM6110CAN; If the HGM6100N and HGM6100CAN parameter numbers are inconsistent, the second line of “Number”
+HGM6110	smartgen	column is for HGM6120N, and the value in brackets is for HGM6110N.
+HGM6110	smartgen	| Fig.5 | – | HGM6110NC
+HGM6110	smartgen	| Fig.7 – HGM6110CAN Typical | Application
+HGM6110	smartgen	HGM6110N series controller can be applicable to (8~35) VDC battery voltage. Battery negative
+HGM6110	smartgen	HGM6110N series controller must externally connect to current transformer; CT secondary current
+HGM6110	smartgen	(HGM6110U/6110UC/6120U/6120UC)
+HGM6110	smartgen	HGM6110U/6110UC: Automatic Start Module, it controls generator to start/stop by
+HGM6110	smartgen	HGM6120U/6120UC: Based on HGM6110U/6110UC, it adds mains AC monitoring
+HGM6110	smartgen	Note1: HGM6110UC/6120UC has RS485 port, HGM6110U/6120U without.
+HGM6110	smartgen	Note2: HGM6110UC/6120UC is taken as an example to describe in this manual.
+HGM6110	smartgen	when gens normal. (HGM6110UC without)
+HGM6110	smartgen	| HGM6110UC | Panel Indicators
+HGM6110	smartgen	2) HGM6110UC: when “remote start” input is active, enter into “Start Delay”.
+HGM6110	smartgen	2) HGM6110UC: genset enters into “Stop Delay” as soon as “Remote Start” is inactive.
+HGM6110	smartgen	| 2) | HGM6110UC, Auto Mode is active when pressing
+HGM6110	smartgen	| Compared with HGM6120UC, | HGM6110UC doesn’t have 3-phase input terminal of
+HGM6110	smartgen	| mains voltage. The back panel | of HGM6110UC and HGM6120UC is as below.
+HGM6110	smartgen	| Sensing Input | recommended) HGM6110UC without
+HGM6110	smartgen	| Sensing Input | recommended) HGM6110UC without.
+HGM6110	smartgen	| 34 | Mains N1 Input | 1.0mm2 | Connect to mains N-wire, HGM6110UC
+HGM6110	smartgen	| 6 | Mains Close | HGM6110UC without.
+HGM6110	smartgen	1) HGM6110UC, there are not items 1-5 in table1; programmable output 1-4 have no
+HGM6110	smartgen	| HGM6110UC | Typical
+HGM6110	sunkings	| SHX-1250-3 | 1375 | 1100 | 1250 | 1000 | KTA50-G3 | FLD634G | HGM6110N
+HGM6110	sunkings	| SHX-800 | 900 | 720 | 820 | 656 | KTA38-G2B | TAL-A49-C | HGM6110N
+HGM6110	sunkings	| SHX-1000-2 | 1100 | 880 | 1000 | 800 | KTA38-G5 | FLD634E | HGM6110N
+HGM6110	sunkings	| SCL-1375 | 1375 | 1100 | 1250 | 1000 | KTA50-G3 | LSA50.2M6 | HGM6110N
+HGM6110	sunkings	| SYF1375 | 1375 | 1100 | 1250 | 1000 | YC12VTD1680-D30 | FD6E1-4 | HGM6110N
+HGM6110	sunkings	| SCF-1238 | 1238 | 990 | 1125 | 900 | KTA38-G9 | SK-900-L | HGM6110N
+HGM6110	sunkings	| SCF500H | 528 | 422 | 480 | 384 | QSZ13-G5 | FLD444F | HGM6110CAN
+HGM6110	sunkings	| SHX-800 | 880 | 704 | 800 | 640 | KTA38-G2B | SK-640-L | HGM6110N
+HGM6110	sunkings	| SHX-1650 | 1650 | 1320 | 1500 | 1200 | KTA50-G9 | FLD634G | HGM6110N
+HGM6110	sunkings	| SCF1000 | 1000 | 800 | 900 | 720 | KTA38-G2A | FLD634D | HGM6110N
+HGM6110	sunkings	| SCF300 | 330 | 264 | 300 | 240 | 1706A-E93TAG1 | FLD444D | HGM6110N
+HGM6110	sunkings	| SCF1375 | 1375 | 1100 | 1250 | 1000 | KTA50-G3 | FLD634G | HGM6110N
+HGM6110	sunkings	| SHX-1000 | 1375 | 1100 | 1250 | 1000 | KTA50-G3 | SK-1000-L | HGM6110N
+HGM6110	sunkings	| SCF1650 | 1650 | 1320 | 1500 | 1200 | KTA50-GS8 | FLD734B | HGM6110N
+HGM6110	sunkings	| SHX-1500 | 2063 | 1650 | 1875 | 1500 | 4016TAG1A | FLD734D | HGM6110CAN
+HGM6110	sunkings	| C1100 D5 | 1100 | 880 | 1000 | 800 | KTA38-G5 | Stamford | HGM6110N
+HGM6110	sunkings	| SHX-1100 | 1100 | 880 | 1000 | 800 | KTA38-G5 | FLD634E | HGM6110N
+HGM6110	sunkings	| SCF-1200 | 1200 | 960 | 1100 | 880 | KTA38-G4 | SK-916-L | HGM6110N
+HGM6110	sunkings	| SCF1100F | 1100 | 880 | 1000 | 800 | KTA38-G2A | FLD634E | HGM6110N
+HGM6110	sunkings	| SHX-1000 | 1000 | 800 | 900 | 720 | KTA38-G2A | SK-720-L | HGM6110N
+HGM6110	sunkings	| SHX-1100 | 1200 | 960 | 1100 | 880 | KTA38-G4 | SK-880-L | HGM6110N
+HGM6110	sunkings	| SHX-1000 | 1000 | 800 | 900 | 720 | KTA38-G2A | FLD634D | HGM6110N
+HGM6110	sunkings	| SHX-688 | 750 | 600 | 688 | 550 | KTAA19-G6A | SK-550-L | HGM6110N
+HGM6110	sunkings	| SHX-1500 | 1500 | 1200 | 1375 | 1100 | KTA50-G3 | SK-1000-L | HGM6110N
+HGM6110	sunkings	| Controller | DeepSea DSE4620, DSE8610, ComAp Inteli Lite-9, SmartGen HGM6110N etc.
+HGM6110	tecgen-fujian	| Controller Panel | Smartgen HGM6110N
+HGM6110	tecgen-fujian	| Controller | Smartgen HGM6110N | Fuel Consumption At 100% Load | 207g/kwh@1500rpm
+HGM6110	tecgen-fujian	| Model | HGM6110N
+HGM6110	tecgen-fujian	| Controller | HGM6110N
+HGM6110	tecgen-fujian	| Controller | Smartgen HGM6110N | Governor | Mechanical or electronic
+HGM6110U	smartgen	Note2: HGM6110UC/6120UC is taken as an example to describe in this manual.
+HGM6110U	smartgen	when gens normal. (HGM6110UC without)
+HGM6110U	smartgen	| HGM6110UC | Panel Indicators
+HGM6110U	smartgen	2) HGM6110UC: when “remote start” input is active, enter into “Start Delay”.
+HGM6110U	smartgen	2) HGM6110UC: genset enters into “Stop Delay” as soon as “Remote Start” is inactive.
+HGM6110U	smartgen	| 2) | HGM6110UC, Auto Mode is active when pressing
+HGM6110U	smartgen	| Compared with HGM6120UC, | HGM6110UC doesn’t have 3-phase input terminal of
+HGM6110U	smartgen	| mains voltage. The back panel | of HGM6110UC and HGM6120UC is as below.
+HGM6110U	smartgen	| Sensing Input | recommended) HGM6110UC without
+HGM6110U	smartgen	| Sensing Input | recommended) HGM6110UC without.
+HGM6110U	smartgen	| 34 | Mains N1 Input | 1.0mm2 | Connect to mains N-wire, HGM6110UC
+HGM6110U	smartgen	| 6 | Mains Close | HGM6110UC without.
+HGM6110U	smartgen	1) HGM6110UC, there are not items 1-5 in table1; programmable output 1-4 have no
+HGM6110U	smartgen	| HGM6110UC | Typical
+HGM1100E	honny-dongguan	| HGM1100EHV10.5 | 1100 | 1000 | 880 | 800 | 212 | 55.0 | PTAA16V-EG980 | 980 | 893 | V16 | 135 | 145 | 33 | 15.5:1 | GPH-1000-4P | 4400 | 2200 | 2400 | 7650
+HGM1250E	honny-dongguan	| HGM1250EHV10.5 | 1250 | 1125 | 1000 | 900 | 238 | 61.9 | PTAA16V-EG1120 | 1120 | 1010 | V16 | 135 | 145 | 33 | 15.5:1 | GPH-1125-4P | 4500 | 2200 | 2400 | 7850
+HGM1375	honny-dongguan	| HGM1375EBHV10.5 | 1375 | 1250 | 1100 | 1000 | 264 | 68.7 | PTAA16V-EG1225 | 1225 | 1115 | V16 | 135 | 145 | 33 | 15.5:1 | GPH-1250-4P | 4750 | 2200 | 2400 | 8000
+HGM1375	honny-dongguan	| HGM1375EAHV10.5 | 1375 | 1250 | 1100 | 1000 | 257 | 68.7 | QTAA8V-EG1230 | 1230 | 1120 | V8 | 185 | 200 | 43 | 15:1 | GPH-1250-4P | 5200 | 2200 | 2850 | 9800
+HGM1375	honny-dongguan	| HGM1375EHV10.5 | 1375 | 1250 | 1100 | 1000 | 257 | 68.7 | QTA8V-EG1230D | 1230 | 1120 | V8 | 185 | 200 | 43 | 15:1 | GPH-1250-4P | 5200 | 2200 | 2850 | 10000
+HGM1500EB	honny-dongguan	| HGM1500EBHV10.5 | 1500 | 1375 | 1200 | 1100 | 291 | 75.6 | PTAA20V-EG1345 | 1345 | 1225 | V16 | 135 | 145 | 42 | 15.5:1 | GPH-1375-4P | 5000 | 2200 | 2800 | 9800
+HGM1650EB	honny-dongguan	| HGM1650EBHV10.5 | 1650 | 1500 | 1320 | 1200 | 319 | 82.5 | PTAA20V-EG1480 | 1480 | 1345 | V16 | 134 | 145 | 42 | 15.5:1 | GPH-1500-4P | 5000 | 2200 | 2800 | 9850
+HGM1500EA	honny-dongguan	| HGM1500EAHV10.5 | 1500 | 1375 | 1200 | 1100 | 284 | 75.6 | QTAA8V-EG1350 | 1350 | 1230 | V8 | 185 | 200 | 43 | 15:1 | GPH-1375-4P | 5200 | 2200 | 2850 | 10500
+HGM1500E	honny-dongguan	| HGM1500EB | 1500 | 1375 | 1200 | 1100 | 291 | 1984 | PTAA20V-EG1345 | 1345 | 1225 | V20 | 135 | 145 | 42 | 15.5:1 | GP1375-4P | 4700 | 2400 | 2800 | 7900
+HGM1500E	honny-dongguan	| HGM1500EA | 1500 | 1375 | 1200 | 1100 | 284 | 1984 | QTAA8V-EG1350 | 1350 | 1120 | V8 | 185 | 200 | 43 | 15：1 | GP1375-4P | 4700 | 2200 | 2550 | 8800
+HGM1500E	honny-dongguan	| HGM1500EBHV10.5 | 1500 | 1375 | 1200 | 1100 | 291 | 75.6 | PTAA20V-EG1345 | 1345 | 1225 | V16 | 135 | 145 | 42 | 15.5:1 | GPH-1375-4P | 5000 | 2200 | 2800 | 9800
+HGM1500E	honny-dongguan	| HGM1500EAHV10.5 | 1500 | 1375 | 1200 | 1100 | 284 | 75.6 | QTAA8V-EG1350 | 1350 | 1230 | V8 | 185 | 200 | 43 | 15:1 | GPH-1375-4P | 5200 | 2200 | 2850 | 10500
+HGM1500E	honny-dongguan	| HGM1500EHV10.5 | 1500 | 1375 | 1200 | 1100 | 284 | 75.6 | QTA8V-EG1350D | 1350 | 1230 | V8 | 185 | 200 | 43 | 15:1 | GPH-1375-4P | 5200 | 2200 | 2850 | 10800
+HGM1650EA	honny-dongguan	| HGM1650EAHV10.5 | 1650 | 1500 | 1320 | 1200 | 313 | 82.5 | QTAA8V-EG1490 | 1490 | 1345 | V8 | 185 | 200 | 43 | 15:1 | GPH-1500-4P | 5200 | 2200 | 2850 | 10750
+HGM1650E	honny-dongguan	| HGM1650EB | 1650 | 1500 | 1320 | 1200 | 319 | 2165 | PTAA20V-EG1480 | 1480 | 1345 | V20 | 135 | 145 | 42 | 15.5:1 | GP1500-4P | 4800 | 2400 | 2800 | 8100
+HGM1650E	honny-dongguan	| HGM1650EA | 1650 | 1500 | 1320 | 1200 | 313 | 2165 | QTAA8V-EG1490 | 1490 | 1345 | V8 | 185 | 200 | 43 | 15 : 1 | GP1500-4P | 4700 | 2200 | 2550 | 9050
+HGM1650E	honny-dongguan	| HGM1650EBHV10.5 | 1650 | 1500 | 1320 | 1200 | 319 | 82.5 | PTAA20V-EG1480 | 1480 | 1345 | V16 | 134 | 145 | 42 | 15.5:1 | GPH-1500-4P | 5000 | 2200 | 2800 | 9850
+HGM1650E	honny-dongguan	| HGM1650EAHV10.5 | 1650 | 1500 | 1320 | 1200 | 313 | 82.5 | QTAA8V-EG1490 | 1490 | 1345 | V8 | 185 | 200 | 43 | 15:1 | GPH-1500-4P | 5200 | 2200 | 2850 | 10750
+HGM1650E	honny-dongguan	| HGM1650EHV10.5 | 1650 | 1500 | 1320 | 1200 | 313 | 82.5 | QTA8V-EG1490 | 1490 | 1346 | V8 | 185 | 200 | 43 | 15:1 | GPH-1500-4P | 5200 | 2200 | 2850 | 11000
+HGM1875	honny-dongguan	| HGM1875EAHV10.5 | 1875 | 1688 | 1500 | 1350 | 344 | 92.8 | QTAA10V-EG1670 | 1670 | 1520 | V10 | 185 | 200 | 54 | 15:1 | GPH-1750-4P | 5600 | 2200 | 2800 | 13000
+HGM1875	honny-dongguan	| HGM1875EHV10.5 | 1875 | 1688 | 1500 | 1350 | 344 | 92.8 | QTA10V-EG1670D | 1670 | 1520 | V10 | 185 | 200 | 54 | 15:1 | GPH-1750-4P | 5600 | 2200 | 2800 | 13500
+HGM2063EA	honny-dongguan	| HGM2063EAHV10.5 | 2063 | 1875 | 1650 | 1500 | 391 | 103.1 | QTAA10V-EG1850 | 1850 | 1680 | V10 | 185 | 200 | 54 | 15:1 | GPH-1875-4P | 5600 | 2200 | 2800 | 13100
+HGM2063E	honny-dongguan	| HGM2063EA | 2063 | 1875 | 1650 | 1500 | 391 | 2706 | QTAA10V-EG1850 | 1850 | 1680 | V10 | 185 | 200 | 54 | 15：1 | GP1875-4P | 5050 | 2200 | 2800 | 11500
+HGM2063E	honny-dongguan	| HGM2063EAHV10.5 | 2063 | 1875 | 1650 | 1500 | 391 | 103.1 | QTAA10V-EG1850 | 1850 | 1680 | V10 | 185 | 200 | 54 | 15:1 | GPH-1875-4P | 5600 | 2200 | 2800 | 13100
+HGM2063E	honny-dongguan	| HGM2063EHV10.5 | 2063 | 1875 | 1650 | 1500 | 391 | 103.1 | QTA10-EG1850D | 1850 | 1680 | V10 | 185 | 200 | 54 | 15:1 | GPH-1875-4P | 5600 | 2200 | 2800 | 13750
+HGM2200EA	honny-dongguan	| HGM2200EAHV10.5 | 2200 | 2000 | 1760 | 1600 | 407 | 110 | QTAA12V-EG1960 | 1832 | 1650 | V12 | 185 | 200 | 65 | 15:1 | GPH-2000-4P | 6000 | 2600 | 2900 | 13900
+HGM2200E	honny-dongguan	| HGM2200EA | 2200 | 2000 | 1760 | 1600 | 407 | 2886 | QTAA12V-EG1960 | 1960 | 4780 | V12 | 185 | 200 | 65 | 15：1 | GP2050-4P | 5400 | 2600 | 2800 | 12000
+HGM2200E	honny-dongguan	| HGM2200EAHV10.5 | 2200 | 2000 | 1760 | 1600 | 407 | 110 | QTAA12V-EG1960 | 1832 | 1650 | V12 | 185 | 200 | 65 | 15:1 | GPH-2000-4P | 6000 | 2600 | 2900 | 13900
+HGM2200E	honny-dongguan	| HGM2200EHV10.5 | 2200 | 2000 | 1760 | 1600 | 407 | 110 | QTA12V-EG1960D | 1832 | 1650 | V12 | 185 | 200 | 65 | 15:1 | GPH-2000-4P | 6000 | 2600 | 2900 | 14200
+HGM2250EA	honny-dongguan	| HGM2250EAHV10.5 | 2250 | 2050 | 1800 | 1640 | 419 | 112.7 | QTAA12V-EG1990 | 1990 | 1810 | V12 | 185 | 200 | 65 | 15:1 | GPH-2250-4P | 6000 | 2600 | 2900 | 14300
+HGM2250E	honny-dongguan	| HGM2250EA | 2250 | 2050 | 1800 | 1640 | 419 | 2959 | QTAA12V-EG1990 | 1990 | 1810 | V12 | 185 | 200 | 65 | 15：1 | GP2050-4P | 5400 | 2600 | 2900 | 12100
+HGM2250E	honny-dongguan	| HGM2250EAHV10.5 | 2250 | 2050 | 1800 | 1640 | 419 | 112.7 | QTAA12V-EG1990 | 1990 | 1810 | V12 | 185 | 200 | 65 | 15:1 | GPH-2250-4P | 6000 | 2600 | 2900 | 14300
+HGM2250E	honny-dongguan	| HGM2250EHV10.5 | 2250 | 2050 | 1800 | 1640 | 419 | 112.7 | QTA12V-EG1990D | 1990 | 1810 | V12 | 185 | 200 | 65 | 15:1 | GPH-2250-4P | 6000 | 2600 | 2900 | 14600
+HGM2500EC	honny-dongguan	| HGM2500ECHV10.5 | 2500 | 2250 | 2000 | 1800 | 463 | 123.7 | QTAA12V-EG2210 | 2210 | 2010 | V12 | 185 | 200 | 65 | 15:1 | GPH-2250-4P | 6000 | 2600 | 2900 | 14300
+HGM2500EB	honny-dongguan	| HGM2500EBHV10.5 | 2500 | 2250 | 2000 | 1800 | 463 | 123.7 | QTA12V-EG2210 | 2210 | 2010 | V12 | 185 | 200 | 65 | 15:1 | GPH-2250-4P | 6000 | 2600 | 2900 | 14600
+HGM2500EA	honny-dongguan	| HGM2500EAHV10.5 | 2500 | 2250 | 2000 | 1800 | 450 | 123.7 | QTAA16V-EG2220 | 2200 | 2000 | V16 | 185 | 200 | 86 | 15:1 | GPH-2250-4P | 6400 | 2600 | 2900 | 16500
+HGM2500E	honny-dongguan	| HGM2500EC | 2500 | 2250 | 2000 | 1800 | 463 | 3247 | QTAA12V-EG2210 | 2210 | 2010 | V12 | 185 | 200 | 65 | 15：1 | GP2250-4P | 5400 | 2600 | 2900 | 12500
+HGM2500E	honny-dongguan	| HGM2500EB | 2500 | 2250 | 2000 | 1800 | 463 | 3247 | QTA12V-EG2210 | 2210 | 2010 | V12 | 185 | 200 | 65 | 15：1 | GP2250-4P | 5400 | 2600 | 2900 | 12800
+HGM2500E	honny-dongguan	| HGM2500EA | 2500 | 2250 | 2000 | 1800 | 450 | 3247 | QTAA16V-EG2220 | 2220 | 2000 | V16 | 185 | 200 | 86 | 15：1 | GP2250-4P | 6000 | 2600 | 2900 | 14150
+HGM2500E	honny-dongguan	| HGM2500ECHV10.5 | 2500 | 2250 | 2000 | 1800 | 463 | 123.7 | QTAA12V-EG2210 | 2210 | 2010 | V12 | 185 | 200 | 65 | 15:1 | GPH-2250-4P | 6000 | 2600 | 2900 | 14300
+HGM2500E	honny-dongguan	| HGM2500EBHV10.5 | 2500 | 2250 | 2000 | 1800 | 463 | 123.7 | QTA12V-EG2210 | 2210 | 2010 | V12 | 185 | 200 | 65 | 15:1 | GPH-2250-4P | 6000 | 2600 | 2900 | 14600
+HGM2500E	honny-dongguan	| HGM2500EAHV10.5 | 2500 | 2250 | 2000 | 1800 | 450 | 123.7 | QTAA16V-EG2220 | 2200 | 2000 | V16 | 185 | 200 | 86 | 15:1 | GPH-2250-4P | 6400 | 2600 | 2900 | 16500
+HGM2500E	honny-dongguan	| HGM2500EHV10.5 | 2500 | 2250 | 2000 | 1800 | 450 | 123.7 | QTA16V-EG2220D | 2220 | 2000 | V16 | 185 | 200 | 86 | 15:1 | GPH-2250-4P | 6400 | 2600 | 2900 | 16750
+HGM2750EA	honny-dongguan	| HGM2750EAHV10.5 | 2750 | 2500 | 2200 | 2000 | 502 | 137.4 | QTAA16V-EG2440 | 2440 | 2220 | V16 | 185 | 200 | 86 | 15:1 | GPH-2500-4P | 6650 | 2900 | 3300 | 17200
+HGM2750E	honny-dongguan	| HGM2750EA | 2750 | 2500 | 2200 | 2000 | 502 | 3608 | QTAA16V-EG2440 | 2440 | 2200 | V16 | 185 | 200 | 86 | 15：1 | GP2500-4P | 6550 | 2600 | 3300 | 14900
+HGM2750E	honny-dongguan	| HGM2750EAHV10.5 | 2750 | 2500 | 2200 | 2000 | 502 | 137.4 | QTAA16V-EG2440 | 2440 | 2220 | V16 | 185 | 200 | 86 | 15:1 | GPH-2500-4P | 6650 | 2900 | 3300 | 17200
+HGM2750E	honny-dongguan	| HGM2750EHV10.5 | 2750 | 2500 | 2200 | 2000 | 502 | 137.4 | QTA16V-EG2440D | 2440 | 2220 | V16 | 185 | 200 | 86 | 15:1 | GPH-2500-4P | 6650 | 2900 | 3300 | 17500
+HGM2750E	honny-dongguan	| HGM2750EHV10.5 | 2750 | 2500 | 2200 | 2000 | 502 | 137.4 | QTA16V-EG2440D | 2440 | 2200 | V16 | 185 | 200 | 86 | 15:1 | GPH-2500-4P | 6650 | 2900 | 3300 | 17500
+HGM3000EA	honny-dongguan	| HGM3000EAHV10.5 | 3000 | 2750 | 2400 | 2200 | 555 | 151.2 | QTAA16V-EG2660 | 2660 | 2440 | V16 | 185 | 200 | 86 | 15:1 | GPH-2750-4P | 6750 | 2900 | 3300 | 17550
+HGM3000E	honny-dongguan	| HGM3000EA | 3000 | 2750 | 2400 | 2200 | 555 | 3969 | QTAA16V-EG2660 | 2660 | 2440 | V16 | 185 | 200 | 86 | 15：1 | GP2750-4P | 6650 | 2600 | 3300 | 16750
+HGM3000E	honny-dongguan	| HGM3000EAHV10.5 | 3000 | 2750 | 2400 | 2200 | 555 | 151.2 | QTAA16V-EG2660 | 2660 | 2440 | V16 | 185 | 200 | 86 | 15:1 | GPH-2750-4P | 6750 | 2900 | 3300 | 17550
+HGM3000E	honny-dongguan	| HGM3000EHV10.5 | 3300 | 3000 | 2400 | 2200 | 555 | 151.2 | QTA16V-EG2660D | 2660 | 2440 | V16 | 185 | 200 | 86 | 15:1 | GPH-2750-4P | 6750 | 2900 | 3300 | 17850
+HGM3300EB	honny-dongguan	| HGM3300EBHV10.5 | 3300 | 3000 | 2640 | 2400 | 610 | 164.9 | QTAA16V-EG2940 | 2940 | 2675 | V16 | 185 | 200 | 86 | 15:1 | GPH-3000-4P | 6750 | 2900 | 3300 | 17800
+HGM3300EA	honny-dongguan	| HGM3300EAHV10.5 | 3300 | 3000 | 2640 | 2400 | 610 | 164.9 | QTA16V-EG2940 | 2940 | 2676 | V16 | 185 | 200 | 86 | 15:1 | GPH-3000-4P | 6750 | 2900 | 3300 | 18100
+HGM3300E	honny-dongguan	| HGM3300EB | 3300 | 3000 | 2640 | 2400 | 610 | 4330 | QTAA16V-EG2940 | 2940 | 2675 | V16 | 185 | 200 | 86 | 15：1 | GP3000-4P | 6750 | 2600 | 3300 | 17300
+HGM3300E	honny-dongguan	| HGM3300EA | 3300 | 3000 | 2640 | 2400 | 610 | 4330 | QTA16V-EG2940 | 2940 | 2675 | V16 | 185 | 200 | 86 | 15：1 | GP3000-4P | 6750 | 2600 | 3300 | 17600
+HGM3300E	honny-dongguan	| HGM3300EBHV10.5 | 3300 | 3000 | 2640 | 2400 | 610 | 164.9 | QTAA16V-EG2940 | 2940 | 2675 | V16 | 185 | 200 | 86 | 15:1 | GPH-3000-4P | 6750 | 2900 | 3300 | 17800
+HGM3300E	honny-dongguan	| HGM3300EAHV10.5 | 3300 | 3000 | 2640 | 2400 | 610 | 164.9 | QTA16V-EG2940 | 2940 | 2676 | V16 | 185 | 200 | 86 | 15:1 | GPH-3000-4P | 6750 | 2900 | 3300 | 18100
+HGM3300E	honny-dongguan	| HGM3300EHV10.5 | 3300 | 3000 | 2640 | 2400 | 611 | 164.9 | QTA20V-EG2950D | 2950 | 2680 | V20 | 185 | 200 | 108 | 15:1 | GPH-3000-4P | 7300 | 2900 | 3300 | 22500
+HGM3438EA	honny-dongguan	| HGM3438EAHV10.5 | 3438 | 3125 | 2750 | 2500 | 635 | 171.8 | QTAA20V-EG3100 | 3100 | 2810 | V20 | 185 | 200 | 108 | 15:1 | GPH-3250-4P | 7300 | 2900 | 3300 | 22500
+HGM3438E	honny-dongguan	| HGM3438EA | 3438 | 3125 | 2750 | 2500 | 635 | 4510 | QTAA20V-EG3100 | 3100 | 2810 | V20 | 185 | 200 | 108 | 15：1 | GP3125-4P | 7300 | 2900 | 3300 | 21500
+HGM3438E	honny-dongguan	| HGM3438EAHV10.5 | 3438 | 3125 | 2750 | 2500 | 635 | 171.8 | QTAA20V-EG3100 | 3100 | 2810 | V20 | 185 | 200 | 108 | 15:1 | GPH-3250-4P | 7300 | 2900 | 3300 | 22500
+HGM3438E	honny-dongguan	| HGM3438EHV10.5 | 3438 | 3125 | 2750 | 2500 | 635 | 171.8 | QTA20V-EG3100D | 3100 | 2810 | V20 | 185 | 200 | 108 | 15:1 | GPH-3250-4P | 7300 | 2900 | 3300 | 22850
+HGM3575	honny-dongguan	| HGM3575E | 3575 | 3250 | 2860 | 2600 | 659 | 4690 | QTA20V-EG3200D | 3200 | 2900 | V20 | 185 | 200 | 108 | 15：1 | GP3250-4P | 7300 | 2900 | 3300 | 21800
+HGM3575	honny-dongguan	| HGM3575EAHV10.5 | 3575 | 3250 | 2860 | 2600 | 659 | 178.7 | QTAA20V-EG3200 | 3200 | 2900 | V20 | 185 | 200 | 108 | 15:1 | GPH-3250-4P | 7300 | 2900 | 3300 | 22850
+HGM3575	honny-dongguan	| HGM3575EHV10.5 | 3575 | 3250 | 2860 | 2600 | 659 | 178.7 | QTA20V-EG3200D | 3200 | 2900 | V20 | 185 | 200 | 108 | 15:1 | GPH-3250-4P | 7300 | 2900 | 3300 | 22850
+HGM3575E	honny-dongguan	| HGM3575 EA | 3575 | 3250 | 2860 | 2600 | 659 | 4690 | QTAA20V-EG3200 | 3200 | 2900 | V20 | 185 | 200 | 108 | 15：1 | GP3250-4P | 7300 | 2900 | 3300 | 21500
+HGM3575E	honny-dongguan	| HGM3575EAHV10.5 | 3575 | 3250 | 2860 | 2600 | 659 | 178.7 | QTAA20V-EG3200 | 3200 | 2900 | V20 | 185 | 200 | 108 | 15:1 | GPH-3250-4P | 7300 | 2900 | 3300 | 22850
+HGM3575E	honny-dongguan	| HGM3575EHV10.5 | 3575 | 3250 | 2860 | 2600 | 659 | 178.7 | QTA20V-EG3200D | 3200 | 2900 | V20 | 185 | 200 | 108 | 15:1 | GPH-3250-4P | 7300 | 2900 | 3300 | 22850
+HGM3750EA	honny-dongguan	| HGM3750EAHV10.5 | 3750 | 3375 | 3000 | 2700 | 682 | 185.6 | QTAA20V-EG3330 | 3330 | 3010 | V20 | 185 | 200 | 108 | 15:1 | GPH-3500-4P | 7400 | 2900 | 3300 | 22800
+HGM3750E	honny-dongguan	| HGM3750EA | 3750 | 3375 | 3000 | 2700 | 682 | 4871 | QTAA20V-EG3330 | 3330 | 3010 | V20 | 185 | 200 | 108 | 15：1 | GP3500-4P | 7400 | 2900 | 3300 | 22500
+HGM3750E	honny-dongguan	| HGM3750EAHV10.5 | 3750 | 3375 | 3000 | 2700 | 682 | 185.6 | QTAA20V-EG3330 | 3330 | 3010 | V20 | 185 | 200 | 108 | 15:1 | GPH-3500-4P | 7400 | 2900 | 3300 | 22800
+HGM3750E	honny-dongguan	| HGM3750EHV10.5 | 3750 | 3375 | 3000 | 2700 | 682 | 185.6 | QTA20V-EG3330D | 3330 | 3010 | V20 | 185 | 200 | 108 | 15:1 | GPH-3500-4P | 7400 | 2900 | 3300 | 23000
+HGM4125EA	honny-dongguan	| HGM4125EAHV10.5 | 4125 | 3750 | 3300 | 3000 | 758 | 206.2 | QTAA20V-EG3600 | 3600 | 3300 | V20 | 185 | 200 | 108 | 15:1 | GPH-3750-4P | 7500 | 2900 | 3300 | 23800
+HGM4125E	honny-dongguan	| HGM4125EA | 4125 | 3750 | 3300 | 3000 | 758 | 5412 | QTAA20V-EG3600 | 3600 | 3300 | V20 | 185 | 200 | 108 | 15：1 | GP3750-4P | 7400 | 2900 | 3300 | 23000
+HGM4125E	honny-dongguan	| HGM4125EAHV10.5 | 4125 | 3750 | 3300 | 3000 | 758 | 206.2 | QTAA20V-EG3600 | 3600 | 3300 | V20 | 185 | 200 | 108 | 15:1 | GPH-3750-4P | 7500 | 2900 | 3300 | 23800
+HGM4125E	honny-dongguan	| HGM4125EHV10.5 | 4125 | 3750 | 3300 | 3000 | 758 | 206.2 | QTA20V-EG3600 | 3600 | 3300 | V20 | 185 | 200 | 108 | 15:1 | GPH-3750-4P | 7500 | 2900 | 3300 | 24000
+HGM6110N	smartgen	| Fig.5 | – | HGM6110NC
+HGM9510	smartgen	HGM9510N/HGM9530N
+HGM9510	smartgen	| 2019-11-04 | 1.2 | Added HGM9510N model.
+HGM9510	smartgen	| This manual only | suits for HGM9510N/HGM9530N paralleled genset controller.
+HGM9510	smartgen	HGM9510N/HGM9530N paralleled genset controller is designed for gensets manual/auto parallel
+HGM9510	smartgen	HGM9510N/HGM9530N paralleled genset controller has GOV and AVR control function, which can
+HGM9510	smartgen	synchronize and share load automatically to parallel with gensets equipped with HGM9510N/9530N
+HGM9510	smartgen	HGM9510N/HGM9530N paralleled genset controller can handle complex applications due to its
+HGM9510	smartgen	controller redundancy function (not for HGM9510N), MSC redundancy function (not for HGM9510N),
+HGM9510	smartgen	| HGM9510N/HGM9530N | Paralleled Genset Controller User Manual
+HGM9510	smartgen	Fig.1 HGM9510N/HGM9530N Front Panel Indication
+HGM9510	smartgen	|  | Main/Redundancy Controller (Not for HGM9510N)
+HGM9510	smartgen	(Not available for HGM9510N)
+HGM9510	smartgen	| HGM9510N/HGM9530N Paralleled Genset | Controller
+HGM9510	smartgen	| HGM9510N/HGM9530N Paralleled Genset | Controller User
+HGM9510	smartgen	| HGM9510N/HGM9530N | Paralleled
+HGM9510	smartgen	| HGM9510N/HGM9530N | Paralleled Genset
+HGM9510	smartgen	| HGM9510N/HGM9530N Paralleled Genset Controller | User
+HGM9510	smartgen	| HGM9510N/HGM9530N Paralleled | Genset Controller User Manual | Page 88 of | 126
+HGM9510	smartgen	description. (Not for HGM9510N)
+HGM9510	smartgen	| HGM9510N/HGM9530N Paralleled Genset Controller User Manual | Page 94 of | 126
+HGM9510	smartgen	| 7 | Redundancy Active | Not available for HGM9510N.
+HGM9510	smartgen	| HGM9510N/HGM9530N Paralleled Genset Controller User Manual | Page 99 of | 126
+HGM9510	smartgen	Fig. 5 HGM9510N/HGM9530N 3-Phase 4-Wire Typical Application Diagram
+HGM9510	smartgen	Fig. 9 HGM9510N/HGM9530N Multi-genset Parallel Application Diagram
+HGM9510	smartgen	NOTE: Mains parallel function for HGM9510N/9530N controller can be selected via configurable input port. In mains
+HGM9510	smartgen	It is not available for HGM9510N.
+HGM9510	smartgen	NOTE: HGM9510N/9530N controller can suit for wide range of battery voltage (8~35) VDC. Battery negative
+SGC-420	deif	| SGC 420 | Mk
+SGC-420	deif	| 1. | SGC 420 Mk II
+SGC-420	deif	1. SGC 420 Mk II
+SGC-420	deif	| The SGC 420 Mk II controller has all the functions needed to protect and control a genset, a genset breaker, and a | mains
+SGC-420	deif	You can use the SGC 420 Mk II to monitor the site battery and significantly reduce your fuel consumption. The controller
+SGC-420	deif	SGC 420
+SGC-420	deif	| You can use analogue inputs as digital inputs. See Analogue inputs used as digital inputs in the SGC 420 | Mk
+SGC-420	tecgen-fujian	| Model | SGC-420
+SGC-420	tecgen-fujian	| Model | SGC420
+SGC-420	tecgen-fujian	| Model | SGC 420
+SGC-420	tecgen-fujian	| Controller | SGC-420
+SGC-420	westinpower	Model: SGC 420
+APM303	leton-power	| 科勒 | KD3500 | 3500 kW | 带涡轮增压的高马力发动机 | 极低的油耗 | APM3030 | 增强性能，降低成本
+APM303	leton-power	| Kohler | KD3500 | 3500 kW | High-horsepower engine with turbocharging | Exceptionally low consumption | APM3030 | Enhanced performance at reduced costs
+APM403	rehlko-controls	different backup system setups. It is available in 2 different models. The APM403S is specially
+APM403	rehlko-controls	The APM403P offers the additional versatility of paralleling multiple generator sets together or
+HGM6120NC	long-gen	| ● Controller | LGHGM6120NC
+HGM420	genlitec	| Control system | SMARTGEN HGM420N
+HGM9320	smartgen	| This manual is suitable for HGM9310MPU, HGM9320MPU, | HGM9310CAN
+HGM9320	smartgen	HGM9320CAN series controller only.
+HGM9320	smartgen	| 5.6.1 | HGM9320MPU(CAN) Switch Control Procedures.............................................25
+HGM9320	smartgen	| Item | HGM9310MPU | HGM9320MPU | HGM9310CAN | HGM9320CAN
+HGM9320	smartgen	HGM9320MPU/HGM9320CAN
+HGM9320	smartgen	(HGM9320MPU，HGM9320CAN without)
+HGM9320	smartgen	| 1. | HGM9320MPU(CAN): When Mains is abnormal (over and under voltage, over and under
+HGM9320	smartgen	1. HGM9320MPU(CAN), when mains return normal during genset running, enters into mains
+HGM9320	smartgen	| (HGM9320MPU, HGM9320CAN) or | / | (HGM9310MPU, HGM9310CAN) can
+HGM9320	smartgen	5.6.1HGM9320MPU(CAN) SWITCH CONTROL PROCEDURES
+HGM9320	smartgen	HGM9320MPU(CAN) typical application diagram
+GC315	camda-generator	| KDGC315S | 394 | 315 | 350 | 280 | NTA855-G4 | HCI444E | 3000×1054×1758 | 3280
+GC315	camda-generator	| KDGC315S | 394 | 315 | 350 | 280 | NTA855-G4 | HCI444E | 4300×1483×2145
+GC315	sices	GC315
+GC315	sices	| GC315 is a powerful multi-application controller for non-synchronising | •
+GC315	sices	| GC315 includes the engine, alternator and mains protections that the | a stand-by genset
+GC315	sices	| and protections, the GC315 can be easily adapted to suit a wide range | •
+GC315	sices	| of applications. GC315 offers a wide graphic display, for providing | • | 3 Phase mains (utility) sensing
+GC315	sices	| The GC315 can be operated in three applications: Auto-Start for | • | 8 Configurable digital inputs
+GC315	sices	| GC315 offers Smart Logic functions, to provide a wide support for | •
+GC315	sices	| The GC315 is available in Plus and Link hardware variants, boasting | periodical recordings
+GC315	sices	| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports
+GC315	sices	| 5G (LTE Cat-M, Nb-IoT), with GPS compatibility. | • | GC315 LINK version with in-built wireless 2G/5G and GPS
+GC315	sices	| Users can access the GC315 remotely by the GC315 Remote display, | • | Option of multiple GC315 Remote displays
+GC315	sices	| control system of SmartCloud, making the GC315 controller a perfect | •
+GC315	sices	| GC315, GC315 Plus: 7-32V DC | Type
+GC315	sices	| Supply voltage | GC315 Link: 8-32V DC
+GC315	sices	| Maximum power | GC315, GC315 Plus: < 9W
+GC315	sices	| consumption | GC315 Link: < 11W
+GC315	sices	| GC315, GC315 Plus: 300mA @13.5V; | 170mA | @27V
+GC315	sices	| current | GC315 Link: 650mA @13.5V; 350mA | @27V
+GC315	sices	| GC315, GC315 Plus: 600mA @7V | D+ or analogue
+GC315	sices	| current | GC315 Link: 1400mA @8V
+GC315	sices	| Voltage accuracy | ±0.5% of full-scale reading | GC315 Plus | Insulation voltage: 1,500 Vrms
+GC315	sices	| GC315 | ECU / AVR
+GC315	sices	| Measurement range | 5.3 AAC | GC315 Plus | Insulation voltage: 560 VDC (1kVDC <60s)
+GC315	sices	| GC315 Link | In-built terminating resistor
+GC315	sices	| 2 MODBUS RTU | Modbus RTU Slave, GC315 Remote Display
+GC315	sices	| GC315 Plus | RS485
+GC315	sices	| Type | Non-insulated | GC315 Link
+GC315	sices	| GC315 | Slave mode for Mecc Alte software connection
+GC315	sices	| 8 DIGITAL OUTPUTS | GC315 Plus
+GC315	sices	GC315 Link
+GC315	sices	| relay Outputs | GC315 Link | Motion sensor, 3D Accelerometer, 3D Gyroscope
+GC315	sices	| GC315: 600g | LED backlight
+GC315	sices	| Weight | GC315 Plus: 620g
+GC315	sices	| GC315 Link: 650g (with internal battery) | Display resolution | 128 x 64 pixel
+GC315	sices	| Operating temperature | -25°C to +60°C -25°C to +50°C for GC315 Link
+GC315	sices	| -30°C to +80°C -25°C to +50°C for GC315 Link | Safety: | EN 61010-1
+GC315	sices	| GC315 PLUS | GC315 LINK
+GC315	sices	GC315-GC400
+GC315	sices	GC315 - GC400 Technical Manual
+GC315	sices	| 02 | 19/09/2014 | GC315Plus added
+GC315	sices	| 05 | 24/06/2015 | Addition of controllers GC315Linkand GC400x. All controller names have been adjusted.
+GC315	sices	Valid from the software version 01.43 (GC315)and 2.05 (GC400) controllers.
+GC315	sices	| 12 | 17/06/2019 | Update to version GC315 1.47 and GC400 2.08
+GC315	sices	| 13 | 10/10/2019 | Update to version GC315 1.49 and GC400 2.10
+GC315	sices	| 15 | 20/12/2019 | Update to GC315 version 1.51
+GC315	sices	| 16 | 24/09/2020 | Update to GC315 version 1.54
+GC315	sices	| 17 | 29/03/2021 | Updated to GC315 version 1.57 and GC400 version 2.16
+GC315	sices	| 18 | 22/04/2021 | Updated to GC315 version 1.58
+GC315	sices	| 19 | 15/07/2021 | Updated to GC315 version 1.59 and GC400 version 2.18
+GC315	sices	| 21 | 08/10/2021 | Updated to GC315 version 1.61
+GC315	sices	| 22 | 07/03/2022 | Updated to GC315 version 1.64
+GC315	sices	| 23 | 07/09/2022 | Updated to GC315 version 1.70 and GC400 version 2.24
+GC315	sices	| 24 | 14/10/2022 | Updated to GC315 version 1.73
+GC315	sices	| 25 | 16/01/2023 | Updated to GC315 version 1.74
+GC315	sices	| 26 | 11/02/2025 | Updated to GC315 version 2.04 and GC400 version 3.04
+GC315	sices	| 27 | 18/03/2025 | Updated to GC315 version 2.05 and GC400 version 3.05
+GC315	sices	| 28 | 10/10/2025 | Updated to GC315 version 2.10 and GC400 version 3.10
+GC315	sices	| 5.1 | GC315xx plant type ............................................................................................36
+GC315	sices	| 5.3 | Basic Diagram (GC315x, GC400x in SPM plants)..............................................38
+GC315	sices	| 5.4 | Basic Diagram (GC315x, GC400x in SSB or SSB+SSTP plants).......................39
+GC315	sices	| 5.18.1 | Serial port 1 RS232 (JA) – Not available for GC315.............................................92
+GC315	sices	| 5.18.2 | Serial port 2 RS485 (JO) – Not available for GC315.............................................93
+GC315	sices	| 5.18.4 | Ethernet (JS) – Not available on GC315, GC315Linkand GC400Link.......................95
+GC315	sices	| 5.19.1 | CAN-BUS (JO) connection – not available for GC315..........................................99
+GC315	sices	| 8.1 | Front panel GC315x..........................................................................................113
+GC315	sices	| This manual is valid for all models | of the controllers GC315 and GC400. The controller models
+GC315	sices	| GC315 | Yes | Yes
+GC315	sices	| GC315Plus | Yes | Yes | Yes | Yes | Yes
+GC315	sices	| GC315Link | Yes | Yes | Yes | Yes | Yes
+GC315	sices	| • | GC315x: to refer to all models GC315, GC315Link, GC315Plus.
+GC315	sices	| • | LINK LTE to refer to all models GC315Link GC400Link GC400Mains+Link equipped with a module that uses GPRS/EDGE, LTE
+GC315	sices	In order to avoid misunderstanding, the basic models GC315 and GC400 will be referred as GC315x and GC400x: they are used
+GC315	sices	[3] Mecc Alte EAAS0449xx Modbus Registers GC315.
+GC315	sices	| • | EB0250426xxyy: GC315x with 1Mb Flash memory.
+GC315	sices	| • | EB0250427xxyy: GC315x with 2Mb Flash memory.
+GC315	sices	| Yzz6172141130 | GC315
+GC315	sices	| Yzz6172141131 | GC315Plus
+GC315	sices	Front GC315
+GC315	sices	Rear GC315
+GC315	sices	Rear GC315Plus
+GC315	sices	Rear GC315Link
+GC315	sices	| Power consumption in stand-by: | For GC315, GC315Plus:
+GC315	sices	GC315 Link, GC400 Link and GC400Mains+Link:
+GC315	sices	| consumption | For GC315, GC315Plus:
+GC315	sices	| (GC315Plus/GC400 Only) | 480mA @ 13,5 VDC
+GC315	sices	GC315 Link and GC400Link:
+GC315	sices	COM2 - RS485 Communication interface (JO) (Only GC315Plus and GC400x)
+GC315	sices	| Ethernet Communication interface | (JS) | (Only GC315Plus and GC400x)
+GC315	sices	| From -25°C to +50°C (for GC315Link and GC400Link with internal | battery)
+GC315	sices	| Weight | GC315 | 600g
+GC315	sices	| GC315Plus | 620g
+GC315	sices	| GC315Link | 650g
+GC315	sices	| 11 | ECU Can-bus J1939 (not available on GC315)
+GC315	sices	| 12 | RS485 Interface (not available on GC315)
+GC315	sices	| 16 | JA | Interface RS232 (Only GC315Plus) | 9
+GC315	sices	| 17 | JS | Ethernet (not available on GC315, GC315Link, GC400Link and | RJ45
+GC315	sices	5.1 GC315xx plant type
+GC315	sices	The GC315x device can manage three types of plants:
+GC315	sices	| The digital outputs of the GC315x can be configured | to
+GC315	sices	5.3 Basic Diagram (GC315x, GC400x in SPM plants)
+GC315	sices	| 5.4 Basic Diagram | (GC315x, GC400x
+GC315	sices	GC315). In this case it is recommended to separate the inputs with diodes, as shown in the figure below. This is to prevent
+GC315	sices	| the functions | of the JN inputs on the controller GC315x are
+GC315	sices	| DIF.2002 | (GC400x and from version 1.44 of GC315x)
+GC315	sices	| DIF.2029 | (GC400x and from version 1.44 of GC315x)
+GC315	sices	| DIF.2030 | (GC400x and from version 1.44 of GC315x)
+GC315	sices	| (GC400x and from version 1.44 | of | GC315x)
+GC315	sices	| DIF.2361 | Only GC315x. Increase speed
+GC315	sices	| DIF.2362 | Only GC315x. Reduce speed
+GC315	sices	| DIF.2706 | (GC400x and from version 1.44 of GC315x)
+GC315	sices	| DIF.2709 | (GC400x and from version 1.44 of GC315x).
+GC315	sices	| (GC400x and from version 1.44 of GC315x) | If the input is “active”, a deactivation is issued: the message shown is
+GC315	sices	| (GC400x and from version 1.44 of GC315x) | If the input is “active”, an interlock is issued: the message shown is
+GC315	sices	| DIF.4063 | (GC400x and from version 1.44 of GC315x)
+GC315	sices	Two different ways to stop the engine are implemented in GC315.
+GC315	sices	With this system (most widely used and default configuration of the GC315) the engine is started by delivering power to the
+GC315	sices	GC315 activates the A048 Emergency stop LOCK and the output configured as stop command anyway. For these systems, in
+GC315	sices	case you need to guarantee the operation of the mushroom pushbutton irrespective of the operation of the GC315, it must
+GC315	sices	to the stop valve by bypassing the GC315 command.
+GC315	sices	GC315 also uses the JL-4 to measure the +D voltage of the recharge alternator, both during engine start and during its
+GC315	sices	The outputs functions included in the GC315x controller are the following:
+GC315	sices	gensets (GC315x, GC400x with SPM or SSB plants).
+GC315	sices	| • | Two separate circuit breakers (for GC315x, preferably mechanically and electrically interlocked). The command
+GC315	sices	the supply plus has a capacity and response time suitable to power and protect both the outputs and the GC315 under any
+GC315	sices	| GC315x) | commands it receives through the serial ports.
+GC315	sices	version 1.44 of GC315x)
+GC315	sices	1.44 of GC315x)
+GC315	sices	| version 1.44 of GC315x) | out (P.0218)
+GC315	sices	GC315x)
+GC315	sices	CAN-BUS to acquire 4 more voltage or current signals and up to 6 temperatures. As GC315 does not have CANBUS, it can use
+GC315	sices	The following table shows the list of functions that can be associated to the GC315x ANALOGUE inputs:
+GC315	sices	(GC400x and from version 1.44 of GC315x)
+GC315	sices	Using the CAN-BUS engine connection you can connect GC315x/GC400x (except for GC315 that has no CAN-BUS interfaces)
+GC315	sices	To configure the modules on the GC315x/GC400x, it is necessary to set the number of modules available with the parameters:
+GC315	sices	Note: GC315x has only the JO interface, so there is no parameter P.0140. Still, the modules cannot be connected to JO if it is
+GC315	sices	| GC315x | Wiring terminals
+GC315	sices	available only on GC315Plus/GC315Link /GC400Mains+Link/GC400Mains.
+GC315	sices	GC315x is supplied with:
+GC315	sices	| GC315Plus | / | GC400 is supplied with:
+GC315	sices	| • | RJ45 connector for connection to Ethernet networks 10/100 (GC315ETH version).
+GC315	sices	5.18.1 Serial port 1 RS232 (JA) – Not available for GC315
+GC315	sices	5.18.2 Serial port 2 RS485 (JO) – Not available for GC315
+GC315	sices	| 5.18.4 Ethernet (JS) – Not available on GC315, GC315Link | and | GC400Link
+GC315	sices	| Parameter | GC315 | GC400
+GC315	sices	| NOTE: the MIB files (Meccalte_GC315_v2B.mib | for GC315 e Meccalte_GC400_v2B.mib for | GC400)
+GC315	sices	5.19.1 CAN-BUS (JO) connection – not available for GC315
+GC315	sices	The new GC315Link e GC400Linkcontrollers are equipped with an LTE Cat.M1 and NB‑IoTMultimode module and quad‑band 2G
+GC315	sices	The GC315Link e GC400Linkcontrollers can be supplied optionally with a Lithium-Ion internal rechargeable battery, which is
+GC315	sices	8.1 Front panel GC315x
+GC315	sices	| Fig. 1 – Front Panel | GC315x
+GC315	sices	GC315x and
+GC315	sices	From version 1.58 of GC315 and 2.17 of GC400, it is possible to use parameters P.2992, P.2993, P.2994 and P.2995 to hide
+GC315	sices	This page is not available ion GC315. It is dedicated to the status of the connection and of the communication via TCP/IP on
+GC315	sices	For GC315Plus and GC400 controllers (with ETHERNET interface), the controller shows:
+GC315	sices	| • | For GC315Link/GC400xLink controllers (equipped with GPRS internal module), the controller shows:
+GC315	sices	This page is not available on GC315. The page is only displayed if the P.0560 parameter is at value 1. It shows the client
+GC315	sices	| The | page displays the status of the CAN-BUS interface of the controller GC315 has only one CAN-BUS interface, GC400x has
+GC315	sices	On GC315, if parameter P.0802 is set to "11-Drive", the generator symbol is replaced by the engine symbol.
+GC315	sices	| On | GC315,
+GC315	sices	| • | The active power measure and that of the power factor. On GC315, if parameter P.0802 is set to "11-Drive", the
+GC315	sices	This page is hidden on GC315 if parameter P.0802 is set to “11-Drive”.
+GC315	sices	Attention: from version GC315 1.49 and GC400 2.10, if a password has been configured in parameter P.0001 ("user" protection
+GC315	sices	8.6.3.17 M.11…M.16 AVR (GC315x)
+GC315	sices	8.6.3.18 M.17…M.22 AVR (GC315x)
+GC315	sices	From version 1.57 of GC315x and 2.16 of GC400x, the controller supports the management of external configuration files that
+GC315	sices	From version 1.44 of GC315x and 2.06 of GC400x, the controller fully supports the TIER4 (US) and STAGE V (EU) directives
+GC315	sices	automatic start-ups and arrests of the engine in case of anomaly on the mains (always for GC315x, for SSB and SSB+SSTP plant
+GC315	sices	In any case, in order for the GC315 to be able to measure the mains voltage and frequency from the JH connector,
+GC315	sices	GC315 acquires generator (single or bi-phase or three-phase) voltage and frequency in order to protect the loads and the
+GC315	sices	generator itself from operating outside its tolerance thresholds. For connecting the generator to the GC315, see par. 5.16.
+GC315	sices	On GC315, by setting P.0802 to “11-Drive”, it is possible to work with the engine only, without the generator. To work in this
+GC315	sices	| • | Make sure that GC315 is able to acquire the engine speed (from pick-up, from W or from Can Bus
+GC315	sices	GC315 can start, stop and protect the engine by means of a series of thresholds on the acquired measures (oil pressure, coolant
+GC315	sices	|  | Starting confirmation if we are in AUTO, TEST or REMOTE STARTING. For GC315, if the selected application in
+GC315	sices	The MCB button only exists on controllers GC315x and GC400Mains/GC400Mains+Link.
+GC315	sices	not possible to use it – for example on GC315x, then it proceeds to open GCB before closing MCB).
+GC315	sices	example on GC315x, then it proceeds to open MCB before closing GCB).
+GC315	sices	For GC315x and for the only type of plant SSB (single genset in emergency to the mains) of GC400x, the controller is able to
+GC315	sices	This function is available in GC315 from the firmware version 1.51, in GC400 from version 2.16.
+GC315	sices	Starting from version 02.00 of GC400x and 01.44 of Gc315x, if you set the bit 0 of P.0249, the controller doesn’t follow the
+GC315	sices	GC315 performs a time-dependent current protection (therefore, the higher the current overload, the shorter the reaction
+GC315	sices	For GC315 the protection is also enabled in MAN mode if parameter P.0802 is set to “11 - DRIVE”. In this case the voltage
+GC315	sices	| In addition to the maximum current protection, the GC315 also provides | a
+GC315	sices	GC315 applies full management of the fuel pump, for loading the storage tank into the tank on the machine. The pump can be
+GC315	sices	be used to control the heating system. GC315 must measure the coolant temperature by means of its own ANALOGUE input
+GC315	sices	engines (such as the Volvo engines), the engine speed can be controlled directly from the GC315, by means of the P.0701
+GC315	sices	Notes: GC315 is unable to directly track EJP information from the mains. To use this function an external detector must be
+GC315	sices	| 8 | 1.00 | 7 | 128 (0080) | GC315 Only: Text parameters
+GC315	sices	Product: GC315 - GC400
+DST4602Evolution	sices	DST4602Evolution
+DST4602Evolution	sices	DST4602Evolution allows to connect up to 24 gensets on the same bus, working in island mode and in parallel
+DST4602Evolution	sices	Thanks to the controller’s high configurable level and built-in PLC functions (with PID blocks), DST4602Evolution
+DST4602Evolution	sices	DST4602Evolution is fully equipped with internal Load Sharing, Synchronizer and W and VAR regulation. This
+DST4602Evolution	sices	gensets in parallel with the mains where the reverse synchronization is required, DST4602Evolution can be
+DST4602Evolution	sices	DST4602Evolution provides several communications interfaces for local or remote control.
+DST4602Evolution	sices	| DST4602Evolution | • | N..1 | Serial port RS232 with MODBUS RTU protocol.
+DST4602Evolution	sices	| Reactive power regulation | DST4602Evolution controls AVR directly in order to manage the reactive power.
+DST4602Evolution	sices	DST4602Evolution is a multilanguage device.
+DST4602Evolution	sices	| DST4602Evolution | >> | Auxiliary relays outputs: 1/2,5/4A 30V.
+DST4602Evolution	sices	| >> DST4602Evolution 800x480 Pixel TFT, 7’’ | Colour
+DST4602Evolution	sices	DST4602Evolution has a built-in innovative and automatic start sequence, that allows to achieve a fast paralleling of
+DST4602Evolution	sices	The implemented logic in DST4602Evolution controls the gensets status, checking which of them are ready and available
+DST4602Evolution	sices	For each local DST4602Evolution it is possible to add one or more remote displays, called DST4602Remote.
+DST4602Evolution	sices	It is possible to connect up to 4 remote displays to a single DST4602Evolution controller.
+DST4602Evolution	sices	| DST4602Evolution | If via ethernet, it is possible to connect several DST4602Remote
+DST4602Evolution	sices	DST4602Evolution - HMI
+DST4602Evolution	sices	| DST4602 | Evolution
+GC600	agestar	| GC-600(S) | 600 | 480 | 550 | 440 | KTAA19-G5 | 151 | Electrical | 18.9 | ASG544E | 4800*1830*2500 | 5050
+GC600	agestar	| GC-600 | 600 | 480 | 550 | 440 | KTAA19-G5 | 151 | Electrical | 18.9 | ASG544E | 4800*1830*2500 | 4969
+GC600	camda-generator	| KDGC600S1 | 750 | 600 | 682 | 546 | KTAA19-G6A | HCI544E | 3525×1550×2032 | 4100
+GC600	camda-generator	| KDGC600S1 | 750 | 600 | 682 | 546 | KTAA19-G6A | HCI544E | 5000×1983×2371 | 6800
+GC600	sices	GC600
+GC600	sices	The highly capable GC600 processor-based genset controller, is extremely well featured for parallel applications, it
+GC600	sices	GC600 is well recommended in case of multiple gensets working in parallel In island mode.
+GC600	sices	GC600Mains is the perfect solution for the management of a single genset working in parallel to the mains by the internal
+GC600	sices	Both GC600 versions have a PLC with PID blocks. Customized logics are therefore available, avoiding the use of external
+GC600	sices	GC600 and GC600Mains have a TFT 4.3’’ high-quality coloured display, for an easy and quick visualization of the genset
+GC600	sices	GC600 and GC600Mains provides storage for occurred events and periodical data.
+GC600	sices	GC600 and GC600Mains include a hardware watchdog able to advise the user in case of the internal microcontroller
+GC600	sices	| MAIN FEATURES | >> | Available in two versions: GC600 and GC600Mains.
+GC600	sices	| GC600/GC600Mains | •
+GC600	sices	| 10/100Mb/s | GC600 | 176
+GC600	world-power-fuzhou	| WDPG-C600 | / | / | 520 | 650 | KTA19-G8 | 6 | E |
+GC400	camda-generator	| KDGC400SQ | 500 | 400 | 450 | 360 | QSZ13-G2 | HCI544C | 3250×1360×2100 | 3700
+GC400	camda-generator	| KDGC400S | 500 | 400 | 450 | 360 | KTA19-G3 | HCI544C | 3350×1280×1934 | 3800
+GC400	camda-generator	| KDGC400S1 | 500 | 400 | 438 | 350 | KTA19-G2 | HCI444FS | 3350×1280×1934 | 3627
+GC400	camda-generator	| KDGC400SQ | 500 | 400 | 450 | 360 | QSZ13-G2 | HCI544C | 5000×1983×2371
+GC400	camda-generator	| KDGC400S | 500 | 400 | 450 | 360 | KTA19-G3 | HCI544C | 4800×1683×2200
+GC400	camda-generator	| KDGC400S1 | 500 | 400 | 438 | 350 | KTA19-G2 | HCI444FS | 4800×1683×2200 | 6440
+GC400	sices	GC315-GC400
+GC400	sices	GC315 - GC400 Technical Manual
+GC400	sices	| 05 | 24/06/2015 | Addition of controllers GC315Linkand GC400x. All controller names have been adjusted.
+GC400	sices	| 06 | 02/09/2015 | Addition of controllers GC400Mains and GC400Mains, GC400Link.
+GC400	sices	Valid from the software version 01.43 (GC315)and 2.05 (GC400) controllers.
+GC400	sices	| 12 | 17/06/2019 | Update to version GC315 1.47 and GC400 2.08
+GC400	sices	| 13 | 10/10/2019 | Update to version GC315 1.49 and GC400 2.10
+GC400	sices	| 14 | 27/11/2019 | Update to GC400 version 2.11
+GC400	sices	| 17 | 29/03/2021 | Updated to GC315 version 1.57 and GC400 version 2.16
+GC400	sices	| 19 | 15/07/2021 | Updated to GC315 version 1.59 and GC400 version 2.18
+GC400	sices	| 20 | 08/09/2021 | Updated to GC400 version 2.19.
+GC400	sices	| 23 | 07/09/2022 | Updated to GC315 version 1.70 and GC400 version 2.24
+GC400	sices	| 26 | 11/02/2025 | Updated to GC315 version 2.04 and GC400 version 3.04
+GC400	sices	| 27 | 18/03/2025 | Updated to GC315 version 2.05 and GC400 version 3.05
+GC400	sices	| 28 | 10/10/2025 | Updated to GC315 version 2.10 and GC400 version 3.10
+GC400	sices	| 5.2 | GC400x plant type..............................................................................................36
+GC400	sices	| 5.3 | Basic Diagram (GC315x, GC400x in SPM plants)..............................................38
+GC400	sices	| 5.4 | Basic Diagram (GC315x, GC400x in SSB or SSB+SSTP plants).......................39
+GC400	sices	| 5.5 | Basic Diagram (GC400x in MPM plant)..............................................................39
+GC400	sices	| 5.12.1 | Analogue outputs on the controller (only GC400x) ...............................................78
+GC400	sices	| 5.18.4 | Ethernet (JS) – Not available on GC315, GC315Linkand GC400Link.......................95
+GC400	sices	| 5.19.2 | CAN-BUS (JP) connection – only available for GC400x .....................................100
+GC400	sices	| 8.2 | Front Panel GC400Mains and GC400Mains+Link.....................................................114
+GC400	sices	| 8.2.1 | Front Panel GC400 and GC400Link .....................................................................115
+GC400	sices	| 8.6.5 | Measures from CAN-BUS PMCB (only for GC400x) (B.xx), ...............................149
+GC400	sices	106 – Maximum reactive power exported (only GC400x).................................................219
+GC400	sices	200 – CAN-BUS connection 1 (PMCB) failed (only GC400x) ...........................................224
+GC400	sices	201 – Address conflict on CAN-BUS bus 1 (PMCB) (only GC400x) .................................224
+GC400	sices	202 – Wrong number of generators on CAN-BUS 1 (PMCB) (solo GC400x)....................224
+GC400	sices	204 – Failed closure of NECB breaker (only GC400x) .....................................................225
+GC400	sices	205 – Failed opening of NECB breaker (only GC400x)....................................................225
+GC400	sices	206 – Failure to open NECB switch (only GC400x)..........................................................226
+GC400	sices	207 – Maximum time in parallel to the grid switch (only GC400x).....................................226
+GC400	sices	271 – Direct parallel failed (only GC400x)........................................................................228
+GC400	sices	272 – Reverse parallel failed (solo GC400x)....................................................................228
+GC400	sices	273 – Incoherent parameters (only GC400x)....................................................................229
+GC400	sices	274 – Sectioned auto production line (only GC400x)........................................................229
+GC400	sices	275 – Interface device not open (only GC400x) ...............................................................229
+GC400	sices	276 – Alarm from CAN-BUS master controller 1 (PMCB) (only GC400x).........................229
+GC400	sices	279 – Bar voltage not coherent (only GC400x).................................................................230
+GC400	sices	| This manual is valid for all models | of the controllers GC315 and GC400. The controller models
+GC400	sices	| GC400 | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+GC400	sices	| GC400Link | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+GC400	sices	| GC400Mains | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+GC400	sices	| GC400Mains+Link | Yes | Yes | Yes | Yes | Yes | Yes | Yes
+GC400	sices	| • | GC400x: to refer to all models GC400, GC400Link, GC400Mains and GC400Mains+Link
+GC400	sices	| • | LINK LTE to refer to all models GC315Link GC400Link GC400Mains+Link equipped with a module that uses GPRS/EDGE, LTE
+GC400	sices	In order to avoid misunderstanding, the basic models GC315 and GC400 will be referred as GC315x and GC400x: they are used
+GC400	sices	[4] Mecc Alte EAAS0505xx Modbus Registers GC400.
+GC400	sices	[8] Mecc Alte EAAM0199xx Parallel Functions Manual DST4602/GC500/GC400x.
+GC400	sices	The word “UNLOAD” (only applicable on the GC400x controllers and when the genset is in parallel with other generators or
+GC400	sices	the problem is resolved and the fault is cleared on the module. This type of fault is only applicable on the GC400x controllers.
+GC400	sices	| • | EB0250425xxyy: GC400x
+GC400	sices	| Yzz6172141530 | GC400
+GC400	sices	| Yzz6172141532 | GC400Mains
+GC400	sices	Front GC400Mains
+GC400	sices	Rear GC400Mains
+GC400	sices	Rear GC400Link and GC400Mains+Link
+GC400	sices	For GC400. GC400Mains:
+GC400	sices	GC315 Link, GC400 Link and GC400Mains+Link:
+GC400	sices	| ports | in | For GC400. GC400Mains:
+GC400	sices	| (GC315Plus/GC400 Only) | 480mA @ 13,5 VDC
+GC400	sices	GC315 Link and GC400Link:
+GC400	sices	Analogue outputs 01 and 02 (JR and JQ) (Only for GC400x)
+GC400	sices	COM2 - RS485 Communication interface (JO) (Only GC315Plus and GC400x)
+GC400	sices	CAN1 - CANBUS Communication interface PMCBus (JP) (Only and GC400x)
+GC400	sices	| Ethernet Communication interface | (JS) | (Only GC315Plus and GC400x)
+GC400	sices	| From -25°C to +50°C (for GC315Link and GC400Link with internal | battery)
+GC400	sices	| GC400 | 650g
+GC400	sices	| GC400Link | 750g
+GC400	sices	| GC400Mains | 650g
+GC400	sices	| GC400Mains/Link | 750g
+GC400	sices	| 13 | JP | PCMBUS Interface for parallel functions (available only for GC400x) | 3
+GC400	sices	| 14 | JQ | ANALOGUE output for speed regulator (available only for GC400x) | 3
+GC400	sices	| 15 | JR | ANALOGUE output for voltage regulator (available only for GC400x) | 3
+GC400	sices	| 17 | JS | Ethernet (not available on GC315, GC315Link, GC400Link and | RJ45
+GC400	sices	GC400Mains+Link)
+GC400	sices	5.2 GC400x plant type
+GC400	sices	The GC400x device is able to manage ten different plant types:
+GC400	sices	SPM refers to plants composed of a single genset, MPM to plants consisting of several gensets (GC400x
+GC400	sices	SSB refers to plants consisting of a single genset (where GC400x directly manages the grid), MSB to plants
+GC400	sices	consisting of several gensets (an MC controller is required for the grid management, GC400x provides all the
+GC400	sices	SSB+SSTP refers to plants composed of a single genset (where GC400x directly manages the grid, including the
+GC400	sices	controller is required for the grid management and synchronization with it, GC400x provides all the other
+GC400	sices	SPtM refers to plants composed of a single genset (where GC400x directly manages the grid, including the
+GC400	sices	controller is required to manage the grid and general circuit breakers, GC400x provides all the other functions
+GC400	sices	SPtM+SSB refers to plants composed of a single genset (where GC400x directly manages the grid, including the
+GC400	sices	From version 2.11, GC400x allows to select the plant type using digital inputs. This function is useful in gensets prepared for
+GC400	sices	5.3 Basic Diagram (GC315x, GC400x in SPM plants)
+GC400	sices	| 5.4 Basic Diagram | (GC315x, GC400x
+GC400	sices	| 5.5 Basic Diagram | (GC400x in MPM
+GC400	sices	| the functions | of the JN inputs on the controller GC400x are
+GC400	sices	| DIF.1003 | Only GC400x. GCB commanded
+GC400	sices	| DIF.1004 | Only GC400x. GCB commanded
+GC400	sices	| DIF.1033 | Only GC400x. MCB commanded externally.
+GC400	sices	| DIF.1034 | Only GC400x. MCB commanded externally.
+GC400	sices	| DIF.2002 | (GC400x and from version 1.44 of GC315x)
+GC400	sices	| DIF.2029 | (GC400x and from version 1.44 of GC315x)
+GC400	sices	| DIF.2030 | (GC400x and from version 1.44 of GC315x)
+GC400	sices	| (GC400x and from version 1.44 | of | GC315x)
+GC400	sices	| DIF.2091 | Only | GC400x.
+GC400	sices	| DIF.2092 | Only | GC400x.
+GC400	sices	| DIF.2093 | Only | GC400x.
+GC400	sices	| DIF.2094 | Only | GC400x.
+GC400	sices	| DIF.2095 | Only | GC400x.
+GC400	sices	| DIF.2096 | Only | GC400x.
+GC400	sices	| DIF.2099 | Only | GC400x.
+GC400	sices	| DIF.2121 | Only GC400x. Select
+GC400	sices	| DIF.2181 | Only GC400x. Immediate supply.
+GC400	sices	| DIF.2211 | Only GC400x. Enable Load Sharing.
+GC400	sices	| DIF.2330 | Only | GC400x.
+GC400	sices	| DIF.2331 | Only | GC400x.
+GC400	sices	| DIF.2332 | Only | GC400x.
+GC400	sices	| DIF.2333 | Only | GC400x.
+GC400	sices	| DIF.2702 | Only GC400x. Enable load function. | It is used in the “load management”. See document [8].
+GC400	sices	| DIF.2706 | (GC400x and from version 1.44 of GC315x)
+GC400	sices	| Only GC400x. Enable the restrictive thresholds | If this input exists but it’s not active, the protections configured by
+GC400	sices	| DIF.2709 | (GC400x and from version 1.44 of GC315x).
+GC400	sices	| Only GC400x. Enable the acquisition of the | If this input exists and it is active, the power setpoint for the parallel
+GC400	sices	| Only GC400x. Enable the acquisition of the speed | If this input exists and it is active, the speed setpoint is acquired by
+GC400	sices	| DIF.2712 | Only GC400x. Enables the function 27T. | generator and interface protections 27 for low mains voltage is
+GC400	sices	| DIF.2713 | Only GC400x. Enable protection 27Q (PPR).
+GC400	sices	| Only GC400x. Enable the acquisition of the | If this input exists and it’s active, the frequency setpoint for the
+GC400	sices	| DIF.2715 | Only GC400x. Enable the load function in DROOP
+GC400	sices	| DIF.2716 | Only GC400x. Enable the load function in BASE
+GC400	sices	| DIF.2723 | Only GC400x. Enables the limitation of the active
+GC400	sices	| DIF.3003 | Only GC400x. MGCB status.
+GC400	sices	| DIF.3004 | Only GC400x. Other gensets GCB status. | managed by non-Mecc Alte controllers. It indicates to DST4602 that
+GC400	sices	| DIF.3005 | Only GC400x. NECB (Neutral Earth Circuit
+GC400	sices	| DIF.3102 | Only GC400x. No voltage on the parallel bars.
+GC400	sices	| Only GC400x. External protections for the parallel | Connect to this input the external device that manages the parallel
+GC400	sices	| DIF.4002 | Only GC400x. Generic
+GC400	sices	| DIF.4012 | Only GC400x. Unload (after oil
+GC400	sices	| DIF.4022 | Only GC400x. Unload (if GCB is closed)
+GC400	sices	| DIF.4032 | Only GC400x. Unload (if FUEL is enabled)
+GC400	sices	| DIF.4042 | Only GC400x. Unload (If GAS is enabled)
+GC400	sices	| Only GC400x. Unload (the fuel pump is turned | If the input is “active”, an unload is issued: the message shown is the
+GC400	sices	| (GC400x and from version 1.44 of GC315x) | If the input is “active”, a deactivation is issued: the message shown is
+GC400	sices	| (GC400x and from version 1.44 of GC315x) | If the input is “active”, an interlock is issued: the message shown is
+GC400	sices	| DIF.4062 | Only GC400x.
+GC400	sices	| DIF.4063 | (GC400x and from version 1.44 of GC315x)
+GC400	sices	| DIF.4261 | Only GC400x. Auto-production line
+GC400	sices	The outputs functions included in the GC400x controller are the following:
+GC400	sices	gensets (GC315x, GC400x with SPM or SSB plants).
+GC400	sices	| DOF.0102 | (GC400x and from version 1.44 of
+GC400	sices	| DOF.2061 | Only GC400x. NECB command.
+GC400	sices	| DOF.2091 | Only GC400x. GTS closing
+GC400	sices	| DOF.2092 | Only GC400x. MTS closing
+GC400	sices	| DOF.3001 | OFF/Reset. (GC400x and from
+GC400	sices	| DOF.3002 | Man. (GC400x and from version
+GC400	sices	| DOF.3003 | Auto. (GC400x and from version
+GC400	sices	| DOF.3005 | Remote start. (GC400x and from
+GC400	sices	| DOF.3031 | Only GC400x. Voltage on
+GC400	sices	| DOF.3034 | Only GC400x. Mains in
+GC400	sices	| DOF.3035 | Only GC400x. First command forIt is the first command of the 27Q protection for the parallel with the mains.
+GC400	sices	| DOF.3036 | Only GC400x. Second command It is the second command of the 27Q protection for the parallel with the mains.
+GC400	sices	| DOF.3037 | Only GC400x. Parallel to the grid This output is activated when the mains status allows the closing of the GCB circuit
+GC400	sices	| DOF.3062 | Ready to supply (GC400x and from It is activated if the engine is working and if the “delay before supply” has been carried
+GC400	sices	| DOF.3091 | Only GC400x. Synchronization
+GC400	sices	| DOF.3092 | Only GC400x. Synchronization
+GC400	sices	| DOF.3093 | Only GC400x. Synchronization in It is activated during the synchronisation for the closing of the GCB, MCB or MGCB
+GC400	sices	| DOF.3094 | Only GC400x. Synchronized
+GC400	sices	| DOF.3095 | Only GC400x. In parallel with
+GC400	sices	| DOF.3096 | Only GC400x. In parallel with
+GC400	sices	| (GC400x and from version 1.44 of | possible external led to the controller, and have one only procedure to test the leds
+GC400	sices	| (GC400x and from version 1.44 of | acknowledgement of anomalies is carried out.
+GC400	sices	| DOF.3180 | Only GC400x. No power reserve Used for the load management, see [8].
+GC400	sices	| DOF.3181 | Only GC400x. Power reserve #1 Used for the load management, see [8].
+GC400	sices	| DOF.3182 | Only GC400x. Power reserve #2 | Used for the load management, see [8].
+GC400	sices	| DOF.3183 | Only GC400x. Power reserve #3 | Used for the load management, see [8].
+GC400	sices	| DOF.3184 | Only GC400x. Enough power | Used for the load management, see [8].
+GC400	sices	| DOF.4002 | Only GC400x. Unloads
+GC400	sices	| DOF.4003 | Deactivations. (GC400x and from
+GC400	sices	| DOF.4004 | Alarms. (GC400x and from version
+GC400	sices	| ST.009 | Only GC400x. Unloads cumulative
+GC400	sices	| ST.013 | Only GC400x. Unknown unloads cumulative
+GC400	sices	| ST.048 | Only GC400x. Bar voltage live
+GC400	sices	| ST.051 | Only GC400x. Protection 27Q active
+GC400	sices	| ST.052 | Only GC400x. Protections parallel with the mains active
+GC400	sices	| ST.053 | Only GC400x. Protection 27 active (U<<, 1° threshold)
+GC400	sices	| ST.054 | Only GC400x. Protection 59 active (U>>, 1° threshold)
+GC400	sices	| ST.055 | Only GC400x. Protection 81< active (f<<, 1° threshold)
+GC400	sices	| ST.056 | Only GC400x. Protection 81> active (f>>, 1° threshold)
+GC400	sices	| ST.057 | Only GC400x. Protection ROCOF active
+GC400	sices	| ST.058 | Only GC400x. Protection VECTOR JUMP active
+GC400	sices	| ST.059 | Only GC400x. Protection 27 active (U<<, 2° threshold)
+GC400	sices	| ST.060 | Only GC400x. Protection 59 active (U>>, 2° threshold)
+GC400	sices	| ST.061 | Only GC400x. Protection 81< active (f<<, 2° threshold)
+GC400	sices	| ST.062 | Only GC400x. Protection 81> active (f>>, 2° threshold)
+GC400	sices	| ST.066 | Only GC400x. MGCB Status
+GC400	sices	| ST.082 | Only GC400x. Start inhibition from load function
+GC400	sices	| ST.083 | Only GC400x. Start inhibition because it is not possible to supply in island mode and
+GC400	sices	| ST.084 | Only GC400x. Start inhibition because another genset has the GCB not open
+GC400	sices	| ST.089 | Only GC400x. GCB closing inhibition because it is not possible to supply in in island
+GC400	sices	| ST.091 | Only GC400x. GCB closing inhibition because another genset has the GCB not open
+GC400	sices	| ST.092 | Only GC400x. GCB closing inhibition because of a back-synchronisation
+GC400	sices	| ST.093 | Only GC400x. GCB closing inhibition from MC100.
+GC400	sices	| ST.097 | Only GC400x. Input synchronisation
+GC400	sices	| ST.098 | Only GC400x. Back synchronisation
+GC400	sices	| ST.099 | Only GC400x. Synchronised
+GC400	sices	| ST.100 | Only GC400x. Load ramp
+GC400	sices	| ST.101 | Only GC400x. Unload ramp
+GC400	sices	| ST.102 | Only GC400x. Supply in parallel with the mains
+GC400	sices	| ST.103 | Only GC400x. Supply in parallel among gensets
+GC400	sices	| ST.108 | Only GC400x. Emergency plant
+GC400	sices	| ST.109 | Only GC400x. Plant in parallel with the mains
+GC400	sices	| ST.110 | Only GC400x. Plant in parallel among gensets
+GC400	sices	| ST.111 | Only GC400x. No MC100 on PMCB bus
+GC400	sices	| ST.112 | Only GC400x. Synchronism every second
+GC400	sices	| ST.113 | Only GC400x. Synchronism every minute
+GC400	sices	| ST.114 | Only GC400x. Synchronism every hour
+GC400	sices	| ST.144 | Only GC400x. GCB closed on genset | 01
+GC400	sices	| ST.145 | Only GC400x. GCB closed on genset | 02
+GC400	sices	| ST.146 | Only GC400x. GCB closed on genset | 03
+GC400	sices	| ST.147 | Only GC400x. GCB closed on genset | 04
+GC400	sices	| ST.148 | Only GC400x. GCB closed on genset | 05
+GC400	sices	| ST.149 | Only GC400x. GCB closed on genset | 06
+GC400	sices	| ST.150 | Only GC400x. GCB closed on genset | 07
+GC400	sices	| ST.151 | Only GC400x. GCB closed on genset | 08
+GC400	sices	| ST.152 | Only GC400x. GCB closed on genset | 09
+GC400	sices	| ST.153 | Only GC400x. GCB closed on genset | 10
+GC400	sices	| ST.154 | Only GC400x. GCB closed on genset | 11
+GC400	sices	| ST.155 | Only GC400x. GCB closed on genset | 12
+GC400	sices	| ST.156 | Only GC400x. GCB closed on genset | 13
+GC400	sices	| ST.157 | Only GC400x. GCB closed on genset | 14
+GC400	sices	| ST.158 | Only GC400x. GCB closed on genset | 15
+GC400	sices	| ST.159 | Only GC400x. GCB closed on genset | 16
+GC400	sices	| ST.176 | Only GC400x. Master Genset
+GC400	sices	| ST.260 | Only GC400x. CAN 1 BUS-OFF
+GC400	sices	| ST.261 | Only GC400x. CAN 1 ERR-PASSIVE
+GC400	sices	| ST.262 | Only GC400x. CAN 1 ERR-ACTIVE
+GC400	sices	| ST.263 | Only GC400x. No communication on CAN 1
+GC400	sices	| can be associated to | the GC400x
+GC400	sices	5.12.1 Analogue outputs on the controller (only GC400x)
+GC400	sices	On GC400x only, there are two ANALOGUE outputs to allow the interface with the majority if the devices that need a current
+GC400	sices	Every ANALOGUE output (2 for the GC400x controller and 4 for the DANOUT module) is fully configurable. Each output is
+GC400	sices	(GC400x and from version 1.44 of GC315x)
+GC400	sices	| AOF.1000 | Only GC400x. Speed regulator
+GC400	sices	| AOF.1001 | Only GC400x. Speed regulator (generic)
+GC400	sices	| AOF.1002 | Only GC400x. Voltage regulator
+GC400	sices	| AOF.1003 | Only GC400x. Voltage regulator (generic)
+GC400	sices	| AOF.3221 | Only GC400x. Mains power
+GC400	sices	Using the CAN-BUS engine connection you can connect GC315x/GC400x (except for GC315 that has no CAN-BUS interfaces)
+GC400	sices	To configure the modules on the GC315x/GC400x, it is necessary to set the number of modules available with the parameters:
+GC400	sices	Only for GC400x, you need to indicate what CAN-BUS interface is connected to the expansion modules, by means of the
+GC400	sices	that the data transmitted by the modules are received from all the GC400x controllers connected to the CAN-
+GC400	sices	Note for GC400x: the connection to the connector JH varies in accordance to the type of plant:
+GC400	sices	Use the parameter P.0126 to indicate the GC400x controller what has been connected to JH:
+GC400	sices	| GC400x | MAINS/BUS SENSING INPUT
+GC400	sices	| GC400x | GENERATOR SENSING INPUT
+GC400	sices	available only on GC315Plus/GC315Link /GC400Mains+Link/GC400Mains.
+GC400	sices	| GC315Plus | / | GC400 is supplied with:
+GC400	sices	| 5.18.4 Ethernet (JS) – Not available on GC315, GC315Link | and | GC400Link
+GC400	sices	| Parameter | GC315 | GC400
+GC400	sices	| NOTE: the MIB files (Meccalte_GC315_v2B.mib | for GC315 e Meccalte_GC400_v2B.mib for | GC400)
+GC400	sices	5.19.2 CAN-BUS (JP) connection – only available for GC400x
+GC400	sices	This CAN-BUS interface is only available for GC400x and must only be used for plants composed by more than one generator
+GC400	sices	(MPM). It is useful to connect all Mecc Alte genset controllers to each other (not necessarily only GC400x): through this
+GC400	sices	The new GC315Link e GC400Linkcontrollers are equipped with an LTE Cat.M1 and NB‑IoTMultimode module and quad‑band 2G
+GC400	sices	The GC315Link e GC400Linkcontrollers can be supplied optionally with a Lithium-Ion internal rechargeable battery, which is
+GC400	sices	| 8.2 Front Panel GC400Mains | and | GC400Mains+Link
+GC400	sices	| Fig. 2 – Front | Panel | GC400x
+GC400	sices	| 8.2.1 Front Panel GC400 | and | GC400Link
+GC400	sices	| GC400Mains/GC40 | Flashes at 25% ON if open after a closing command.
+GC400	sices	| BUSLIVE | Flashing at 50%: only for GC400x during the synchronization (flashes in
+GC400	sices	| Flashing at 50%: only for GC400x during synchronisation | (flashes
+GC400	sices	| PMCB (ONLY GC400x) | Pages about parallel functions
+GC400	sices	From version 1.58 of GC315 and 2.17 of GC400, it is possible to use parameters P.2992, P.2993, P.2994 and P.2995 to hide
+GC400	sices	| • | 8 (PARALLEL): 8-PARALLEL menu (only for GC400x) allows to configure all functions regarding the parallel with
+GC400	sices	| • | The eventual presence of inhibitions to the genset start-up (for GC400x also includes the inhibition from the
+GC400	sices	| • | Only GC400x: the protection status for parallel with the mains
+GC400	sices	| • | Only GC400x: the operation indication in DROOP mode
+GC400	sices	| • | Only GC400x: the operation indication “controlled by a MC100 controller”.
+GC400	sices	| • | Only GC400x: the indication of some genset in “not open GCB” condition.
+GC400	sices	| • | Only GC400x: the indication of particular situations detected by the engine’s controllers (power derating, turning
+GC400	sices	| o | “U”: download (only GC400x)
+GC400	sices	| • | 273 anomaly (incoherent parameter, only present on GC400x) requires the display of the problem cause.
+GC400	sices	| • | Only for GC400x: the internal code necessary to obtain a Mecc Alte level temporary password (see 8.6.1.2).
+GC400	sices	For GC315Plus and GC400 controllers (with ETHERNET interface), the controller shows:
+GC400	sices	| • | For GC315Link/GC400xLink controllers (equipped with GPRS internal module), the controller shows:
+GC400	sices	| The | page displays the status of the CAN-BUS interface of the controller GC315 has only one CAN-BUS interface, GC400x has
+GC400	sices	ESC/SHIFT at the same time. In the GC400x controller, since there are two CAN interfaces, it is first necessary to
+GC400	sices	8.6.2.16 S.18 ANALOGUE OUTPUTS (only GC400x)
+GC400	sices	8.6.2.18 S.20 MAINS PROTECTION (only GC400x)
+GC400	sices	| • | The GCB and MCB circuit breakers (for GC400x can be also displayed the MGCB circuit breaker). The symbol of
+GC400	sices	| • | Only for GC400x, also the setpoints of active power/power factor for the operation in parallel with the mains.
+GC400	sices	| • | Only for GC400x, the average voltage and frequency of the mains can also be displayed.
+GC400	sices	GC400x), in addition to the rotation direction of the phases (clockwise or counterclockwise). For three-phase systems, the
+GC400	sices	Attention: from version GC315 1.49 and GC400 2.10, if a password has been configured in parameter P.0001 ("user" protection
+GC400	sices	8.6.3.11 M.11 AUX MEASURE (only GC400x)
+GC400	sices	8.6.3.12 M.12 REGOLATIONS (only GC400x)
+GC400	sices	8.6.3.13 M.13 SYNCHRONIZATION (only GC400x)
+GC400	sices	8.6.3.14 M.14 PARALLEL (only GC400x)
+GC400	sices	8.6.3.15 M.15 SETPOINT (only GC400x)
+GC400	sices	8.6.3.16 M.16 SETPOINT2 (only GC400x)
+GC400	sices	M.17…M.22 AVR (GC400x)
+GC400	sices	M.23…M.28 AVR (GC400x)
+GC400	sices	From version 1.57 of GC315x and 2.16 of GC400x, the controller supports the management of external configuration files that
+GC400	sices	From version 1.44 of GC315x and 2.06 of GC400x, the controller fully supports the TIER4 (US) and STAGE V (EU) directives
+GC400	sices	8.6.5 Measures from CAN-BUS PMCB (only for GC400x) (B.xx),
+GC400	sices	8.6.5.1 B.01 MC/BTB (only GC400x).
+GC400	sices	8.6.5.2 B.02 B.03 B.04 Generators (only GC400x)
+GC400	sices	8.6.5.3 B.05 Totals on PMCB (only GC400x)
+GC400	sices	8.6.5.4 B.06 Load management (only GC400x)
+GC400	sices	8.6.5.5 B.07 Load management (only GC400x)
+GC400	sices	| EVT.1063 | 01.30 | GC400 | Starting command from MC100 controller
+GC400	sices	| EVT.1091 | 01.30 | GC400 | Mains loss protection "27 U<<" activated
+GC400	sices	| EVT.1092 | 01.30 | GC400 | Mains loss protection "59 U>>" activated
+GC400	sices	| EVT.1093 | 01.30 | GC400 | Mains loss protection "81 f<<" activated
+GC400	sices	| EVT.1094 | 01.30 | GC400 | Mains loss protection "81 f>>" activated
+GC400	sices	| EVT.1095 | 01.30 | GC400 | Mains loss protection "81R" (∆f/∆t) activated
+GC400	sices	| EVT.1096 | 01.30 | GC400
+GC400	sices	| EVT.1097 | 01.30 | GC400 | Mains loss protection (from MC100) activated
+GC400	sices	| EVT.1098 | 01.30 | GC400
+GC400	sices	| EVT.1099 | 01.30 | GC400
+GC400	sices	| EVT.1100 | 01.30 | GC400 | Mains loss protection "27 U<" activated
+GC400	sices	| EVT.1101 | 01.30 | GC400 | Mains loss protection "59 U>" activated
+GC400	sices	| EVT.1102 | 01.30 | GC400 | Mains loss protection "81 f<" activated
+GC400	sices	| EVT.1103 | 01.30 | GC400 | Mains loss protection "81 f>" activated
+GC400	sices	| EVT.1104 | 01.30 | GC400 | protections 27 enabled.
+GC400	sices	| EVT.1105 | 01.30 | GC400 | Mains loss protection "27 U< & Q→" activated
+GC400	sices	| EVT.1121 | 01.30 | GC400
+GC400	sices	| EVT.1122 | 01.30 | GC400
+GC400	sices	| EVT.1123 | 01.30 | GC400 | Power limitation by contact #1 activated.
+GC400	sices	| EVT.1124 | 01.30 | GC400 | Power limitation by contact #1 deactivated.
+GC400	sices	| EVT.1125 | 01.30 | GC400 | Power limitation by contact #2 activated.
+GC400	sices	| EVT.1126 | 01.30 | GC400 | Power limitation by contact #2 deactivated.
+GC400	sices	| EVT.1127 | 01.30 | GC400
+GC400	sices	| EVT.1128 | 01.30 | GC400
+GC400	sices	| EVT.1131 | 01.30 | GC400
+GC400	sices	| EVT.1132 | 01.30 | GC400
+GC400	sices	| EVT.1133 | 02.19 | GC400
+GC400	sices	| EVT.1134 | 02.19 | GC400
+GC400	sices	| EVT.1135 | 02.19 | GC400
+GC400	sices	| EVT.1136 | 02.19 | GC400
+GC400	sices	| EVT.1137 | 02.19 | GC400
+GC400	sices	| EVT.1138 | 02.19 | GC400
+GC400	sices	| EVT.1151 | 01.30 | GC400
+GC400	sices	| EVT.1152 | 01.30 | GC400
+GC400	sices	| EVT.1153 | 01.30 | GC400
+GC400	sices	| EVT.1154 | 01.30 | GC400
+GC400	sices	| EVT.1155 | 01.30 | GC400 | Mains loss protection "81R" (∆f/∆t) restored
+GC400	sices	| EVT.1156 | 01.30 | GC400
+GC400	sices	| EVT.1157 | 01.30 | GC400 | Mains loss protection (from MC100) restored
+GC400	sices	| EVT.1158 | 01.30 | GC400
+GC400	sices	| EVT.1160 | 01.30 | GC400 | Mains loss protection "27 U<" restored
+GC400	sices	| EVT.1161 | 01.30 | GC400 | Mains loss protection "59 U>" restored
+GC400	sices	| EVT.1162 | 01.30 | GC400 | Mains loss protection "81 f<" restored
+GC400	sices	| EVT.1163 | 01.30 | GC400 | Mains loss protection "81 f>" restored
+GC400	sices	| EVT.1164 | 01.30 | GC400 | Protections 27 disabled.
+GC400	sices	| EVT.1165 | 01.30 | GC400 | Mains loss protection "27 U< & Q→" restored
+GC400	sices	| EVT.1191 | 02.19 | GC400
+GC400	sices	| EVT.1192 | 02.19 | GC400
+GC400	sices	| EVT.1201 | 01.30 | GC400
+GC400	sices	| EVT.1202 | 01.30 | GC400
+GC400	sices	| EVT.1203 | 01.30 | GC400
+GC400	sices	| EVT.1204 | 01.30 | GC400
+GC400	sices	| EVT.1205 | 01.30 | GC400 | Load taking inhibition (for MC100 board command) active.
+GC400	sices	| EVT.1223 | 01.30 | GC400
+GC400	sices	| EVT.1224 | 01.30 | GC400
+GC400	sices	| EVT.1225 | 01.30 | GC400
+GC400	sices	| EVT.1226 | 01.30 | GC400
+GC400	sices	| EVT.1241 | 01.30 | GC400
+GC400	sices	| EVT.1242 | 01.30 | GC400
+GC400	sices	| EVT.1243 | 01.30 | GC400
+GC400	sices	| EVT.1244 | 01.30 | GC400 | Load function disabled (from MC100)
+GC400	sices	| EVT.1245 | 01.30 | GC400
+GC400	sices	| EVT.1246 | 01.30 | GC400
+GC400	sices	| EVT.1247 | 01.30 | GC400
+GC400	sices	| EVT.1248 | 01.30 | GC400
+GC400	sices	| EVT.1249 | 01.30 | GC400
+GC400	sices	| EVT.1250 | 01.30 | GC400
+GC400	sices	| EVT.1261 | 01.30 | GC400
+GC400	sices	| EVT.1262 | 01.30 | GC400
+GC400	sices	| EVT.1263 | 01.30 | GC400
+GC400	sices	| EVT.1264 | 01.30 | GC400
+GC400	sices	| EVT.1265 | 01.30 | GC400
+GC400	sices	| EVT.1266 | 01.30 | GC400
+GC400	sices	| EVT.1267 | 01.30 | GC400
+GC400	sices	| EVT.1268 | 01.30 | GC400
+GC400	sices	| EVT.1269 | 01.30 | GC400
+GC400	sices	| EVT.1270 | 01.30 | GC400
+GC400	sices	| EVT.1271 | 01.30 | GC400
+GC400	sices	| EVT.1272 | 01.30 | GC400
+GC400	sices	| EVT.1273 | 01.30 | GC400
+GC400	sices	| EVT.1281 | 01.30 | GC400
+GC400	sices	| EVT.1282 | 01.30 | GC400
+GC400	sices	| EVT.1291 | 01.30 | GC400
+GC400	sices	| EVT.1292 | 01.30 | GC400
+GC400	sices	| EVT.1293 | 01.30 | GC400
+GC400	sices	| EVT.1294 | 01.30 | GC400
+GC400	sices	| EVT.1321 | 01.30 | GC400
+GC400	sices	| • | 3000: if they are | downloads (only GC400x)
+GC400	sices	available: Italian, English, Portuguese, French and Russian (English is the default language). For GC400x, the directly available
+GC400	sices	for GC400x). In emergency systems, the controller board starts the generator (and changes-over the loads to it) when the mains
+GC400	sices	| • | P.0126: only for GC400x. To use the JH connector with the mains, this parameter must be set to “1-Mains”.
+GC400	sices	| • | Only for GC400x: for the load management (the gensets running are enough to supply the load). See [8].
+GC400	sices	| • | Only for GC400x: another genset connected to the parallel bars is in “GCB not open” condition. See [8].
+GC400	sices	| o | Only for GC400x. Activating a digital input configured with the function IF.2033 (“start-up manual
+GC400	sices	| o | Only for GC400x. Activating a configured digital input with function DIF.2034 (“stop manual command”).
+GC400	sices	9.7.2.2 Temporary Override of breakers commands (only GC400x)
+GC400	sices	It is possible to use digital inputs to indicate to the GC400x controller that “temporarily” the command of one or both the
+GC400	sices	9.7.2.4 Synchronisation request (only GC400x)
+GC400	sices	to GC400x activating a digital input. The following functions are available for configuring the digital input:
+GC400	sices	The MCB button only exists on controllers GC315x and GC400Mains/GC400Mains+Link.
+GC400	sices	For some types of plants (SSB, SSB+SSPT), also GC400/GC400Link is able to command the MCB breaker: use the
+GC400	sices	| Attention: parameter P.0235 (only GC400x) determines what happens on the GCB breaker when the operation | mode
+GC400	sices	For GC315x and for the only type of plant SSB (single genset in emergency to the mains) of GC400x, the controller is able to
+GC400	sices	as “internally commanded” with the parameter P.0855 of GC400x). Use the “GCB Stable Close Command” (DOF.2034) to
+GC400	sices	| • | Inhibition for “GCB breaker not open” (only GC400x). In parallel plants among more than one genset, it can
+GC400	sices	| • | Inhibition from MC100 controller (only GC400x). If GC400x is “checked” by MC100 (see doc. [8]), MC100 is able
+GC400	sices	This function is available in GC315 from the firmware version 1.51, in GC400 from version 2.16.
+GC400	sices	Only GC400x, and GC400x up to version 01.36 (but even with higher versions if bit 0 of P.0249 is not activated), the controller
+GC400	sices	Starting from version 02.00 of GC400x and 01.44 of Gc315x, if you set the bit 0 of P.0249, the controller doesn’t follow the
+GC400	sices	| • | DIF.4012 - “downloading (after oil delay)” (only GC400x).
+GC400	sices	| • | DIF.4062 - “downloading (subject to OVERRIDE)” (only GC400x).
+GC400	sices	106 – Maximum reactive power exported (only GC400x)
+GC400	sices	200 – CAN-BUS connection 1 (PMCB) failed (only GC400x)
+GC400	sices	201 – Address conflict on CAN-BUS bus 1 (PMCB) (only GC400x)
+GC400	sices	202 – Wrong number of generators on CAN-BUS 1 (PMCB) (solo GC400x)
+GC400	sices	204 – Failed closure of NECB breaker (only GC400x)
+GC400	sices	205 – Failed opening of NECB breaker (only GC400x)
+GC400	sices	206 – Failure to open NECB switch (only GC400x)
+GC400	sices	| 207 – Maximum | time in parallel to the grid switch (only GC400x)
+GC400	sices	271 – Direct parallel failed (only GC400x)
+GC400	sices	272 – Reverse parallel failed (solo GC400x)
+GC400	sices	273 – Incoherent parameters (only GC400x)
+GC400	sices	274 – Sectioned auto production line (only GC400x)
+GC400	sices	275 – Interface device not open (only GC400x)
+GC400	sices	| (PMCB) | (only | GC400x)
+GC400	sices	279 – Bar voltage not coherent (only GC400x)
+GC400	sices	1 – parallel bars (only GC400x)
+GC400	sices	| • | P.0126: Use of mains/bars voltage (only GC400x).
+GC400	sices	| • | P.1604: Frequency Setpoint (only GC400x).
+GC400	sices	| • | P.1605: | Voltage Setpoint (only GC400x).
+GC400	sices	| 8 | 3.10 | 7 | 128 (0080) | GC400 Only: 2nd parameter area
+GC400	sices	| 9 | 3.10 | 8 | 256 (0100) | GC400 Only: Text parameters
+GC400	sices	1 – Generators’ busbars (GC400x only)
+GC400	sices	Product: GC315 - GC400
+GC400	sices	The GC400 is a competitive controller ideally suited for managing
+GC400	sices	GC400Mains version is the perfect controller for those applications
+GC400	sices	GPRS/GPS tracking (GC400Link) is particularly suited for mobile or
+GC400	sices	GC400
+GC400	sices	| GC400 COMMUNICATIONS | TECHNICAL DATA
+GC400	sices	| GC400/GC400 Mains | • Supply voltage 7-32V DC
+GC400	sices	| GC400 Link | • Weight 750grammes
+GC400	world-power-fuzhou	| WDPG-C400 | / | / | 360 | 450 | NTAA855-G7A | 6 | E |
+HGM6120U	smartgen	HGM6120UC Panel Indicators
+HGM6120U	smartgen	1) HGM6120UC: When mains is abnormal (over/under voltage, lack of phase), enter
+HGM6120U	smartgen	1) HGM6120UC: during normal running, if mains normal, genset will enter into “Mains
+HGM6120U	smartgen	| 1) | HGM6120UC, Auto Mode is active when press
+HGM6120U	smartgen	| Compared with HGM6120UC, | HGM6110UC doesn’t have 3-phase input terminal of
+HGM6120U	smartgen	| mains voltage. The back panel | of HGM6110UC and HGM6120UC is as below.
+HGM6120U	smartgen	| HGM6120UC | Typical
+HGM9310	smartgen	| This manual is suitable for HGM9310MPU, HGM9320MPU, | HGM9310CAN
+HGM9310	smartgen	| Item | HGM9310MPU | HGM9320MPU | HGM9310CAN | HGM9320CAN
+HGM9310	smartgen	HGM9310MPU/HGM9310CAN
+HGM9310	smartgen	mode. (HGM9310MPU，HGM9310CAN without)
+HGM9310	smartgen	mode. (HGM9310MPU，HGM9310CAN without).
+HGM9310	smartgen	NOTE: HGM9310MPU，HGM9310CAN has no mains status screen.
+HGM9310	smartgen	| 2. | HGM9310MPU(CAN): When “Remote Start (on load)” is active, “Start Delay” timer is
+HGM9310	smartgen	2. HGM9310MPU(CAN), When the “Remote Start” signal is removed, the Stop Delay is
+HGM9310	smartgen	| (HGM9320MPU, HGM9320CAN) or | / | (HGM9310MPU, HGM9310CAN) can
+HGM9310	smartgen	| 25 | ECU CAN L | 0.5mm2 | (HGM9310MPU, HGM9310CAN without).
+HGM9310	smartgen	(HGM9310MPU, HGM9310CAN without).
+HGM9310	smartgen	HGM9310MPU(CAN) controller is applied.
+HGM9310	smartgen	In HGM9310MPU(CAN) controller, there are no items of mains in setting and also no mains
+HGM9310	smartgen	HGM9310MPU(CAN) typical application diagram
+HGM9420	smartgen	HGM9420N_HGM9420LT
+HGM9420	smartgen	| 2023-05-19 | 1.4 | Add HGM9420N-G and HGM9420LT-G.
+HGM9420	smartgen	HGM9420N_HGM9420LT genset controller is used for automatic control of single genset to realize
+HGM9420	smartgen	HGM9420N_HGM9420LT genset controller applies 32-bit microprocessor technology, realizing
+HGM9420	smartgen	HGM9420N_HGM9420LT genset controller can connect with SGE02-4G network communication
+HGM9420	smartgen	HGM9420N_HGM9420LT: fits Mains-Gen power monitoring for Mains/Gen automatic transfer
+HGM9420	smartgen	| HGM9420N_HGM9420LT | Genset
+HGM9420	smartgen	| Working Temperature | HGM9420N: (-25~+70)°C
+HGM9420	smartgen	HGM9420LT: (-40~+70)°C
+HGM9420	smartgen	| LCD Display (HGM9420LT) | normally; after power on for 2min, dynamic display responses
+HGM9420	smartgen	| Storage Temperature | HGM9420N: (-30~+80)°C
+HGM9420	smartgen	HGM9420LT: (-45~+80)°C
+HGM9420	smartgen	Fig.1 HGM9420N_HGM9420LT Panel Indication
+HGM9420	smartgen	NOTE: HGM9420N controller LCD temperature is +++°C.
+HGM9420	smartgen	a) HGM9420N_HGM9420LT start conditions:
+HGM9420	smartgen	| a) HGM9420N_HGM9420LT: Manual mode is selected by pressing the | key; a LED beside it will
+HGM9420	smartgen	| HGM9420N_HGM9420LT Genset Controller User Manual | Page | 21 | of 117
+HGM9420	smartgen	| HGM9420N_HGM9420LT | Genset Controller User Manual | Page 23
+HGM9420	smartgen	HGM9420N_HGM9420LT controller back panel is as below:
+HGM9420	smartgen	| HGM9420N_HGM9420LT | Genset Controller
+HGM9420	smartgen	| HGM9420N_HGM9420LT Genset Controller User Manual | Page | 77
+HGM9420	smartgen	| HGM9420N_HGM9420LT Genset | Controller User Manual | Page 85 | of 117
+HGM9420	smartgen	Fig.6 HGM9420N_HGM9420LT Sync Transfer Typical Application Diagram
+HGM9420	smartgen	Fig.7 HGM9420N_HGM9420LT Typical Application Diagram
+HGM9420	smartgen	| HGM9420N_HGM9420LT Genset Controller User Manual | Page | 95
+HGM9420	smartgen	HGM9420N_HGM9420LT controller supports to insert U flash of FAT32 format. By inserting U flash, it
+HGM9420	smartgen	HGM9420N_HGM9420LT controller can suit for (8~35) VDC battery voltage environment. Battery
+HGM9420	smartgen	| — | Alternate Current Input: HGM9420N_HGM9420LT controller current input must be connected to
+HGM9420	smartgen	| HGM9420N-S01 | Chinese Mainland and | TD-SCDMA: B34/B39 | SGE02-4G
+HGM9420	smartgen	| HGM9420LT-S01 | Southeast Asia | WCDMA: B1/B8
+HGM9420	smartgen	| HGM9420N-S02 | FDD-LTE: B2/B4/B12 | SGE02-4G-S01
+HGM9420	smartgen	| HGM9420LT-S02 | North America | WCDMA: B2/B5
+HGM9420	smartgen	| HGM9420N-S03 | FDD-LTE: B2/B4/B5/B13 | SGE02-4G-S02
+HGM9420	smartgen	HGM9420LT-S03
+HGM9420	smartgen	| HGM9420N-S04 | Europe/Africa/South | B1/B3/B5/B7/B8/B20
+HGM9420	smartgen	| HGM9420LT-S04 | Korea/Thailand/Middle | TDD-LTE: B38/B40/B41 | SGE02-4G-S03
+HGM9420	smartgen	| HGM9420N-S05 | South America/Australia/ | B1/B2/B3/B4/B5/B7/B8/B28
+HGM9420	smartgen	| HGM9420LT-S05 | New Zealand | TDD-LTE: B40 | SGE02-4G-S04
+HGM9420	smartgen	| HGM9420N-S06 | Japan
+HGM9420	smartgen	| HGM9420LT-S06 | B1/B3/B8/B18/B19/B26
+HGM9420	smartgen	| HGM9420N-G | All Regions | TDD-LTE: B38/B39/B40/B41 | SGE02-4G-G
+HGM9420	smartgen	| HGM9420LT-G | TD-SCDMA: B34/B39
+HGM9520	smartgen	| 32 | Remote Start (Island) | (Only available for HGM9520N.)
+HGM9520	smartgen	| 71 | Grid-Tied Track | (Only available for HGM9520N.)
+HGM9520	smartgen	| 72 | Island Parallel | (Only available for HGM9520N.)
+HGM9610	smartgen	5.6.2HGM9610 SWITCH CONTROL PROCEDURES
+HGM9530	smartgen	HGM9510N/HGM9530N
+HGM9530	smartgen	| This manual only | suits for HGM9510N/HGM9530N paralleled genset controller.
+HGM9530	smartgen	HGM9510N/HGM9530N paralleled genset controller is designed for gensets manual/auto parallel
+HGM9530	smartgen	HGM9510N/HGM9530N paralleled genset controller has GOV and AVR control function, which can
+HGM9530	smartgen	HGM9510N/HGM9530N paralleled genset controller can handle complex applications due to its
+HGM9530	smartgen	| HGM9510N/HGM9530N | Paralleled Genset Controller User Manual
+HGM9530	smartgen	Fig.1 HGM9510N/HGM9530N Front Panel Indication
+HGM9530	smartgen	Fig. 3 HGM9530N Controller Rear Panel
+HGM9530	smartgen	| HGM9510N/HGM9530N Paralleled Genset | Controller
+HGM9530	smartgen	| HGM9510N/HGM9530N Paralleled Genset | Controller User
+HGM9530	smartgen	| HGM9510N/HGM9530N | Paralleled
+HGM9530	smartgen	| HGM9510N/HGM9530N | Paralleled Genset
+HGM9530	smartgen	| HGM9510N/HGM9530N Paralleled Genset Controller | User
+HGM9530	smartgen	| HGM9510N/HGM9530N Paralleled | Genset Controller User Manual | Page 88 of | 126
+HGM9530	smartgen	| HGM9510N/HGM9530N Paralleled Genset Controller User Manual | Page 94 of | 126
+HGM9530	smartgen	| HGM9510N/HGM9530N Paralleled Genset Controller User Manual | Page 99 of | 126
+HGM9530	smartgen	Fig. 5 HGM9510N/HGM9530N 3-Phase 4-Wire Typical Application Diagram
+HGM9530	smartgen	Fig. 9 HGM9510N/HGM9530N Multi-genset Parallel Application Diagram
+HGM7220	smartgen	| Fig.10 HGM7220CAN | Typical
+HGM7210	smartgen	Fig.9 HGM7210CAN Typical Application Diagram
+HGM9420LT	smartgen	HGM9420N_HGM9420LT
+HGM9420LT	smartgen	HGM9420N_HGM9420LT genset controller is used for automatic control of single genset to realize
+HGM9420LT	smartgen	HGM9420N_HGM9420LT genset controller applies 32-bit microprocessor technology, realizing
+HGM9420LT	smartgen	HGM9420N_HGM9420LT genset controller can connect with SGE02-4G network communication
+HGM9420LT	smartgen	HGM9420N_HGM9420LT: fits Mains-Gen power monitoring for Mains/Gen automatic transfer
+HGM9420LT	smartgen	| HGM9420N_HGM9420LT | Genset
+HGM9420LT	smartgen	Fig.1 HGM9420N_HGM9420LT Panel Indication
+HGM9420LT	smartgen	a) HGM9420N_HGM9420LT start conditions:
+HGM9420LT	smartgen	| a) HGM9420N_HGM9420LT: Manual mode is selected by pressing the | key; a LED beside it will
+HGM9420LT	smartgen	| HGM9420N_HGM9420LT Genset Controller User Manual | Page | 21 | of 117
+HGM9420LT	smartgen	| HGM9420N_HGM9420LT | Genset Controller User Manual | Page 23
+HGM9420LT	smartgen	HGM9420N_HGM9420LT controller back panel is as below:
+HGM9420LT	smartgen	| HGM9420N_HGM9420LT | Genset Controller
+HGM9420LT	smartgen	| HGM9420N_HGM9420LT Genset Controller User Manual | Page | 77
+HGM9420LT	smartgen	| HGM9420N_HGM9420LT Genset | Controller User Manual | Page 85 | of 117
+HGM9420LT	smartgen	Fig.6 HGM9420N_HGM9420LT Sync Transfer Typical Application Diagram
+HGM9420LT	smartgen	Fig.7 HGM9420N_HGM9420LT Typical Application Diagram
+HGM9420LT	smartgen	| HGM9420N_HGM9420LT Genset Controller User Manual | Page | 95
+HGM9420LT	smartgen	HGM9420N_HGM9420LT controller supports to insert U flash of FAT32 format. By inserting U flash, it
+HGM9420LT	smartgen	HGM9420N_HGM9420LT controller can suit for (8~35) VDC battery voltage environment. Battery
+HGM9420LT	smartgen	| — | Alternate Current Input: HGM9420N_HGM9420LT controller current input must be connected to
+HGM9310MPU	smartgen	HGM9310 MPU(CAN), used for single automation systems, auto start/stop of the unit are
+HGM9310MPU	smartgen	HGM9320 MPU(CAN), has all functions of HGM9310 MPU(CAN) as well as automatic
+HGM9320MPU	smartgen	HGM9320 MPU(CAN), has all functions of HGM9310 MPU(CAN) as well as automatic
+HGM9320MPU	smartgen	5.6.1HGM9320MPU(CAN) SWITCH CONTROL PROCEDURES
+easYgen-100	woodward	The Woodward easYgen-1000 series is designed for a single-generator set used in critical stand-by or prime
+easYgen-100	woodward	| The easYgen-1000 Series is available in four versions: | •
+easYgen-100	woodward	easYgen-1000
+easYgen-100	woodward	| CONTACT | easYgen-1000 Series
+PowerCommand 1.2	ade-power	| Control Panel | Cummins PowerCommand 1.2
+PowerCommand 2.2	ade-power	| Control Panel | Cummins PowerCommand 2.2
+PowerCommand 3.3	ade-power	| Control Panel | Cummins PowerCommand 3.3
+PowerCommand 1.1	ade-power	| Control Panel | Cummins PowerCommand 1.1
+PowerStart 0600	ade-power	| Control Panel | Cummins PowerStart 0600
+TG350	aurora-generators	| DynaGen Controller | TG350
+TG350	aurora-generators	| Make & Model | DynaGen TG350
+TG350	aurora-generators	| Make / Model | DynaGen TG350
+TG350	aurora-generators	Make & Model                   Yanmar 3TNV88F-UGGE                         Make & Model      DynaGen TG350
+TG350	aurora-generators	Instrumentation  DynaGen - TG350 Auto-start
+TG350	aurora-generators	Make & Model                   Yanmar 3TNV80F-NGGE                         Make & Model      DynaGen TG350
+TG350	aurora-generators	Make & Model                   Yanmar 4TNV84T-BGGE                         Make & Model                   DynaGen TG350
+TG350	aurora-generators	Instrumentation          DynaGen - TG350 Auto-start
+TG350	aurora-generators	Make & Model                  Perkins 404D-22G                            Make & Model      DynaGen TG350
+TG350	aurora-generators	Make & Model                   Perkins 404D-22TG                           Make & Model                   DynaGen TG350
+TG350	aurora-generators	Make & Model        Perkins 1104D-44TG1                                  Make & Model      DynaGen TG350
+TG350	aurora-generators	Make & Model                  Hatz 4H50TIC                                Make & Model      DynaGen TG350
+TG350	aurora-generators	Instrumentation     DynaGen - TG350 Auto-start
+TG350	aurora-generators	120 V - 100 A                                                                                       Make                          Perkins                                     Make | Model      DynaGen 
+TG350	aurora-generators	Instrumentation  DynaGen - TG350 Auto-start                                                                                                                                                             
+TG350	aurora-generators	Make & Model                  Perkins 403F-11G                            Make & Model      DynaGen TG350
+TG350	aurora-generators	Make & Model                   Hatz 3H50TIC                                Make & Model      DynaGen TG350
+TG350	changsong-weifang,huatai-yangzhou	| 484GF | 484/605 | 3012TG | 3500*1406*2000 | 4500
+TG350	genmac	| EXPERT G350PO | 400 | 350 | 2206A-E13TAG2 | 1500 | 6 | 12500 | 3340
+TG350	genmac	| EXPERT G350IO | 385 | 350 | CURSOR13TE2A | 1500 | 6 | 12900 | 3130
+TG350	genmac	| EXPERT G350VO | 387 | 352 | TAD1342GE-B | 1500 | 6 | 12780 | 3160
+TG350	genmac	| EXPERT G350BO | 400 | 360 | 6M21G440/5 | 1500 | 6 | 1254 | 3150
+TG350	plus-power	UK PERKINS 1106A-70TG3 50Hz 180kVA 200kVA Power UK Perkins Diesel genset
+TG350	taylor-power	| TG350 kW: 350 Engine: Doosan, 18.3L, Turbocharged, Air Cooled V-10 Download Spec | TG350 | 350 | Doosan, 18.3L, Turbocharged, Air Cooled V-10 | Download
+TG350	tecgen-fujian	| TG350B | 320 | 256 | 350 | 280 | 6M16G350/5 | 320 | 6L | Elec | TGI314S256 | 71.5 | 3100x1100x1850 | 3530x1180x2150
+TG350	tecgen-fujian	| TG350SD | 313 | 250 | 350 | 280 | 6ETAA11.8-G32 | 308 | 6L | Electrical | TGI314S250 | 63.0 | 3070x1100x1630 | 3900x1600x2050
+TG350	xinzhengfa	| ZF484GF | 484/605 | 3012TG | 3500*1406*2000 | 4500
+IG1000	avs-aggregatebau	| Steuerung | ComAp Touch 15 + IG1000
+IG1000	avs-aggregatebau	| Steuerung | ComAp Touch 15 IG1000
+IG1000	elcos	CONTROLLER:  ComAp IG-1000 + IV5.2
+PS0600	cummins-china-investment	    C33D5        33    26   30   24   X3.3-G1            —                            S0L2-P1               PS0600             •
+PS0600	cummins-china-investment	    C38D5        38    30   35   28   X3.3-G1            —                            S1L2-J1               PS0600             •
+PS0600	cummins-china-investment	    C44D5e       44    35   40   32   B3.3-G14       EU  Stage                  IIIA  UCI224C               PS0600             •
+PS0600	cummins-china-investment	    C44D5L       44    35   40   32   B3.3-G14           —                            UCI224C               PS0600             •
+PS0600	cummins-china-investment	    C55D5e       55    44   50   40   B3.3-G14       EU  Stage                  IIIA  UCI224D               PS0600             •
+PS0600	cummins-china-investment	    C55D5L       55    44   50   40   B3.3-G13           —                            UCI224D               PS0600             •
+PS0600	cummins-china-investment	    C66D5e       66    53   60   48   B3.3-G14           —                            UCI224F               PS0600             •
+PS0600	cummins-china-investment	    C66D5L       66    53   60   48   B3.3-G13           —                            UCI224F               PS0600             •
+easYgen-3500XT	woodward	| load share capabilities. The easYgen-3500XT is available in two packages, P1 and P2, both are compatible to | fleet
+easYgen-3500XT	woodward	|  | Genset Controller easYgen-3500XT-P1- K51 & easYgen-3500XT-P2- | K51
+easYgen-3500XT	woodward	| easYgen-3500XT-P1-K51 | 8440-2230
+easYgen-3500XT	woodward	| easYgen-3500XT-P2-K51 | 8440-2238
+IG-1000	avs-aggregatebau	| Steuerung | ComAp Touch 15 + IG1000
+IG-1000	avs-aggregatebau	| Steuerung | ComAp Touch 15 IG1000
+IG-1000	elcos	CONTROLLER:  ComAp IG-1000 + IV5.2
+AMF 25	cgm-italia	| E | 0 | 38 | 250 | B300 | 2115 | 2800 x 1310 x 1800 | C300 | 2780 | 3700 x 1400 x 2250 | 69 | QA250AMF25 | QA250AMF25 | 350F | 350 | 280 | 385 | 308 | CURSOR13 TE2A
+AMF 25	cgm-italia	| E | 0 | 41,5 | 250 | B300 | 2115 | 2800 x 1310 x 1800 | C300 | 2780 | 3700 x 1400 x 2250 | 69 | QA250AMF25 | QA250AMF25 | 400F | 400 | 320 | 440 | 352 | CURSOR13 TE3A
+AMF 25	cgm-italia	| E | V | 10,9 | 120 | B100 | 945 | 2100x1000x1800 | C100 | 1200 | 2300x1050x1590 | 69 | QM100AMF25 | QA100AMF25
+AMF 25	cgm-italia	| E | V | 15,7 | 400 | B100 | 1450 | 2100x1000x1800 | C100+ | 1700 | 2800x1150x1785 | 69 | QM100AMF25 | QA100AMF25
+AMF 25	cgm-italia	| E | V | 17,6 | 400 | B100 | 1475 | 2100x1000x1800 | C100+ | 1725 | 2800x1150x1785 | 69 | QM100AMF25 | QA100AMF25
+AMF 25	cgm-italia	| E | V | 24,6 | 250 | B200 | 1900 | 2400x1100x2000 | C200+ | 3070 | 3600x1200x2300 | 69 | QM100AMF25 | QA100AMF25
+AMF 25	cgm-italia	| E | V | 31,4 | 250 | B200 | 2020 | 2400x1100x2000 | C200+ | 3200 | 3600x1200x2300 | 69 | QM100AMF25 | QA100AMF25
+AMF 25	cgm-italia	| E | V | 39,6 | 250 | B300 | 2770 | 2800x1310x1800 | C300 | 3330 | 3700x1400x2250 | 69 | QA250AMF25 | QA250AMF25
+AMF 25	cgm-italia	| E | V | 39,8 | 250 | B300 | 2500 | 2800x1310x1800 | C300 | 3000 | 3700x1400x2250 | 69 | QA250AMF25 | QA250AMF25
+AMF 25	comap	AMF 25
+AMF 25	comap	Order code: IL4AMF25BAA, IL4AMF25BLA
+AMF 25	comap	| Extendable options including 4G/GPS, Ethernet and RS485/RS232 | Available in low temperature version (order code: IL4AMF25BLA)
+AMF 25	comap	| | InteliLite 4 AMF 25 Datasheet | | Related HW ver: 1.3.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+AMF 25	comap	| InteliLite 4 AMF 25 Datasheet | 2
+AMF 25	comap	| InteliLite 4 AMF 25 Datasheet | 3
+AMF 25	tecgen-fujian	| Model | IL-AMF 25
+AMF 25	voltgent	|  Control Module-AMF 25 |  | Slots for plug-in modules for 4G, Ethernet,
+AMF 25	voltgent	| The InteliLite AMF 25 offers: | 
+AMF 25	voltgent	| ◼ Control Module-AMF 25 | ➢ | Slots for plug-in modules for 4G, Ethernet,
+AMF 25	voltgent	| The InteliLite AMF 25 offers: | ➢
+AMF 25	voltgent	| The InteliLite AMF 25 offers: | Dual mutual stand-by and prime
+AUT-MP12	electra-molins	Tipo de cuadro de control                                                                                  AUT-MP12
+AUT-MP12	electra-molins	Tipo de cuadro de control                                                                                 AUT-MP12
+AUT-MP15	electra-molins	Tipo de cuadro de control                                                                                  AUT-MP15
+AUT-MP15	electra-molins	Tipo de cuadro de control                                                                                 AUT-MP15
+AUT-MP15	electra-molins	Tipo de cuadro de control                                                                            AUT-MP15
+RGK420SA	lovato-electric	RGK420SA
+RGK420SA	lovato-electric	| RGK420SA | The characteristics described in this document are subject to updates or modifications at any time. The descriptions, technical and | 1 / 2
+RGK420SA	lovato-electric	| RGK420SA | The characteristics described in this document are subject to updates or modifications at any time. The descriptions, technical and | 2 / 2
+DSE G4500	deep-sea-electronics	| DSEG4500 | Compact Single Genset Controller | G4500-01
+DSE G4500	deep-sea-electronics	| DSEG4500 Compact Single Genset | Controller
+DSE G4500	deep-sea-electronics	The DSEG4500 Compact Single Genset Controller and DSEG4501 Compact Single Genset Controller with RS485 are part of the next-generation
+DSE G4500	deep-sea-electronics	The DSEG4500 and DSEG4501 support both electronic J1939 (CAN) and non-electronic (alternator frequency sensing) engines. This makes them
+DSE G4500	deep-sea-electronics	| Fully programmable via the DSE Configuration Suite software, the DSEG4500 | and DSEG4501 deliver the renowned DSE easy setup experience,
+DSE G4500	deep-sea-electronics	DSEG4500 Compact Single Genset Controller
+DSE G4500	deep-sea-electronics	| DSEG4500 Compact Single | Genset
+IG500	comap	| IG500 G2 Suite | A bundle of features including large PLC capacity, shared signals over CAN line and more. | SKEFSUITE01
+HGM7110	smartgen	(HGM7110N/7120N)
+HGM7110	smartgen	5.2 HGM7110N BREAKER CONTROL PROCESS................................................................................. 11
+HGM7110	smartgen	HGM7110N/HGM7120N genset controller integrating digital, intelligent and network technology,
+HGM7110	smartgen	HGM7110N/HGM7120N genset controller adopts 32-bit micro-processor technology, achieving
+HGM7110	smartgen	HGM7110N: used for stand-alone automation, and it controls generator to start/stop by remote start
+HGM7110	smartgen	HGM7110N, especially suitable for single unit automation system composed by one way generator and
+HGM7110	smartgen	(only suit for HGM7110N)
+HGM7110	smartgen	Fig.1 HGM7110N Front Panel Indication
+HGM7110	smartgen	b) HGM7110N: It enters “start delay” as soon as “Remote Start on Load” input is active.
+HGM7110	smartgen	| b) | HGM7110N: generator enters “stop delay” as soon as “Remote Start” input is inactive.
+HGM7110	smartgen	| b) | HGM7110N: Manual mode is selected by pressing the
+HGM7110	smartgen	5.2 HGM7110N BREAKER CONTROL PROCESS
+HGM7110	smartgen	| Compared with HGM7120N, HGM7110N is | missing
+HGM7110	smartgen	| Monitoring Input | (HGM7110N without)
+HGM7110	smartgen	| monitoring input | (HGM7110N without)
+HGM7110	smartgen	| 43 | Mains line N1 Input | 1.0mm2 | Connected to N-line of mains. (HGM7110N without)
+HGM7110	smartgen	| Fig.5 | HGM7110N
+InteliSys	comap	InteliSysNTC
+InteliSys	comap	| | InteliSys NTC BaseBox Datasheet | | Related HW ver: 2.0 | | Related SW ver: 3.3.0 | | Date of issue: 5/4/2022
+InteliSys	comap	| InteliSys NTC BaseBox Datasheet | 2
+InteliSys	comap	② InteliSysNTC BaseBox
+InteliSys	comap	Note: InteliSysNTC BaseBox can be mounted on a standard DIN rail or, in combination with InteliVision 5 or
+InteliSys	comap	combination with InteliVision 8 uses four screws provided in the InteliSysNTC BaseBox package.
+InteliSys	comap	| InteliSys NTC BaseBox Datasheet | 3
+InteliSys	comap	InteliSys Gas
+InteliSys	comap	| The InteliSys Gas is an industrial grade controller | Baseload, Imp / Exp, TempByPower, Peak
+InteliSys	comap	| | InteliSys Gas Datasheet | | Related HW ver: 2.0 | | Related SW ver: 1.10.0 | | Date of issue: 8/14/2023
+InteliSys	comap	| ② | InteliSys Gas
+InteliSys	comap	| InteliSys Gas Datasheet | 2
+InteliSys	comap	| InteliSys Gas Datasheet | 3
+InteliSys	comap	| InteliVision | 8 | Marine Approved 8" Colour Display Unit for InteliGen NT/InteliSys NT and | InteliVision 8 Marine
+DSE 6010 MKII	krauter	K-KRN-022  20     22     KDI1903M           2055x1000x1535    1100    180            60          ECP28-M    STD                           DSE  6010  MKII
+DSE 6010 MKII	krauter	K-KRN-030  27     30     KDI2504M           2055x1000x1535    1180    180            60          ECP28-VL   STD                           DSE  6010  MKII
+DSE 6010 MKII	krauter	K-KRN-035  30     33     KDI 2504 TM30-TA   2055x1000x1535    1200    180            60          ECP28-VL   STD                           DSE  6010  MKII
+DSE 6010 MKII	krauter	K-KRN-042  38     42     KDI2504TM-40EU     2555x1140x1645    1380    250            60          ECP32-3S   STD                           DSE  6010  MKII
+DSE 6010 MKII	krauter	K-KRN-066  60     66     KDI3404TMCAC       2555x1140x1645    1620    250            60          ECP32-2L   STD                           DSE  6010  MKII
+DSE 334	deep-sea-electronics	| DSE334 | Auto Transfer Switch Control Module | 0334-01
+6110K	genlitec	| | GPC138S6 | 110kW/138kVA | 120kW/150kVA | 6BTA5.9-G2 | 31L/H | View Models
+6110K	longhong-foshan	| 4、LONGHONG控制系统6110K
+6110K	longhong-foshan	| 4、 郑州众智控制系统6110K
+6110K	mingbang-mbkl	| Power | 106/110 KW
+6110K	pauway-tianjin	| 400/230 | 50 | 3 | 0.8 | 216 | 110kW | 120kW
+PLC-920	powerlink-shanghai	Model                                  PLC-920
+PLC-920	powerlink-shanghai	   Microprocessor control module PLC-920                       Prime Power................................................250kVA/200kW
+PLC-500	penlucky	| PLC500DQ | 500 | 450 | QSZ13-G10 | HCI544F-S | 3400*1258*2050 | 4630*1660*2250 | view
+PLC-500	penlucky	| PLC500G | NA | 625 | K38N | HCI544FS | | |
+PLC-500	penlucky	| PLC500Q | 500 | 450 | QSNT-G4X | S4L1D-G41 | 3090*1300*1850 | 4630*1660*2150 | view
+PLC-500	penlucky	| PLC500 | 500 | 450 | KTA19-G3 | S4L1D-G41 | 3400*1258*2050 | 4630*1660*2250 | view
+PLC-500	penlucky	| PLC500DQ-60 | 500 | 460 | QSZ13-33 | S4L1D-F41 | 3400*1258*2050 | 4630*1660*2250 | view
+PLC-500	penlucky	| PLC500-60 | 550 | 500 | KTA19-G2 | S4LID-F41 | 3400*1258*2050 | 4630*1660*2250 | view
+PLC-500	powerlink-shanghai	•  Microprocessor control module PLC-500                       Dimensions L×W×H...........................12192x2438x3153mm
+AGC150	aosif	| AGC1500 | 1500 | 1200 | K50N-G12H | 232.7 | 16 | 50
+AGC150	aosif	| AGC1500 | 1500 | 1200 | K50N-G12SH | 253.5 | 16 | 50
+AGC150	deif	| AGC 150 | 4921240618-J
+AGC150	deif	| 1. | AGC 150 Generator, Mains, and BTB
+AGC150	deif	| 2. | AGC 150 Generator controller
+AGC150	deif	| 3. | AGC 150 Mains controller
+AGC150	deif	| 4. | AGC 150 BTB controller
+AGC150	deif	5.8 Remote display: AGC 150.............................................................................................................................................................................
+AGC150	deif	1. AGC 150 Generator, Mains, and BTB
+AGC150	deif	| The AGC 150 Generator (Genset), | AGC | 150
+AGC150	deif	| AGC | 150
+AGC150	deif	In the simplest applications, you can use one AGC 150 Generator controller to control one genset. You can also use AGC 150
+AGC150	deif	Several AGC 150 controllers can work together to make a power management system (PMS). These applications include
+AGC150	deif	The AGC 150 Generator controller contains all the functions needed to protect and control a genset and the genset breaker.
+AGC150	deif	The AGC 150 Mains controller protects and controls a mains breaker and a tie breaker.
+AGC150	deif	The AGC 150 BTB controller protects and controls a bus tie breaker. The PMS manages the busbar sections.
+AGC150	deif	The AGC 150 is a compact, all-in-one controller. Each AGC 150 contains all necessary 3-phase measuring circuits.
+AGC150	deif	AGC 150 Stand-alone Data sheet).
+AGC150	deif	| You can have up to 32 | AGC 150 and
+AGC150	deif	| AGC 150 in | power
+AGC150	deif	| NOTE | You can use AGC 150 generator, mains, and bus tie breaker controllers for power management in a hybrid system.
+AGC150	deif	However, the AGC 150 genset hybrid controller cannot be used in a power management application. To control the
+AGC150	deif	an energy/power management system with AGC 150 controllers that have Core software.
+AGC150	deif	AGC 150 PMS lite: For simple load sharing and power management over CANshare, for up to 256 generators and/or BTBs.
+AGC150	deif	You can also use iE 150 PMS lite and AGC-4 Mk II generator controllers for PMS lite. See the AGC 150 PMS lite Data sheet.
+AGC150	deif	AGC 150 DG Hybrid: For a system that includes gensets, up to 16 inverters, and a mains connection. If there is a mains,
+AGC150	deif	synchronising gensets. See the AGC 150 Hybrid Data sheet.
+AGC150	deif	| controllers from other suppliers. You can use AGC 150 Generator controllers as external | gensets.
+AGC150	deif	| AGC 150 includes an emulation | tool
+AGC150	deif	• AGC 150 Generator, Mains, and BTB *
+AGC150	deif	You can also use iE 150 Generator, AGC 150 Generator, AGC-4 Mk II Genset, and/or AGC-4 Genset as external gensets.
+AGC150	deif	| 5.8 | Remote display: AGC 150
+AGC150	deif	| The remote display is an AGC 150 that only has a power supply and an Ethernet connection to an AGC 150 controller. | The
+AGC150	deif	See www.deif.com/products/agc-150-remote-display
+AGC150	deif	This document is based on AGC 150 software version 1.35.
+AGC150	deif	AGC-4 Mk II can also be combined with AGC-4, iE 150 and/or AGC 150 (up to 32), ASC 150 (Solar and/or Storage), ASC-4
+AGC150	deif	For CANshare, you can have a mix of AGC-4 Mk II, iE 150, and AGC 150 generator controllers.
+AGC150	deif	| For PMS lite, you can have a mix of AGC-4 Mk II, iE 150, and | AGC | 150
+AGC150	deif	II, iE 150, and AGC 150 controllers. PMS lite cannot be used in a standard power management system.
+AGC150	deif	◦ These can be AGC-4 Mk II, iE 150, and/or AGC 150 controllers.
+AGC150	deif	| The Touch Display Unit (TDU) is a plug-and-play touch screen for DEIF's iE 150, ASC 150, | AGC | 150, | AGC-4
+AGC150	deif	• AGC 150 Generator, Mains and BTB
+GC315Plus	sices	| a variety of communication interfaces, supporting Modbus RT U, | • | GC315 Plus version with RS232 and (insulated) RS485 serial ports
+GC315Plus	sices	| GC315, GC315 Plus: 7-32V DC | Type
+GC315Plus	sices	| Maximum power | GC315, GC315 Plus: < 9W
+GC315Plus	sices	| GC315, GC315 Plus: 300mA @13.5V; | 170mA | @27V
+GC315Plus	sices	| GC315, GC315 Plus: 600mA @7V | D+ or analogue
+GC315Plus	sices	| Voltage accuracy | ±0.5% of full-scale reading | GC315 Plus | Insulation voltage: 1,500 Vrms
+GC315Plus	sices	| Measurement range | 5.3 AAC | GC315 Plus | Insulation voltage: 560 VDC (1kVDC <60s)
+GC315Plus	sices	| GC315 Plus | RS485
+GC315Plus	sices	| 8 DIGITAL OUTPUTS | GC315 Plus
+GC315Plus	sices	| Weight | GC315 Plus: 620g
+GC315Plus	sices	| GC315 PLUS | GC315 LINK
+GC315Plus	sices	| 02 | 19/09/2014 | GC315Plus added
+GC315Plus	sices	| GC315Plus | Yes | Yes | Yes | Yes | Yes
+GC315Plus	sices	| • | GC315x: to refer to all models GC315, GC315Link, GC315Plus.
+GC315Plus	sices	| Yzz6172141131 | GC315Plus
+GC315Plus	sices	Rear GC315Plus
+GC315Plus	sices	| Power consumption in stand-by: | For GC315, GC315Plus:
+GC315Plus	sices	| consumption | For GC315, GC315Plus:
+GC315Plus	sices	| (GC315Plus/GC400 Only) | 480mA @ 13,5 VDC
+GC315Plus	sices	COM2 - RS485 Communication interface (JO) (Only GC315Plus and GC400x)
+GC315Plus	sices	| Ethernet Communication interface | (JS) | (Only GC315Plus and GC400x)
+GC315Plus	sices	| GC315Plus | 620g
+GC315Plus	sices	| 16 | JA | Interface RS232 (Only GC315Plus) | 9
+GC315Plus	sices	available only on GC315Plus/GC315Link /GC400Mains+Link/GC400Mains.
+GC315Plus	sices	| GC315Plus | / | GC400 is supplied with:
+GC315Plus	sices	For GC315Plus and GC400 controllers (with ETHERNET interface), the controller shows:
+GC310	camda-generator	| KDGC310S | 385 | 310 | 350 | 280 | NTA855-G2A | HCI444E | 3000×1054×1758 | 3120
+GC310	camda-generator	| KDGC310S | 385 | 310 | 350 | 280 | NTA855-G2A | HCI444E | 4300×1483×2145
+GC350	agestar	| GC-350(S) | 350 | 280 | 313 | 250 | NTA855-G1B | 94 | Electrical | 13 | ASG444D | 4300*1430*2160 | 3700
+GC350	agestar	| GC-350(S) | 350 | 280 | 313 | 250 | MTAA11-G3 | 62 | Electrical | 13 | ASG444D | 4300*1430*2160 | 3700
+GC350	agestar	| GC-350 | 350 | 280 | 313 | 250 | NTA855-G1B | 94 | Electrical | 13 | ASG444D | 4300*1430*2160 | 3590
+GC350	agestar	| GC-350 | 350 | 280 | 313 | 250 | MTAA11-G3 | 62 | Electrical | 13 | ASG444D | 4300*1430*2160 | 3590
+GC350	world-power-fuzhou	| WDPG-C350 | 280 | 350 | 310 | 388 | NTA855-G4 | 6 | E |
+IG200	powgen-argentina	El 21 de junio del 2025, POWGEN instaló un Grupo electrógeno a Gas Natural de 500kVA con motor Scania OC16, alternador Weg, cabina isonorizada con tablero de comando y control paralelo con central IG2
+InteliLITE	comap	InteliLite 4
+InteliLITE	comap	| Great flexibility and wide range of application support | Remote Display support via RS485 (special RD FW for InteliLite 4 controllers)
+InteliLITE	comap	| | InteliLite 4 AMF 25 Datasheet | | Related HW ver: 1.3.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+InteliLITE	comap	| InteliLite 4 AMF 25 Datasheet | 2
+InteliLITE	comap	| InteliLite 4 AMF 25 Datasheet | 3
+InteliLITE	comap	| Modbus client for InteliLite 4 | SKMODCLI03
+InteliLITE	comap	| PLC Package for InteliLite 4 Engine | application | SKPLCILX01
+InteliLITE	comap	| 400 Hz for InteliLite 4 | SK400HZX01
+InteliLITE	comap	Remote Display support via RS485 (special RD FW for InteliLite 4 controllers)
+InteliLITE	comap	| | InteliLite 4 AMF 20 Datasheet | | Related HW ver: 1.3.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+InteliLITE	comap	| InteliLite 4 AMF 20 Datasheet | 2
+InteliLITE	comap	| InteliLite 4 AMF 20 Datasheet | 3
+InteliLITE	comap	| Key benefits | Remote Display support via RS485 (special RD FW for InteliLite 4 controllers)
+InteliLITE	comap	| | InteliLite 4 MRS 16 Datasheet | | Related HW ver: 1.2.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+InteliLITE	comap	| InteliLite 4 MRS 16 Datasheet | 2
+InteliLITE	comap	| InteliLite 4 MRS 16 Datasheet | 3
+InteliLITE	comap	| | InteliLite 4 AMF 8 Datasheet | | Related HW ver: 1.1.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+InteliLITE	comap	| InteliLite 4 AMF 8 Datasheet | 2
+InteliLITE	comap	| InteliLite 4 AMF 8 Datasheet | 3
+InteliLITE	comap	| | InteliLite 4 AMF 9 Datasheet | | Related HW ver: 1.1.0 | | Related SW ver: 1.9.0 | | Date of issue: 8/6/2026
+InteliLITE	comap	| InteliLite 4 AMF 9 Datasheet | 2
+InteliLITE	comap	| InteliLite 4 AMF 9 Datasheet | 3
+InteliLITE	voltgent	| The InteliLite AMF 25 offers: | 
+InteliLITE	voltgent	| The InteliLite AMF 25 offers: | ➢
+InteliLITE	voltgent	| The InteliLite AMF 25 offers: | Dual mutual stand-by and prime
+HGM1790	smartgen	HGM1790N
+HGM1790	smartgen	HGM1790N genset controller is suit for single unit automation and monitoring control (also
+HGM1790	smartgen	automatically start/stop genset by remote start signal. HGM1790N controller can supervise and
+HGM1790	smartgen	| HGM1790N Genset Controller User Manual | Page 6 of | 29
+HGM1790	smartgen	Fig.1 HGM1790N Front Panel Indication
+HGM1790	smartgen	| HGM1790N Genset Controller User Manual | Page | 7 of 29
+HGM1790	smartgen	Fig.7 HGM1790N Typical Application Diagram
+HGM1790	smartgen	HGM1790N series controller can suit for widely range of battery voltage DC(8~35)V. Negative of
+IG-NT	comap	InteliGenNTC
+IG-NT	comap	| | InteliGen NTC Datasheet | | Related HW ver: 2.0 | | Related SW ver: 3.3.0 | | Date of issue: 6/13/2023
+IG-NT	comap	| Note: InteliGen NTC can be mounted into panel doors as a standalone unit using provided metal | holders.
+IG-NT	comap	| InteliGen NTC Datasheet | 2
+IG-NT	comap	| InteliGen NTC Datasheet | 3
+IG-NT	comap	| ② | InteliGen-NT-BaseBox
+IG-NT	comap	InteliGen NTC
+IG-NT	comap	| | InteliGen NTC BaseBox Datasheet | | Related HW ver: 2.0 | | Related SW ver: 3.3.0 | | Date of issue: 5/4/2022
+IG-NT	comap	| InteliGen NTC BaseBox Datasheet | 2
+IG-NT	comap	② InteliGenNTC-BaseBox
+IG-NT	comap	Note: InteliGenNTC BaseBox can be mounted on a standard DIN rail or, in combination with InteliVision 5 or
+IG-NT	comap	combination with InteliVision 8 uses four screws provided in the InteliGenNTC BaseBox package.
+IG-NT	comap	| InteliGen NTC BaseBox Datasheet | 3
