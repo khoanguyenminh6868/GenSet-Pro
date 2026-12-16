@@ -1,0 +1,7 @@
+- 2026-12-16T11:25Z | bobig-2026: catalogue BOBIG 2026 (14 trang ảnh, 25 bảng) → bobig-power n5001, 660 dòng — XONG phần phiên con.
+- PR NHÁP #1820 `bobig-2026` 2179965e8ebf0153292326d71ccc38adea3e31d1 (base main 612468969bac), CI suppliers + server xanh, chưa merge.
+- So main: 458 mới / 114 thêm giá trị / 92 khác số / 0 trùng; nạp 455 + 114 + 91 = 660, bỏ 4 (BK8, BYN6, BYN8, BFA415).
+- Kiểm: verify 0 lỗi; spec-diff chỉ bobig +1.312, 0 đổi / mất, đảo vai 0; modelFacts mất 0; bản chuẩn 0 doc mất nhưng LR6M3LD196 mất hãng "Yangdong" (nguồn mâu thuẫn) → C6.
+- Báo cáo: `nghiem-thu/bobig-2026.md` + `.tsv`; câu hỏi `cau-hoi/bobig-2026.md` C1–C6 (C6 chặn #1820).
+- Chờ Khoa: C6 (hãng LR6M3LD196 / dòng BLB dưới tiêu đề RICARDO), C1 (tải PDF lên release?). Top 30 chưa đo (soát cloud đo).
+- Bị chặn: không.

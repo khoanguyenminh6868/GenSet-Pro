@@ -10,7 +10,7 @@
 - modelFacts (gốc 612468969bac ↔ nhánh, mọi NCC, GENBID_SPEC_NORM=1): 220.214 → 221.487, **mất 0**, thêm 1.273 = bobig-power 1.265 + yuchai 8 (tờ hãng n1001 / n1008 nay gắn cho YCA4.8TAA140-G20 và YCMJ12540-G30, model lần đầu có NCC chào; YCMJ12540-G30 tờ hãng 365 / 402 kW, bobig in 365 / 406).
 - Bản chuẩn (`spec-standard.mjs --out`, gốc ↔ nhánh, GENBID_STD_ENGINE=0): **0 doc mất**, 126 doc thêm, 479 doc đổi (đều động cơ / đầu phát có bản ghi bobig mới; phần thêm là công suất kWm prime + standby, kích thước, `ids` +bobig). Giá trị bị thay ở 31 doc: 21 doc Googol nơi SX "?" → "CN" (có hãng Googol từ tiêu đề bảng); 7 doc chỉ đổi chữ hiển thị model ("M N4100DS-30" → "MN4100DS-30", "CR13TE7W. S550" → "CR13TE7W .S550"); 4RT88D / 4RT110D hãng "Kofo" → "Kofo / Ricardo" (cùng bobig: trang web n486 "KOFO", catalogue bảng RICARDO); **LR6M3LD196 mất hãng "Yangdong" và nơi SX CN → "?"** (landtop-fuzhou n119 trang "YANGDONG …" ↔ bobig bảng YTO, hai nguồn mâu thuẫn → để trống theo luật chung; mã "LR…" là YTO theo `MODEL_MAKES`) → C6.
 - spec-diff mọi NCC (gốc 612468969bac ↔ nhánh): bản ghi 88.118 → 89.430, **0 đổi, 0 mất, 1.312 thêm, chỉ bobig-power** (25 bảng n5001); `gensetsOf` 1.993 → 1.993; đảo vai 0 → 0; tự kiểm số với công suất: 0 không xác nhận; mọi mục "chưa đọc được" giữ nguyên số.
-- verify: VERIFY_PLACEHOLDER. Test: `catalogue-bobig-2026.test.mjs` (mới, 4 test) + catalogue-genmac / saonon / saonon-2023 / senci / tide, pdf-dot-2, schema-keys, catalog-luu-ncc: 34 / 34 xanh. CI: CI_PLACEHOLDER
+- verify: 439 bản ghi, **0 lỗi** (thoát 0; chỉ lưu ý one-source cũ). Test: `catalogue-bobig-2026.test.mjs` (mới, 4 test) + catalogue-genmac / saonon / saonon-2023 / senci / tide, pdf-dot-2, schema-keys, catalog-luu-ncc: 34 / 34 xanh. CI #1820: suppliers xanh (18m56s), server xanh, spec-diff không chạy (PR không đổi `web/`).
 - Không đo top 30 (theo brief: soát cloud đo).
 - Câu hỏi (`cau-hoi/bobig-2026.md`; C6 chặn #1820 vì bản chuẩn mất 1 giá trị, còn lại không chặn):
   - C1 URL nguồn là website in trên bìa (verify đòi http) → đề xuất: Khoa cho phép thì tải PDF lên release `datasheets-upload` (như app-power-anpu) và đổi URL; chưa tự tải (phát hành công khai).
@@ -19,7 +19,7 @@
   - C4 8 dòng không ra động cơ → đề xuất ngoại lệ `engineCell` cho SP344CC n5001 (việc nhỏ, đo spec-diff); Isuzu "…机械" chờ Khoa; còn lại giữ như in.
   - C5 số in lạ giữ như in (BYN66 động cơ 90 / 100 kW cho tổ máy 48 kW; BYU2338 động cơ prime 1680 < 1700 kW tổ máy; Woling "…E-5" cạnh "…E-S") → đề xuất giữ.
   - C6 hãng theo tiêu đề bảng: dòng BLB (6D10D… / D2655A… / D2765A…), BN (B490D…), BW (MN41…) dưới tiêu đề RICARDO nhận hãng "Ricardo"; LR6M3LD196 hết hãng (landtop "Yangdong" ↔ bobig YTO) → đề xuất giữ như danh mục đọc (tiêu đề là chữ của catalogue); Khoa biết hãng thật thì thêm ngoại lệ tường minh.
-- Báo cáo đủ: dòng 30 trở đi; danh sách từng dòng: `bobig-2026.tsv` (664 dòng: loại, trang, bảng, 11 ô, so với main / ghi chú).
+- Cách làm: mục dưới; danh sách từng dòng: `bobig-2026.tsv` (664 dòng: loại, trang, bảng, 11 ô, so với main / ghi chú).
 
 ## Cách làm
 - Tệp: chép sang `genbid-work\bobig-2026\BOBIG 2026 Catalogue.pdf`; ảnh trang `pdftoppm -png -r 150` (`p-NN.png`), cắt nửa trang `eye\pNNS.jpg`, OCR `ocr\`, đối chiếu `xcheck.tsv` / `xcheck2.tsv`, ảnh soát `zoom\`, chữ nạp `text\BOBIG-2026-Catalogue.txt` + `_index.tsv`, log nạp `load-log.json`, kết quả đo `kiem\`. Không commit PDF / ảnh.
