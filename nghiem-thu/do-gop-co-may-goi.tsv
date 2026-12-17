@@ -8,7 +8,6 @@ IB2200005800	phan-tich	320 kVA	320 kVA standby	320 kVA	320 kVA	cùng số, Phân
 IB2200006257	phan-tich	3 kVA, 5 kVA	3x3 kVA, 2x5 kVA	3 kVA, 5 kVA	3 kVA, 5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2200008717	phan-tich	12 kVA	24x12 kVA	12 kVA	12 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2200011710	phan-tich	30 kVA	2x30 kVA	30 kVA	30 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2200012983	ten	300 kVA	1x300 kVA	300 kVA	300 kVA	không có doc Phân tích: bot lấy cỡ theo tên gói
 IB2200015404	phan-tich	15 kVA	5x15 kVA	15 kVA	15 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2200016199	phan-tich	8.5 kVA, 12 kVA	8.5 kVA	8.5 kVA, 12 kVA	8.5 kVA	bidhist kvas có thêm cỡ 12 kVA (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy)) mà Phân tích không ghi
 IB2200016981	phan-tich	8 kVA, 40 kVA	3x8 kVA, 2x40 kVA	8 kVA, 40 kVA	8 kVA, 40 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
@@ -16,17 +15,12 @@ IB2200020589	phan-tich	12.5 kVA	15x12.5 kVA	12.5 kVA	12.5 kVA	cùng số, chỉ 
 IB2200021336	phan-tich	132 kVA	120 kVA	120 kVA	120 kVA	khác số: bidhist 132 kVA ↔ Phân tích 120 kVA (số nhỏ hơn ~3–40 % một cỡ khác (liên tục / định mức của cùng máy))
 IB2200022333	phan-tich	400 kVA	1x400 kVA	400 kVA	400 kVA standby	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2200023806	phan-tich	200 kVA	1x200 kVA	200 kVA	200 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2200026268	ten	3 kW, 30 kVA		3 kW, 30 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
-IB2200029929	ten	12 kVA, 15.5 kW		12 kVA, 15.5 kW	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2200032133	phan-tich	500 kVA	500 kVA standby	500 kVA	500 kVA	cùng số, Phân tích ghi mức dự phòng (standby) khác
-IB2200034488	ten	1.5 kW, 5 kW, 23 kW, 150 kVA, 400 kVA	150 kVA	1.5 kW, 5 kW, 23 kW, 150 kVA	150 kVA	không có doc Phân tích: bot lấy cỡ theo tên gói
 IB2200035219	phan-tich	6.5 kVA	10x6 kVA	6 kVA	6 kVA	khác số: bidhist 6.5 kVA ↔ Phân tích 6 kVA (số nhỏ hơn ~3–40 % một cỡ khác (liên tục / định mức của cùng máy))
 IB2200039869	phan-tich	8.5 kVA	17x8.5 kVA	8.5 kVA	8.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2200044785	phan-tich	33 kVA	33 kVA	35 kVA	35 kVA standby	cùng tập cỡ (một cỡ); cap lượt một cỡ: prepCapOf (tên, Phân tích, hsmt.capacity) 35 kVA standby ↔ capacity(tên, kvas) 35 kVA
 IB2200052323	phan-tich	8.5 kVA	49x8.5 kVA	8.5 kVA	8.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2200052716	phan-tich	10 kVA, 15 kVA	10 kVA	10 kVA, 15 kVA	10 kW	bidhist kvas có thêm cỡ 15 kVA (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy)) mà Phân tích không ghi
-IB2200059725	ten	1000 kW, 1500 kW		1000 kW, 1500 kW	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
-IB2200060447	ten	300 kVA		300 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2200062073	phan-tich	12.5 kVA, 30 kVA	2x12.5 kVA, 2x30 kVA	12.5 kVA, 30 kVA	12.5 kVA, 30 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2200062524	phan-tich	6.5 kVA	14x6 kVA	6.5 kVA	6.5 kVA	khác số: bidhist 6.5 kVA ↔ Phân tích 6 kVA (số nhỏ hơn ~3–40 % một cỡ khác (liên tục / định mức của cùng máy))
 IB2200063776	phan-tich	2250 kVA	3x2250 kVA	2250 kVA	2250 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
@@ -35,28 +29,21 @@ IB2200066148	phan-tich	3 kVA, 5 kVA	6x3 kVA, 2x5 kVA	3 kVA, 5 kVA	3 kVA, 5 kVA	c
 IB2200066534	phan-tich	8 kVA	2x8 kVA	8 kVA	8 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2200067367	phan-tich	200 kVA	2x200 kVA	200 kVA	200 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2200068912	phan-tich	250 kVA	275 kVA standby	275 kVA	275 kVA standby	khác số: bidhist 250 kVA ↔ Phân tích 275 kVA (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy))
-IB2200069142	ten	400 kVA, 630 kVA		400 kVA, 630 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2200070865	phan-tich	200 kVA	2x200 kVA	200 kVA	200 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2200071778	phan-tich	15 kVA	2x15 kVA	15 kVA	15 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2200074313	ten	500 kW		500 kW	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2200074392	phan-tich	7.5 kVA	26x7.5 kVA	7.5 kVA	7.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2200080385	ten	175 kVA		175 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2200092179	phan-tich	180 kVA	1x200 kVA	200 kVA	200 kVA	khác số: bidhist 180 kVA ↔ Phân tích 200 kVA (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy))
 IB2200093803	phan-tich	1825 kW	1460 kW	2000 kW	2000 kW	khác số: bidhist 1825 kW ↔ Phân tích 1460 kW (số nhỏ hơn ~3–40 % một cỡ khác (liên tục / định mức của cùng máy))
 IB2200095862	phan-tich	80 kVA	100 kVA	80 kVA	80 kVA	khác số: bidhist 80 kVA ↔ Phân tích 100 kVA (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy))
 IB2200101576	phan-tich	500 kVA	500 kVA standby	500 kVA	500 kVA	cùng số, Phân tích ghi mức dự phòng (standby) khác
 IB2200105676	phan-tich	2000 kVA	2x2000 kVA	2000 kVA	2000 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2200107622	ten	250 kVA		250 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2300005377	phan-tich	1000 kVA	1x1000 kVA	1000 kVA	1000 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300013484	phan-tich	1500 kVA	1x1500 kVA	1500 kVA	1500 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300014304	phan-tich	1250 kVA	1250 kVA standby	1250 kVA	1250 kVA standby	cùng số, Phân tích ghi mức dự phòng (standby) khác
-IB2300016900	ten	1 kVA, 160 kVA		1 kVA, 160 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2300022380	phan-tich	60 kVA	48 kW	48 kW	48 kW	khác số: bidhist 60 kVA ↔ Phân tích 48 kW (cùng máy, khác đơn vị kW ↔ kVA)
 IB2300022940	phan-tich	625 kVA	1x625 kVA	625 kVA	625 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300025731	phan-tich	410 kVA	380 kVA	410 kVA	410 kVA	khác số: bidhist 410 kVA ↔ Phân tích 380 kVA (số nhỏ hơn ~3–40 % một cỡ khác (liên tục / định mức của cùng máy))
-IB2300027073	ten	1.5 kW, 2.2 kW, 6 kVA, 10 kVA, 15 kW, 22 kW, 100 kVA, 198 kW, 390 kW, 1600 kVA		1.5 kW, 2.2 kW, 6 kVA, 10 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2300032777	phan-tich	10 kW, 12 kW	2x10 kW, 1x12 kW	10 kW, 12 kW	10 kW, 12 kW	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2300034820	ten	25 kW		25 kW	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2300046166	phan-tich	150 kVA, 400 kVA, 450 kVA, 550 kVA	150 kVA, 400 kVA, 450 kVA, 550 kVA standby	150 kVA, 400 kVA, 450 kVA, 550 kVA	150 kVA, 400 kVA, 450 kVA, 550 kVA standby	cùng số, Phân tích ghi mức dự phòng (standby) khác
 IB2300048642	phan-tich	12 kVA	20x12 kVA	12 kVA	12 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300048778	phan-tich	10 kVA	4x10 kVA	10 kVA	10 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
@@ -68,32 +55,24 @@ IB2300067107	phan-tich	650 kVA	650 kVA standby	650 kVA	650 kVA	cùng số, Phân
 IB2300077135	phan-tich	1600 kVA	2x1600 kVA	1600 kVA	1600 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300088930	phan-tich	20 kVA	2x20 kVA	20 kVA	20 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300094137	phan-tich	300 kVA	1x300 kVA	300 kVA	300 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2300100562	ten	150 kVA, 212.96 kVA, 250 kVA, 304.2 kVA	150 kVA, 250 kVA	150 kVA, 212.96 kVA, 250 kVA, 304.2 kVA	150 kVA, 250 kVA	không có doc Phân tích: bot lấy cỡ theo tên gói
 IB2300107769	phan-tich	12 kVA	1x12 kVA	13 kVA	13 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300111427	phan-tich	5 kW, 5.8 kW	5 kW	5 kW, 5.8 kW	5 kW	bidhist kvas có thêm cỡ 5.8 kW (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy)) mà Phân tích không ghi
 IB2300111838	phan-tich	200 kVA	200 kVA standby	150 kVA	150 kVA	cùng số, Phân tích ghi mức dự phòng (standby) khác
-IB2300111875	ten	18 kVA		18 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
-IB2300115832	ten	15 kVA		17 kW	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2300116009	phan-tich	575 kVA	600 kVA	600 kVA	600 kVA	khác số: bidhist 575 kVA ↔ Phân tích 600 kVA (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy))
 IB2300120176	phan-tich	12 kVA, 40 kVA	7x12.5 kVA, 1x40 kVA	12 kVA, 40 kVA	12.5 kVA, 40 kVA	khác số: bidhist 12 kVA ↔ Phân tích 12.5 kVA (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy))
 IB2300123990	phan-tich	30 kVA	24 kW	24 kW	24 kW	khác số: bidhist 30 kVA ↔ Phân tích 24 kW (cùng máy, khác đơn vị kW ↔ kVA)
-IB2300126693	ten	2 kVA		2 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2300133361	phan-tich	8.5 kVA	9x8.5 kVA	8.5 kVA	8.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300134568	phan-tich	22 kVA	2x20 kVA	22 kVA	22 kVA	khác số: bidhist 22 kVA ↔ Phân tích 20 kVA (số nhỏ hơn ~3–40 % một cỡ khác (liên tục / định mức của cùng máy))
 IB2300136320	phan-tich	15 kVA	22x15 kVA	15 kVA	15 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300146335	phan-tich	300 kVA	1x300 kVA	300 kVA	300 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300153051	phan-tich	125 kVA, 145 kVA	125 kVA	125 kVA, 145 kVA	125 kVA	bidhist kvas có thêm cỡ 145 kVA (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy)) mà Phân tích không ghi
-IB2300154003	ten	3.5 kW, 12.5 kVA, 21 kW	12.5 kVA	3.5 kW, 12.5 kVA, 21 kW	12.5 kVA	không có doc Phân tích: bot lấy cỡ theo tên gói
 IB2300163186	phan-tich	15 kVA, 30 kVA, 100 kVA, 200 kVA	27x15 kVA, 36x30 kVA, 30x100 kVA, 4x200 kVA	15 kVA, 30 kVA, 100 kVA, 200 kVA	15 kVA, 30 kVA, 100 kVA, 200 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300163844	phan-tich	8 kVA, 30 kVA	8x8 kVA, 1x30 kVA	8 kVA, 30 kVA	8 kVA, 30 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300164047	phan-tich	40 kVA	1x40 kVA standby	40 kVA	40 kVA standby	cùng số, Phân tích ghi mức dự phòng (standby) khác; cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300178837	phan-tich	8 kVA	12x8 kVA	8 kVA	8 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300188511	phan-tich	2500 kVA	2500 kVA standby	2500 kVA	2500 kVA	cùng số, Phân tích ghi mức dự phòng (standby) khác
-IB2300189076	ten	30 kVA	1x30 kVA	30 kVA	30 kVA	không có doc Phân tích: bot lấy cỡ theo tên gói
-IB2300189341	ten	1 kW, 1.5 kW, 2.7 kW, 4.5 kW, 23 kW, 160 kVA, 320 kVA	160 kVA	1 kW, 1.5 kW, 2.7 kW, 4.5 kW	160 kVA	không có doc Phân tích: bot lấy cỡ theo tên gói
 IB2300191244	phan-tich	250 kVA	200 kW	200 kW	200 kW	khác số: bidhist 250 kVA ↔ Phân tích 200 kW (cùng máy, khác đơn vị kW ↔ kVA)
 IB2300192935	phan-tich	1250 kVA, 1500 kVA	1250 kVA	1250 kVA, 1500 kVA	1250 kVA	bidhist kvas có thêm cỡ 1500 kVA (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy)) mà Phân tích không ghi
-IB2300202439	ten	1.1 kW, 1.5 kW, 2.2 kW, 3 kW, 4 kW, 6 kVA, 7.5 kW, 11 kW, 25 kW, 33.3 kW, 55 kW, 132 kW, 910 kVA		1.1 kW, 1.5 kW, 2.2 kW, 3 kW	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2300204696	phan-tich	120 kVA	150 kVA	120 kVA	120 kVA	khác số: bidhist 120 kVA ↔ Phân tích 150 kVA (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy))
 IB2300208535	phan-tich	325 kVA	325 kVA	350 kVA	350 kVA standby	cùng tập cỡ (một cỡ); cap lượt một cỡ: prepCapOf (tên, Phân tích, hsmt.capacity) 350 kVA standby ↔ capacity(tên, kvas) 350 kVA
 IB2300213223	phan-tich	10 kVA	2x10 kVA	10 kVA	10 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
@@ -106,27 +85,21 @@ IB2300230755	phan-tich	12 kVA	7x12 kVA	12 kVA	12 kVA	cùng số, chỉ khác s�
 IB2300230878	phan-tich	250 kVA	250 kVA	250 kVA	250 kVA standby	cùng tập cỡ (một cỡ); cap lượt một cỡ: prepCapOf (tên, Phân tích, hsmt.capacity) 250 kVA standby ↔ capacity(tên, kvas) 250 kVA
 IB2300232318	phan-tich	12 kW	12 kW, 15.2 kW	12 kW	12 kW, 15.2 kW	Phân tích có thêm cỡ 15.2 kW (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy)) mà bidhist kvas không ra
 IB2300232850	phan-tich	12.5 kVA, 27 kVA	1x12.5 kVA, 1x27 kVA	12.5 kVA, 27 kVA	12.5 kVA, 27 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2300233747	ten	7 kVA		7 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
-IB2300233853	ten	1 kVA, 560 kVA		1 kVA, 560 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2300234954	phan-tich	160 kVA	5x160 kVA	160 kVA	160 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300236144	phan-tich	60 kVA	2x60 kVA	60 kVA	60 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300236743	phan-tich	10 kVA, 18 kVA	30x10 kVA, 2x18 kVA	10 kVA, 18 kVA	10 kVA, 18 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2300243920	ten	20 kVA		20 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2300248981	phan-tich	1500 kW		1500 kW	1200 kW	bidhist kvas có thêm cỡ 1500 kW (không gần cỡ nào khác) mà Phân tích không ghi
 IB2300253227	phan-tich	100 kVA, 150 kVA	2x100 kVA, 1x150 kVA	100 kVA, 150 kVA	100 kVA, 150 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300254479	phan-tich	750 kVA	1x825 kVA	825 kVA	825 kVA	khác số: bidhist 750 kVA ↔ Phân tích 825 kVA (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy))
 IB2300254910	phan-tich	12.5 kVA	59x12.5 kVA	12.5 kVA	12.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300255930	phan-tich	800 kVA	1x800 kVA	800 kVA	800 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300260615	phan-tich	500 kVA, 2000 kVA	1x500 kVA, 1x2000 kVA	500 kVA, 2000 kVA	500 kVA, 2000 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2300260682	ten	1 kW, 3.6 kW, 5.2 kW, 10 kW, 12.5 kW, 16 kW, 18.08 kW, 28 kW, 45 kW, 67 kW, 96 kW, 191 kW		1 kW, 3.6 kW, 5.2 kW, 10 kW	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
-IB2300263053	ten	550 kVA		550 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2300265021	phan-tich	40 kVA	2x40 kVA	40 kVA	40 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300268623	phan-tich	28.6 kVA	26 kVA	28.6 kVA	28.6 kVA	khác số: bidhist 28.6 kVA ↔ Phân tích 26 kVA (số nhỏ hơn ~3–40 % một cỡ khác (liên tục / định mức của cùng máy))
 IB2300273061	phan-tich	100 kVA, 160 kVA, 250 kVA	2x100 kVA, 1x160 kVA, 1x250 kVA	100 kVA, 160 kVA, 250 kVA	100 kVA, 160 kVA, 250 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300274793	phan-tich	250 kVA, 400 kVA, 500 kVA	2x250 kVA, 1x400 kVA, 2x500 kVA	250 kVA, 400 kVA, 500 kVA	250 kVA, 400 kVA, 500 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300275509	phan-tich	250 kVA	1x250 kVA	250 kVA	250 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300280138	phan-tich	250 kVA	250 kVA standby	250 kVA	250 kVA standby	cùng số, Phân tích ghi mức dự phòng (standby) khác
-IB2300280677	ten	1000 kW, 1500 kW		1000 kW, 1500 kW	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2300290906	phan-tich	72.8 kVA	91 kVA	72.8 kVA	72.8 kVA	khác số: bidhist 72.8 kVA ↔ Phân tích 91 kVA (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy))
 IB2300292168	phan-tich	12 kVA	30x12 kVA	12 kVA	12 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300301211	phan-tich	100 kVA	1x100 kVA	100 kVA	100 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
@@ -135,9 +108,7 @@ IB2300305484	phan-tich	400 kVA	2x400 kVA	400 kVA	400 kVA	cùng số, chỉ khác
 IB2300307198	phan-tich	250 kVA	250 kVA	250 kVA	250 kVA standby	cùng tập cỡ (một cỡ); cap lượt một cỡ: prepCapOf (tên, Phân tích, hsmt.capacity) 250 kVA standby ↔ capacity(tên, kvas) 250 kVA
 IB2300307974	phan-tich	120 kVA	110 kVA	120 kVA	120 kVA	khác số: bidhist 120 kVA ↔ Phân tích 110 kVA (số nhỏ hơn ~3–40 % một cỡ khác (liên tục / định mức của cùng máy))
 IB2300308988	phan-tich	113 kW	90 kW	113 kW	113 kW	khác số: bidhist 113 kW ↔ Phân tích 90 kW (số nhỏ hơn ~3–40 % một cỡ khác (liên tục / định mức của cùng máy))
-IB2300311829	ten	3 kVA, 800 kW		3 kVA, 800 kW	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2300312776	phan-tich	10 kVA	19x10 kVA	10 kVA	10 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2300320565	ten	2.8 kW, 5 kVA		2.8 kW, 5 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2300320688	phan-tich	5.5 kVA, 6.5 kVA	42x5.5 kVA, 27x6.5 kVA	5.5 kVA, 6.5 kVA	5.5 kVA, 6.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300324220	phan-tich	116 kVA	145 kVA standby	116 kVA	116 kVA standby	khác số: bidhist 116 kVA ↔ Phân tích 145 kVA (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy))
 IB2300325153	phan-tich	8 kVA	5x8 kVA	8 kVA	8 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
@@ -153,8 +124,6 @@ IB2300343943	phan-tich	24 kVA	30 kVA	24 kVA	24 kVA	khác số: bidhist 24 kVA �
 IB2300349583	phan-tich	18 kVA	76x18 kVA	18 kVA	18 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300359120	phan-tich	165 kVA	150 kVA	165 kVA	165 kVA	khác số: bidhist 165 kVA ↔ Phân tích 150 kVA (số nhỏ hơn ~3–40 % một cỡ khác (liên tục / định mức của cùng máy))
 IB2300363576	phan-tich			∅	51.5 kW	cùng tập cỡ (không cỡ); cap lượt một cỡ: prepCapOf (tên, Phân tích, hsmt.capacity) 51.5 kW ↔ capacity(tên, kvas) ∅
-IB2300364360	ten	2 kW, 5 kVA, 320 kVA, 1000 kVA	320 kVA	2 kW, 5 kVA, 320 kVA, 1000 kVA	320 kVA	không có doc Phân tích: bot lấy cỡ theo tên gói
-IB2300383652	ten	6 kW, 20 kVA		6 kW, 20 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2300386535	phan-tich	6 kVA	100x6 kVA	6 kVA	6 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2300390432	phan-tich	62.5 kVA	50 kW	50 kW	50 kW	khác số: bidhist 62.5 kVA ↔ Phân tích 50 kW (cùng máy, khác đơn vị kW ↔ kVA)
 IB2400023840	phan-tich	20 kVA, 25 kVA	1x20 kVA, 1x25 kVA	20 kVA, 25 kVA	20 kVA, 25 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
@@ -182,7 +151,6 @@ IB2400111794	phan-tich	8.5 kVA	27x8.5 kVA	8.5 kVA	8.5 kVA	cùng số, chỉ khá
 IB2400113875	phan-tich	60 kVA	60 kVA	66 kVA	66 kVA standby	cùng tập cỡ (một cỡ); cap lượt một cỡ: prepCapOf (tên, Phân tích, hsmt.capacity) 66 kVA standby ↔ capacity(tên, kvas) 66 kVA
 IB2400116787	phan-tich	12 kVA, 40 kVA	42x12 kVA, 1x40 kVA	12 kVA, 40 kVA	12 kVA, 40 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400121273	phan-tich	8.5 kVA	85 kVA	8.5 kVA	0.5 kVA	khác số: bidhist 8.5 kVA ↔ Phân tích 85 kVA (không gần cỡ nào khác)
-IB2400125043	ten	100 kVA		100 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2400125924	phan-tich	8.5 kVA, 12.5 kVA	15x8.5 kVA, 6x12.5 kVA	8.5 kVA, 12.5 kVA	8.5 kVA, 12.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400133175	phan-tich	12 kVA	28x12 kVA	12 kVA	12 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400133990	phan-tich	44 kVA	40 kVA	44 kVA	44 kVA	khác số: bidhist 44 kVA ↔ Phân tích 40 kVA (số nhỏ hơn ~3–40 % một cỡ khác (liên tục / định mức của cùng máy))
@@ -191,9 +159,7 @@ IB2400144224	phan-tich	12 kVA	53x12 kVA	12 kVA	12 kVA	cùng số, chỉ khác s�
 IB2400145438	phan-tich	7 kVA, 12 kVA	7 kVA, 12 kVA, 13.7 kVA	7 kVA, 12 kVA	7 kVA, 12 kVA, 13.7 kVA	Phân tích có thêm cỡ 13.7 kVA (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy)) mà bidhist kvas không ra
 IB2400153322	phan-tich	8 kVA	10x8 kVA	8 kVA	8 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400159665	phan-tich	8.5 kVA	14x8.5 kVA	8.5 kVA	8.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2400167992	ten	250 kVA		250 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2400182235	phan-tich	12.5 kVA	6x12.5 kVA	12.5 kVA	12.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2400184214	ten	120 kVA, 160 kVA, 180 kVA, 1000 kVA		120 kVA, 160 kVA, 180 kVA, 1000 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2400185291	phan-tich	400 kVA	2x400 kVA	400 kVA	400 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400186078	phan-tich	6 kVA, 12 kVA	7x6 kVA, 14x12 kVA	6 kVA, 12 kVA	6 kVA, 12 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400201825	phan-tich	600 kVA	1x600 kVA	600 kVA	600 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
@@ -212,7 +178,6 @@ IB2400257256	phan-tich	12 kVA	10x12 kVA	12 kVA	12 kVA	cùng số, chỉ khác s�
 IB2400258097	phan-tich	400 kVA	1x400 kVA	400 kVA	400 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400258597	phan-tich	200 kVA	1x200 kVA	200 kVA	200 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400265203	phan-tich	50 kVA, 100 kVA	234x50 kVA, 26x100 kVA	50 kVA, 100 kVA	50 kVA, 100 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2400267465	ten	375 kW		0.4 kW	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2400268027	phan-tich	12 kVA	258x12 kVA	12 kVA	12 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400275648	phan-tich	30 kVA, 60 kVA	5x30 kVA, 5x60 kVA	30 kVA, 60 kVA	30 kVA, 60 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400282042	phan-tich	8.5 kVA	16x8.5 kVA	8.5 kVA	8.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
@@ -225,17 +190,14 @@ IB2400317224	phan-tich	8 kVA	8x8 kVA	8 kVA	8 kVA	cùng số, chỉ khác số l�
 IB2400333932	phan-tich	2250 kVA	1x2250 kVA	2500 kVA	2500 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400339967	phan-tich	10 kVA	3x10 kVA	10 kVA	10 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400342554	phan-tich	250 kVA	250 kVA standby	250 kVA	250 kVA standby	cùng số, Phân tích ghi mức dự phòng (standby) khác
-IB2400349459	ten	2.7 kW, 5 kVA, 6.45 kW, 10 kVA, 12.3 kW, 14.1 kW, 15.8 kW, 67.2 kW, 89.6 kW, 134.4 kW, 151.2 kW		2.7 kW, 5 kVA, 6.45 kW, 10 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2400352866	phan-tich	500 kVA	1x400 kW	400 kW	400 kW	khác số: bidhist 500 kVA ↔ Phân tích 400 kW (cùng máy, khác đơn vị kW ↔ kVA)
 IB2400355810	phan-tich	1000 kVA	1x1000 kVA	1000 kVA	1000 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400362865	phan-tich	135 kVA	2x135 kVA	135 kVA	135 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400365165	phan-tich	7.2 kVA, 12.5 kVA	20x7.2 kVA, 60x12.5 kVA	7.2 kVA, 12.5 kVA	7.2 kVA, 12.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2400366979	ten	40 kVA		40 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2400367041	phan-tich	500 kVA	1x500 kVA	500 kVA	500 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400367420	phan-tich	700 kVA	700 kVA standby	700 kVA standby	700 kVA standby	cùng số, Phân tích ghi mức dự phòng (standby) khác
 IB2400371783	phan-tich	300 kVA	1x300 kVA	300 kVA	300 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400377239	phan-tich	400 kVA, 450 kVA	400 kVA	400 kVA, 450 kVA	450 kVA standby	bidhist kvas có thêm cỡ 450 kVA (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy)) mà Phân tích không ghi
-IB2400379144	ten	40 kVA		40 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2400382139	phan-tich	12 kVA	5x12 kVA	12 kVA	12 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400385050	phan-tich	2250 kVA	3x2250 kVA	2500 kVA	2500 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400410218	phan-tich	8.5 kVA	3x8.5 kVA	8.5 kVA	8.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
@@ -273,35 +235,26 @@ IB2400533348	phan-tich	22 kVA	20 kVA	22 kVA	22 kVA	khác số: bidhist 22 kVA �
 IB2400533611	phan-tich	630 kVA	2x630 kVA	630 kVA	630 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400542354	phan-tich	12.5 kVA	14x12.5 kVA	12.5 kVA	12.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400557793	phan-tich	65 kVA	1x65 kVA	65 kVA	65 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2400559944	ten	22.5 kVA		23 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2400560998	phan-tich	320 kVA	320 kVA standby	320 kVA	320 kVA standby	cùng số, Phân tích ghi mức dự phòng (standby) khác
 IB2400562787	phan-tich	55 kVA	50 kVA	55 kVA	55 kVA	khác số: bidhist 55 kVA ↔ Phân tích 50 kVA (số nhỏ hơn ~3–40 % một cỡ khác (liên tục / định mức của cùng máy))
 IB2400563426	phan-tich	8.5 kVA, 70 kVA	10x8.5 kVA, 1x70 kVA	8.5 kVA, 70 kVA	8.5 kVA, 70 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2400577020	ten	7.5 kW, 200 kVA	200 kVA	7.5 kW, 200 kVA	200 kVA	không có doc Phân tích: bot lấy cỡ theo tên gói
 IB2400577658	phan-tich	125 kVA	100 kW	110 kW	110 kW standby	khác số: bidhist 125 kVA ↔ Phân tích 100 kW (cùng máy, khác đơn vị kW ↔ kVA)
 IB2400606080	phan-tich	50 kVA	1x50 kVA	50 kVA	50 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2400614433	phan-tich	10 kVA, 250 kVA	10 kVA	10 kVA, 250 kVA	10 kVA	bidhist kvas có thêm cỡ 250 kVA (không gần cỡ nào khác) mà Phân tích không ghi
-IB2500007745	ten	6.5 kVA, 7.5 kVA, 30 kVA, 200 kVA, 350 kVA, 850 kVA		6.5 kVA, 7.5 kVA, 30 kVA, 200 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2500008885	phan-tich	590 kVA	1x590 kVA	650 kVA	650 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500025912	ten			∅	1710 kW	cùng tập cỡ (không cỡ); cap lượt một cỡ: prepCapOf (tên, Phân tích, hsmt.capacity) 1710 kW ↔ capacity(tên, kvas) ∅
 IB2500031588	phan-tich	25 kVA, 50 kVA	1x25 kVA, 1x50 kVA	25 kVA, 50 kVA	25 kVA, 50 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500039578	phan-tich	550 kVA, 2500 kVA	1x550 kVA standby, 1x2500 kVA standby	550 kVA, 2500 kVA	550 kVA standby, 2500 kVA standby	cùng số, Phân tích ghi mức dự phòng (standby) khác; cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500042107	phan-tich	500 kVA	1x500 kVA	500 kVA	500 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500056085	phan-tich	500 kVA	500 kVA	500 kVA	500 kVA standby	cùng tập cỡ (một cỡ); cap lượt một cỡ: prepCapOf (tên, Phân tích, hsmt.capacity) 500 kVA standby ↔ capacity(tên, kvas) 500 kVA
-IB2500058119	ten	20 kVA, 120 kVA		20 kVA, 120 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
-IB2500062950	ten	30 kVA, 50 kVA, 100 kVA		30 kVA, 50 kVA, 100 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2500067556	phan-tich	6 kVA, 12.5 kVA	8x6 kVA, 17x6.5 kVA, 3x12.5 kVA	6 kVA, 12.5 kVA	6 kVA, 6.5 kVA, 12.5 kVA	Phân tích có thêm cỡ 6.5 kVA (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy)) mà bidhist kvas không ra
-IB2500075505	ten	250 kVA, 750 kW		250 kVA, 750 kW	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2500076938	phan-tich	8.5 kVA	12x8.5 kVA	8.5 kVA	8.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500089757	phan-tich	30 kVA, 100 kVA, 200 kVA	36x30 kVA, 23x100 kVA, 3x200 kVA	30 kVA, 100 kVA, 200 kVA	30 kVA, 100 kVA, 200 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500102600	phan-tich	2250 kVA	1x2250 kVA	2500 kVA	2500 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500114642	phan-tich	8.3 kVA, 10.4 kVA, 250 kVA	1x8.3 kVA, 1x10.4 kVA, 1x250 kVA	8.3 kVA, 10.4 kVA, 250 kVA	8.3 kVA, 10.4 kVA, 250 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500118115	phan-tich	10 kVA	5x10 kVA	10 kVA	10 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500124299	phan-tich	165 kVA	165 kVA standby	151 kVA	151 kVA	cùng số, Phân tích ghi mức dự phòng (standby) khác
-IB2500140108	ten	3.5 kW, 5 kVA, 24 kVA, 250 kVA, 400 kVA		3.5 kW, 5 kVA, 24 kVA, 250 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2500144659	phan-tich	6.5 kVA	40x6 kVA	6.5 kVA	6.5 kVA	khác số: bidhist 6.5 kVA ↔ Phân tích 6 kVA (số nhỏ hơn ~3–40 % một cỡ khác (liên tục / định mức của cùng máy))
-IB2500167533	ten	200 kVA		200 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
-IB2500172970	ten	250 kVA, 450 kVA, 560 kVA, 630 kVA		250 kVA, 450 kVA, 560 kVA, 630 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2500177469	phan-tich	8.5 kVA, 12.5 kVA	6x8.5 kVA, 1x12.5 kVA	8.5 kVA, 12.5 kVA	8.5 kVA, 12.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500189560	phan-tich	12.5 kVA	18x12.5 kVA	12.5 kVA	12.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500189675	phan-tich	2250 kVA	1x2250 kVA, 2x2500 kVA	2250 kVA	2250 kVA, 2500 kVA	Phân tích có thêm cỡ 2500 kVA (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy)) mà bidhist kvas không ra
@@ -312,27 +265,22 @@ IB2500222084	phan-tich	40 kVA	32 kW	32 kW	32 kW	khác số: bidhist 40 kVA ↔ P
 IB2500235727	phan-tich	220 kVA	200 kVA	220 kVA	220 kVA	khác số: bidhist 220 kVA ↔ Phân tích 200 kVA (số nhỏ hơn ~3–40 % một cỡ khác (liên tục / định mức của cùng máy))
 IB2500249901	phan-tich	1000 kVA, 2000 kVA	4x1000 kVA, 2000 kVA	1000 kVA, 2000 kVA	1000 kVA, 2000 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500257276	phan-tich	400 kVA	1x400 kVA	400 kVA	400 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2500258586	ten	150000 kVA		150000 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2500266050	phan-tich	11 kW	10 kW	11 kW	11 kW	khác số: bidhist 11 kW ↔ Phân tích 10 kW (số nhỏ hơn ~3–40 % một cỡ khác (liên tục / định mức của cùng máy))
 IB2500271331	phan-tich	12 kVA, 30 kVA	11x12 kVA, 2x30 kVA	12 kVA, 30 kVA	12 kVA, 30 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500281552	phan-tich	1500 kVA	1x1500 kVA	1500 kVA	1500 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500287209	phan-tich	10 kVA, 25 kVA	3x10 kVA, 3x25 kVA	10 kVA, 25 kVA	10 kVA, 25 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2500303497	ten	2500 kVA	2x2500 kVA	2500 kVA	2500 kVA	không có doc Phân tích: bot lấy cỡ theo tên gói
 IB2500314001	phan-tich	8.5 kVA	3x8.5 kVA	8.5 kVA	8.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500314401	phan-tich	350 kVA	1x350 kVA	350 kVA	350 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2500315839	ten	2 kVA, 3 kW, 6 kVA, 7.1 kW, 9 kW, 11 kW, 16 kW, 28 kW, 85 kW, 96 kW, 135 kW, 168 kW, 630 kVA		2 kVA, 3 kW, 6 kVA, 7.1 kW	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2500327119	phan-tich	82.5 kVA, 100 kVA, 125 kVA, 320 kVA	2x82.5 kVA, 1x100 kVA, 1x125 kVA, 1x320 kVA	82.5 kVA, 100 kVA, 125 kVA, 320 kVA	82.5 kVA, 100 kVA, 125 kVA, 320 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500337925	phan-tich	12.5 kVA, 30 kVA	7x12.5 kVA, 5x30 kVA	12.5 kVA, 30 kVA	12.5 kVA, 30 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500342833	phan-tich	60 kVA	1x60 kVA	60 kVA	60 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500351271	phan-tich	800 kVA	800 kVA	800 kVA	800 kVA standby	cùng tập cỡ (một cỡ); cap lượt một cỡ: prepCapOf (tên, Phân tích, hsmt.capacity) 800 kVA standby ↔ capacity(tên, kvas) 800 kVA
 IB2500360458	phan-tich	2000 kVA	1x2000 kVA	2000 kVA	2000 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500363177	phan-tich	12 kVA	11x12 kVA	12 kVA	12 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2500363751	ten	3 kVA, 11 kW, 15 kW, 500 kVA, 1250 kVA		3 kVA, 11 kW, 15 kW, 500 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2500380933	phan-tich	573 kVA	573 kVA	630 kVA	630 kVA standby	cùng tập cỡ (một cỡ); cap lượt một cỡ: prepCapOf (tên, Phân tích, hsmt.capacity) 630 kVA standby ↔ capacity(tên, kvas) 630 kVA
 IB2500385135	phan-tich	10.5 kVA, 20 kVA	3x10.5 kVA, 1x20 kVA	10.5 kVA, 20 kVA	10.5 kVA, 20 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500386455	phan-tich	50 kVA	4x50 kVA	50 kVA	50 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500390999	phan-tich	12 kVA	10x12 kVA	12.5 kVA	12.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2500393358	ten	4 kW, 300 kVA, 500 kVA		4 kW, 300 kVA, 500 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2500394492	phan-tich	750 kVA, 1600 kVA	2x750 kVA, 1600 kVA	750 kVA, 1600 kVA	750 kVA, 1600 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500395874	phan-tich	300 kVA	1x300 kVA	300 kVA	300 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2500403212	phan-tich	12 kVA	28x12 kVA	12 kVA	12 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
@@ -361,7 +309,6 @@ IB2500626302	phan-tich	500 kVA	1x500 kVA	550 kVA	550 kVA	cùng số, chỉ khác
 IB2600027562	phan-tich	1600 kW	2x1600 kW	1600 kW	1600 kW	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2600027651	phan-tich	20 kVA, 60 kVA	2x20 kVA, 2x60 kVA	20 kVA, 60 kVA	20 kVA, 60 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2600041157	phan-tich	500 kVA	1x500 kVA	500 kVA	500 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2600083151	ten	2000 kVA, 2250 kVA		2000 kVA, 2250 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2600098464	phan-tich	350 kVA, 440 kVA	320 kVA, 400 kVA	350 kVA, 440 kVA	320 kVA, 400 kVA	khác số: bidhist 350 kVA, 440 kVA ↔ Phân tích 320 kVA, 400 kVA (số nhỏ hơn ~3–40 % một cỡ khác (liên tục / định mức của cùng máy); số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy))
 IB2600113066	ten			∅	8 kVA	cùng tập cỡ (không cỡ); cap lượt một cỡ: prepCapOf (tên, Phân tích, hsmt.capacity) 8 kVA ↔ capacity(tên, kvas) ∅
 IB2600116950	phan-tich	1700 kVA	1700 kVA	1800 kVA	1800 kVA standby	cùng tập cỡ (một cỡ); cap lượt một cỡ: prepCapOf (tên, Phân tích, hsmt.capacity) 1800 kVA standby ↔ capacity(tên, kvas) 1800 kVA
@@ -374,23 +321,17 @@ IB2600245437	phan-tich	30 kVA, 60 kVA	4x30 kVA, 4x60 kVA	30 kVA, 60 kVA	30 kVA, 
 IB2600252436	phan-tich	500 kVA	400 kW	500 kVA	500 kVA	khác số: bidhist 500 kVA ↔ Phân tích 400 kW (cùng máy, khác đơn vị kW ↔ kVA)
 IB2600253287	phan-tich	150 kVA	2x150 kVA	150 kVA	150 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2600260970	phan-tich	12.5 kVA	21x12.5 kVA	12.5 kVA	12.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2600300483	ten	6 kW, 30 kW, 60 kW, 120 kVA, 350 kW, 700 kW, 1050 kW, 1400 kW, 2000 kVA		6 kW, 30 kW, 60 kW, 120 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2600307179	phan-tich	8.5 kVA, 10 kVA	80x8.5 kVA	8.5 kVA, 10 kVA	8.5 kVA	bidhist kvas có thêm cỡ 10 kVA (số lớn hơn ~3–60 % một cỡ khác (dự phòng / tối đa / cấp khác của cùng máy)) mà Phân tích không ghi
 IB2600309163	phan-tich	12.5 kVA	70x12.5 kVA	12.5 kVA	12.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2600313010	phan-tich	175 kVA	2x160 kVA	175 kVA	175 kVA	khác số: bidhist 175 kVA ↔ Phân tích 160 kVA (số nhỏ hơn ~3–40 % một cỡ khác (liên tục / định mức của cùng máy))
 IB2600341462	phan-tich	30 kVA, 50 kVA, 100 kVA	4x30 kVA, 3x50 kVA, 2x100 kVA	30 kVA, 50 kVA, 100 kVA	30 kVA, 50 kVA, 100 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2600343070	ten	250 kVA		270 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2600350338	phan-tich	20 kVA	1x20 kVA	20 kVA	20 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2600392438	phan-tich	80 kVA	1x80 kVA	80 kVA	80 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2600395994	phan-tich	750 kVA	750 kVA	800 kVA	800 kVA standby	cùng tập cỡ (một cỡ); cap lượt một cỡ: prepCapOf (tên, Phân tích, hsmt.capacity) 800 kVA standby ↔ capacity(tên, kvas) 800 kVA
 IB2600419125	phan-tich	10 kVA	3x10 kVA	10 kVA	10 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2600434462	phan-tich	12 kVA	5x12 kVA	12 kVA	12 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
-IB2600437361	ten	1.2 kW, 8.5 kVA, 11 kW		1.2 kW, 8.5 kVA, 11 kW	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
-IB2600443105	ten	120 kVA, 2000 kVA		120 kVA, 2000 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
 IB2600450900	phan-tich	12.5 kVA	24x12.5 kVA	12.5 kVA	12.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2600465194	phan-tich	4000 kVA	4x4000 kVA	4000 kVA	4000 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2600507094	phan-tich	12.5 kVA	35x12.5 kVA	12.5 kVA	12.5 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2600511162	phan-tich	1500 kVA	1x1500 kVA	1500 kVA	1500 kVA	cùng số, chỉ khác số lượng máy (Phân tích ghi 'N x')
 IB2600513216	phan-tich	2500 kVA	2500 kVA	2750 kVA	2750 kVA standby	cùng tập cỡ (một cỡ); cap lượt một cỡ: prepCapOf (tên, Phân tích, hsmt.capacity) 2750 kVA standby ↔ capacity(tên, kvas) 2750 kVA
-IB2600584005	ten	350 kVA		350 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
-IB2600604619	ten	37.5 kVA		37.5 kVA	∅	không có doc Phân tích: bot lấy cỡ theo tên gói (tên không ghi công suất → không cỡ)
