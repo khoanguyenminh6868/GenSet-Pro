@@ -731,7 +731,15 @@ export function modelNamed(text, model) {
   return new RegExp(`(?<![A-Za-z0-9][-_./]?)${[...k].map(reEsc).join("[\\s\\-_./·–—]*")}(?![-_./·–—]?[A-Za-z0-9])`, "i").test(String(text).normalize("NFKC"));
 }
 // A tolerance ("12 ± 0,5 kVA", "+/- 5 %") is not the capacity: 3 of 4 small-genset tenders read 0.5 kVA and got no candidate.
-const noTolerance = (t) => String(t || "").replace(/(?:±|\+\s*\/\s*-)\s*\d+(?:[.,]\d+)?/g, "");
+// "8,5 + 0,5KVA" (co-may-bot, 17/12/2026; IB2400121273, scan of "8,5 ± 0,5 kVA"): a bare figure, "+", a figure below a fifth of it with
+// the unit is the first figure in that unit (not 0,5 kVA, the size the bot read). A first figure with its own unit ("100 kVA + 10 kVA")
+// is two figures as before.
+const PLUS_TOL = /(?<![\d.,])(\d+(?:[.,]\d+)?)\s*\+\s*(\d+(?:[.,]\d+)?)(\s*(?:kva|kw)\b)/gi;
+const plusTol = (t) => t.replace(PLUS_TOL, (all, a, b, u) => (numOf(b) < numOf(a) * 0.2 ? `${a}${u}` : all));
+// "≥ 1200/1500 (kW/kVA)", "125/100 (KVA/KW)" (the units in brackets, IB2300248981 / IB2300324220; co-may-bot 17/12/2026) are
+// "1200 kW / 1500 kVA": each figure with its unit, for the size (sizesOf) and the power of the run (capacity) alike.
+const unitPairs = (t) => t.replace(/(\d[\d.,]*)\s*\/\s*(\d[\d.,]*)\s*\(\s*(kVA|kW)\s*\/\s*(kVA|kW)\s*\)/gi, "$1 $3 / $2 $4");
+const noTolerance = (t) => unitPairs(plusTol(String(t || "").replace(/(?:±|\+\s*\/\s*-)\s*\d+(?:[.,]\d+)?/g, "")));
 // "≥ 12 ± 0,5 kVA" asks at least 11.5 kVA: the lowest value the tolerance allows. A tolerance of a fifth or more of the
 // value ("8,5 ±5KVA", a percent written without %) is left out.
 // The tolerance may stand after the unit ("≥ 8.5 KVA ± 0.5") and be a percent ("≥ 100 kVA ± 5%"): Khoa 21/11/2026, a tolerance the HSMT writes
@@ -793,10 +801,16 @@ const SIZE_PRIME = /li[êe]n t[ụu]c|prime|\bPRP\b|continuous|c[ơo] b[ảa]n|�
 const SIZE_QTY_X = /(?:^|[^\d.,])(\d{1,3})\s*(?:x|×|\*)\s*$/i, SIZE_QTY_N = /(?:^|[^\d.,])(\d{1,3})\s*(?:máy|tổ máy|bộ|chiếc|cái|tổ)\b(?![\s\S]*\d\s*(?:máy|tổ máy|bộ|chiếc|cái|tổ)\b)/i;
 // An engine's shaft power ("động cơ diesel 91 kW", "24hp, công suất >=15.2kw") and what the analysis says another text
 // wrote ("tên gói ghi 2000 kVA", "mục giới thiệu ghi 12KVA") are not a size.
-const SIZE_ENGINE = /đ[ộo]ng c[ơo]|engine|\bhp\b|tr[ụu]c khu[ỷy]u/i, SIZE_ELSEWHERE = /tên gói|tiêu đề|giới thiệu/i;
+// A quoted reading ("hàng 1.2 ghi "85KVA +0,5KVA"", IB2400121273: the scan's other line) is what the analysis says a place wrote too
+// (co-may-bot, 17/12/2026).
+const SIZE_ENGINE = /đ[ộo]ng c[ơo]|engine|\bhp\b|tr[ụu]c khu[ỷy]u/i, SIZE_ELSEWHERE = /tên gói|tiêu đề|giới thiệu|\bghi\s*["“]/i;
+// The engine words before a kW figure in the same part of the text, not only its clause ("động cơ diesel 24hp, công suất >=15.2kw",
+// IB2300232318: the engine's power after a comma; co-may-bot 17/12/2026): the nearest of the engine words and the words naming the
+// set (CTX_ENGINE) since the last ";", "(" or line, as figureContext reads the HSMT text.
+const SIZE_SEG_END = /[;(\n]/;
 export const MAX_SIZES = 4;
 const sizePrep = (raw) => noTolerance(String(raw || "").normalize("NFC")).replace(/m[áa]y ph[áa]t(?: đi[ệe]n)?(?: di[eê]s[eê]l)? d[ựu] ph[òo]ng|ngu[ồo]n(?: đi[ệe]n)? d[ựu] ph[òo]ng/gi, "máy phát")
-  // "≥275/220 kVA/kW" and "10.0/11 kW (liên tục/tối đa)": the first figure with its own unit.
+  // "≥275/220 kVA/kW" and "10.0/11 kW (liên tục/tối đa)": the first figure with its own unit ("(kW/kVA)" in brackets: noTolerance).
   .replace(/(\d[\d.,]*)\s*\/\s*(\d[\d.,]*)\s*(kVA|kW)\s*\/\s*(kVA|kW)\b/gi, "$1 $3 / $2 $4").replace(/(\d[\d.,]*)\s*\/\s*(\d[\d.,]*)\s*(kVA|kW)\b(?!\s*\/)/gi, "$1 $3 / $2 $3");
 // What the HSMT text says each figure of a bare list is (sizes-co-ao, 24/11/2026). bidhist `config.kvas` ("1000 kVA, 1132 kVA,
 // 906 kW, 1029 kVA, 823 kW") lost the words around each figure, so a standby / maximum figure ("Công suất dự phòng: 1132 kVA/906KW",
@@ -834,19 +848,30 @@ function figureContext(text) {
   }
   return out;
 }
+// The clauses of `t` split at SIZE_SPLIT, each with the separator before it (as t.split(SIZE_SPLIT), with the separators kept).
+function sizeClausesOf(t) {
+  const out = [];
+  let last = 0, sep = "";
+  for (const s of t.matchAll(new RegExp(SIZE_SPLIT.source, "gi"))) { out.push([t.slice(last, s.index), sep]); sep = s[0]; last = s.index + s[0].length; }
+  out.push([t.slice(last), sep]);
+  return out;
+}
 export function sizesOf(texts, name = "", context = "") {
   const ctx = context ? figureContext(context) : null;
   for (const raw of texts) {
     const t = sizePrep(raw);
     const figs = [];
-    let other = false, rank = 0, closed = true;
-    for (const clause of t.split(SIZE_SPLIT)) {
+    let other = false, rank = 0, closed = true, seg = "";
+    for (const [clause, sep] of sizeClausesOf(t)) {
+      if (SIZE_SEG_END.test(sep)) seg = "";
       // A clause of figures only ("Dự phòng: 550 kVA; 450 kVA") goes with the one before it, unless that one closed a
       // bracket or this one starts a new item ("…dự phòng ≥ 693KVA) + 1 x 800 kVA", "; 41 x 100 kVA").
       const m = clause.match(SIZE_FIG), words = /[a-zà-ỹ]{2}/i.test(clause.replace(new RegExp(SIZE_FIG.source, "gi"), ""));
       if (words || closed || /^\W*\d{1,3}\s*[x×]/i.test(clause)) { other = SIZE_OTHER.test(clause); rank = SIZE_PRIME.test(clause) ? 0 : SIZE_STANDBY.test(clause) ? 1 : SIZE_MAX.test(clause) ? 2 : 0; }
       closed = /\)\s*$/.test(clause);
-      if (!m || other || (m[2].toLowerCase() === "kw" && SIZE_ENGINE.test(clause)) || SIZE_ELSEWHERE.test(clause)) continue;
+      const segBefore = seg;
+      seg += `${sep}${clause}`;
+      if (!m || other || (m[2].toLowerCase() === "kw" && (SIZE_ENGINE.test(clause) || lastMatch(CTX_ENGINE, segBefore + clause.slice(0, m.index))?.[1])) || SIZE_ELSEWHERE.test(clause)) continue;
       const u = m[2].toLowerCase(), v = numOf(m[1]), kva = u === "kw" ? v / 0.8 : u === "mva" ? v * 1000 : u === "mw" ? v * 1250 : v;
       if (!(kva >= 1)) continue;
       let figRank = rank;
@@ -895,7 +920,13 @@ export const sizeText = (s) => `${s.qty ? `${s.qty} x ` : ""}${s.label}`;
 const sameSize = (a, b) => a?.cap && b?.cap && a.cap.unit === b.cap.unit && Math.abs(a.cap.value - b.cap.value) < 1e-6 && (a.part || "") === (b.part || "");
 // The power of a run of a tender of one size (prep): the name, the analysis' generatorCapacity, the HSMT doc's capacity, the
 // analysis' power lines. `a` = analysis.result, `hsmt` = the hsmt doc. do-gop.mjs (`--size bot`) calls it too.
-export const prepCapOf = (bidName, a, hsmt) => capacity([bidName, a?.keyInfo?.generatorCapacity, hsmt?.capacity, ...(a?.technicalSpecs || []).filter((s) => /công suất|capacity|power/i.test(s.item || "")).map((s) => s.requirement)]);
+// The name goes when the analysis gives one size and the name's figure is not that size (more than 12 % apart, sizesOf's "one size"):
+// IB2400215103 "máy phát điện 15kVA" ↔ "5 kVA (tên gói thầu ghi 15kVA ở phần tiêu đề, Chương V ghi 5kVA)" (co-may-bot, 17/12/2026).
+export const nameCapOff = (bidName, a) => {
+  const one = sizesOf([a?.keyInfo?.generatorCapacity]), nk = (String(bidName || "").match(/\d[\d.,]*\s*(?:kva|kw)\b/gi) || []).length === 1 ? BP.kvaOf(bidName) : null;
+  return one.length === 1 && !!nk && Math.max(one[0].kva, nk) > Math.min(one[0].kva, nk) * 1.12;
+};
+export const prepCapOf = (bidName, a, hsmt) => capacity([nameCapOff(bidName, a) ? "" : bidName, a?.keyInfo?.generatorCapacity, hsmt?.capacity, ...(a?.technicalSpecs || []).filter((s) => /công suất|capacity|power/i.test(s.item || "")).map((s) => s.requirement)]);
 // The sizes of a tender: from its analysis, else its name.
 // read: doc (tests pass a fake).
 export async function sizesFor(key, bidName, read = doc) {
