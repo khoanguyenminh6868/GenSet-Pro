@@ -168,6 +168,80 @@
   // nguồn không phải tàu; dòng gộp cả hai (cùng NCC + model ở trang tàu lẫn trang trên bờ) có cả hai nhãn, lọc loại nào cũng hiện.
   const USE_VI = { generator: "Máy phát điện", marine: "Tàu" };
   const useTags = (r) => { const m = r.marineRows || 0; return m === 0 ? ["generator"] : m >= r.rows ? ["marine"] : ["generator", "marine"]; };
+  // Ô "Loại" của tab Tổ máy (loc-dien-ap-nhien-lieu, Khoa 17/12/2026: "tách máy phát điện ra thành 2 loại chạy xăng và dầu"): máy phát
+  // điện tách theo nhiên liệu catalog.js ghi cho dòng nguồn (`u.fuel`, CHỈ khi trang tự ghi: diesel / gas / gasoline / dual = xăng + khí).
+  // Dòng không ghi nhiên liệu (đa số, trang không có chữ xăng / khí nào) xếp vào "chạy dầu": ô chọn nói rõ điều này. "Chạy khí" là loại
+  // thứ ba vì trang có ghi (không xếp vào dầu, cũng không phải xăng); dual vào cả xăng lẫn khí. Dòng tàu giữ loại "Tàu" (useTags).
+  // useTags giữ nguyên (tab Động cơ dùng chung).
+  const TYPE_VI = { diesel: "Máy phát điện chạy dầu", gasoline: "Máy phát điện chạy xăng", gas: "Máy phát điện chạy khí", marine: "Tàu" };
+  const typeMemo = new WeakMap();
+  function typeTags(r) {
+    let t = typeMemo.get(r);
+    if (t) return t;
+    const use = useTags(r), fuels = new Set();
+    for (const u of r.uses || []) if (u.use !== "marine" && u.fuel) for (const f of u.fuel === "dual" ? ["gasoline", "gas"] : [u.fuel]) fuels.add(f);
+    t = [];
+    if (use.includes("generator")) t.push(...(fuels.size ? Object.keys(TYPE_VI).filter((k) => fuels.has(k)) : ["diesel"]));
+    if (use.includes("marine")) t.push("marine");
+    typeMemo.set(r, t);
+    return t;
+  }
+  // Điện áp (loc-dien-ap-nhien-lieu): đọc ô `voltage` của dòng nguồn (catalog.js) theo ĐÚNG cách của spec-norm.js `voltage()` (bản chuẩn
+  // của chi tiết; spec-norm.js không nạp sẵn trên trang nên đọc lại ở đây, suppliers/loc-dien-ap.test.mjs so hai bộ đọc trên mọi ô thật):
+  // bỏ số pha, phần trong ngoặc, số Hz; "a/b" là các số của một hệ; "a-b" / "a~b" là dải (khớp mọi mức trong dải); "400-230V" (giảm,
+  // cách nhau √3) không đọc; kV nhân 1000. Chỉ giữ số 100–1.000 V hoặc 3–35 kV ("1500RPM", "2208 / 120V" gõ nhầm không thành mức).
+  const VOLT_OK = (v) => (v >= 100 && v <= 1000) || (v >= 3000 && v <= 35000);
+  function voltOf(label, value) {
+    const L = String(label ?? "").normalize("NFKC"), V = String(value ?? "").normalize("NFKC").replace(/\s+/g, " ").trim();
+    const out = { nums: [], ranges: [] };
+    if (/hz|频率|\bfre\b/i.test(L) && !/\//.test(V)) return out;
+    const kv = /\d\s*kv\b/i.test(V), mixed = kv && /\d\s*v\b/i.test(V.replace(/\d\s*kv\b/gi, ""));
+    const k = kv && !mixed ? 1000 : 1;
+    const vt = V.replace(/(?<![\d.])[13]\s*-?\s*(?:phases?|ph)\b/gi, " ").replace(/\(.*?\)/g, " ").replace(/\d+(\.\d+)?\s*hz/gi, " ").replace(/(\d)\s*(k?v|vac|volts?)\b/gi, "$1").replace(/\s*\/\s*/g, "/").replace(/\/\s*$/, "").replace(/^\s*\//, "");
+    const groups = vt.split(/[,;，、]|\bor\b|\band\b/i).map((g) => g.trim()).filter((g) => /\d/.test(g));
+    const nums = [];
+    let range = null;
+    for (const g of groups) {
+      const rg = g.match(/^(\d+)\s*v?\s*(?:-|~|～|to)\s*(\d+)\s*v?\b/i);
+      if (rg && Number(rg[1]) > Number(rg[2]) && Math.abs(Number(rg[1]) / Number(rg[2]) / Math.sqrt(3) - 1) <= 0.02) return out;
+      if (rg) { range = [Number(rg[1]) * k, Number(rg[2]) * k]; continue; }
+      for (const m of g.matchAll(/\d+(?:[.,·]\d+)*/g)) {
+        const t = m[0];
+        if (/^\d{1,3}(,\d{3})+$/.test(t) || /[,·].*\./.test(t)) return { nums: [], ranges: [] };
+        nums.push(Number(t.replace(/[,·]/g, ".")) * k);
+      }
+    }
+    out.nums = [...new Set(nums.map((v) => Math.round(v)).filter(VOLT_OK))];
+    if (range && range.every(VOLT_OK)) out.ranges.push(range);
+    return out;
+  }
+  const voltMemo = new WeakMap();
+  function voltsOf(r) {
+    let v = voltMemo.get(r);
+    if (v) return v;
+    const nums = new Set(), ranges = [];
+    for (const u of r.uses || []) for (const x of u.specs || []) if (x.key === "voltage") { const o = voltOf(x.label, x.value); o.nums.forEach((n) => nums.add(n)); ranges.push(...o.ranges); }
+    v = { nums: [...nums].sort((a, b) => a - b), ranges };
+    voltMemo.set(r, v);
+    return v;
+  }
+  const NO_VOLT = "—";
+  const voltHas = (v, x) => v.nums.includes(x) || v.ranges.some(([a, b]) => x >= Math.min(a, b) && x <= Math.max(a, b));
+  const voltText = (x) => (x >= 1000 ? `${num(x / 1000)} kV` : `${num(x)} V`);
+  const voltMatch = (r, f) => { const v = voltsOf(r); return f === NO_VOLT ? !v.nums.length && !v.ranges.length : voltHas(v, Number(f)); };
+  // Lựa chọn của ô Điện áp: mọi mức nguồn ghi (số đơn, số của hệ "a/b", hai đầu dải), tăng dần; số = số MODEL khớp (dải đếm cho mọi mức
+  // trong dải); cuối cùng "—" (không ghi điện áp đọc được).
+  function voltFacets(rows) {
+    const levels = new Set();
+    for (const r of rows) { const v = voltsOf(r); v.nums.forEach((x) => levels.add(x)); v.ranges.forEach(([a, b]) => { levels.add(a); levels.add(b); }); }
+    const ls = [...levels].sort((a, b) => a - b), cnt = new Map(), seen = new Set();
+    for (const r of rows) {
+      const mid = r.mid || r.id, v = voltsOf(r);
+      const tags = v.nums.length || v.ranges.length ? ls.filter((x) => voltHas(v, x)) : [NO_VOLT];
+      for (const t of tags) if (!seen.has(`${mid}\u0000${t}`)) { seen.add(`${mid}\u0000${t}`); cnt.set(t, (cnt.get(t) || 0) + 1); }
+    }
+    return [...ls.map((x) => [String(x), cnt.get(x) || 0]), [NO_VOLT, cnt.get(NO_VOLT) || 0]];
+  }
   function indexOf(cat, keyOf) {
     const sets = new Map(), seen = new Map(), items = [];
     for (const [list, from] of [[cat.engines, false], [cat.alternators, false], [cat.gensets, true]]) for (const e of list || []) for (const u of e.uses) {
@@ -238,7 +312,10 @@
     const last = (k) => (k === NO_PART ? 2 : k === NO_MAKE ? 1 : 0);
     const by = (m) => [...m].sort((a, b) => last(a[0]) - last(b[0]) || b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
     // uses: luôn đủ hai loại, thứ tự cố định (máy phát điện, tàu), 0 khi không có.
-    return { suppliers: by(sup), makes: by(make), alts: by(alt), ctls: by(ctl), uses: Object.keys(USE_VI).map((k) => [k, use.get(k) || 0]) };
+    // types (ô Loại tab Tổ máy, loc-dien-ap-nhien-lieu): đủ bốn loại, thứ tự cố định; volts: voltFacets.
+    const type = new Map(), seenType = new Set();
+    for (const r of rows) tally(type, seenType, r.mid || r.id, typeTags(r));
+    return { suppliers: by(sup), makes: by(make), alts: by(alt), ctls: by(ctl), uses: Object.keys(USE_VI).map((k) => [k, use.get(k) || 0]), types: Object.keys(TYPE_VI).map((k) => [k, type.get(k) || 0]), volts: voltFacets(rows) };
   }
   // Hai con số của một danh sách: model (NCC + model) và dòng cấu hình (NCC + model + động cơ).
   const countsOf = (rows) => ({ models: new Set(rows.map((r) => r.mid || r.id)).size, configs: rows.length });
@@ -254,7 +331,9 @@
     if (f.alt && !altTags(r).includes(f.alt)) return false;
     if (f.ctl && !ctlTags(r).includes(f.ctl)) return false;
     if (f.freq && !r.freq.includes(Number(f.freq))) return false;
-    if (f.use && !useTags(r).includes(f.use)) return false;
+    // f.use: loại của ô Loại tab Tổ máy (typeTags: diesel / gasoline / gas / marine); "generator" (cũ) vẫn theo useTags.
+    if (f.use && !(f.use === "generator" ? useTags(r) : typeTags(r)).includes(f.use)) return false;
+    if (f.volt && !voltMatch(r, f.volt)) return false;
     const v = Number(String(f.power ?? "").replace(",", "."));
     const u = f.unit === "kW" ? "kw" : "kva";
     if (v > 0 && !r.power.some((p) => (!f.rating || p.rating === f.rating) && p[u] != null && p[u] >= v && p[u] <= v * 1.35)) return false;
@@ -305,10 +384,10 @@
     const list = (f, sort, supName = (x) => x) => {
       const base = sortedOf(sort, supName);
       const q = String(f.q || "").trim().toLowerCase();
-      const rest = { ...f, q: "" }, restKey = JSON.stringify([rest.sup, rest.make, rest.alt, rest.ctl, rest.freq, rest.use, rest.power, rest.unit, rest.rating]);
+      const rest = { ...f, q: "" }, restKey = JSON.stringify([rest.sup, rest.make, rest.alt, rest.ctl, rest.freq, rest.use, rest.volt, rest.power, rest.unit, rest.rating]);
       const from = last && last.base === base && last.restKey === restKey && q.includes(last.q) ? last.out : base;
       // Không bộ lọc nào khác (matches(r, rest) luôn đúng): không gọi.
-      const none = !rest.sup && !rest.make && !rest.alt && !rest.ctl && !rest.freq && !rest.use && !(Number(String(rest.power ?? "").replace(",", ".")) > 0);
+      const none = !rest.sup && !rest.make && !rest.alt && !rest.ctl && !rest.freq && !rest.use && !rest.volt && !(Number(String(rest.power ?? "").replace(",", ".")) > 0);
       const out = from.filter((r) => (!q || hit(r, q)) && (none || matches(r, rest)));
       last = { base, restKey, q, out };
       return out;
@@ -719,4 +798,5 @@
   Object.assign(api, { MK_NONE, MK_NOSPLIT, ENGINE_CAT_KEY, partSplit, partEngineHtml, partSheetVals }); // man-dong-co-3: dòng riêng như trên
   Object.assign(api, { mkPowerMerge }); // gop-nhan-dong-co: dòng riêng như trên
   Object.assign(api, { condLines }); // tach-dieu-kien: dòng riêng như trên
+  Object.assign(api, { TYPE_VI, typeTags, voltOf, voltsOf, voltText, voltFacets, NO_VOLT }); // loc-dien-ap-nhien-lieu: dòng riêng như trên
 })(typeof window !== "undefined" ? window : globalThis);

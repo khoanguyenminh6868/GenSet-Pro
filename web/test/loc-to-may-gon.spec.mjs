@@ -35,35 +35,73 @@ const rowsOf = (page) => page.evaluate(() => {
 const countOf = async (page) => Number((await page.locator("#catCount").textContent()).replace(/[^\d]/g, ""));
 
 // Mọi test của tệp mang "@tm-that" (dữ liệu thật, nặng): job `to-may-loc` của test-web.yml chạy riêng, job `web` bỏ qua.
-test("ô Loại: Máy phát điện / Tàu theo phân loại tàu, số đếm khớp danh sách, Xoá lọc trả về tất cả @tm-that", async ({ page }) => {
+test("ô Loại: máy phát chạy dầu / xăng / khí và Tàu, số đếm khớp danh sách, Xoá lọc trả về tất cả @tm-that", async ({ page }) => {
   test.setTimeout(300000);
   await openReal(page, 1440);
   const opts = await page.locator("#gsUse option").evaluateAll((os) => os.map((o) => [o.value, o.textContent]));
-  expect(opts.map((o) => o[0])).toEqual(["", "generator", "marine"]);
+  expect(opts.map((o) => o[0])).toEqual(["", "diesel", "gasoline", "gas", "marine"]);
   expect(opts[0][1]).toBe("Loại");
-  expect(opts[1][1]).toMatch(/^Máy phát điện \(\d+\)$/);
-  expect(opts[2][1]).toMatch(/^Tàu \(\d+\)$/);
+  expect(opts[1][1]).toMatch(/^Máy phát điện chạy dầu \(\d+\)$/);
+  expect(opts[2][1]).toMatch(/^Máy phát điện chạy xăng \(\d+\)$/);
+  expect(opts[3][1]).toMatch(/^Máy phát điện chạy khí \(\d+\)$/);
+  expect(opts[4][1]).toMatch(/^Tàu \(\d+\)$/);
   const nOf = (t) => Number(t.match(/\((\d+)\)/)[1]);
   const all = await countOf(page);
   await page.selectOption("#gsUse", "marine");
   await expect(page.locator("#gsUse")).toHaveClass(/\bon\b/);
   await expect(page.locator("#gsClear")).toBeVisible();
-  await expect.poll(() => countOf(page)).toBe(nOf(opts[2][1]));
+  await expect.poll(() => countOf(page)).toBe(nOf(opts[4][1]));
+  // Lựa chọn đang chọn hiện chữ ngắn không số (khối lọc giữ 2 dòng khi đang lọc), danh sách thả xuống vẫn kèm số.
+  expect(await page.locator("#gsUse option:checked").textContent()).toBe("Tàu");
+  expect(await page.locator('#gsUse option[value="diesel"]').textContent()).toMatch(/^Máy phát điện chạy dầu \(\d+\)$/);
   // Tổ máy tàu (walter n116 lấy lại, weichai-hm n301 lấy lại) hiện; tổ máy trên bờ (koop KDF6700WE) không.
   const ids = () => page.locator("#catList tr[data-catitem]").evaluateAll((rs) => rs.map((r) => r.dataset.catitem));
   const find = async (q) => { await page.fill("#gsQ", q); await page.waitForTimeout(400); return ids(); };
   expect(await find("CCFJ50JW")).toContain("walter-yangzhou|CCFJ50JW@4BTA39GM65");
   expect(await find("CQFJ30J")).toContain("weichai-heavy-machinery|CQFJ30JW#");
   expect(await find("KDF6700WE")).toEqual([]);
-  await page.selectOption("#gsUse", "generator");
+  await page.selectOption("#gsUse", "diesel");
   expect(await find("KDF6700WE")).toContain("koop-changzhou|KDF6700WE");
   expect(await find("CCFJ50JW")).toEqual([]);
+  expect(await find("1E45F")).toEqual([]);
+  await page.selectOption("#gsUse", "gasoline");
+  expect(await find("1E45F")).toContain("bison-zhejiang|1E45F");
+  expect(await find("KDF6700WE")).toEqual([]);
+  await page.selectOption("#gsUse", "gas");
+  expect(await find("ACNGLS100")).toContain("acepow-fuan|ACNGLS100");
   await page.fill("#gsQ", "");
+  await expect.poll(() => countOf(page)).toBe(nOf(opts[3][1]));
+  await page.selectOption("#gsUse", "diesel");
   await expect.poll(() => countOf(page)).toBe(nOf(opts[1][1]));
-  // Hai loại cộng lại ≥ tất cả (model có cả dòng tàu lẫn dòng trên bờ đếm ở cả hai).
-  expect(nOf(opts[1][1]) + nOf(opts[2][1])).toBeGreaterThanOrEqual(all);
+  // Các loại cộng lại ≥ tất cả (model có nhiều loại dòng đếm ở mỗi loại).
+  expect(opts.slice(1).reduce((a, o) => a + nOf(o[1]), 0)).toBeGreaterThanOrEqual(all);
   await page.click("#gsClear");
   await expect(page.locator("#gsUse")).toHaveValue("");
+  await expect.poll(() => countOf(page)).toBe(all);
+});
+
+test("ô Điện áp: mức tăng dần rồi Không ghi điện áp, số đếm khớp danh sách, dải khớp mọi mức @tm-that", async ({ page }) => {
+  test.setTimeout(300000);
+  await openReal(page, 1440);
+  const opts = await page.locator("#gsVolt option").evaluateAll((os) => os.map((o) => [o.value, o.textContent]));
+  expect(opts[0]).toEqual(["", "Điện áp"]);
+  expect(opts.at(-1)[1]).toMatch(/^Không ghi điện áp \(\d+\)$/);
+  const lv = opts.slice(1, -1).map((o) => Number(o[0]));
+  expect(lv).toEqual(lv.slice().sort((a, b) => a - b));
+  for (const v of [220, 230, 380, 400, 415]) expect(lv).toContain(v);
+  expect(opts.find((o) => o[0] === "400")[1]).toMatch(/^400 V \(\d+\)$/);
+  const nOf = (t) => Number(t.match(/\((\d+)\)/)[1]);
+  const all = await countOf(page);
+  for (const v of ["400", "220"]) {
+    await page.selectOption("#gsVolt", v);
+    await expect(page.locator("#gsVolt")).toHaveClass(/\bon\b/);
+    await expect.poll(() => countOf(page)).toBe(nOf(opts.find((o) => o[0] === v)[1]));
+    expect(await page.locator("#gsVolt option:checked").textContent()).toBe(`${v} V`);
+  }
+  await page.selectOption("#gsVolt", opts.at(-1)[0]);
+  await expect.poll(() => countOf(page)).toBe(nOf(opts.at(-1)[1]));
+  await page.click("#gsClear");
+  await expect(page.locator("#gsVolt")).toHaveValue("");
   await expect.poll(() => countOf(page)).toBe(all);
 });
 
@@ -74,8 +112,8 @@ for (const w of [1280, 1440, 1920]) for (const theme of ["dark", "light"]) {
     expect(await rowsOf(page)).toBeLessThanOrEqual(2);
     expect(await clipReport(page, "#catFilt")).toEqual([]);
     if (SHOTS) await page.locator("#mdl").screenshot({ path: path.join(SHOTS, `to-may-loc-${w}-${theme}.png`) });
-    // Đang lọc (Loại = Tàu, 50 Hz, công suất 500 kVA): vẫn 2 dòng, không mất chữ.
-    await page.selectOption("#gsUse", "marine"); await page.selectOption("#gsFreq", "50"); await page.fill("#gsPower", "500");
+    // Đang lọc (Loại = Tàu, 50 Hz, 400 V, công suất 500 kVA): vẫn 2 dòng, không mất chữ.
+    await page.selectOption("#gsUse", "marine"); await page.selectOption("#gsFreq", "50"); await page.selectOption("#gsVolt", "400"); await page.fill("#gsPower", "500");
     await expect(page.locator("#gsClear")).toBeVisible();
     expect(await rowsOf(page)).toBeLessThanOrEqual(2);
     expect(await clipReport(page, "#catFilt")).toEqual([]);
