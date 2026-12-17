@@ -492,6 +492,9 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
    rơi xuống kéo khối thành 4 dòng; dòng 2 dư ~40 px; dòng 3 dư ~176 px. Điện thoại giữ sau "Nơi sản xuất" (LK_ORDER); "Tổ máy cần" cả dòng
    (ở 360 px chung dòng với ô Loại thì chữ "vd. 500" bị cắt). */
 @media (max-width:640px){.gsfilt.lkfilt>#catPowerBox{flex:1 1 100%}}
+/* Điện thoại (Khoa 17/12/2026, như tab Tổ máy): ô Loại xuống cuối, chung một dòng với "Sắp xếp" (::before cả dòng, cao 0, ngắt dòng trước
+   hai ô); fitSel đo "Sắp xếp" với phần dòng còn lại sau ô Loại (bớt cỡ chữ nếu cần) để hai ô luôn vừa một dòng. */
+@media (max-width:640px){.gsfilt.lkfilt::before{content:"";order:1;flex:1 0 100%;height:0}.gsfilt.lkfilt>:is(#catUse,#catSort){order:1}}
 /* Điện thoại: khung từ – đến (Tỉ số nén, Công suất động cơ) rộng hơn dòng → nhãn một dòng riêng, ô số + lựa chọn ở dòng dưới (xuống dòng tiếp nếu vẫn chưa vừa). */
 @media (max-width:640px){.gsfilt.lkfilt>.gspow{order:0}.gsfilt.lkfilt>#catQ{flex:1 1 100%}.gsfilt.lkfilt>select{flex:1 0 auto}.lkfilt .gspow input[type=number]{min-width:52px}
 .lkfilt .lkcompr{flex-wrap:wrap;height:auto;min-height:40px}.lkfilt .lkcompr>label{flex:1 0 100%!important;padding:6px 10px 0}.lkfilt .lkcompr>:is(input,select){height:34px}
@@ -3869,11 +3872,14 @@ function fitSel(sel) {
   probe.replaceChildren(new Option(text, ""));
   const need = (px) => { probe.style.fontSize = px + "px"; return Math.ceil(probe.getBoundingClientRect().width) + 1; };
   // Trong khung .gspow: khung rộng theo chính ô này nên so với cả hàng lọc, không với khung.
-  const avail = (inBox ? sel.closest(".lkfilt") : sel.parentElement)?.clientWidth || Infinity, base = parseFloat(c2.fontSize);
+  let avail = (inBox ? sel.closest(".lkfilt") : sel.parentElement)?.clientWidth || Infinity;
+  const base = parseFloat(c2.fontSize), phone = matchMedia("(max-width:640px)").matches, mate = phone && sel.id === "catSort" && document.getElementById("catUse");
+  if (mate) avail -= Math.ceil(parseFloat(mate.style.width) || mate.getBoundingClientRect().width) + 8; // điện thoại: "Sắp xếp" chung dòng với ô Loại (CSS order ở trên)
   let px = base, w = need(px);
   while (w > avail && px > 11) { px -= 1; w = need(px); }
   if (px !== base) sel.style.fontSize = px + "px";
   sel.style.setProperty("width", w + "px", "important");
+  if (phone && sel.id === "catUse" && document.getElementById("catSort")) fitSel(document.getElementById("catSort"));
 }
 // Ô tìm tab Động cơ trên máy tính (dong-co-loc-gon, Khoa 15/12/2026): nền = bề rộng chữ gợi ý (hay chữ đang gõ nếu dài hơn: không mất chữ)
 // theo phông thật + lề (đo bằng canvas, +4 px bù sai số), giãn thêm khi dòng còn chỗ; gọi lại mỗi lần gõ. Lề tính hai lần: Chromium trả clientWidth của ô nhập không gồm lề, bộ đo khong-cat-chu trừ lề lần
@@ -4856,8 +4862,15 @@ function catFiltMarks() {
 }
 // Loại của một động cơ (may-tau-phan-loai C6, Khoa 15/12/2026): cùng luật GenbidToMay.useTags của tab Tổ máy, theo dòng nguồn `use: "marine"`
 // (catalog.js useTags, chữ nguồn marine[] của hồ sơ NCC): mọi dòng tàu → ["marine"], không dòng tàu → ["generator"], lẫn → cả hai.
-const catUseTags = (e) => window.GenbidToMay.useTags({ marineRows: e.uses.filter((u) => u.use === "marine").length, rows: e.uses.length });
-const catUseFacets = (all) => (catUseFacets.memo?.all === all ? catUseFacets.memo.out : (catUseFacets.memo = { all, out: Object.keys(window.GenbidToMay.USE_VI).map((k) => [k, all.filter((e) => catUseTags(e).includes(k)).length]) }).out);
+// Loại (Khoa 17/12/2026 "Bộ lọc loại bên Động cơ cũng phải làm giống với bên Tổ máy"): chạy dầu / chạy xăng / chạy khí / tàu theo typeTags
+// của to-may.js — nhiên liệu từ dòng nguồn máy phát (u.fuel, chỉ khi trang nguồn ghi), "dual" tính cả xăng và khí, KHÔNG ghi thì tính chạy dầu.
+const catUseMemo = new WeakMap();
+const catUseTags = (e) => {
+  let t = catUseMemo.get(e);
+  if (!t) catUseMemo.set(e, (t = window.GenbidToMay.typeTags({ uses: e.uses, marineRows: e.uses.filter((u) => u.use === "marine").length, rows: e.uses.length })));
+  return t;
+};
+const catUseFacets = (all) => (catUseFacets.memo?.all === all ? catUseFacets.memo.out : (catUseFacets.memo = { all, out: Object.keys(window.GenbidToMay.TYPE_VI).map((k) => [k, all.filter((e) => catUseTags(e).includes(k)).length]) }).out);
 // Nhãn loại ở dòng danh sách / chi tiết: chỉ khi có dòng tàu (đa số là máy phát điện, không gắn nhãn cho mọi dòng).
 function catUseChip(e) {
   if (e.kind !== "engine") return "";
@@ -4933,8 +4946,8 @@ function renderCatalog() {
   const useN = catView.kind === "engine" ? catUseFacets(all) : null;
   // Lựa chọn ĐANG CHỌN hiện chữ ngắn không kèm số ("Máy phát điện", "Tàu"; catUseLabels), danh sách thả xuống giữ "(N)": "Máy phát điện (6763)"
   // rộng 195 px làm khối lọc máy tính thành 4 dòng (dòng 3 còn ~168 px; soát #1792); số model đang hiện ở dòng đếm.
-  const useOpt = (k, l) => h`<option value="${k}" data-full="${l}" data-short="${k ? window.GenbidToMay.USE_VI[k] : l}" ${k === String(f.use) ? "selected" : ""}>${l}</option>`;
-  const selUse = useN ? h`<select id="catUse" aria-label="Loại" title="Loại theo chữ nguồn: động cơ của máy phát điện (trên bờ) hay động cơ tàu; động cơ có dòng của cả hai loại hiện ở cả hai">${raw(useOpt("", "Loại") + useN.map(([k, n]) => useOpt(k, `${window.GenbidToMay.USE_VI[k]} (${n})`)).join(""))}</select>` : "";
+  const useOpt = (k, l) => h`<option value="${k}" data-full="${l}" data-short="${k ? GS_TYPE_SHORT[k] : l}" ${k === String(f.use) ? "selected" : ""}>${l}</option>`;
+  const selUse = useN ? h`<select id="catUse" aria-label="Loại" title="Loại theo chữ nguồn: động cơ máy phát điện chạy dầu / xăng / khí hay động cơ tàu (như tab Tổ máy); nguồn không ghi nhiên liệu thì tính chạy dầu; động cơ có dòng của nhiều loại hiện ở mỗi loại">${raw(useOpt("", "Loại") + useN.map(([k, n]) => useOpt(k, `${window.GenbidToMay.TYPE_VI[k]} (${n})`)).join(""))}</select>` : "";
   const selFreq = h`<select id="catFreq" aria-label="Tần số">${raw(opt("", "Tần số", f.freq) + opt("50", "50 Hz", f.freq) + opt("60", "60 Hz", f.freq))}</select>`;
   const selSpec = h`<select id="catSpec" aria-label="Thông số">${raw(specOptsHtml)}</select>`;
   const selUnit = h`<select id="catUnit" aria-label="Đơn vị công suất">${raw(["kVA", "kW"].map((u) => opt(u, u, f.unit)).join(""))}</select>`;
