@@ -63,7 +63,8 @@ test("ngoại lệ chỉ đúng NCC + n: cùng dòng ở bảng khác vẫn theo
   assert.deepEqual([...new Set(f2.filter((x) => x.f.line === L1).map((x) => x.model))], ["EASYGEN800"]);
   assert.equal(f2.filter((x) => x.f.line === "| easYgen-800: | 237").length, 0);
   assert.equal(joinOf("woodward", { ...t, n: 9999 }, t.rows.indexOf(OPV)), null);
-  assert.equal(CTL_VALUE_JOIN.length, 1);
+  // Mục thứ hai là của tờ chị em n1001 (easygen-1600-dc.test.mjs).
+  assert.deepEqual(CTL_VALUE_JOIN.map((x) => x.n), [1004, 1001]);
 });
 
 test("dc_supply của cả hai đủ câu như tờ in; raw của 600 không có ô của 800; kiểm chéo nhận", () => {

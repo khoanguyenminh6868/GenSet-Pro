@@ -31,7 +31,7 @@ import { norm } from "./verify.mjs";
 import { familyOf } from "./supplier-family.mjs";
 import { htmlToText } from "./crawl-specs.mjs";
 import { REQ_CODES, CODE_BY, OTHER as OTHER_CODE, codeOf, withCode, missingCodes, codesMd, kindOf, confirmKindOf, voltsIn, clausesOf } from "./reqcodes.mjs";
-import { ratingsOf, stamfordRatings, altSheetAttrs, lsSheetAttrs, lsStandards, stdCodes, meccDerate, meccSheetAttrs } from "./ratings.mjs";
+import { ratingsOf, stamfordRatings, stamfordDedicatedSingle, altSheetAttrs, lsSheetAttrs, lsStandards, stdCodes, meccDerate, meccSheetAttrs } from "./ratings.mjs";
 import { brochureRatings } from "./brochure-ratings.mjs";
 import { apiMeter, switchToPlan, taskEnv } from "./api-budget.mjs";
 import * as MEMO from "./web-memo.mjs";
@@ -1082,6 +1082,14 @@ const ctlLineModels = (s, t, line) => CTL_LINE_MODELS.find((x) => x.supplierId =
 const CTL_LINE_PARTS = [
   { supplierId: "woodward", n: 1004, line: "| (Reverse polarity protected) | Supply. | easYgen-800: | 237", parts: [{ text: "| (Reverse polarity protected) | Supply.", models: ["EASYGEN600", "EASYGEN800"] }, { text: "| easYgen-800: | 237", models: ["EASYGEN800"] }] },
   { supplierId: "woodward", n: 1004, line: "| Minimum supply voltage | 6.5 V | easYgen-800: | 214", parts: [{ text: "| Minimum supply voltage | 6.5 V", models: ["EASYGEN600", "EASYGEN800"] }, { text: "| easYgen-800: | 214", models: ["EASYGEN800"] }] },
+  // easygen-1600 (Khoa duyệt 16/12/2026, cau-hoi/easygen-2-dong.md C1; soát theo ảnh trang 2 của B37686A_H.pdf): Woodward n1001
+  // (một tờ cho easYgen-1400 / 1600 / 1700 / 1800). Cột trái "Power Supply" không nêu model (của cả tờ); cột phải là ô "Excitation
+  // current D+ (easYgen-1600, -1700 and -1800) | 110 mA (12 V); 230 mA (24 V)", nhãn ô vỡ qua bốn dòng ("(easYgen-1600, -1700" +
+  // "and -" + "1800)"). Trước đây "Operating Voltage …" chỉ gắn cho 1600 (dòng nêu "easYgen-1600") và ô D+ gắn cả cho 1400. Dòng
+  // "| and | -" ở giữa đi tiếp phần phải của dòng trên (luật nối dòng sẵn có) nên không cần mục riêng.
+  { supplierId: "woodward", n: 1001, line: "| Power Supply | Excitation current D+ | 110 mA (12 V); 230 mA (24 V)", parts: [{ text: "| Power Supply", models: ["EASYGEN1400", "EASYGEN1600", "EASYGEN1700", "EASYGEN1800"] }, { text: "| Excitation current D+ | 110 mA (12 V); 230 mA (24 V)", models: ["EASYGEN1600", "EASYGEN1700", "EASYGEN1800"] }] },
+  { supplierId: "woodward", n: 1001, line: "| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power | (easYgen-1600, -1700", parts: [{ text: "| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power", models: ["EASYGEN1400", "EASYGEN1600", "EASYGEN1700", "EASYGEN1800"] }, { text: "| (easYgen-1600, -1700", models: ["EASYGEN1600", "EASYGEN1700", "EASYGEN1800"] }] },
+  { supplierId: "woodward", n: 1001, line: "| (Reverse polarity protected) | Supply. | 1800)", parts: [{ text: "| (Reverse polarity protected) | Supply.", models: ["EASYGEN1400", "EASYGEN1600", "EASYGEN1700", "EASYGEN1800"] }, { text: "| 1800)", models: ["EASYGEN1600", "EASYGEN1700", "EASYGEN1800"] }] },
 ];
 // The parts of a line of CTL_LINE_PARTS (null when none): [{ text, models }].
 export const ctlLineParts = (supplierId, n, line) => {
@@ -1417,6 +1425,10 @@ export function sheetPhaseOf(supplierId, n, dir = path.join(ROOT, "sources")) {
     const text = fs.readFileSync(file, "utf8"), rs = ratingsOf(text).filter((r) => r.part === "alternator");
     const seen = sourcePhases(text, { free: rs.length > 0 }), p = seen.size === 1 ? [...seen][0] : null;
     if (p && rs.every((r) => r.phase === p)) ph = p;
+    // Tờ Stamford "Dedicated Single Phase" mẫu PI144 (n1101–1103, stamford-mot-pha 16/12/2026; `stamfordDedicatedSingle`): khối định
+    // mức "| Series (V) |" + "| Parallel (V) |" chưa có bộ đọc nên `rs` rỗng và chữ tự do không xét (dòng "three-phase full-wave bridge
+    // rectifier" của tờ là bộ chỉnh lưu của máy kích từ, không phải số pha đầu ra). Pha 1 chỉ khi không dòng nhãn nào ghi số pha.
+    else if (!rs.length && !seen.size && stamfordDedicatedSingle(text)) ph = 1;
     // Ghi cả hai: chữ nguồn nêu cả hai, hoặc định mức có cả cột "3 ph." lẫn "1 ph." (Leroy-Somer 1004: "| Phase | 3 ph. | 1 ph. | …").
     const rph = new Set(rs.map((r) => r.phase));
     SOURCE_BOTH.set(k, seen.size === 2 || (rph.has(1) && rph.has(3)));
@@ -1597,7 +1609,7 @@ export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
   }
   // Tờ chưa vào catalog, đọc tay (SHEET_ROWS, doc-to-dong-co): chỉ động cơ của danh mục, chỉ NCC có trong danh sách.
   const usable = new Map((suppliers || []).map((s) => [s?.id, s]));
-  for (const f of sheetRowFacts()) {
+  for (const f of [...sheetRowFacts(), ...(usable.has(MECCA_TEXT.s) ? meccaTextFacts(cat) : [])]) {
     const e = engineOf.get(f.model), s = usable.get(f.supplierId);
     if (!e || !s || (!stdKeys && STD_ONLY_KEYS.has(f.key))) continue;
     const { model, headLine, ...g } = f, h = { ...g, ...(s.role === "engine_maker" && isEngineMakerOf(e, s) ? { sheet: true } : {}) };
@@ -1628,6 +1640,12 @@ const G129_ROWS = (b) => (b === 1
 const YD110_HEAD = [40, "| Model | YD380D | YD385D | YD480D | YND485D | YSD490D | Y490D | Y495D | Y4100D | Y4102D | Y4105D | Y4110D | Y4102ZLD | Y4105ZLD | YD4EZLD | Y4110ZLD"];
 const HD1008 = { s: "hd-hyundai-infracore", n: 1008, head: [32, "| • Engine model | DM01VP (StageV) / DM01PP (Tier4F)"], rows: [
   [34, "| • Aspiration | Turbocharged and air-to-air aftercooled"], [35, "| • Bore x Stroke | 90 x 94 mm"], [37, "| • Compression ratio | 17.0 : 1"], [55, "| • Governor | Controlled by ECU"]] };
+// Tờ một tổ máy của tecgen-fujian (tecgen-to-sot, Khoa duyệt 16/12/2026 cau-hoi luat-dong-co-tiep C3): lượt cào bỏ dòng lặp "Compression
+// Ratio" / "Governor" / "No. of cylinders" nên các dòng này không có trong `specTables`. `sheet-rows-tecgen.json` ghi từng tờ như mục ở dưới
+// (n, mã, dòng nêu mã, dòng số + chữ nguyên văn, sinh từ tệp nguồn rồi soát); sheetRowFacts kiểm lại từng ký tự. Ghi MỌI dòng nguồn ghi, kể cả
+// khi các tờ ghi khác nhau cho cùng mã (4B3.9-G1 16.5:1 / 17.3:1; 4DX21-45D-YFD10W "Electric" n396 ↔ "Mechanical" n535): không chọn số,
+// luật chấm (otherNccChecks, govChecks, comprChecks) thấy nhiều số thì để cần xác nhận / chưa rõ.
+const TECGEN_ROWS = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "sheet-rows-tecgen.json"), "utf8")).map((it) => ({ s: "tecgen-fujian", byHand: "tecgen-to-sot", ...it })); } catch { return []; } })();
 export const SHEET_ROWS = [
   ...G129_1[1].split("|").slice(3).map((m) => ({ s: "googol", n: 129, model: m.trim(), head: G129_1, rows: G129_ROWS(1) })),
   ...G129_2[1].split("|").slice(3).map((m) => ({ s: "googol", n: 129, model: m.trim(), head: G129_2, rows: G129_ROWS(2) })),
@@ -1649,6 +1667,7 @@ export const SHEET_ROWS = [
   { s: "teksan", n: 174, model: "4M10G4D0/S", head: [585, "| Model | 4M10G4D0/S"], rows: [[586, "| No of Cylinders | 4"], [591, "| Compression Ratio | 17.5:1"], [592, "| Aspiration | TURBOCHARGED"], [593, "| Governor Type | ELECTRONIC"]] },
   ...YD110_HEAD[1].split("|").slice(2).map((m) => ({ s: "yangdong", n: 110, model: m.trim(), head: YD110_HEAD, rows: [[45, "| Compression ratio | 18"]] })),
   ...["DM01VP", "DM01PP"].map((model) => ({ ...HD1008, model })),
+  ...TECGEN_ROWS,
 ];
 const SHEET_TEXT = new Map();
 const sheetLines = (dir, s, n) => {
@@ -1666,7 +1685,9 @@ export function sheetRowFacts({ sourcesDir = path.join(ROOT, "sources"), withBad
     const at = (no, text) => !!L && L[no - 1] === String(text).trim();
     if (!at(...it.head)) { bad.push({ it, why: "dòng tiêu đề không khớp nguồn" }); continue; }
     // Ô nêu mã: đúng mã, hay một chữ của ô ("DM01VP (StageV) / DM01PP (Tier4F)"); tờ khoảng trắng nhiều cột (mecca) thì mã ở chính dòng số.
-    const hc = sheetCells(it.head[1], it.tokens), j = it.tokens ? 0 : hc.findIndex((c) => CAT.keyOf(c) === mk || String(c).split(/[\s/()]+/).some((w) => CAT.keyOf(w) === mk));
+    // Ô "FAWDE 4110/125Z-09D-YFD10W" / "BTA3.9-G2 Cummins" (tecgen-to-sot): bỏ đúng một chữ đầu hoặc cuối (tên hãng) rồi so cả phần còn lại.
+    const brandCut = (c) => { const w = String(c).trim().split(/\s+/); return w.length > 1 && [w.slice(1).join(" "), w.slice(0, -1).join(" ")].some((p) => CAT.keyOf(p) === mk); };
+    const hc = sheetCells(it.head[1], it.tokens), j = it.tokens ? 0 : hc.findIndex((c) => CAT.keyOf(c) === mk || String(c).split(/[\s/()]+/).some((w) => CAT.keyOf(w) === mk) || brandCut(c));
     if (j < 0) { bad.push({ it, why: "dòng tiêu đề không nêu mã" }); continue; }
     for (const [no, line, o = {}] of it.rows) {
       if (!at(no, line)) { bad.push({ it, no, why: "dòng không khớp nguồn" }); continue; }
@@ -1676,16 +1697,132 @@ export function sheetRowFacts({ sourcesDir = path.join(ROOT, "sources"), withBad
       else {
         const li = rc.indexOf(label);
         // Bảng nhiều cột: số ô bằng dòng tiêu đề → ô đúng cột của mã; một ô sau nhãn → ô gộp cả bảng (hay tờ một model).
-        const want = li < 0 ? undefined : hc.length > 2 && rc.length === hc.length && li === 0 ? rc[j] : rc.length === li + 2 ? rc[li + 1] : undefined;
+        // tecgen-to-sot: `pair` = dòng hai cặp nhãn | giá trị ("| Governor | MECH | Controller | DC52D"): ô ngay sau nhãn ở vị trí chẵn;
+        // `same` = ô của mọi cột tổ máy (bản trần / vỏ) giống hệt chữ, tiêu đề là dòng một mã động cơ ("| Governor | Electric | Electric").
+        const want = li < 0 ? undefined
+          : o.pair ? (li % 2 === 0 && rc.length % 2 === 0 ? rc[li + 1] : undefined)
+          : o.same ? (li === 0 && rc.length > 2 && rc.slice(1).every((c) => c === rc[1]) ? rc[1] : undefined)
+          : hc.length > 2 && rc.length === hc.length && li === 0 ? rc[j] : rc.length === li + 2 ? rc[li + 1] : undefined;
         if (want === undefined || (value !== undefined && value !== want)) { bad.push({ it, no, why: "không xác định được ô của mã" }); continue; }
         value = want;
       }
       const key0 = o.key || CAT.specKey(label), key = o.key ? key0 : CAT.lineKey ? CAT.lineKey(key0, [label, value]) : key0;
       if (!key || CAT.SPEC[key]?.scope !== "engine" || !CAT.SPEC[key].ok.test(value)) { bad.push({ it, no, why: `nhãn / giá trị không đọc được (${key || "không khoá"})` }); continue; }
-      out.push({ model: mk, key, label, value, supplierId: it.s, n: it.n, line, text: [it.head[1], line].join(" \n "), headLine: it.head[1], byHand: "doc-to-dong-co" });
+      out.push({ model: mk, key, label, value, supplierId: it.s, n: it.n, line, text: [it.head[1], line].join(" \n "), headLine: it.head[1], byHand: it.byHand || "doc-to-dong-co" });
     }
   }
   return withBad ? { facts: out, bad } : out;
+}
+// ---------- mecca-power n5001: cột xi lanh / dung tích của chữ PDF catalog (mecca-n5001, Khoa duyệt 16/12/2026 câu C2 luat-dong-co-tiep) ----------
+// Tệp nguồn có hai phần: bảng đã kiểm ("| Genset model | Prime kW | … | Engine model |", catalog đọc, KHÔNG có xi lanh / dung tích) và
+// "--- Toàn bộ chữ của PDF ---" (pdftotext -table, khoảng trắng). Dòng chữ PDF tách theo khoảng trắng, đọc từ PHẢI: [khối lượng]
+// ← kích thước "a*b*c" ← Gov. ← dung tích (cột "L") ← xi lanh (cột "Cylinder"); bên trái: model tổ máy, LTP kVA / kW, PRP kVA / kW,
+// mã động cơ (trang Yuchai thêm cột "Model (new)"), nơi SX, [tiêu hao]. Mã động cơ KHÔNG đọc từ chữ PDF: mỗi dòng bảng đã kiểm mà catalog
+// đọc thành bản ghi động cơ (`u.line`) ghép với dòng chữ PDF cùng trang + cùng model tổ máy + cùng 4 số công suất; ô mã động cơ của dòng
+// chữ PDF phải ĐÚNG chữ mã của dòng bảng (trang Yuchai: ô đầu của hai ô) — khác ("BFM3" ↔ "BFM3 G3", "DC13" ↔ "DC13 072A 02-11",
+// "1706A-E93TAG1" ↔ "1706A － E93TAG1") → `ask` (cần xác nhận), không đọc. Cùng động cơ mà các dòng ghi khác số → `ask`, không chọn.
+// Xi lanh giữ chữ nguồn ("4L", "6/L", "12V/TCA"): số trước L / V là số xi lanh, L / V là chữ cột (spec-norm đọc bố trí); "/NA", "/TC",
+// "/TCA" không đọc nghĩa (tờ không chú giải). Cột Gov. (M / E / M/E / ECU / ECM / Elec / HPCR / ADEC / ECR / EUI / M/T2 / E/T3) KHÔNG đọc:
+// tờ không có chú giải chữ viết tắt (đã tìm cả 4.069 dòng; trang 1–7 không có chữ). Không vào build() (bản ghi catalog).
+export const MECCA_TEXT = { s: "mecca-power", n: 5001 };
+const MT_DIMS = /^\d+\*\d+\*\d+$/, MT_CYL = /^\d{1,2}(?:[LV](?:\/(?:NA|TC|TCA))?|\/[LV])$/, MT_DISP = /^\d{1,3}(?:\.\d+)?$/;
+const MT_ORIGIN = /^(?:[A-Z]{2}(?:\/[A-Z]{2})*|Korea|USA|SWE)$/, MT_POW = /^(?:\d+(?:\.\d+)?|\/|NA|N\.A\.|N\/A)$/;
+// Dòng chữ PDF có cột xi lanh: { page, no (số dòng tệp), line (đã cắt khoảng trắng hai đầu), genset, powers [LTP kVA, LTP kW, PRP kVA, PRP kW],
+// engine (chữ ô mã động cơ), newCode (cột "Model (new)"), cyl, disp, head (dòng tiêu đề có "Cylinder" gần nhất phía trên, cùng trang) }.
+export function meccaTextRows({ sourcesDir = path.join(ROOT, "sources") } = {}) {
+  let L; try { L = fs.readFileSync(path.join(sourcesDir, MECCA_TEXT.s, `${MECCA_TEXT.n}.md`), "utf8").split("\n").map((l) => l.replace(/\r$/, "")); } catch { return []; }
+  const start = L.findIndex((l) => l.startsWith("--- Toàn bộ chữ của PDF ---"));
+  if (start < 0) return [];
+  const out = [];
+  let page = null, head = null, newCol = false;
+  for (let i = start + 1; i < L.length; i++) {
+    const raw = L[i], line = raw.trim();
+    const pm = line.match(/^## (trang \d+ (?:trái|phải))$/);
+    if (pm) { page = pm[1]; head = null; newCol = false; continue; }
+    if (!page || !line) continue;
+    // Trang Yuchai có cột "Model (new)" (dòng tiêu đề đầu hay dòng đơn vị dưới, tuỳ trang): cả trang có hai ô mã.
+    if (/Model \(new\)/.test(line)) newCol = true;
+    if (/\bCylinder\b/.test(line) && /\b(?:Gov\.|GOV\.)/.test(line)) { head = line; continue; }
+    const t = line.split(/\s+/);
+    if (!/^[A-Z]{2}\d/.test(t[0])) continue;
+    const di = t.findIndex((x) => MT_DIMS.test(x));
+    if (di < 4 || t.length - di > 2 || !head) continue;
+    const mid = t.slice(1, di - 3), rest = mid.slice(4);
+    if (mid.length < 6 || !mid.slice(0, 4).every((x) => MT_POW.test(x))) continue;
+    let oi = -1; for (let j = rest.length - 1; j >= 0; j--) if (MT_ORIGIN.test(rest[j]) && rest.length - j <= 2) { oi = j; break; }
+    if (oi < 1) continue;
+    const eng = rest.slice(0, oi);
+    const row = { page, no: i + 1, line, genset: t[0], powers: mid.slice(0, 4), cyl: t[di - 3], disp: t[di - 2], head };
+    if (newCol) { if (eng.length !== 2) continue; row.engine = eng[0]; row.newCode = eng[1]; } else row.engine = eng.join(" ");
+    out.push(row);
+  }
+  return out;
+}
+// Fact xi lanh / dung tích của động cơ catalog từ dòng chữ PDF mecca n5001, kèm `ask` (cần xác nhận) và `unmatched`.
+// Lượt 1: dòng bảng đã kiểm của n5001 ↔ dòng chữ PDF cùng trang. Lượt 2: dòng chữ PDF còn lại (catalog-pdf không chép vào bảng vì trang
+// web mecca n101+ đã có dòng cùng model + mã) ↔ bản ghi động cơ của trang web mecca cùng model tổ máy + 4 số công suất (`u.power`) +
+// đúng chữ mã (`u.model`). Dòng không ghép được bản ghi nào thì không đọc (`unmatched`): mã động cơ không đọc từ chữ PDF.
+export function meccaTextFacts(cat, { sourcesDir, withAsk = false } = {}) {
+  const rows = meccaTextRows({ sourcesDir }), byKey = new Map();
+  for (const r of rows) { const k = `${r.page}|${r.genset}`; if (!byKey.has(k)) byKey.set(k, []); byKey.get(k).push(r); }
+  const per = new Map(), ask = [], unmatched = [], hitRow = new Set(), askRow = new Set(), miss = [];
+  const pageOf = (title) => String(title || "").match(/trang \d+ (?:trái|phải)/)?.[0] || null;
+  const take = (model, r, via) => { if (!per.has(model)) per.set(model, new Map()); per.get(model).set(r.no, { r, via }); hitRow.add(r.no); };
+  const web = [];
+  // Dòng bảng mà catalog-pdf cắt đuôi mã: `MECCA_N5001_SUA` (catalog.js, `setmodel`, mecca-n5001-tiep C3) ghi mã như in + các dòng chữ PDF
+  // nguyên văn; bản ghi mang mã như in, dòng chữ PDF phải là một dòng của mục và ô mã đúng chữ in.
+  const sua = new Map((CAT.MECCA_N5001_SUA || []).map((x) => [`${x.pageTitle}|${x.line}`, x]));
+  for (const e of cat?.engines || []) for (const u of e.uses || []) {
+    if (u.supplierId !== MECCA_TEXT.s || !u.line) continue;
+    if (u.n !== MECCA_TEXT.n) { web.push({ e, u }); continue; }
+    const c = CAT.cellsOf(u.line).map((x) => String(x).trim());
+    // "| MC22C | 16 | 20 | 17.6 | 22 | 4B3.9-G11 |": prime kW, prime kVA, standby kW, standby kVA, động cơ (ô trống cuối = đầu phát).
+    if (c.length < 6) { unmatched.push({ engine: e.key, line: u.line, why: "dòng bảng không đủ ô" }); continue; }
+    const [genset, pKW, pKVA, sKW, sKVA, cell] = c, page = pageOf(u.title);
+    const fix = sua.get(`${u.title}|${u.line}`), code = fix && fix.from === cell && CAT.keyOf(fix.to) === e.key ? fix.to : cell;
+    const same = (byKey.get(`${page}|${genset}`) || []).filter((r) => r.powers.join(" ") === [sKVA, sKW, pKVA, pKW].join(" "));
+    // Ô phải là mã của CHÍNH bản ghi: ô hai mã mà catalog tách ("4Z2.3-G12/21" → 4Z2.3-G12 + 4Z2.3-G21) không cho số động cơ
+    // (luật ô nhiều mã: dòng không nói số thuộc mã nào).
+    if (CAT.keyOf(code) !== e.key) { unmatched.push({ engine: e.key, line: u.line, page, why: "ô động cơ của dòng bảng không phải mã của bản ghi (ô nhiều mã)" }); continue; }
+    const hit = same.filter((r) => r.engine === code && (code === cell || fix.pdf.some(([no, t]) => no === r.no && t === r.line)));
+    if (hit.length) for (const r of hit) take(e.key, r, u.line);
+    else miss.push({ e, u, page, code, same });
+  }
+  for (const { e, u, page, code, same } of miss) {
+    const free = same.filter((r) => !hitRow.has(r.no));
+    if (free.length) { ask.push({ engine: e.key, line: u.line, page, why: "mã động cơ ghi khác", code, rows: free.map((r) => r.no), text: free.map((r) => `${r.no}: ${r.engine}`) }); for (const r of free) askRow.add(r.no); }
+    else unmatched.push({ engine: e.key, line: u.line, page, why: same.length ? "dòng chữ PDF cùng model, công suất đã thuộc dòng bảng khác" : "không có dòng chữ PDF cùng trang, model, công suất" });
+  }
+  const unmatchedRows = [];
+  for (const r of rows) {
+    if (hitRow.has(r.no) || askRow.has(r.no)) continue;
+    const P = r.powers.map(Number), cands = web.filter(({ u }) => u.genset === r.genset && u.power?.standby?.kVA === P[0] && u.power?.standby?.kW === P[1] && u.power?.prime?.kVA === P[2] && u.power?.prime?.kW === P[3]);
+    const hits = cands.filter(({ e, u }) => u.model === r.engine && CAT.keyOf(u.model) === e.key);
+    if (hits.length) { const ks = new Set(hits.map(({ e }) => e.key)); if (ks.size === 1) take([...ks][0], r, hits[0].u.line); else ask.push({ row: r.no, why: "dòng web cùng chữ mã ra nhiều khoá", text: [...ks] }); }
+    else if (cands.length) ask.push({ row: r.no, rows: [r.no], why: "mã động cơ ghi khác dòng web", code: r.engine, text: [...new Set(cands.map(({ u }) => u.model))] });
+    else unmatchedRows.push(r);
+  }
+  // Trang Yuchai "Engine Model | Model (new)" (mecca-n5001-tiep C2, Khoa duyệt 16/12/2026): số của dòng đã ghép (mã cột "Engine Model"
+  // kiểm được với dòng bảng / dòng web) cũng là số của mã cột "Model (new)" ghi trên CÙNG dòng. Dòng không ghép được (C4) không đọc; không
+  // suy tương đương ngoài dòng đó. Các dòng cùng mã mới ghi khác số → `ask` như mọi mã.
+  for (const [, m] of [...per]) for (const { r } of [...m.values()]) {
+    // Ô "/" của cột "Model (new)" = không có mã mới.
+    const k = /[A-Z]/i.test(r.newCode || "") && /\d/.test(r.newCode) ? CAT.keyOf(r.newCode) : null;
+    if (k && !(per.get(k)?.has(r.no))) take(k, r, "Model (new)");
+  }
+  const facts = [];
+  for (const [model, m] of per) {
+    const rs = [...m.values()].map((x) => x.r);
+    for (const [key, label] of [["cyl", "Cylinder"], ["disp", "L"]]) {
+      // Dung tích so theo SỐ ("14" = "14.0", mỗi fact giữ chữ dòng của nó); xi lanh so theo chữ ("12L" ≠ "12V").
+      const ok = key === "cyl" ? MT_CYL : MT_DISP, vals = new Set(rs.map((r) => (key === "disp" ? Number(r[key]) : r[key])));
+      const bad = rs.filter((r) => !ok.test(r[key]));
+      if (bad.length) { ask.push({ engine: model, key, why: "ô không đúng dạng", text: bad.map((r) => `${r.no}: ${r[key]}`) }); continue; }
+      if (vals.size > 1) { ask.push({ engine: model, key, why: "các dòng ghi khác số", text: rs.map((r) => `${r.no}: ${r[key]}`) }); continue; }
+      for (const r of rs) facts.push({ model, key, label, value: r[key], supplierId: MECCA_TEXT.s, n: MECCA_TEXT.n, line: r.line, text: [r.head, r.line].join(" \n "), headLine: r.head, byHand: "mecca-n5001" });
+    }
+  }
+  return withAsk ? { facts, ask, unmatched, unmatchedRows, rows, per } : facts;
 }
 // The facts of a model. A controller written without its generation ("DSE7320", as most genset tables write it) also
 // takes the facts of the datasheets of its generations ("DSE7320 MKII"), each marked with `version`, and its check
@@ -1774,6 +1911,27 @@ export function ctlModelOf(p) {
   const own = found(m), withMake = own.length ? own : found(`${p?.make || ""} ${m}`);
   return withMake.length === 1 ? withMake[0].model : m;
 }
+// ncc-5-bdk (Khoa 16/12/2026 "ok đổi thành 5 đi. Và cần chấm thêm điểm cho ncc có dòng ghi đúng bộ điều khiển"): a configuration
+// names at most MAX_CFG_SUPPLIERS suppliers (it was 3). The code's order of them (`cfgSupKey`, rankConfigs; check keeps the first
+// MAX_CFG_SUPPLIERS by it): a supplier whose OWN table row (`line`, found in its tables) names the configuration's controller
+// first, then the keys rankConfigs had (offers the controller `hasController`, verified row, the genset row's own supplier, row
+// names the alternator), then the agent's order. ctlOnLine reads the row and the controller only (no index), so a second check
+// gives the same order (check-idempotent).
+export const MAX_CFG_SUPPLIERS = 5;
+export function ctlOnLine(line, ctl) {
+  const m = ctlModelOf(ctl);
+  if (!m || !line) return false;
+  const ck = CM.ctlKey(m);
+  // Only the controller models catalog.js reads from the row, compared by key (the MK generation dropped). No substring match:
+  // soát #1827 (điều phối 16/12/2026) — a substring of the squashed row took HGM6120N from "HGM6120NC", AMF25 from "AMF250",
+  // InteliGen 500 from "InteliGen 500 G2", SICES GC600 from agestar's genset "GC-600(S)" and TG350 across the cells "3012TG | 3500".
+  // A name catalog.js does not read ("AMF 20" alone, DynaGen "TG350") gets no place ahead.
+  return ctlNames(line).some((x) => CM.ctlKey(x.model) === ck);
+}
+export const cfgSupKey = (c, s, j) => [!s.unverified && ctlOnLine(s.line, c.controller) ? 0 : 1, !s.unverified && s.hasController ? 0 : 1, s.unverified ? 1 : 0, c.genset?.src?.supplierId === s.supplierId ? 0 : 1, s.hasAlternator ? 0 : 1, j];
+const cmpKey = (a, b) => { for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return a[i] - b[i]; return 0; };
+// The suppliers of a configuration in the code's order.
+export const orderCfgSuppliers = (c) => (c?.suppliers || []).map((s, j) => ({ s, k: cfgSupKey(c, s, j) })).sort((x, y) => cmpKey(x.k, y.k)).map((x) => x.s);
 // ten-bdk-dung-may (Khoa 13/12/2026): which controller of a supplier's record is offered for a given row / page (ctl-offer.mjs).
 // One index per supplier list (the full catalog: a byOrigin view would make a page of several machines look like one).
 const OFFER_IDX = new WeakMap();
@@ -6130,7 +6288,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       // An "unclear" whose source has a line about it: the agent wrote "Nguồn không ghi" for the event log of a DSE8610
       // whose datasheet says "The event log records 250 events" (2026-11-03). The code does not judge the line; it
       // names it, the agent reads it (check prints it) and the web shows it.
-      const h = x.status === "unclear" && !x.byCode && hintFor(c, x);
+      // `govBoth` (govChecks lượt trước: NCC ghi cả hai kiểu điều tốc → "cần xác nhận khi đặt hàng") không là chưa rõ thật: dòng
+      // 6027 vừa trả "confirm" về "unclear", govChecks bên dưới đặt lại; gợi ý ở đây làm lượt check thứ hai khác lượt đầu (tecgen-to-sot).
+      const h = x.status === "unclear" && !x.byCode && !x.govBoth && hintFor(c, x);
       if (h) { x.hint = h; hints.push(`#${c.rank} ${x.item}: ${h.where} có dòng: ${JSON.stringify(h.line)}${h.factSrc ? ` — factSrc ${JSON.stringify(h.factSrc)}` : ""}`); }
     }
     // Q4: the modules (NCC chưa chào) that make the configuration's communication parts met; Q1: the other controllers the
@@ -6181,12 +6341,15 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       if (sup.has(s.supplierId)) return true;
       problems.push(`#${c.rank}: nhà cung cấp ${s.supplierId} không có trong hệ thống, đã bỏ`);
       return false;
-    }).slice(0, 3);
+    });
+    // ncc-5-bdk: every supplier is read first, then ordered (orderCfgSuppliers) and cut to MAX_CFG_SUPPLIERS; only the kept ones
+    // write their problems.
+    const supPb = new Map(), supProblem = (s, t) => supPb.set(s, [...(supPb.get(s) || []), t]);
     for (const s of c.suppliers) {
       const t = (sup.get(s.supplierId).specTables || []).find((x) => x.n === Number(s.n) && x.rows.some((l) => norm(l) === norm(s.line)));
       const row = t ? squash([...(t.header || []), s.line, t.title].join(" ")) : "";
-      if (!t) { s.unverified = true; problems.push(`#${c.rank}: dòng bảng của ${s.supplierId} không có trong CSDL`); continue; }
-      if (c.engine?.model && !row.includes(squash(c.engine.model)) && !fromLineOf({ kind: "catalog", supplierId: s.supplierId, n: s.n, line: s.line }, c.engine.model)) { s.unverified = true; problems.push(`#${c.rank}: dòng của ${s.supplierId} không ghi động cơ ${c.engine.model}`); }
+      if (!t) { s.unverified = true; supProblem(s, `#${c.rank}: dòng bảng của ${s.supplierId} không có trong CSDL`); continue; }
+      if (c.engine?.model && !row.includes(squash(c.engine.model)) && !fromLineOf({ kind: "catalog", supplierId: s.supplierId, n: s.n, line: s.line }, c.engine.model)) { s.unverified = true; supProblem(s, `#${c.rank}: dòng của ${s.supplierId} không ghi động cơ ${c.engine.model}`); }
       s.hasAlternator = !!c.alternator?.model && row.includes(squash(c.alternator.model));
       // ten-bdk-dung-may (Khoa 13/12/2026): the supplier offers the controller only when its row (table, title), the page of this
       // one machine or a sentence for the whole range of the page names it (ctl-offer.mjs); a model written without the
@@ -6203,6 +6366,10 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
         if (as && CAT.keyOf(as) !== CAT.keyOf(c.controller.model)) s.ctlAs = as;
       } else s.hasController = false;
     }
+    // The code's order (rankConfigs orders the same way), here already: what check writes from the list (the controller's
+    // `asked.by`, notes) is then the same on a second check; the first MAX_CFG_SUPPLIERS are kept.
+    c.suppliers = orderCfgSuppliers(c).slice(0, MAX_CFG_SUPPLIERS);
+    for (const s of c.suppliers) problems.push(...(supPb.get(s) || []));
     c.checks = (c.checks || []).filter((x) => !isSyncItem(x.item));
     const row = rowOf(c.genset?.src || c.engine?.src), altAttrs = ratingsFor(RT.attr, c.alternator?.model).filter((a) => phaseFits(a, setPhaseOf(c)));
     stdChecks(c, result.requirements || [], row);
@@ -7691,7 +7858,7 @@ export function composedCount(top, fit, max = MAX_CONFIGS) {
 // the makers' list (makerAlts, already filtered on the HSMT). Controller: the lowest that meets every communication function
 // the HSMT names (lowestCtlRows) that a supplier with a row of the engine offers, else the lowest such of the makers' sheets.
 // Nothing is guessed: no sheet → no "ok"; no controller meeting every function → none (the agent may leave it open).
-// suppliers: up to 3 with a row of the engine (the one offering the alternator / controller first). Checks empty: the agent checks.
+// suppliers: up to MAX_CFG_SUPPLIERS with a row of the engine (the one offering the alternator / controller first). Checks empty: the agent checks.
 // `engineUses`: Map engine key → every row of it in the whole catalog (all suppliers), from prep.
 const squashAlt = (s) => String(s || "").normalize("NFKC").toLowerCase().replace(/[^a-z0-9]/g, "");
 // The controller makes (lowercase) in the order composeConfigs tries them (soát #1362 N2): most suppliers with a row of the engine
@@ -7987,10 +8154,10 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
       ctlBy = id; ctlRow = row; ctlWhy = `NCC ${id} chào cho máy này${gen ? ` ${o.model}, không ghi đời; ${c.model}` : ""}; đủ ${c.total} chức năng truyền thông HSMT nêu${gen ? ` (chứng minh trên tờ ${c.model}, cần hỏi đời)` : ""}${fnTxt(c)}`;
       if (gen) genGap = `Bộ điều khiển: ${CO.genNote(id, o.model)} (chức năng truyền thông chứng minh trên tờ ${c.model}).`;
     };
-    // A supplier OF THIS CONFIGURATION (the same up-to-3 list as `supList` below) naming the chosen controller in a sentence not for
+    // A supplier OF THIS CONFIGURATION (the same up-to-MAX_CFG_SUPPLIERS list as `supList` below) naming the chosen controller in a sentence not for
     // this machine. Soát #1584 N3: a supplier of the run with no row of this engine is never asked "có lắp cho tổ máy này không"
     // (G2 / G3 / G4 asked acepow-fuan / kaihua-genset while the configuration's suppliers were voltgent / weichai-power / agg-fuzhou).
-    const cfgIds = [...new Set([ids.includes(altBy) ? altBy : null, ...ids].filter(Boolean))].slice(0, 3);
+    const cfgIds = [...new Set([ids.includes(altBy) ? altBy : null, ...ids].filter(Boolean))].slice(0, MAX_CFG_SUPPLIERS);
     const usedOf = (c) => {
       for (const id of cfgIds) {
         const o = (sup.get(id)?.controllers || []).find((y) => matchOf(y, c, true) || matchOf(y, c, false));
@@ -8036,9 +8203,10 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
     const otherTxt = others.map((o) => `NCC ${o.id} chào ${o.m} cho máy này (không chọn: ${o.why})`).join("; ");
     if (otherTxt && controller) ctlWhy += `; ${otherTxt}`;
     const offGap = otherTxt ? `Bộ điều khiển: ${otherTxt}${controller ? `; code chọn ${controller.model}` : ""}.` : "";
-    // Suppliers: the one offering the alternator / controller first, then the rows' order; up to 3.
+    // Suppliers: the one offering the alternator / controller first, then the rows' order; up to MAX_CFG_SUPPLIERS (check then
+    // puts the ones whose row names the controller first, orderCfgSuppliers).
     // Only suppliers with a row of this engine (check reads each one's row); the alternator's supplier is named in its `why` otherwise.
-    const order = [...new Set([ids.includes(altBy) ? altBy : null, ids.includes(ctlBy) ? ctlBy : null, ...ids].filter(Boolean))].slice(0, 3);
+    const order = [...new Set([ids.includes(altBy) ? altBy : null, ids.includes(ctlBy) ? ctlBy : null, ...ids].filter(Boolean))].slice(0, MAX_CFG_SUPPLIERS);
     const supList = order.map((id) => { const r = id === ctlBy && ctlRow ? ctlRow : rs.find((x) => x.u.supplierId === id); return { supplierId: id, n: r.u.n, line: r.u.line, why: `Có dòng động cơ ${e.model}${id === altBy ? `, chào đầu phát ${alternator.model}` : ""}${id === ctlBy ? `, chào bộ điều khiển ${controller.model}` : ""}` }; });
     const r0 = rs[0];
     out.push({ composedId: `G${out.length + 1}`, composed: true,
@@ -9393,7 +9561,7 @@ const SHEET_CMP = {
   displacement: (v, req) => { const n = figsOf(v)[0], cc = /cc|ml|cm3|cm³/i.test(v); return bound(n == null ? null : cc ? n / 1000 : n, limOf(req), req); },
   // The count only: a requirement that also asks the arrangement (thẳng hàng, chữ V) is not compared.
   cylinders: (v, req) => (/th[ẳa]ng\s*h[àa]ng|ch[ữu]\s*V|in-?\s*line|\bV\s?-?\d|\bL\s?\d/i.test(req) ? null : bound(figsOf(v)[0], limOf(req), req)),
-  governor: (v, req) => { const want = govWant(req), got = govKind(v); return want && got ? want === got : null; },
+  governor: (v, req) => { const want = govWant(req), got = SW.govCell(v); return want && got ? want === got : null; },
   aspiration: (v, req) => { const want = /t[ăa]ng\s*[áa]p|turbo/i.test(req) && !/h[úu]t\s*kh[íi]\s*t[ựu]\s*nhi[êe]n|natural/i.test(req);
     const got = /turbo|增压|charged/i.test(v) ? true : /natural|自然|\bNA\b/i.test(v) ? false : null; return want && got != null ? got : null; },
   alt_insulation: (v, req) => { const ls = [...req.matchAll(/(?:class|c[ấa]p|lo[ạa]i|c[áa]ch\s*đi[ệe]n)\s*([BFHC])\b/gi)].map((m) => m[1].toUpperCase()), got = SHEET_CLASS(v);
@@ -9521,6 +9689,9 @@ export function govChecks(c, reqs, facts = []) {
       x.was = x.was || x.status;
       Object.assign(x, { status: "confirm", confirm: "order", govBoth: gs.both });
       if (!String(x.note || "").includes(why)) x.note = [x.note, why].filter(Boolean).join(" ");
+      // Lũy đẳng cả thứ tự khoá (tecgen-to-sot): lượt check sau, check() trả "confirm" về "unclear" và xoá `confirm` trước khi tới đây,
+      // nên Object.assign thêm lại nó SAU govBoth / note. Đưa các khoá của luật này về cuối theo một thứ tự cố định ở mọi lượt.
+      for (const k of ["was", "confirm", "govBoth", "note"]) if (Object.hasOwn(x, k)) { const v = x[k]; delete x[k]; x[k] = v; }
       continue;
     }
     if (gs.state === "e" && gs.fuel) {
@@ -9682,6 +9853,9 @@ export function otherNccChecks(c, reqs, facts = [], { row = null, sf = [], hsmtC
       byCode: true, rule: OTHER_NCC_RULE, otherNcc: src, ...(byOwn ? { ownNcc: true } : {}), note });
     if (!byOwn) delete x?.ownNcc;
     if (ours) { if (was === undefined) delete x.was; else x.was = was; if (!split) delete x.confirm; }
+    // Lũy đẳng cả thứ tự khoá (tecgen-to-sot): lượt sau check() xoá `confirm` trước khi tới đây, putCheck thêm lại nó ở cuối.
+    const y = (c.checks || []).find((z) => norm(z.item) === norm(r.item));
+    if (y) for (const k of ["was", "confirm", "byCode", "rule", "otherNcc", "ownNcc"]) if (Object.hasOwn(y, k)) { const v = y[k]; delete y[k]; y[k] = v; }
   }
   return c;
 }
@@ -10341,7 +10515,7 @@ function variantRule(list, dropped = () => {}) {
   for (const [c, to] of goneFor) {
     if (!to) continue;
     const ids = new Set((to.suppliers || []).map((s) => s.supplierId));
-    for (const s of c.suppliers || []) if (!ids.has(s.supplierId) && (to.suppliers || []).length < 3) { to.suppliers = [...(to.suppliers || []), s]; ids.add(s.supplierId); }
+    for (const s of c.suppliers || []) if (!ids.has(s.supplierId) && (to.suppliers || []).length < MAX_CFG_SUPPLIERS) { to.suppliers = [...(to.suppliers || []), s]; ids.add(s.supplierId); }
   }
   return list.filter(({ c }) => !goneFor.has(c));
 }
@@ -10486,7 +10660,7 @@ function rankConfigsOf(result) {
     const first = (seen.get(k) || []).find((f) => !ctlKey(c) || !ctlKey(f) || ctlKey(f) === ctlKey(c));
     if (first) {
       const ids = new Set((first.suppliers || []).map((s) => s.supplierId));
-      for (const s of c.suppliers || []) if (!ids.has(s.supplierId) && (first.suppliers || []).length < 3) { first.suppliers = [...(first.suppliers || []), s]; ids.add(s.supplierId); }
+      for (const s of c.suppliers || []) if (!ids.has(s.supplierId) && (first.suppliers || []).length < MAX_CFG_SUPPLIERS) { first.suppliers = [...(first.suppliers || []), s]; ids.add(s.supplierId); }
       if (!first.controller?.model && c.controller?.model) first.controller = c.controller;
       dropped(c, `trùng động cơ + đầu phát${ctlKey(c) ? " + bộ điều khiển" : ""} với ${cfgName(first)}: NCC gộp vào cấu hình đó`);
       return false;
@@ -10537,12 +10711,10 @@ function rankConfigsOf(result) {
     list.splice(list.findIndex((x) => x.c === mate) + (mate.ctlTwin ? 0 : 1), 0, item);
   }
   result.configs = list.map(({ c }, i) => {
-    // Suppliers: one offering both the engine (its checked row names it) and the controller first, then one whose
-    // row names the engine, then the genset row's own supplier, one whose row names the alternator, then the agent's
-    // order (confidence, role).
-    const sup = (c.suppliers || []).map((s, j) => ({ s, k: [!s.unverified && s.hasController ? 0 : 1, s.unverified ? 1 : 0, c.genset?.src?.supplierId === s.supplierId ? 0 : 1, s.hasAlternator ? 0 : 1, j] }));
-    sup.sort((x, y) => cmp(x.k, y.k));
-    const out = { ...c, rank: i + 1, suppliers: sup.map((x) => x.s) };
+    // Suppliers (cfgSupKey): one whose own row names the configuration's controller first (ncc-5-bdk, Khoa 16/12/2026), then one
+    // offering both the engine (its checked row names it) and the controller, then one whose row names the engine, then the
+    // genset row's own supplier, one whose row names the alternator, then the agent's order (confidence, role).
+    const out = { ...c, rank: i + 1, suppliers: orderCfgSuppliers(c) };
     out.rfq = rfqOf(out, reqs);
     const warn = out.rank <= LOSS_RANKS ? lossWarnOf(out, reqs) : [];
     if (warn.length) out.lossWarn = warn; else delete out.lossWarn;

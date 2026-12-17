@@ -373,12 +373,14 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    controller; the code writes the requirement and its check itself (do not write them): another controller is `not_met`
    at the controller (so the configuration is dropped), except when the HSMT writes "… hoặc tương đương" next to the term:
    then another controller is `unclear` (the supplier shows it is equivalent). It does not limit the engine make.
-3. For every configuration, name the suppliers in the system that sell it (`suppliers`, at most 3, best first): only
+3. For every configuration, name the suppliers in the system that sell it (`suppliers`, at most 5, best first): only
    `supplierId`s from catalog.md, each with a row of that supplier (`n`, `line` exactly as in catalog.md) that names
    this engine and, best, this alternator at the power required. Under "Đồng bộ thương hiệu", a supplier truly fits only
    when the configuration meets it too (the code's check is `met`). Order (Khoa, 2026-11-02): a supplier that offers both
    this engine (its row) and the configuration's controller first, then the supplier of the genset row, then a row
-   that also names this alternator, then confidence high > medium > low, then role genset_oem. A Vietnam distributor is
+   that also names this alternator, then confidence high > medium > low, then role genset_oem. After you, the code puts first
+   the suppliers whose own row (`line`) names the configuration's controller (Khoa, 2026-12-16), keeping your order otherwise.
+   A Vietnam distributor is
    not needed and does not count in the order. `why` states only facts shown in catalog.md, in one short Vietnamese
    phrase about what the supplier offers (e.g. "Chào đúng động cơ, đầu phát và bộ điều khiển của cấu hình", "Chào đúng
    động cơ, chưa ghi đầu phát"); the row itself goes only in `line`, and the role / confidence labels never appear. A supplier truly fits when its row names this engine and the configuration has no

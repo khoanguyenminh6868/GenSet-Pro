@@ -87,7 +87,10 @@ test("nhãn đôi: powerpack '| Speed / Frequency | RPM / Hz. | 1500/50', aosif 
   assert.equal(pp.length, 126);
   assert.ok(pp.every((o) => o.freq === 50));
   has("aosif", 1109, "| Frequency/Speed | 50Hz/1500rpm");
-  assert.deepEqual(vert("aosif").map((o) => o.freq), [50]);
+  // catalogue-tiep-3 c: từ khi `isCode` nhận "SP344CC", tờ aosif n1109 ("| Model | SP344CC") đọc bằng bộ đọc bảng như 133 tờ aosif khác
+  // (bản ghi động cơ, tần số trống như các tờ đó), không còn là bảng dọc
+  assert.deepEqual(vert("aosif").map((o) => o.freq), []);
+  assert.ok(C.fromSupplier(cn("aosif")).some((o) => o.n === 1109 && o.kind === "engine" && o.model === "SP344CC"));
 });
 
 test("không cho tần số: '1500/1800 (50/60Hz)' (pulita n104), bảng không ghi (kanpor), hai tốc độ trái nhau", () => {

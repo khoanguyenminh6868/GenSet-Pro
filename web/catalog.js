@@ -103,9 +103,11 @@
   const DOOSAN_DP = /^DP\d{3}\s?CC$/i;
   // saonon's Cummins CCEC gensets "S250CC" … "S1650CC" (tờ 2019 n5003, catalogue-tiep-2 C3, Khoa 16/12/2026 "theo đề xuất"): the
   // second exception, as narrow — one capital S joined to 2–4 digits and capital "CC", the whole cell. Before it the "250CC" read as
-  // a displacement and the row gave a record with no genset. NOT widened to other letters joined to digits + CC (yongcai-elecmama
-  // "YCM200CC", Doosan "SP344CC", "D8000CC"): those cells change records of other suppliers, a question of their own.
-  const SAONON_CC = /^S\d{2,4}CC$/;
+  // a displacement and the row gave a record with no genset. catalogue-tiep-3 c (Khoa duyệt 16/12/2026): widened to CAPITALS joined to
+  // digits + capital "CC", the whole cell — yongcai-elecmama "YCM200CC" … "YCM1200CC" (n117 / n306), Doosan "SP344CC" (~20 suppliers),
+  // xinhengxin "D8000CC" (n102), elitech "D6CC" (n10637). A displacement keeps its space or lower case ("OHV 208cc", "250 cc", "2500cc")
+  // or has no letter before its figure ("250CC"): still not a code.
+  const CAPS_CC = /^[A-Z]{1,4}\d{1,4}CC$/;
   const DOOSAN_P = /^P\d{3}(?:TI|LE)\b/i; // Doosan engines that look like an alternator's P-frame ALT_CODE
   // Doosan P-engines the suppliers write with another ending ("P086T1-1", "P126T1-11", "P086TA", "P086LA", "P158FE", "P222FE"): the same
   // rule as DOOSAN_P (one alternator-shaped code of the row, under an engine title, nothing else taken as the engine), an explicit
@@ -140,7 +142,10 @@
   const ENGINE_LBL = /engine|发动机|柴油机|引擎|motor\s*model|油机|动力型号|配套动力|\bmesin\b/i;
   const ALT_LBL = /alternator|generator\s*(model|type|brand)|发电机|电球|stamford|leroy|mecc|marathon|engga|alternador/i;
   const STROKE_VAL = /\b(4|four|2|two)[\s-]*(stroke|cycle)|[四二42]\s*冲程/i;
-  const GENSET_LBL =/genset|gen-set|generator\s*set|机组/i;
+  // "Type of the sets" / "Set model": the column of the SET's model (zichai n107–n109 "| Type of the sets | （r/min） Rated
+  // speed | （kW）rated power …", CCFJ…-W…GF; soat-zichai-to-may C1, Khoa 16/12/2026): an engine maker's table titled so is
+  // not its engine table.
+  const GENSET_LBL =/genset|gen-set|generator\s*set|机组|type\s+of\s+the\s+sets|set\s+model/i;
   const PRIME = /prime|\bprp\b|continuous|\bcop\b|常用|主用|liên tục/i;
   // The words that make a figure PRIME (PRP). Continuous / COP is another rating, neither prime nor standby (Khoa 20/11/2026,
   // the rule RATE_OTHER below already has; agg-fuzhou n115-118 "COP (kVA/kW)" and hosem-power n112 "Continuous Power" were
@@ -307,7 +312,9 @@
     // ^ "6 in line" / "6in line" (longkai, xinhengxin), "12缸V型水冷" (lees): a count before the layout (bo-doc-tieu-hao).
     ["compr", "engine", "Tỉ số nén", /compression|压缩比/i, null, /^(?!\d+\s+\.\d)(?:[\s\S]*\d\s*[:：]\s*1|\d+(\.\d+)?$)/],
     ["asp", "engine", "Nạp khí", /aspirat|intake|进气|吸气/i, null, /turbo|natural|aftercool|intercool|增压|自然|ta\b|na\b/i],
-    ["gov", "engine", "Điều tốc", /gov|调速/i, null, /electr|mechan|electron|ecu|governor|电子|机械|\bg[123]\b|class/i],
+    ["gov", "engine", "Điều tốc", /gov|调速/i, null, /electr|mechan|electron|ecu|governor|电子|机械|\bg[123]\b|class|^\s*(?:mech|ecm)\s*$/i],
+    // ^ Ô điều tốc ghi đúng một chữ "MECH" / "Mech" (cơ khí) hay "ECM" (điện tử): tờ tecgen-fujian (tecgen-mech, Khoa duyệt 16/12/2026,
+    //   cau-hoi tecgen-to-sot C1). Chỉ cả ô là chữ đó; chữ HSMT không đọc theo luật này (SW.govCell).
     ["emission", "engine", "Tiêu chuẩn khí thải", /emission|排放/i, null, /^(?![\s\S]*stage(?:[4-9]|[1-9]\d)\b)[\s\S]*(?:stage|tier|euro|epa|non-road|exempt|china|\bgb\b|国[一二三四五ⅡⅢⅣ]|[ⅡⅢⅣ]|\b(ii|iii|iv|v)\b|\bt[1-4]\b)/i],
     // ^ "CHINA STAGE4" … "CHINA STAGE18" (baifa n101, a spreadsheet's fill run counting up from "CHINA STAGE3"): no such
     //   stage; a figure glued to "STAGE" from 4 up is not read (catalog-a; no other value in cn/ is written that way).
@@ -762,7 +769,7 @@
     if (/[\u3000-\u9fff\uff00-\uffef]/.test(s) || /^\d+(\.\d+)?\s*k(w|va)\s*\/\s*\d/i.test(s)) return false;
     if (/\d\s*[*×xX]\s*\d+\s*[*×xX]\s*\d/.test(s)) return false;
     if (/^\d+(\.\d+)?\s*[*×xX]\s*\d+/.test(s)) return false;
-    if (/^[\d.,~\-–/\s]+(hz|rpm|r\/min|v|vac|kv|l|ltr|kg|kgs|mm|kw|kva|kwe|db|dba|a|%|cc|ml|g\/kwh|g\/kw\.h|l\/h|l\/jam|hp|ps|nm|°c|h|hrs?)$/i.test(s) || (/\d\s?cc$/i.test(s) && !DOOSAN_DP.test(s) && !SAONON_CC.test(s))) return false;
+    if (/^[\d.,~\-–/\s]+(hz|rpm|r\/min|v|vac|kv|l|ltr|kg|kgs|mm|kw|kva|kwe|db|dba|a|%|cc|ml|g\/kwh|g\/kw\.h|l\/h|l\/jam|hp|ps|nm|°c|h|hrs?)$/i.test(s) || (/\d\s?cc$/i.test(s) && !DOOSAN_DP.test(s) && !CAPS_CC.test(s))) return false;
     // A standard / class / emission word in front ("GB/T 2820", "BS 5514", "IP23", "Tier 3") is not a model; the same letters
     // joined by "-" to a letter are a maker's own model prefix ("GB-P10" gb-power, "BS-YT94" tesla-fujian, "BS-H2000iS" bison;
     // 45-ncc-0-model, 13/12/2026: no standard of cn/ is written "GB-<letter>" / "BS-<letter>"). A standard written with "-" in place
@@ -2945,8 +2952,15 @@
       const hasAltCol = ALT_LBL.test(headerText) || hAlt.length > 0;
       const ownAlt = hasAltCol && /alternator\s*model/i.test(headerText) ? OWN_ALT.find((x) => x.supplierId === s.id && x.n.includes(+t.n))?.code || null : null;
       const own = (c) => !!ownAlt && ownAlt.test(String(c).trim());
-      // An engine maker's own engine table: the first cell of each row is the engine.
-      const engineTable = layoutRole(s) === "engine_maker" && !GENSET_LBL.test(headerText) && !/genset|generator set|机组/i.test(cellsOf(t.header?.[0] || "")[0] || "");
+      // An engine maker's own engine table: the first cell of each row is the engine. Not when a header row titles, past
+      // its first cell, both an engine column and an alternator column (two cells): the first cell is then the SET's
+      // model of the maker's genset table (googol n119 / n123 / n124 "Model | Standby | Prime | Engine (Output Power) |
+      // Alternator", wudong-wuxi n105 "型号 | 常用功率 | 备用功率 | 发动机 | 发电机"; bang-to-may-hang-dong-co, 16/12/2026).
+      const setHeader = (t.header || []).map(cellsOf).some((h) => {
+        const e = h.findIndex((x, i) => i > 0 && ENGINE_LBL.test(x));
+        return e > 0 && h.some((x, i) => i > 0 && i !== e && altTitle(x));
+      });
+      const engineTable = layoutRole(s) === "engine_maker" && !setHeader && !GENSET_LBL.test(headerText) && !/genset|generator set|机组/i.test(cellsOf(t.header?.[0] || "")[0] || "");
       const altFirst = (t.header || []).map(cellsOf).some((h) => {
         const a = h.map((x, i) => (altTitle(x) && !GENSET_LBL.test(x) ? i : -1)).filter((i) => i >= 0), e = h.map((x, i) => (engTitle(x) ? i : -1)).filter((i) => i >= 0);
         return a.length === 1 && e.length === 1 && a[0] < e[0] && a[0] > h.findIndex((x) => x);
@@ -8050,6 +8064,38 @@
     { supplierId: "green-power-generators", n: [105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 116, 118, 119, 120, 121], why: "Khoa 07/12/2026 (cột CIL.)",
       titles: [[0, 4, "MOTORE ENGINE"], [1, 2, "REG"], [1, 3, "CIL."]], engCell: 4,
       specs: [["cyl", 6, "CIL. N."]] },
+    // genmac catalogue "Industrial" 50 / 60 Hz (genmac-tiep, Khoa 16/12/2026 cau-hoi catalogue-5-ncc C2 "tìm cách đọc cho đúng"): cột
+    // "cm3" (chỉ đơn vị, không nhãn) in đúng cc ở phần lớn dòng nhưng KHÔNG theo trang: trang Baudouin in "1254" cho 6M21 (12,54 L), "1960"
+    // cho 6M33, "9000" cho 6M16G275/5 (9,726 L); dòng Volvo TAD842GE "12780" (số của TAD13), Iveco CURSOR13TE2F "1288", Kohler KDI1903M
+    // "1649", Perkins 2506A-E15TAG1 "15000" (15,2 L)… nên KHÔNG có luật theo trang. CHỈ đọc cặp động cơ + ô cm3 nguyên văn của danh sách
+    // `only` (đọc là cc qua nhãn "cm3": spec-norm `l_from_cc`, không nhân / chia gì khác): số / 1000 khớp ĐẾN ĐỘ LÀM TRÒN (`roundCompat`)
+    // tờ hãng ĐÚNG MÃ trong repo (john-deere-power n2001, fpt-industrial n1001, cummins-engines, baudouin, weichai-power) hoặc, không có
+    // tờ hãng, ≥ 2 NCC khác cùng mã và số NCC ghi số khác ≤ 1/3 (cách soát + mọi cặp bỏ: `nghiem-thu/genmac-tiep.tsv` nhánh dieu-phoi).
+    // Cặp khác (ô khác một ký tự, đổi dòng) không đọc.
+    { supplierId: "genmac", n: [5001], why: "Khoa 16/12/2026 (genmac-tiep, cột cm3)", titles: [[0, 3, "ENGINE model"], [0, 6, "cm3"]], engCell: 3,
+      specs: [["disp", 6, "cm3"]], only: ["403A-11G1:1131", "403A-15G1:1496", "403A-15G2:1496", "404A-22G1:2216", "1103A-33G:3300", "1103A-33TG1:3300",
+        "1103A-33TG2:3300", "1104A-44TG2:4400", "1104C-44TAG2:4400", "1106A-70TG1:7010", "1106A-70TAG2:7010", "1106A-70TAG3:7010", "1106A-70TAG4:7010",
+        "1206A-E70TTAG3:7010", "1506A-E88TAG5:8800", "2206A-E13TAG2:12500", "2206A-E13TAG3:12500", "2806A-E18TAG1A:18100", "2806A-E18TAG2:18130",
+        "4006-23TAG2A:22900", "4006-23TAG3A:22900", "4008-TAG2A:30560", "4012-46TWG2A:45840", "4012-46TAG2A:45840", "4012-46TAG3A:45840",
+        "4016-61TRG2:61120", "4016-61TRG3:61120", "403A-15G2:1500", "404A-22G1:2220", "NEF45AM2:4500", "R38MSNS01.55A02:3760", "NEF45SM1A:4500",
+        "R38MSNS01.66A02:3760", "NEF45SM3:4500", "NEF45TM3:4500", "NEF67TM4:6700", "NEF67TM7:6700", "NEF67TE8P:6700", "CURSOR87TE4:8700",
+        "CURSOR13TE2A:12900", "CURSOR13TE3A:12900", "CURSOR13TE7W:12900", "CURSOR16TE1W:15900", "KTA38G14:37800", "KTA50G3:50300", "3029DFU20:2900",
+        "3029TFU20:2900", "4045TFU20:4500", "4045HFU20:4500", "6068HFU20:6800", "BF4M2012C:4040", "BF4M1013EC:4764", "BF4M1013FC:4764",
+        "BF6M1013EC:7150", "TAD1342GE-B:12780", "TAD1343GE-B:12780", "TAD1344GE-B:12780", "TAD1345GE-B:12780", "TAD1642GE-B:16120", "TWD1644GE:16120",
+        "TWD1645GE:16120", "TWD1744GE:17260", "KDI1903M:1860", "KDI2504M:2480", "4M06G4D0/S:2300", "4M06G8D0/S:2300", "4M06G10D0/S:2300",
+        "4M10G4D0/S:4090", "4M10G110/5:4090", "6M11G2D0/S:6750", "6M11G4D0/S:6750", "6M16G220/5:9730", "6M16G250/5:9730", "DP222CC:21927",
+        "DP158LC:14618", "DP158LD:14618", "DP180LB:18273", "DP222LC:21927", "1106D-E70TAG3:7010", "NEF45SM1F:4500", "NEF45TE1P:4500", "NEF45TE2P:4500",
+        "NEF67TE1PV:6700", "NEF67TE3PV:6700", "CURSOR87TE1PV:8700"] },
+    { supplierId: "genmac", n: [5002], why: "Khoa 16/12/2026 (genmac-tiep, cột cm3)", titles: [[0, 5, "ENGINE model"], [0, 7, "cm3"]], engCell: 5,
+      specs: [["disp", 7, "cm3"]], only: ["403A-15G1:1496", "403A-15G2:1496", "1103A-33G:3300", "1103A-33TG1:3300", "1103A-33TG2:3300", "1104A-44TG2:4400",
+        "1104C-44TAG2:4400", "1106A-70TG1:7010", "1106A-70TAG2:7010", "1106A-70TAG3:7010", "1206A-E70TTAG3:7010", "1506A-E88TAG5:8800",
+        "2206A-E13TAG2:12500", "2206D-E13TAG3:12500", "2506A-E15TAG1:15200", "2506C-E15TAG3:15200", "4006-23TAG2A:22920", "4006-23TAG3A:22920",
+        "4008-TAG2:30560", "2506C-E15TAG4:15200", "4012-46TWG2A:45840", "4012-46TAG2A:45840", "NEF45SM1A:4500", "NEF45SM3:4500", "NEF45TM2A:4500",
+        "NEF45TM3:4500", "NEF67SM1:6700", "NEF67TM4:6700", "NEF67TM7:6700", "NEF67TE8P:6700", "CURSOR87TE4:8700", "CURSOR13TE2A:12900",
+        "CURSOR13TE3A:12900", "CURSOR16TE1W:15900", "KTA50G3:50000", "KTA38G14:37800", "3029DFU20:2900", "3029TFU20:2900", "3029HFU20:2900",
+        "4045TFU20:4500", "4045HFU20:4500", "6068HFU20:6800", "BF4M2012C:4040", "BF4M1013EC:4760", "BF4M1013FC:4760", "TAD1342GE:12780",
+        "TAD1344GE:12780", "TAD1641GE:16120", "TAD1642GE:16120", "TWD1645GE:16120", "KDW1404:1370", "KDI1903M:1860", "KDI2504M:2480",
+        "KDI2504TM:2480"] },
   ];
   // The count of a "cylinders - bore × stroke" cell (comboSpecs, duong-kinh-hanh-trinh-2): a `cyl` of the record when the row gives no
   // cylinder cell of its own; the same count there → nothing more; another count → neither the count nor the bore × stroke of the cell
@@ -8078,6 +8124,8 @@
       if (String(cells[x.engCell] ?? "").trim() !== String(o.model).trim()) return o;
       const add = [];
       for (const [key, i, label] of x.specs) {
+        // `only` (genmac cm3): just the listed "engine:cell" pairs, word for word
+        if (x.only && !x.only.includes(`${String(cells[x.engCell]).trim()}:${String(cells[i] ?? "").trim()}`)) continue;
         const v = specVal(cells[i]);
         if (!v || /^[-–—\s]+$/.test(v) || [...(o.specs || []), ...add].some((sp) => sp.key === key && (key !== "engPower" || sp.label === label))) continue;
         if (!specFits(key, v)) { note(t, o.table, o.row ?? null, "thông số không đúng dạng: để trống", `${key}=${v}`); continue; }
@@ -8863,7 +8911,29 @@
   // genset model AND the source line, word for word, all match, so an exception lapses by itself when the source is
   // re-crawled. `nopower`: the record stays, its power is left empty; `drop`: the row gives no record. Each hit is
   // written in `notes` (reason "ngoại lệ theo dòng"). Test: suppliers/bang-r1.test.mjs.
+  // genmac catalogue "Industrial" (genmac-tiep, Khoa 16/12/2026 cau-hoi soat-1784-1786-1785-1789 C1 "tìm số đúng"): bốn động cơ in số
+  // xi lanh khác nhau giữa các dòng của CHÍNH catalogue. Ô xi lanh trái tờ hãng ĐÚNG MÃ bị bỏ (dòng giữ, mọi ô khác đọc như cũ; ô cm3 của
+  // các dòng này cũng không có trong danh sách cm3 của COLUMN_SPECS): 3029HFU20 tờ John Deere [john-deere-power 2001] "M 2.9L 3 cyl.
+  // 3029HFG20 3029HFU20" (dòng 50 Hz in "4 | 4500" = số của 4045; dòng 60 Hz "3 | 2900" đúng); 4045HFU20 cùng tờ "M 4.5L 4cyl. 4045HFG20
+  // 4045HFU20" (dòng 60 Hz GU148 in "6 | 6800" = số của 6068); KDI2504M tờ Kohler [rehlko 1001] "| Cylinders | n. | 3 | 4" + "| Displacement
+  // | cm 3 | 1861 | 2482" (KDI 1903 M | KDI 2504 M; dòng G26KO-E3 in "3 | 1861" = số của KDI1903M, dòng cách âm cùng máy "4 | 2480");
+  // 4M10G4D0/S tờ Baudouin [baudouin 1008] "| N° of Cylinders | 4" (dòng PYREX G141BS in "6 | 6750" = số của 6M11, cùng 150 / 140 kVA
+  // trong khi tờ ghi 4M10G4D0/S tối đa 88 kVA ESP: genmac-tiep-2 C2 nay bỏ CẢ dòng, xem `drop` PYREX G141BS dưới). Chỉ khi dòng y nguyên văn.
+  const GENMAC_CYL_DROP = [
+    [5001, "| ALPHA G60JO | 65 | 59 | 3029HFU20 | 1500 | 4 | 4500 | 801", "tờ John Deere [john-deere-power 2001]: 3029HFU20 3 xi lanh"],
+    [5001, "| KING G60JS | 65 | 59 | 3029HFU20 | 1500 | 4 | 4500 | 1390", "tờ John Deere [john-deere-power 2001]: 3029HFU20 3 xi lanh"],
+    [5002, "| GAMMA GU148JO | 107 | 134 | 118 | 148 | 4045HFU20 | 6 | 6800 | 1382", "tờ John Deere [john-deere-power 2001]: 4045HFU20 4 xi lanh"],
+    [5002, "| QUEEN GU148JS | 107 | 134 | 118 | 148 | 4045HFU20 | 6 | 6800 | 1821", "tờ John Deere [john-deere-power 2001]: 4045HFU20 4 xi lanh"],
+    [5001, "| DUPLEX G26KO-E3 | 28 | 25 | KDI2504M | 1500 | 3 | 1861 | 550", "tờ Kohler [rehlko 1001]: KDI 2504 M 4 xi lanh 2482 cm3 (3 | 1861 là KDI 1903 M)"],
+    // genmac-tiep-2 C3 (Khoa 16/12/2026): S8000 AM1 tờ FPT [fpt-industrial 1001] "| S8000AM1 | 3L/NA | M | 2,9 |" (3 xi lanh thẳng hàng)
+    [5002, "| ALPHA GU40IO | 27 | 33 | 29 | 37 | S8000 AM1 | 4 | 3200 | 640", "tờ FPT [fpt-industrial 1001]: S8000AM1 3L (3 xi lanh)"],
+  ].map(([n, line, why]) => ({ supplierId: "genmac", n, genset: line.split("|")[1].trim(), line, act: "dropspec", keys: ["cyl"], khoa: "Khoa 16/12/2026", why }));
   const ROW_EXCEPTIONS = [
+    ...GENMAC_CYL_DROP,
+    // genmac-tiep-2 C2 (Khoa 16/12/2026): PYREX G141BS in 4M10G4D0/S với 150 / 140 kVA và "6 | 6750" (xi lanh / cm3 của 6M11), tờ
+    // Baudouin [baudouin 1008] ghi 4M10G4D0/S 4 xi lanh, tối đa 88 kVA ESP: nghi in nhầm động cơ, bỏ cả dòng (không đoán 6M11)
+    { supplierId: "genmac", n: 5001, genset: "PYREX G141BS", line: "| PYREX G141BS | 150 | 140 | 4M10G4D0/S | 1500 | 6 | 6750 | 2190", act: "drop", khoa: "Khoa 16/12/2026",
+      why: "dòng in 4M10G4D0/S với 150 / 140 kVA và 6 xi lanh 6750 cm3 (số của 6M11); tờ Baudouin [baudouin 1008]: 4M10G4D0/S 4 xi lanh, tối đa 88 kVA ESP — nghi in nhầm động cơ, bỏ dòng" },
     // kaihua OC16 (gas): the page's Standby column holds 360/360/360/349 kVA under Prime 364/409/455/395 kVA, i.e. the
     // two ratings swapped or one of them wrong; read by size it would be a guess.
     ...["| KH-291GF | 360 | 288 | 364 | 291 | OC16 071A 02-81 | 5200*2100*2390 | 5300",
@@ -9615,6 +9685,85 @@
     ["30B", "| 30B | 30 | 24 | 33 | 26,4 | 4M6G6D0/S | E | 0 | 7,1 | 100 | B50 | 610 | 1650x850x1600 | C30 | 785 | 1800x885x1335 | 69 | QM45 | QA60", "4M6G6D0/S", "4M06G6D0/S", "4M06G6D0/S"],
   ].map(([genset, line, from, to, web]) => ({ supplierId: "cgm-italia", n: 5001, genset, line, act: "setmodel", from, to, khoa: "Khoa 13/12/2026 (qua điều phối, #1632)",
     why: `[cgm-italia n5001 ${genset}] catalog 2026 in "${from}"; dòng web n101 cùng tổ máy ghi "${web}", cùng công suất và mọi ô số liệu: mã theo dòng web` }));
+  // mecca-power catalog 2026 (n5001, catalog-pdf.mjs --rows): bảng đã kiểm cắt mất đuôi mã động cơ (bộ đọc lấy ô ĐẦU sau model: Deutz
+  // "BF6M1013EC G1" → "BF6M1013EC", Scania "DC13 072A 02-11" → "DC13"; Perkins "1706A － E93TAG1" → ô cuối "E93TAG1"; Cummins
+  // "6KTAA25-G31.1" → "6KTAA25-G311", Doosan "DP158CD1" → "DP158CD-1"). Khoa duyệt 16/12/2026 (cau-hoi/mecca-n5001 C3): NGOẠI LỆ TƯỜNG MINH
+  // từng dòng bảng [trang, dòng bảng nguyên văn, mã của bảng, mã như in, [số dòng tệp nguồn, dòng chữ PDF nguyên văn]...]: dòng chữ PDF cùng
+  // trang, cùng model tổ máy, cùng 4 số công suất mà ô mã là mã của bảng + đuôi (hay cùng khoá); mọi dòng như vậy ghi CÙNG một mã. Không nới
+  // luật bộ đọc. KHÔNG có: dòng bảng mà các dòng chữ PDF cùng model + công suất ghi HAI mã khác nhau (Scania MC500S / MC535S / MC550S DC13,
+  // MC660S DC16, MC330S / MC360S DC09) — cần xác nhận; dòng web mecca ghi mã khác chữ PDF (QSM11-G6 ↔ KTA19-G2…). Test
+  // `suppliers/mecca-n5001-tiep.test.mjs`; `meccaTextFacts` (config-bot) đọc xi lanh / dung tích của các dòng này theo mã như in.
+  const MECCA_N5001_SUA = [
+    ["trang 20 phải", "| MC330S | 240 | 300 | 264 | 330 | DC13 |", "DC13", "DC13 507A 300", [[3741, "MC330S   330       264  300       240  DC13 507A 300    SWE     57.96       6L        12.7          ECU   3300*1130*1820  2851"], [3803, "MC330S   330       264  300       240  DC13 507A 300    SWE     59.91       6L        12.7          ECU   3300*1130*1820  2851"]]],
+    ["trang 20 phải", "| MC385S | 280 | 350 | 308 | 385 | DC13 |", "DC13", "DC13 507A 350", [[3747, "MC385S   385       308  350       280  DC13 507A 350    SWE     67.23       6L        12.7          ECU   3300*1130*1820  2980"], [3809, "MC385S   385       308  350       280  DC13 507A 350    SWE     0.00        6L        12.7          ECU   3300*1130*1820  2980"]]],
+    ["trang 20 phải", "| MC400S | 300 | 375 | 320 | 400 | DC13 |", "DC13", "DC13 072A 02-11", [[3749, "MC400S   400       320  375       300  DC13 072A 02-11  SWE     70.63       6L        12.7          ECU   3300*1130*1820  3181"]]],
+    ["trang 20 phải", "| MC440S | 320 | 400 | 352 | 440 | DC13 |", "DC13", "DC13 507A 400", [[3751, "MC440S   440       352  400       320  DC13 507A 400    SWE     76.49       6L        12.7          ECU   3400*1130*1820  3280"], [3813, "MC440S   440       352  400       320  DC13 507A 400    SWE     78.65       6L        12.7          ECU   3400*1130*1820  3280"]]],
+    ["trang 20 phải", "| MC450S | 320 | 400 | 360 | 450 | DC13 |", "DC13", "DC13 072A 02-12", [[3753, "MC450S   450       360  400       320  DC13 072A 02-12  SWE     79.52       6L        12.7          ECU   3300*1130*1820  3231"]]],
+    ["trang 20 phải", "| MC495S | 360 | 450 | 396 | 495 | DC13 |", "DC13", "DC13 507A 450", [[3755, "MC495S   495       396  450       360  DC13 507A 450    SWE     85.76       6L        12.7          ECU   3450*1130*1820  3310"], [3817, "MC495S   495       396  450       360  DC13 507A 450    SWE     88.01       6L        12.7          ECU   3450*1130*1820  3310"]]],
+    ["trang 20 phải", "| MC605S | 440 | 550 | 484 | 605 | DC13 |", "DC13", "DC13 507A 550", [[3773, "MC605S   605       484  550       440  DC13 507A 550    SWE     103.21      6L        12.7          ECU   3500*1130*1820  3450"], [3833, "MC605S   605       484  550       440  DC13 507A 550    SWE     105.66      6L        12.7          ECU   3500*1130*1820  3450"]]],
+    ["trang 20 phải", "| MC660S | 480 | 600 | 528 | 660 | DC13 |", "DC13", "DC13 507A 600", [[3777, "MC660S   660       528  600       480  DC13 507A 600    SWE     112.48      6L        12.7          ECU   3500*1130*1820  3860"], [3841, "MC660S   660       528  600       480  DC13 507A 600    SWE     115.03      6L        12.7          ECU   3500*1130*1820  3860"]]],
+    ["trang 20 phải", "| MC660S | 500 | 625 | 528 | 660 | DC13 |", "DC13", "DC13 507A 625", [[3779, "MC660S   660       528  625       500  DC13 507A 625    SWE     119.80      6L        12.7          ECU   3500*1130*1820  3860"], [3843, "MC660S   660       528  625       500  DC13 507A 625    SWE     121.13      6L        12.7          ECU   3500*1130*1820  3860"]]],
+    ["trang 20 phải", "| MC460S | 336 | 420 | 368 | 460 | DC13 |", "DC13", "DC13 072A 02-11", [[3815, "MC460S   460       368  420       336  DC13 072A 02-11  SWE     83.26       6L        12.7          ECU   3300*1130*1820  3181"]]],
+    ["trang 20 phải", "| MC560S | 408 | 510 | 448 | 560 | DC13 |", "DC13", "DC13 072A 02-14", [[3825, "MC560S   560       448  510       408  DC13 072A 02-14  SWE     103.30      6L        12.7          ECU   3450*1130*1820  3500"]]],
+    ["trang 20 phải", "| MC552S | 401 | 501 | 442 | 552 | DC13 |", "DC13", "DC13 093A 02-72", [[3827, "MC552S   552       442  501       401  DC13 093A 02-72  SWE     106.00      6L        12.7          ECU   3300*1130*1820  3500"]]],
+    ["trang 20 phải", "| MC607S | 440 | 550 | 486 | 607 | DC13 |", "DC13", "DC13 093A 02-73", [[3835, "MC607S   607       486  550       440  DC13 093A 02-73  SWE     116.05      6L        12.7          ECU   3300*1130*1820  3500"]]],
+    ["trang 20 phải", "| MC625S | 453 | 566 | 500 | 625 | DC13 |", "DC13", "DC13 093A 02-74", [[3837, "MC625S   625       500  566       453  DC13 093A 02-74  SWE     119.40      6L        12.7          ECU   3300*1130*1820  3500"]]],
+    ["trang 20 phải", "| MC662S | 480 | 600 | 530 | 662 | DC13 |", "DC13", "DC13 093A 02-75", [[3839, "MC662S   662       530  600       480  DC13 093A 02-75  SWE     126.34      6L        12.7          ECU   3300*1130*1820  3500"]]],
+    ["trang 20 phải", "| MC700S | 512 | 640 | 560 | 700 | DC16 |", "DC16", "DC16 093A 02-54", [[3785, "MC700S   700       560  640       512  DC16 093A 02-54  SWE     129.00      8V        16.4          ECU   3500*1500*2180  4180"]]],
+    ["trang 20 phải", "| MC715S | 520 | 650 | 572 | 715 | DC16 |", "DC16", "DC16 078A 02-42", [[3787, "MC715S   715       572  650       520  DC16 078A 02-42  SWE     132.11      8V        16.4          ECU   3500*1500*2180  4306"], [3849, "MC715S   715       572  650       520  DC16 078A 02-42  SWE     136.46      8V        16.4          ECU   3500*1500*2180  4306"]]],
+    ["trang 20 phải", "| MC770S | 560 | 700 | 616 | 770 | DC16 |", "DC16", "DC16 078A 02-43", [[3789, "MC770S   770       616  700       560  DC16 078A 02-43  SWE     141.94      8V        16.4          ECU   3500*1500*2180  4586"]]],
+    ["trang 20 phải", "| MC800S | 600 | 750 | 640 | 800 | DC16 |", "DC16", "DC16 078A 02-45", [[3791, "MC800S   800       640  750       600  DC16 078A 02-45  SWE     147.20      8V        16.4          ECU   3550*1500*2180  4720"], [3855, "MC800S   800       640  750       600  DC16 078A 02-45  SWE     151.62      8V        16.4          ECU   3550*1500*2180  4720"]]],
+    ["trang 20 phải", "| MC600S | 440 | 550 | 480 | 600 | DC16 |", "DC16", "DC16 093A 02-52", [[3831, "MC600S   600       480  550       440  DC16 093A 02-52  SWE     114.00      8V        16.4          ECU   3520*1310*2170  3600"]]],
+    ["trang 20 phải", "| MC275S | 200 | 250 | 220 | 275 | DC09 |", "DC09", "DC09 072A 02-11", [[3737, "MC275S   275       220  250       200  DC09 072A 02-11  SWE     50.85       5L        9.3           ECU   3000*960*1130   2805"]]],
+    ["trang 20 phải", "| MC310S | 224 | 280 | 248 | 310 | DC09 |", "DC09", "DC09 072A 02-11", [[3801, "MC310S   310       248  280       224  DC09 072A 02-11  SWE     58.87       5L        9.3           ECU   3000*960*1130   2805"]]],
+    ["trang 20 phải", "| MC413S | 300 | 375 | 330 | 413 | DC09 |", "DC09", "DC09 072A 02-14", [[3811, "MC413S   413       330  375       300  DC09 072A 02-14  SWE     67.00       5L        9.3           ECU   3000*960*1130   2873"]]],
+    ["trang 18 phải (60Hz)", "| MC900SD | 660 | 825 | 720 | 900 | 6KTAA25-G311 |", "6KTAA25-G311", "6KTAA25-G31.1", [[3479, "MC900SD     900        720  825       660  6KTAA25-G31.1     CN      169         6L        25.2          HPCR   4191*1608*2109  5400"]]],
+    ["trang 13 trái (50Hz)", "| MC83D | 60 | 75 | 66 | 83 | BF4M2012C |", "BF4M2012C", "BF4M2012C G1", [[2328, "MC83D        83       66   75        60   BF4M2012C G1       CN      18.10       4L/TCA    4.040         M      1960*980*1500   1010"]]],
+    ["trang 13 trái (50Hz)", "| MC99D | 72 | 90 | 79 | 99 | BF4M2012C |", "BF4M2012C", "BF4M2012C G2", [[2330, "MC99D        99       79   90        72   BF4M2012C G2       CN      21.30       4L/TCA    4.040         E      1960*980*1500   1040"]]],
+    ["trang 13 phải (60Hz)", "| MC88D | 64 | 80 | 70 | 88 | BF4M2012C |", "BF4M2012C", "BF4M2012C G1", [[2409, "MC88D    88        70   80        64   BF4M2012C G1       CN      20.00       4L/TCA    4.040         M     1960*980*1500   1010"]]],
+    ["trang 13 phải (60Hz)", "| MC110D | 80 | 100 | 88 | 110 | BF4M2012C |", "BF4M2012C", "BF4M2012C G2", [[2411, "MC110D   110       88   100       80   BF4M2012C G2       CN      24.40       4L/TCA    4.040         E     1960*980*1500   1040"]]],
+    ["trang 13 trái (50Hz)", "| MC176D | 128 | 160 | 141 | 176 | BF6M1013EC |", "BF6M1013EC", "BF6M1013EC G1", [[2338, "MC176D   176          141  160       128  BF6M1013EC G1      CN      35.90       6L/TCA    7.146         M      2280*980*1700   1480"]]],
+    ["trang 13 trái (50Hz)", "| MC198D | 144 | 180 | 158 | 198 | BF6M1013EC |", "BF6M1013EC", "BF6M1013EC G2", [[2340, "MC198D   198          158  180       144  BF6M1013EC G2      CN      39.20       6L/TCA    7.146         E      2280*980*1700   1590"]]],
+    ["trang 13 phải (60Hz)", "| MC184D | 134 | 168 | 147 | 184 | BF6M1013EC |", "BF6M1013EC", "BF6M1013EC G1", [[2419, "MC184D   184       147  168       134  BF6M1013EC G1      CN      39.00       6L/TCA    7.146         M     2280*980*1700   1480"]]],
+    ["trang 13 phải (60Hz)", "| MC220D | 160 | 200 | 176 | 220 | BF6M1013EC |", "BF6M1013EC", "BF6M1013EC G2", [[2421, "MC220D   220       176  200       160  BF6M1013EC G2      CN      45.80       6L/TCA    7.146         E     2280*980*1700   1590"]]],
+    ["trang 13 trái (50Hz)", "| MC206D | 150 | 188 | 165 | 206 | BF6M1013FC |", "BF6M1013FC", "BF6M1013FC G2", [[2342, "MC206D   206          165  188       150  BF6M1013FC G2      CN      40.60       6L/TCA    7.146         E      2640*1150*1790  1710"]]],
+    ["trang 13 trái (50Hz)", "| MC220D | 160 | 200 | 176 | 220 | BF6M1013FC |", "BF6M1013FC", "BF6M1013FC G3", [[2344, "MC220D   220          176  200       160  BF6M1013FC G3      CN      45.60       6L/TCA    7.146         E      2640*1150*1790  1760"]]],
+    ["trang 13 phải (60Hz)", "| MC231D | 168 | 210 | 185 | 231 | BF6M1013FC |", "BF6M1013FC", "BF6M1013FC G2", [[2423, "MC231D   231       185  210       168  BF6M1013FC G2      CN      46.60       6L/TCA    7.146         E     2640*1150*1790  1710"]]],
+    ["trang 13 phải (60Hz)", "| MC248D | 180 | 225 | 198 | 248 | BF6M1013FC |", "BF6M1013FC", "BF6M1013FC G3", [[2425, "MC248D   248       198  225       180  BF6M1013FC G3      CN      53.00       6L/TCA    7.146         E     2640*1150*1790  1760"]]],
+    ["trang 13 trái (50Hz)", "| MC275D | 200 | 250 | 220 | 275 | BF6M1015C-LA |", "BF6M1015C-LA", "BF6M1015C-LA G1A", [[2360, "MC275D   275          220  250       200  BF6M1015C-LA G1A   CN      53.80       6V/TCA    11.906        E      2650*1520*2100  2320"]]],
+    ["trang 13 trái (50Hz)", "| MC303D | 220 | 275 | 242 | 303 | BF6M1015C-LA |", "BF6M1015C-LA", "BF6M1015C-LA G2A", [[2362, "MC303D   303          242  275       220  BF6M1015C-LA G2A   CN      60.40       6V/TCA    11.906        E      2750*1520*2100  2510"]]],
+    ["trang 13 trái (50Hz)", "| MC344D | 250 | 313 | 275 | 344 | BF6M1015C-LA |", "BF6M1015C-LA", "BF6M1015C-LA G3A", [[2364, "MC344D   344          275  313       250  BF6M1015C-LA G3A   CN      67.20       6V/TCA    11.906        E      2850*1520*2100  2520"]]],
+    ["trang 13 trái (50Hz)", "| MC385D | 280 | 350 | 308 | 385 | BF6M1015C-LA |", "BF6M1015C-LA", "BF6M1015C-LA G4", [[2366, "MC385D   385          308  350       280  BF6M1015C-LA G4    CN      74.00       6V/TCA    11.906        E      2850*1520*2100  2610"]]],
+    ["trang 13 trái (50Hz)", "| MC481D | 350 | 438 | 385 | 481 | BF8M1015C-LA |", "BF8M1015C-LA", "BF8M1015C-LA G1A", [[2370, "MC481D   481          385  438       350  BF8M1015C-LA G1A   CN      92.50       8V/TCA    15.875        E      3100*1850*2240  3120"]]],
+    ["trang 13 trái (50Hz)", "| MC495D | 360 | 450 | 396 | 495 | BF8M1015C-LA |", "BF8M1015C-LA", "BF8M1015C-LA G2", [[2372, "MC495D   495          396  450       360  BF8M1015C-LA G2    CN      97.50       8V/TCA    15.875        E      3100*1850*2240  3240"]]],
+    ["trang 13 phải (60Hz)", "| MC500D | 360 | 450 | 396 | 495 | BF8M1015C-LA |", "BF8M1015C-LA", "BF8M1015C-LA G1B", [[2451, "MC500D   495       396  450       360  BF8M1015C-LA G1B   CN      104.00      8V/TCA    15.875        E     3100*1850*2240  3240"]]],
+    ["trang 13 phải (60Hz)", "| MC550D | 400 | 500 | 440 | 550 | BF8M1015C-LA |", "BF8M1015C-LA", "BF8M1015C-LA G2B", [[2455, "MC550D   550       440  500       400  BF8M1015C-LA G2B   CN      118.70      8V/TCA    15.875        E     3100*1850*2240  3380"]]],
+    ["trang 13 trái (50Hz)", "| MC523D | 380 | 475 | 418 | 523 | BF8M1015CP-LA |", "BF8M1015CP-LA", "BF8M1015CP-LA G1A", [[2374, "MC523D   523          418  475       380  BF8M1015CP-LA G1A  CN      100.00      8V/TCA    15.875        E      3100*1850*2240  3300"]]],
+    ["trang 13 trái (50Hz)", "| MC550D | 400 | 500 | 440 | 550 | BF8M1015CP-LA |", "BF8M1015CP-LA", "BF8M1015CP-LA G2", [[2376, "MC550D   550          440  500       400  BF8M1015CP-LA G2   CN      108.40      8V/TCA    15.875        E      3100*1850*2240  3380"]]],
+    ["trang 13 trái (50Hz)", "| MC605D | 440 | 550 | 484 | 605 | BF8M1015CP-LA |", "BF8M1015CP-LA", "BF8M1015CP-LA G4", [[2378, "MC605D   605          484  550       440  BF8M1015CP-LA G4   CN      116.10      8V/TCA    15.875        E      3100*1850*2240  3450"]]],
+    ["trang 13 trái (50Hz)", "| MC619D | 450 | 563 | 495 | 619 | BF8M1015CP-LA |", "BF8M1015CP-LA", "BF8M1015CP-LA G5", [[2380, "MC619D   619          495  563       450  BF8M1015CP-LA G5   CN      123.10      8V/TCA    15.875        E      3100*1850*2240  4200"]]],
+    ["trang 13 trái (50Hz)", "| MC28D | 20 | 25 | 22 | 28 | BFM3T |", "BFM3T", "BFM3T G1", [[2318, "MC28D        28       22   25        20   BFM3T G1           CN      7.35        4L/TC     3.168         E      1600*880*1250   640"]]],
+    ["trang 13 trái (50Hz)", "| MC33D | 24 | 30 | 26 | 33 | BFM3T |", "BFM3T", "BFM3T G1", [[2320, "MC33D        33       26   30        24   BFM3T G1           CN      7.60        4L/TC     3.168         E      1600*880*1250   650"]]],
+    ["trang 18 phải (60Hz)", "| MC825SD | 600 | 750 | 660 | 825 | 6KTAA25-G321 |", "6KTAA25-G321", "6KTAA25-G32.1", [[3477, "MC825SD     825        660  750       600  6KTAA25-G32.1     CN      159         6L        25.2          HPCR   3900*1608*2109  5260"]]],
+    ["trang 13 trái (50Hz)", "| MC110D | 80 | 100 | 88 | 110 | BF4M1013EC |", "BF4M1013EC", "BF4M1013EC G1", [[2332, "MC110D   110          88   100       80   BF4M1013EC G1      CN      20.90       4L/TCA    4.764         M      2140*980*1700   1180"]]],
+    ["trang 13 trái (50Hz)", "| MC124D | 90 | 113 | 99 | 124 | BF4M1013EC |", "BF4M1013EC", "BF4M1013EC G2", [[2334, "MC124D   124          99   113       90   BF4M1013EC G2      CN      24.20       4L/TCA    4.764         E      2140*980*1700   1220"]]],
+    ["trang 13 phải (60Hz)", "| MC138D | 100 | 125 | 110 | 138 | BF4M1013EC |", "BF4M1013EC", "BF4M1013EC G2", [[2415, "MC138D   138       110  125       100  BF4M1013EC G2      CN      26.20       4L/TCA    4.764         E     2140*980*1700   1220"]]],
+    ["trang 13 trái (50Hz)", "| MC413D | 300 | 375 | 330 | 413 | BF6M1015CP-LA |", "BF6M1015CP-LA", "BF6M1015CP-LA G", [[2368, "MC413D   413          330  375       300  BF6M1015CP-LA G    CN      79.30       6V/TCA    11.906        E      2950*1520*2100  2695"]]],
+    ["trang 13 phải (60Hz)", "| MC400D | 290 | 363 | 319 | 399 | BF6M1015CP-LA |", "BF6M1015CP-LA", "BF6M1015CP-LA G1B", [[2447, "MC400D   399       319  363       290  BF6M1015CP-LA G1B  CN      78.10       6V/TCA    11.906        E     2850*1520*2100  2610"]]],
+    ["trang 13 phải (60Hz)", "| MC440D | 320 | 400 | 352 | 440 | BF6M1015CP-LA |", "BF6M1015CP-LA", "BF6M1015CP-LA G2B", [[2449, "MC440D   440       352  400       320  BF6M1015CP-LA G2B  CN      85.70       6V/TCA    11.906        E     2950*1520*2100  2695"]]],
+    ["trang 13 trái (50Hz)", "| MC22D | 16 | 20 | 18 | 22 | BFM3 |", "BFM3", "BFM3 G3", [[2314, "MC22D        22       18   20        16   BFM3 G3            CN      5.30        4L/NA     3.168         E      1600*880*1250   560"]]],
+    ["trang 13 phải (60Hz)", "| MC28D | 20 | 25 | 22 | 28 | BFM3 |", "BFM3", "BFM3 G1", [[2399, "MC28D    28        22   25        20   BFM3 G1            CN      6.60        4L/NA     3.168         E     1600*880*1250   560"]]],
+    ["trang 13 phải (60Hz)", "| MC39D | 28 | 35 | 31 | 39 | BFM3 |", "BFM3", "BFM3 G2", [[2401, "MC39D    39        31   35        28   BFM3 G2            CN      9.00        4L/NA     3.168         E     1600*880*1250   582"]]],
+    ["trang 13 trái (50Hz)", "| MC248D | 180 | 225 | 198 | 248 | BF6M1015-LA |", "BF6M1015-LA", "BF6M1015-LA GA", [[2358, "MC248D   248          198  225       180  BF6M1015-LA GA     CN      49.60       6V/TC     11.906        E      2650*1520*2100  2320"]]],
+    ["trang 13 phải (60Hz)", "| MC275D | 200 | 250 | 220 | 275 | BF6M1015-LA |", "BF6M1015-LA", "BF6M1015-LA GB", [[2439, "MC275D   275       220  250       200  BF6M1015-LA GB     CN      57.60       6V/TC     11.906        E     2650*1520*2100  2320"]]],
+    ["trang 13 trái (50Hz)", "| MC495D | 360 | 450 | 396 | 495 | TCD13.0 |", "TCD13.0", "TCD13.0 G1", [[2354, "MC495D   495          396  450       360  TCD13.0 G1         CN      88.77       6L/TCA    12.940        ECU    3600*1400*2100  3170"]]],
+    ["trang 13 trái (50Hz)", "| MC550D | 400 | 500 | 440 | 550 | TCD13.0 |", "TCD13.0", "TCD13.0 G2", [[2356, "MC550D   550          440  500       400  TCD13.0 G2         CN      100.06      6L/TCA    12.940        ECU    3600*1400*2100  3270"]]],
+    ["trang 14 trái", "| MC665D | 482 | 603 | 532 | 665 | DP158CD-1 |", "DP158CD-1", "DP158CD1", [[2526, "MC665D      665        532  603       482  DP158CD1   Korea   127.4       8V        15.1          ECU   3200*1650*2000  3700"]]],
+    ["trang 11 phải (60Hz)", "| MC392P | 285 | 356 | 314 | 392 | E93TAG1 |", "E93TAG1", "1706A － E93TAG1", [[2109, "MC392P      392           314   356        285   1706A － E93TAG1  USA     75.2        6L        9.3           ECM   2710*1100*1650  3320"]]],
+    ["trang 11 phải (60Hz)", "| MC392P | 285 | 356 | 314 | 392 | E93TAG2 |", "E93TAG2", "1706A － E93TAG2", [[2111, "MC392P      392           314   356        285   1706A － E93TAG2  USA     75.2        6L        9.3           ECM   2710*1100*1650  3400"]]],
+    ["trang 13 trái (50Hz)", "| MC413D | 300 | 375 | 330 | 413 | TCD12.1 |", "TCD12.1", "TCD12.1 G2", [[2352, "MC413D   413          330  375       300  TCD12.1 G2         CN      76.79       6L/TCA    12.100        ECU    3050*1150*1760  2990"]]],
+  ].map(([page, line, from, to, pdf]) => ({ supplierId: "mecca-power", n: 5001, genset: line.split("|")[1].trim(), line, pageTitle: `Catalog mecca-power-catalog-2026 — ${page}`, act: "setmodel", from, to, pdf,
+    khoa: "Khoa 16/12/2026 (mecca-n5001-tiep C3)", why: `[mecca-power n5001 ${page}] bảng ghi "${from}", dòng chữ PDF ${pdf.map(([no]) => no).join(" / ")} cùng model + công suất in "${to}": mã như in` }));
   // longkai tờ hai cột (soát #1542 N4, điều phối 12/12/2026): since #1542 the engine's "| Prime power | KW | N" no longer gives the set's kW,
   // so these sheets keep only the set's "Rated prime power | kva". Each sheet's own heading line "| <make> Generator | Prime Power: xKW/yKVA"
   // gives the set's kW, word for word. An explicit list (n + set + the line), not a rule: only sheets whose line is written exactly so, its kVA
@@ -10098,7 +10247,7 @@
     [10070, "KPX-YC55P", "KPX-YC69P", "KPX-YC69P 60Hz 55kW 69kVA YUCHAI engine YC4D100Z-D20 diesel generator", "p1113: tiêu đề + 55 kW / 69 kVA ghi KPX-YC69P; ô Model ghi KPX-YC55P (tên của máy 44 kW / 55 kVA YC4D80Z-D20, trang n10066)"],
   ].map(([n, from, to, title, why]) => ({ supplierId: "keypower", n, genset: from, line: `Model: ${from}`, pageTitle: title, act: "setgenset", from, to: [to], khoa: KP_TEN_TRANG_KHOA, why: `[keypower n${n}] ${why}: tên theo tiêu đề trang` }));
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...GP11_403J, ...CGM_CATALOG_SUA, ...LONGKAI_HEAD_KW, ...DEMAN_BANG_DU, ...CONG_SUAT_GHI_SAI, ...WEB_DOT6_DROPSPEC, ...WEB_DOT6_SOAT, ...KP_TEN_TRANG_SAI].filter((x) =>x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...GP11_403J, ...CGM_CATALOG_SUA, ...MECCA_N5001_SUA, ...LONGKAI_HEAD_KW, ...DEMAN_BANG_DU, ...CONG_SUAT_GHI_SAI, ...WEB_DOT6_DROPSPEC, ...WEB_DOT6_SOAT, ...KP_TEN_TRANG_SAI].filter((x) =>x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {
@@ -11198,6 +11347,8 @@
   // 184J" and "Stamford/SURIRELLA 274K" (plus-power: the code is SURIRELLA's or the cell names two makes), gb-power "STAFMORD …"
   // (Stamford only at another code's "Alternator Model | UCI224E"), green-power "KSD 1403 TC" (the key already has Kohler), and a
   // page <title> line (jenbacher.com "J316 | … | Jenbacher" is the page title, level C; the body line "Jenbacher J316" is used).
+  // Gỡ (mecca-n5001-tiep C3, 16/12/2026): "BFM3" → Deutz (genlitec n158 dòng 5 "Deutz BFM3 G4"): khoá BFM3 chỉ có từ dòng bảng mecca
+  // n5001 cắt đuôi mã; nay các dòng đó mang mã như in (BFM3 G1 / G2 / G3, MECCA_N5001_SUA) nên không còn khoá BFM3.
   const MODEL_MAKES_LIST = [
     ["e","8M21G5D3/5","Baudouin","baudouin",1005,160,"B","| 8M21G5D3/5 |"],
     ["e","VANGUARD 3564","Briggs & Stratton","winco",1003,45,"A",["| ENGINE BRAND | BRIGGS & STRATTON","| VANGUARD 3564"]],
@@ -11218,7 +11369,6 @@
     ["e","QSZ10-G12","Cummins","plus-power",2001,111,"A","Cummins QSZ10-G12"],
     ["e","BF6L914","Deutz","elcos",2001,470,"A","Deutz     BF6L 914"],
     ["e","BF6M1015-LA","Deutz","agg-fuzhou",103,210,"A","| BF6M1015-LA GA | Deutz"],
-    ["e","BFM3","Deutz","genlitec",158,5,"A","Deutz BFM3"],
     ["e","DP158LCF","Doosan","elcos",2001,647,"A","Doosan    DP158 LCF"],
     ["e","DP158LDF","Doosan","elcos",2001,665,"A","Doosan    DP158 LDF"],
     ["e","DP180LAF","Doosan","elcos",2001,679,"A","Doosan    DP180LAF"],
@@ -13179,6 +13329,22 @@
     // dòng; đọc từ phải sang: [ô DUAL "■"], 9 số công suất (COP kVA … ESP kWm), 4 số kích thước / khối lượng, ô "N inline/…" / "NV/…". Ô COOLPAC
     // "■" có hay không nên không đếm từ trái. "QSK60-G3 TAL 2g": "TAL 2g" là chú thích "T: 2g TA Luft Compliant" của trang. COP không đọc.
     // `catalog: false`: đường bảng chung của danh mục lấy số kWm ESP làm khối lượng ("weight=47" cho 4BTAA3.3-G16).
+    // sdec.vn (Khoa 16/12/2026 cho dùng làm nguồn SDEC, codex-nap-1612; test `codex-nap-1612-sdec.test.mjs`): bảng "Công suất máy phát điện (kVA) |
+    // Model động cơ | Công suất động cơ (kW)" của trang dòng Z / H / D. Dòng 13 ô = tổ máy 50 Hz PRP / ESP, 60 Hz PRP / ESP (kVA) | mã động cơ |
+    // động cơ 1500 rpm định mức (PRP) / dự phòng (ESP), 1800 rpm định mức / dự phòng (kW) | xi lanh | bánh đà | nhiên liệu | khí thải. Chỉ đọc
+    // công suất động cơ của mã ghi trong chính ô mã (không gán theo dải "4Z3.2 (G41-G42)"); "/" = không có; ô "16.8（3000）" (3000 rpm) không
+    // đọc. `catalog: false`: đường bảng chung đọc bảng tổ máy + động cơ ra bản ghi rác (bẫy (19)).
+    sdec: [{ head: /^\| 50H[Zz] \| 60H[Zz] \| 1500rpm \| 1800rpm \| Xi[- ]lanh \|/, catalog: false, read(t, put) {
+      const list = [];
+      for (const line of t.rows) {
+        const c = cellsOf(line);
+        if (c.length !== 13 || !isCode(c[4])) continue;
+        for (const [rating, i, rpm, label] of [["prime", 5, 1500, "Công suất động cơ 1500rpm Định mức (PRP) kW"], ["standby", 6, 1500, "Công suất động cơ 1500rpm Dự phòng (ESP) kW"], ["prime", 7, 1800, "Công suất động cơ 1800rpm Định mức (PRP) kW"], ["standby", 8, 1800, "Công suất động cơ 1800rpm Dự phòng (ESP) kW"]]) {
+          if (/^\d+(?:\.\d+)?$/.test(c[i])) list.push({ model: c[4], rating, rpm, kW: Number(c[i]), raw: c[i], label, line });
+        }
+      }
+      if (list.every((x) => x.rating !== "standby" || !list.some((y) => y.model === x.model && y.rating === "prime" && y.rpm === x.rpm && y.kW > x.kW))) putPower(put, list);
+    } }],
     "cummins-engines": [{ head: /^\| EMISSIONS \| COOLPAC \| NO\. OF CYLINDERS\/COOLING \|/, catalog: false, read(t, put) {
       const sp = String(t.title).match(/\b(1500|1800) RPM \((50|60)HZ\)/), rpm = Number(sp?.[1]), list = [];
       if (!RUN_OF[rpm] || RUN_OF[rpm] !== Number(sp[2])) return;
@@ -13215,8 +13381,10 @@
     // Baudouin "PowerKit Engine 6M26 / 6M33 Series" (Fiche A4 2020): thông số chung của series cho mọi model của tờ; dòng model 10 ô "6M26G500/5 |
     // 1500 | PRP kWm | ESP kWm | 4 số tổ máy | Asp. | Gov.". Model đuôi "^": chú thích của tờ "designed for emergency standby power (ESP) applications
     // only. The indicated PRP Power is for reference only" → chỉ standby.
+    // agy-nap-lo5-tiep (Khoa 16/12/2026, C4): cùng bố cục Fiche cho 6M21 (n1024) và 12M26 (n1025, mã "12M26G825/5": hai chữ số trước "M").
+    // Không thêm mục thứ hai cùng `head`: `makerList` lấy mục ĐẦU khớp dòng tiêu đề nên mục sau không bao giờ chạy; mục này nhận 1–2 chữ số.
     baudouin: [{ head: /^\| Diesel Engine \| Speed \| Prime Power PRP \| Standby Power ESP \|/, read(t, put) {
-      const models = t.rows.map(cellsOf).filter((c) => c.length === 10 && /^\dM\d{2}G\d{3,4}\/[56]\^?$/.test(c[0]) && RUN_OF[c[1]]), list = [];
+      const models = t.rows.map(cellsOf).filter((c) => c.length === 10 && /^\d{1,2}M\d{2}G\d{3,4}\/[56]\^?$/.test(c[0]) && RUN_OF[c[1]]), list = [];
       for (const c of models) {
         const line = t.rows.find((l) => cellsOf(l).join("|") === c.join("|"));
         if (!/^\d+$/.test(c[2]) || !/^\d+$/.test(c[3]) || Number(c[3]) < Number(c[2])) continue;
@@ -13302,7 +13470,7 @@
 
   // fuelOf(table, url, line?): { fuel, from, why } or null (the rule of the section "Fuel of a table and of its rows").
   const fuelOf = (t, url, line = null) => fuelFrom(fuelSigns(t, url), line);
-  const api = { build, builder, fuelOf, useOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, HEADER_VOLTS, V_LISTED_SHEETS, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, gensetKeyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, COLUMN_FIRST, V_SECOND_ENGINE, sheetPick, setVoltKey, SHEET_FORMATS, makerAcrossFacts, govClassOf, makerList, isPageNo, isSheetNo, KP_OCR_ROWS, kpOcrLine, KP_TEN_TRANG_SAI: KP_TEN_TRANG_SAI.map(({ n, from, to, pageTitle, khoa, why }) => ({ n, from, to: to[0], title: pageTitle, khoa, why })) };
+  const api = { build, builder, fuelOf, useOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, HEADER_VOLTS, V_LISTED_SHEETS, TABLE_CAPTIONS, MECCA_FREQ, MECCA_N5001_SUA, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, gensetKeyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, COLUMN_FIRST, V_SECOND_ENGINE, sheetPick, setVoltKey, SHEET_FORMATS, makerAcrossFacts, govClassOf, makerList, isPageNo, isSheetNo, KP_OCR_ROWS, kpOcrLine, KP_TEN_TRANG_SAI: KP_TEN_TRANG_SAI.map(({ n, from, to, pageTitle, khoa, why }) => ({ n, from, to: to[0], title: pageTitle, khoa, why })) };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GenbidCatalog = api;
 })(typeof window !== "undefined" ? window : globalThis);

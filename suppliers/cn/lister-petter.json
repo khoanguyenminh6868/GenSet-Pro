@@ -2917,6 +2917,36 @@
         "| Minimum Full Load Speed | 1500 r/min"
       ],
       "file": "sources/lister-petter/1017.md"
+    },
+    {
+      "n": 1018,
+      "url": "https://listerpetter.com/product/lp322evg1/",
+      "accessedAt": "2026-12-16",
+      "tier": "A",
+      "quote": [
+        "| Cooling System | Liquid"
+      ],
+      "file": "sources/lister-petter/1018.md"
+    },
+    {
+      "n": 1019,
+      "url": "https://listerpetter.com/product/lp322evg2/",
+      "accessedAt": "2026-12-16",
+      "tier": "A",
+      "quote": [
+        "| Cooling System | Liquid"
+      ],
+      "file": "sources/lister-petter/1019.md"
+    },
+    {
+      "n": 1020,
+      "url": "https://listerpetter.com/product/lp430evg2/",
+      "accessedAt": "2026-12-16",
+      "tier": "A",
+      "quote": [
+        "| Cooling System | Liquid"
+      ],
+      "file": "sources/lister-petter/1020.md"
     }
   ],
   "confidence": "medium",
@@ -4066,6 +4096,66 @@
       ],
       "rows": [
         "        LP613G2  368                      405  353                390      320                 400  352  440           368    405            353           390               320         400    352  440                        electric  Stage  II  Switchable                $18,618"
+      ]
+    },
+    {
+      "n": 1018,
+      "title": "Datasheet: Mercury Max LP322EVG1 - Lister Petter",
+      "header": [],
+      "rows": [
+        "| Cooling System | Liquid",
+        "| Minimum Full Load Speed | 1500 r/min",
+        "| Maximum Full Load Speed | 1800 r/min",
+        "| Number of Cylinders | 3L",
+        "| Bore | 94 mm",
+        "| Stroke | 107 mm",
+        "| Displacement | 2.2 litres",
+        "| Injection | BOSCH Common Rail with ECU",
+        "| Aspiration | Natural",
+        "| Starting | Electric",
+        "| Compression Ratio | 18.0:1",
+        "| Weight | 130 kg",
+        "| Emissions | Stage V"
+      ]
+    },
+    {
+      "n": 1019,
+      "title": "Datasheet: Mercury Max LP322EVG2 - Lister Petter",
+      "header": [],
+      "rows": [
+        "| Cooling System | Liquid",
+        "| Minimum Full Load Speed | 1500 r/min",
+        "| Maximum Full Load Speed | 1800 r/min",
+        "| Number of Cylinders | 3L",
+        "| Bore | 94 mm",
+        "| Stroke | 107 mm",
+        "| Displacement | 2.2 litres",
+        "| Injection | BOSCH Common Rail with ECU",
+        "| Aspiration | Turbo & Intercooler",
+        "| Starting | Electric",
+        "| Compression Ratio | 17.5:1",
+        "| Weight | 288 kg",
+        "| Emissions | Stage V"
+      ]
+    },
+    {
+      "n": 1020,
+      "title": "Datasheet: Mercury Max LP430EVG2 - Lister Petter",
+      "header": [],
+      "rows": [
+        "| Cooling System | Liquid",
+        "| Minimum Full Load Speed | 1500 r/min",
+        "| Maximum Full Load Speed | 1800 r/min",
+        "| Number of Cylinders | 4L",
+        "| Bore | 94 mm",
+        "| Stroke | 107 mm",
+        "| Displacement | 3.0 litres",
+        "| Injection | BOSCH Common Rail with ECU",
+        "| Aspiration | Turbo",
+        "| Starting | Electric",
+        "| Compression Ratio | 17.5:1",
+        "| Weight | 302 kg",
+        "| Emissions | Stage V"
       ]
     }
   ]

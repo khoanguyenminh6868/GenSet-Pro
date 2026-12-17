@@ -24,6 +24,10 @@ const one = (list) => { const s = [...new Set(list.filter((x) => x != null).map(
 // điện tử = "điện tử" / electr… / ECU / GAC / 电子 / 电喷 / 电控; cơ khí = "cơ khí" / mechan… / 机械. Ghi cả hai → null (govBoth đọc riêng).
 const GOV_E = /đi[ệe]n\s*t[ửu]|electr|\bECU\b|\bGAC\b|电子|电喷|电控/i, GOV_M = /c[ơo]\s*kh[íi]|mechan|机械/i;
 export function govKind(v) { const t = String(v ?? ""), e = GOV_E.test(t), m = GOV_M.test(t); return e && !m ? "e" : m && !e ? "m" : null; }
+// Kiểu của MỘT Ô điều tốc nguồn (fact / ô tờ), không dùng cho chữ HSMT: thêm ô ghi đúng một chữ "MECH" / "Mech" = cơ khí, "ECM" =
+// điện tử (tecgen-mech, Khoa duyệt 16/12/2026, cau-hoi tecgen-to-sot C1; như SPEC.gov.ok của web/catalog.js). Ô khác đọc như govKind.
+const GOV_CELL_M = /^\s*mech\s*$/i, GOV_CELL_E = /^\s*ecm\s*$/i;
+export function govCell(v) { const t = String(v ?? ""); return GOV_CELL_M.test(t) ? "m" : GOV_CELL_E.test(t) ? "e" : govKind(t); }
 export const govWant = govKind;
 export const govWantOf = govKind;
 // Một ô ghi CẢ HAI kiểu ("Electronic/Mechanical", "机械/电子式", "Mechanical Governor Speed Droop …; Electronic Governor Speed Droop …").
@@ -47,7 +51,7 @@ export function govRead(facts) {
     if (f?.key !== "gov") continue;
     const x = govException(f);
     if (x?.drop) continue;
-    out.push({ f, kind: x?.kind || (govBoth(f.value) ? "both" : govKind(f.value)), ...(x ? { exception: x } : {}) });
+    out.push({ f, kind: x?.kind || (govBoth(f.value) ? "both" : govCell(f.value)), ...(x ? { exception: x } : {}) });
   }
   return out;
 }
@@ -270,7 +274,7 @@ export function fregWantOf(l) {
 }
 // (mục, yêu cầu, giá trị nguồn) → true đạt, false không đạt, null không đọc được.
 export function fitOf(kind, want, value) {
-  if (kind === "governor") { const g = govKind(value); return g ? g === want : null; }
+  if (kind === "governor") { const g = govCell(value); return g ? g === want : null; }
   if (kind === "insulation") { const c = insClass(value); return c ? (want.min ? INS.indexOf(c) >= INS.indexOf(want.cls) : c === want.cls || INS.indexOf(c) > INS.indexOf(want.cls)) : null; }
   if (kind === "ip") { const p = ipOf(value); return p ? +p[0] >= +want[0] && +p[1] >= +want[1] : null; }
   if (kind === "excitation") { const ks = excKinds(value); if (!ks.length) return null; const inW = ks.filter((k) => want.includes(k)); return inW.length === ks.length ? true : inW.length ? null : false; }

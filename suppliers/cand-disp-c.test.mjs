@@ -55,7 +55,9 @@ test("TAD1341GE (nhóm sai đã biết): 9,36 L (số của TAD941GE) bị bỏ 
 test("MTU 6R1600G70F (nhóm sai đã biết): bộ ba bdadl / fukangsi / pengpai một phiếu → 8,2 × 3 : 10,5 × 1 hết thắng; HSMT ≥ 10 lít không loại dòng wintpower", () => {
   const t = engine("6R1600G70F");
   assert.deepEqual(t.groups, [["bdadl-shanghai", "fukangsi-yangzhou", "pengpai-yangzhou"]]);
-  assert.deepEqual(t.before?.votes, { 8.2: 3, 10.5: 1 });
+  // tecgen-mech (16/12/2026): ô "ECM" của legapower n102 nay đọc được nên cột dung tích sau nó cũng đọc ("10.50") → 10,5 thêm một
+  // phiếu (8,2 × 3 : 10,5 × 2), đếm mỗi NCC cũng hết thắng (trước: thắng 8,2).
+  assert.equal(t.before, null);
   assert.equal(t.after, null);
   const r = runOn(SUPS, 250, "Dung tích xi lanh: ≥ 10 lít\n50 Hz");
   const w = r.all.find((x) => x.u.supplierId === "wintpower" && x.e.key === "6R1600G70F");
@@ -73,14 +75,15 @@ test("12V2000G25: frs-shenyang + tellhow-power chung ô container 6058*2438*2591
   const box = /6058[*×xX]2438[*×xX]2591/;
   assert.ok(box.test(lines("frs-shenyang")) && box.test(lines("tellhow-power")), "fixture có ô container chung");
   assert.equal(t.before, null, "đếm mỗi NCC: 21 × 3 : 23,88 × 3+, không thắng");
-  assert.deepEqual(t.after?.votes, { 21: 1, 23.88: 4 });
+  // tecgen-mech (16/12/2026): legapower n102 thêm một phiếu 23,88 (cột dung tích sau ô "ECM" nay đọc được): 4 → 5.
+  assert.deepEqual(t.after?.votes, { 21: 1, 23.88: 5 });
   // Trần dung tích ≤ 22 lít: dòng rise-power RMM515 (không tự ghi dung tích; facts của động cơ có cả 21 của bộ ba lẫn 23,88)
   // bị loại theo giá trị thắng 23,88, lý do ghi số phiếu. Trước: "mọi nguồn" không thoả (có nguồn 21 ≤ 22) → ở lại.
   const r = runOn(SUPS, 570, "Dung tích xi lanh: ≤ 22 lít\n50 Hz");
   const d = dropOf(r, "rise-power", "12V2000G25");
   assert.ok(d, "dòng RMM515 bị loại");
   assert.deepEqual(d.ruled, ["maxDisp"]);
-  assert.deepEqual(d.src.maxDisp, { win: 23.88, votes: { 21: 1, 23.88: 4 }, group: [23.88], exact: 23.88 });
+  assert.deepEqual(d.src.maxDisp, { win: 23.88, votes: { 21: 1, 23.88: 5 }, group: [23.88], exact: 23.88 });
 });
 
 test("KD186FAE: koop-changzhou là hãng động cơ (engine_maker) → không gộp với gordon-power dù cùng ô kích thước và cùng dung tích", () => {

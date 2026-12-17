@@ -41,7 +41,10 @@ test("mỗi mục: mọi bản ghi nguồn cùng mã + cùng công suất, tần
       srcRecs.push(...m);
     }
     // Mọi bản ghi có tần số RÕ cho đúng mã + công suất này (ngoài các mục của danh sách) đều cùng một tần số.
-    const same = recs.filter((r) => r.genset === e.genset && JSON.stringify(pk(r.power)) === JSON.stringify(e.power) && !(r.n === e.n && e.tables.includes(r.table)));
+    // cùng động cơ với bản ghi nguồn: một tên tổ máy mecca có thể là hai máy khác động cơ (catalogue-tiep-3 c: "MC88D" Deutz BF4M2012C
+    // 60 Hz ↔ "MC88D" Doosan SP344CC n129 50 Hz, đọc được từ khi `isCode` nhận "SP344CC")
+    const engines = new Set(srcRecs.map((r) => r.model));
+    const same = recs.filter((r) => r.genset === e.genset && engines.has(r.model) && JSON.stringify(pk(r.power)) === JSON.stringify(e.power) && !(r.n === e.n && e.tables.includes(r.table)));
     assert.ok(same.length >= 1);
     assert.deepEqual([...new Set(same.map((r) => r.freq))], [e.freq], e.genset);
   }

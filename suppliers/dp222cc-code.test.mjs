@@ -15,7 +15,10 @@ const sup = (id) => JSON.parse(fs.readFileSync(path.join(ROOT, "cn", `${id}.json
 
 test("isCode: mã Doosan DPnnnCC là mã; dung tích '2500cc' vẫn không", () => {
   for (const c of ["DP222CC", "DP086CC", "DP054CC", "DP158CC", "dp222cc"]) assert.equal(C.isCode(c), true, c);
-  for (const c of ["2500cc", "2500 cc", "6700CC", "12.5cc", "222CC", "D222CC", "DP2222CC"]) assert.equal(C.isCode(c), false, c);
+  for (const c of ["2500cc", "2500 cc", "6700CC", "12.5cc", "222CC"]) assert.equal(C.isCode(c), false, c);
+  // catalogue-tiep-3 c (Khoa duyệt 16/12/2026): chữ HOA liền số + "CC" cả ô là mã ("D6CC" elitech, "D8000CC" xinhengxin); không ô nào
+  // của cn/ có dạng "D222CC" / "DP2222CC" (quét catalogue-tiep-2-o-cc.tsv)
+  for (const c of ["D222CC", "DP2222CC"]) assert.equal(C.isCode(c), true, c);
 });
 
 test("walter-yangzhou n102: ô 'Engine Model' DP222CC thành bản ghi động cơ Doosan", () => {

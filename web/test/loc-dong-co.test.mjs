@@ -16,6 +16,7 @@ test("điều tốc: cơ khí / điện tử / ECU theo chữ nguồn; hai kiể
     Mechanical: ["mech"], Mechanic: ["mech"], "机械调速M": ["mech"], "Mmechanical speed governors": ["mech"], "Heinzman Mechanical Governor": ["mech"],
     "Mechanical/ Electrical": ["elec", "mech"], "机械/电子式": ["elec", "mech"], "Mechanically actuated electronically controlled": ["elec", "mech"],
     "GAC governor": ["khac"], "G-Drive Governor": ["khac"],
+    MECH: ["mech"], Mech: ["mech"], mech: ["mech"], ECM: ["ecu"], "Mech pump": ["khac"], // tecgen-mech, Khoa 16/12/2026: chỉ trọn ô
   };
   for (const [t, want] of Object.entries(cases)) assert.deepEqual(L.govOf(t), want, t);
 });
