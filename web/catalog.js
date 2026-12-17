@@ -8746,6 +8746,23 @@
         "Khoa 07/12/2026 (luật chung tờ hãng → dropspec, chuan-hoa-datasheet)"],
     ].map(([n, who, line, why, khoa = "Khoa 07/12/2026 (cil-green-power)"]) => ({ supplierId: "green-power-generators", n, [who[0] === "g" ? "genset" : "model"]: who.slice(2), line, act: "dropspec", keys: ["cyl"], khoa,
       why: `[green-power n${n}] ${why}: bỏ riêng số xi lanh, giữ dòng, không ghi số thay` })),
+    // ngoai-le-so-sai (Khoa duyệt 17/12/2026; cau-hoi/tecgen-mech C1, nghiem-thu/soat-1829-lech.tsv; test `ngoai-le-so-sai.test.mjs`): ô nguồn TỰ GHI
+    // sai, lộ ra khi ô "ECM" thành lượt đọc theo tiêu đề (#1829). Chỉ `dropspec`, không ghi số thay, dòng nguồn giữ.
+    // (a) QSL9-G3 "8.8": cùng ca fdk-energy / yingtai / tecnogen ở trên (114 × 145 × 6 = 8.88 L, Cummins ghi 8.9; aosif ghi 8.9).
+    ...[["legapower", 104, "C275", "| C275 | 275 | 250 | 59 | QSL9-G3 | 6L | ECM | 8.8 |"],
+      ["legapower", 104, "C316", "| C316 | 316 | 288 | 70 | QSL9-G3 | 6L | ECM | 8.8 |"],
+      ["mecca-power", 134, "MC275C", "| MC275C | 275 | 220 | 250 | 200 | QSL9-G3 | US/UK | 59.0 | 6L | 8.8 | ECM | 1700*1270*1780 | 2068"],
+      ["mecca-power", 134, "MC316C", "| MC316C | 316 | 253 | 287.5 | 230 | QSL9-G3 | US/UK | 70.0 | 6L | 8.8 | ECM | 1700*1270*1780 | 2068"]].map(([supplierId, n, genset, line]) => (
+      { supplierId, n, genset, line, act: "dropspec", keys: ["disp"], khoa: "Khoa 17/12/2026 (ngoai-le-so-sai)",
+        why: `[${supplierId} n${n}] nguồn ghi 8.8 L cho QSL9-G3 (114 × 145 × 6 = 8.88 L, Cummins ghi 8.9, aosif ghi 8.9; 8.8 là cắt cụt): bỏ riêng dung tích, giữ dòng, không ghi số thay` })),
+    // (b) QSK60-G5 "50.3": 3 NCC khác ghi 60.2; 50.3 là dung tích của QSK50.
+    { supplierId: "mecca-power", n: 134, genset: "MC2200C", line: "| MC2200C | 2200 | 1760 | 2000 | 1600 | QSK60-G5 | UK/IN | 402.0 | 16V | 50.3 | ECM | 5200*2120*2360 | 11613",
+      act: "dropspec", keys: ["disp"], khoa: "Khoa 17/12/2026 (ngoai-le-so-sai)",
+      why: "[mecca-power n134] nguồn ghi 50.3 L cho QSK60-G5 (3 NCC khác ghi 60.2; 50.3 là dung tích QSK50): bỏ riêng dung tích, giữ dòng, không ghi số thay" },
+    // (c) mecca n102 MC94C QSB3.9-G3 "6L": QSB3.9 là động cơ 4 xi lanh (17 NCC ghi 4, chính mecca n101 MC88C ghi 4L; dung tích 3.9 của chính dòng).
+    { supplierId: "mecca-power", n: 102, genset: "MC94C", line: "| MC94C | 94 | 75 | 85 | 68 | QSB3.9-G3 | CN | 20.0 | 6L | 3.9 | ECM | 2280*800*1450 | 950",
+      act: "dropspec", keys: ["cyl"], khoa: "Khoa 17/12/2026 (ngoai-le-so-sai)",
+      why: "[mecca-power n102] nguồn ghi 6L cho QSB3.9-G3 (17 NCC ghi 4, chính mecca n101 MC88C ghi 4L): bỏ riêng số xi lanh, giữ dòng, không ghi số thay" },
   ];
   // changchai n2002 / n2003 (Khoa 02/12/2026, đo lượt 17: ZN390 đọc 4 xi lanh, nguồn ghi 3): bảng dọc mà dòng "发动机 | 柴油机型号" có HAI ô nhãn
   // còn dòng số liệu chỉ MỘT ô nhãn → số của cột đứng sau bị gán cho model đứng trước (lệch một cột). Số đúng lấy từ chính ô nguồn,
