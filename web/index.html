@@ -5433,8 +5433,14 @@ function gsModelHtml(ms) {
 // Ô chọn của khối lọc tab Tổ máy trên máy tính (may-tau-phan-loai, Khoa 15/12/2026, CSS .tmfilt): rộng ĐÚNG bề rộng trình duyệt cần cho
 // lựa chọn đang chọn — đo bằng ô chọn ẩn cùng phông / lề, rộng tự nhiên, chỉ một lựa chọn (như fitSel của .lkfilt; ước bằng canvas hụt vài
 // px trên phông của CI). Chữ dài hơn cả hàng: bớt cỡ chữ từng nấc tới 11 px. Điện thoại: không đặt (fitSel của bindFilt lo, như cũ).
+// Chữ ngắn của lựa chọn đang chọn ở ô Loại (máy tính: "400 V (5000)", "Tàu (953)" làm khối lọc 3 dòng khi đang lọc, CI #1847).
+const GS_TYPE_SHORT = { diesel: "Chạy dầu", gasoline: "Chạy xăng", gas: "Chạy khí", marine: "Tàu" };
+function tmLabels(sel) {
+  for (const o of sel.options) if (o.dataset.full) o.textContent = o.selected ? o.dataset.short : o.dataset.full;
+}
 function tmFit(sel) {
   if (!sel?.closest(".tmfilt")) return;
+  tmLabels(sel);
   if (matchMedia("(max-width:640px)").matches) { if (sel.dataset.tmfit) { sel.style.removeProperty("width"); sel.style.fontSize = ""; delete sel.dataset.tmfit; fitSel(sel); } return; }
   sel.style.fontSize = "";
   const probe = (tmFit.probe ||= Object.assign(document.createElement("select"), { tabIndex: -1, ariaHidden: "true" }));
@@ -5479,6 +5485,8 @@ function renderGensets(body) {
     catView.open = null;
   }
   const f = gsView, opt = (v, l, cur) => h`<option value="${v}" ${String(v) === String(cur) ? "selected" : ""}>${l}</option>`;
+  // Ô Điện áp / Loại (loc-dien-ap-nhien-lieu): lựa chọn ĐANG CHỌN hiện chữ ngắn không số (data-short, tmLabels), danh sách thả xuống giữ "(N)".
+  const sopt = (v, l, n, cur, short = l) => h`<option value="${v}" data-full="${l} (${n})" data-short="${short}" ${String(v) === String(cur) ? "selected" : ""}>${l} (${n})</option>`;
   const fc = (gsMemo.facets ||= window.GenbidToMay.facetsOf(all));
   const sups = fc.suppliers.map(([id, n]) => [id, gsSupName(id), n]).sort((a, b) => a[1].localeCompare(b[1], "vi"));
   // Bộ lọc xếp theo lưới (CSS .gsfilt, Khoa 12/12/2026): ô tìm và cụm công suất cùng cột, các ô chọn bằng nhau; ô đang lọc có viền (.on).
@@ -5495,8 +5503,8 @@ function renderGensets(body) {
       </div>
       <select id="gsCtl" aria-label="Bộ điều khiển">${raw(opt("", "Bộ điều khiển", f.ctl) + fc.ctls.map(([m, n]) => opt(m, `${m === "—" ? "Không ghi bộ điều khiển" : m} (${n})`, f.ctl)).join(""))}</select>
       <select id="gsFreq" aria-label="Tần số">${raw(opt("", "Tần số", f.freq) + opt("50", "50 Hz", f.freq) + opt("60", "60 Hz", f.freq))}</select>
-      <select id="gsVolt" aria-label="Điện áp" title="Điện áp nguồn ghi cho tổ máy; tổ máy ghi một dải (vd. 380~415 V) khớp mọi mức trong dải">${raw(opt("", "Điện áp", f.volt) + fc.volts.map(([k, n]) => opt(k, `${k === window.GenbidToMay.NO_VOLT ? "Không ghi điện áp" : window.GenbidToMay.voltText(Number(k))} (${n})`, f.volt)).join(""))}</select>
-      <select id="gsUse" aria-label="Loại" title="Loại theo chữ nguồn: máy phát điện chạy dầu / xăng / khí, hay tổ máy tàu. Trang nhà cung cấp không ghi nhiên liệu (không có chữ xăng, khí) thì xếp vào chạy dầu">${raw(opt("", "Loại", f.use) + fc.types.map(([k, n]) => opt(k, `${window.GenbidToMay.TYPE_VI[k]} (${n})`, f.use)).join(""))}</select>
+      <select id="gsVolt" aria-label="Điện áp" title="Điện áp nguồn ghi cho tổ máy; tổ máy ghi một dải (vd. 380~415 V) khớp mọi mức trong dải">${raw(opt("", "Điện áp", f.volt) + fc.volts.map(([k, n]) => sopt(k, k === window.GenbidToMay.NO_VOLT ? "Không ghi điện áp" : window.GenbidToMay.voltText(Number(k)), n, f.volt)).join(""))}</select>
+      <select id="gsUse" aria-label="Loại" title="Loại theo chữ nguồn: máy phát điện chạy dầu / xăng / khí, hay tổ máy tàu. Trang nhà cung cấp không ghi nhiên liệu (không có chữ xăng, khí) thì xếp vào chạy dầu">${raw(opt("", "Loại", f.use) + fc.types.map(([k, n]) => sopt(k, window.GenbidToMay.TYPE_VI[k], n, f.use, GS_TYPE_SHORT[k])).join(""))}</select>
       <select id="gsSort" aria-label="Sắp xếp">${raw([["power", "Công suất tăng dần"], ["model", "Model A–Z"], ["sup", "Nhà cung cấp A–Z"]].map(([k, l]) => opt(k, l, f.sort)).join(""))}</select>
       <div class="gsinfo"><span class="muted small" id="catCount"></span><button type="button" class="btn sm" id="gsClear" hidden>Xoá lọc</button></div>
     </div></div>

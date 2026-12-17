@@ -51,6 +51,9 @@ test("ô Loại: máy phát chạy dầu / xăng / khí và Tàu, số đếm kh
   await expect(page.locator("#gsUse")).toHaveClass(/\bon\b/);
   await expect(page.locator("#gsClear")).toBeVisible();
   await expect.poll(() => countOf(page)).toBe(nOf(opts[4][1]));
+  // Lựa chọn đang chọn hiện chữ ngắn không số (khối lọc giữ 2 dòng khi đang lọc), danh sách thả xuống vẫn kèm số.
+  expect(await page.locator("#gsUse option:checked").textContent()).toBe("Tàu");
+  expect(await page.locator('#gsUse option[value="diesel"]').textContent()).toMatch(/^Máy phát điện chạy dầu \(\d+\)$/);
   // Tổ máy tàu (walter n116 lấy lại, weichai-hm n301 lấy lại) hiện; tổ máy trên bờ (koop KDF6700WE) không.
   const ids = () => page.locator("#catList tr[data-catitem]").evaluateAll((rs) => rs.map((r) => r.dataset.catitem));
   const find = async (q) => { await page.fill("#gsQ", q); await page.waitForTimeout(400); return ids(); };
@@ -93,6 +96,7 @@ test("ô Điện áp: mức tăng dần rồi Không ghi điện áp, số đế
     await page.selectOption("#gsVolt", v);
     await expect(page.locator("#gsVolt")).toHaveClass(/\bon\b/);
     await expect.poll(() => countOf(page)).toBe(nOf(opts.find((o) => o[0] === v)[1]));
+    expect(await page.locator("#gsVolt option:checked").textContent()).toBe(`${v} V`);
   }
   await page.selectOption("#gsVolt", opts.at(-1)[0]);
   await expect.poll(() => countOf(page)).toBe(nOf(opts.at(-1)[1]));
