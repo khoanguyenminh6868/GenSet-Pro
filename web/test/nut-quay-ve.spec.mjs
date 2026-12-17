@@ -190,3 +190,35 @@ for (const width of [390, 1280]) test(`hồ sơ nhà cung cấp: nút Xóa sát 
   expect(Math.abs(d.x + d.width - (r.x + r.width))).toBeLessThan(2);
   expect(await page.locator("#supDel").evaluate((e) => e.nextElementSibling)).toBe(null);
 });
+
+// Điện thoại hẹp (Khoa 17/12/2026: "nút xóa bị rớt dòng"): Loại trừ, Tìm Thông Số, Xóa luôn chung một dòng, Xóa không đứng
+// một mình; cả khi NCC đã loại trừ (nút "Bỏ loại trừ" + chip "Đã loại trừ"). NCC_XOA_SHOT=<thư mục> thì chụp ảnh hàng nút.
+for (const width of [360, 390, 412]) for (const excl of [false, true]) test(`hồ sơ nhà cung cấp: Xóa cùng dòng với Loại trừ, Tìm Thông Số (${width} px${excl ? ", đã loại trừ" : ""})`, async ({ page }) => {
+  await page.setViewportSize({ width, height: 800 });
+  await openApp(page, "#nha-cung-cap");
+  await page.locator('#supBody tr[data-supopen="kaichen-jiangsu"] .hlname').click();
+  if (excl) {
+    await page.locator("#supExcl").click();
+    await expect(page.locator("#supExcl")).toHaveText("Bỏ loại trừ");
+  }
+  const box = (sel) => page.locator(sel).boundingBox();
+  const [ex, sp, del, row] = [await box("#supExcl"), await box("#supSpecRun"), await box("#supDel"), await box(".supnamerow > .row")];
+  const mid = (b) => b.y + b.height / 2;
+  expect(Math.abs(mid(del) - mid(ex))).toBeLessThan(3);
+  expect(Math.abs(mid(del) - mid(sp))).toBeLessThan(3);
+  for (const b of [ex, sp, del]) expect(b.x + b.width).toBeLessThanOrEqual(row.x + row.width + 1);
+  expect(Math.abs(del.x + del.width - (row.x + row.width))).toBeLessThan(2);
+  // Chữ trên nút không xuống dòng (nút cao một dòng như nhau) và trang không tràn ngang.
+  expect(Math.abs(del.height - ex.height)).toBeLessThan(2);
+  expect(await page.locator(".supnamerow > .row").evaluate((e) => e.scrollWidth - e.clientWidth)).toBeLessThanOrEqual(0);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
+  if (process.env.NCC_XOA_SHOT) await page.locator(".supnamerow").screenshot({ path: `${process.env.NCC_XOA_SHOT}/ncc-xoa-${width}${excl ? "-loai-tru" : ""}.png` });
+});
+
+test("hồ sơ nhà cung cấp: máy tính giữ cỡ nút như cũ (1280 px)", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await openApp(page, "#nha-cung-cap");
+  await page.locator('#supBody tr[data-supopen="kaichen-jiangsu"] .hlname').click();
+  const css = await page.locator("#supDel").evaluate((e) => { const c = getComputedStyle(e); return [c.paddingLeft, c.fontSize]; });
+  expect(css).toEqual(["9px", "12.5px"]);
+});
