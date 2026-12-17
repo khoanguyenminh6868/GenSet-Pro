@@ -44,8 +44,9 @@ test("modelFacts: công suất động cơ theo đúng cột, '/' không ra số
   assert.deepEqual(facts("4Z3.2-G11"), ["engPrime=32@1500", "engStandby=35@1500"]);
   assert.deepEqual(facts("4HT4.3-G22"), ["engPrime=62@1500", "engPrime=67@1800", "engStandby=68@1500", "engStandby=74@1800"]);
   assert.deepEqual(facts("6DTAA8.9-G33"), ["engPrime=230@1500", "engPrime=255@1800", "engStandby=253@1500", "engStandby=282@1800"]);
-  // Không gán theo dải: dòng 4Z3.2-G21 (cùng trang) không có trong bảng nạp.
-  assert.deepEqual(facts("4Z3.2-G21"), []);
+  // Không gán theo dải: 4Z3.2-G21 chỉ có số của CHÍNH dòng ghi mã đó (sdec-nap-not, Khoa 17/12/2026 nạp nốt dòng đúng mã),
+  // không lấy số của cột "4Z3.2 (G41-G42)" ở bảng thông số đầu trang.
+  assert.deepEqual(facts("4Z3.2-G21"), ["engPrime=32@1500", "engPrime=38@1800", "engStandby=35@1500", "engStandby=42@1800"]);
 });
 
 test("MAKER_LISTS.sdec: dòng 3000 rpm của trang (3Z1.1-G41) không ra số", () => {
