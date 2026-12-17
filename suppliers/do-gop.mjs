@@ -18,7 +18,8 @@
 // Cỡ máy của lượt (do-gop-co-may, 16/12/2026): mặc định `--size bot` = như bot thật (`sizesFor` từ Phân tích `generatorCapacity`, không
 // có thì tên gói; `partSizesOf` theo chữ lượt; một cỡ: cap = `prepCapOf` = tên, Phân tích, `hsmt.capacity`, dòng công suất Phân tích);
 // kho thêm `analysis` (+ `hsmt`). `--size bidhist` = kiểu cũ (`sizesOf` của `config.kvas` + tên, ngữ cảnh chữ bidhist; cap một cỡ = tên +
-// kvas): kết quả, meta, dấu chạy tiếp y #1783. Kiểu cỡ máy ghi ở meta `coMay` (chỉ kiểu bot).
+// kvas): kết quả, meta, dấu chạy tiếp y #1783. Kiểu cỡ máy ghi ở meta `coMay` (chỉ kiểu bot). Kiểu bot: gói KHÔNG có doc Phân tích lấy
+// lại cỡ bidhist (Khoa 17/12/2026; `coMay.goiThay`), như chữ HSMT lấy lại chữ bidhist.
 import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
@@ -158,7 +159,7 @@ if (!resumed) {
 const partFd = fs.openSync(PART, "a");
 let pending = [], lastFlush = Date.now(), skipped = 0, computed = 0, rssMax = 0, computedG = 0, lastTick = Date.now();
 const chuSrc = { hsmttext: 0, "bidhist-thay": 0 }, chuThay = [], chuExtra = [];
-const coSrc = { "phan-tich": 0, ten: 0 }, coTen = [], coKhongCs = [], coNhieu = [];
+const coSrc = { "phan-tich": 0, ten: 0 }, coTen = [], coKhongCs = [], coNhieu = [], coThay = [];
 const flush = () => { if (!pending.length) return; fs.writeSync(partFd, pending.join("")); fs.fsyncSync(partFd); pending = []; lastFlush = Date.now(); };
 const mb = (b) => Math.round(b / 1048576) + " MB";
 const rssNow = () => { const r = process.memoryUsage.rss(); if (r > rssMax) rssMax = r; return r; };
@@ -178,9 +179,12 @@ for (let gi = 0; gi < hist.length; gi++) {
   if (MODE === "bot") { chuSrc[T.src]++; if (T.extra) chuExtra.push(key); if (T.src !== "hsmttext") chuThay.push(key); }
   // The HSMT text tells what each bare figure of `kvas` is (standby, maximum, engine): sizesOf context. `kvas` là của bản trích bidhist
   // nên ngữ cảnh là chữ bidhist ở cả hai kiểu (cùng tập cỡ máy gốc ↔ nhánh).
-  // Kiểu bot (mặc định): cỡ máy như bot thật (hsmt-run-text.mjs botSizesOf). Kiểu cũ: dưới đây.
+  // Kiểu bot (mặc định): cỡ máy như bot thật (hsmt-run-text.mjs botSizesOf). Kiểu cũ: dưới đây. Gói KHÔNG có doc Phân tích (gói cũ
+  // chưa phân tích) lấy lại cỡ bidhist như kiểu cũ (Khoa 17/12/2026, cau-hoi/do-gop-co-may.md C1; meta `coMay.goiThay`).
   let runs;
-  if (SIZE === "bot") {
+  const bidhistSize = SIZE === "bidhist" || !store?.analysis?.[key];
+  if (SIZE === "bot" && bidhistSize) coThay.push(key);
+  if (!bidhistSize) {
     const S = await HT.botSizesOf(B, d, store, text);
     runs = S.runs; coSrc[S.src]++;
     if (S.src === "ten") coTen.push(key);
@@ -219,8 +223,9 @@ fs.writeFileSync(OUT, JSON.stringify(out));
 const secs = Math.round((Date.now() - t0) / 1000), errs = Object.values(out).filter((v) => v.error).length;
 // Kiểu bot: nguồn chữ từng gói (gói lấy lại chữ bidhist, gói có "Yêu cầu khác"); kiểu cũ: meta y như trước.
 const chu = MODE === "bot" ? { chu: { kieu: "bot", hsmtFetchedAt: hsmtAt, hsmttext: chuSrc.hsmttext, bidhistThay: chuSrc["bidhist-thay"], goiThay: chuThay, yeuCauKhac: chuExtra } } : {};
-// Kiểu cỡ máy bot: số gói cỡ từ Phân tích / từ tên gói, gói tên lẫn Phân tích không nêu công suất (bot bỏ yêu cầu Sync tự động), gói nhiều lượt.
-if (SIZE === "bot") chu.coMay = { kieu: "bot", hsmtFetchedAt: hsmtAt, phanTich: coSrc["phan-tich"], theoTen: coSrc.ten, goiTheoTen: coTen, khongCongSuat: coKhongCs, nhieuLuot: coNhieu };
+// Kiểu cỡ máy bot: số gói cỡ từ Phân tích / từ tên gói (có doc Phân tích mà không ghi công suất), gói không có doc Phân tích lấy lại cỡ
+// bidhist (`goiThay`), gói tên lẫn Phân tích không nêu công suất (bot bỏ yêu cầu Sync tự động), gói nhiều lượt (kiểu bot).
+if (SIZE === "bot") chu.coMay = { kieu: "bot", hsmtFetchedAt: hsmtAt, phanTich: coSrc["phan-tich"], theoTen: coSrc.ten, bidhistThay: coThay.length, goiThay: coThay, goiTheoTen: coTen, khongCongSuat: coKhongCs, nhieuLuot: coNhieu };
 fs.writeFileSync(`${OUT}.meta.json`, JSON.stringify({ commit, bidhistFetchedAt: fetchedAt, goi: hist.length, ncc: sups.length, luot: Object.keys(out).length, luotLoi: errs, giay: secs, ...chu }, null, 1));
 const peakKB = process.resourceUsage().maxRSS;   // KB trên Linux: đỉnh thật của tiến trình
 rssNow();

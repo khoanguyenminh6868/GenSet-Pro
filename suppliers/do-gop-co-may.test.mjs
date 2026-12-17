@@ -89,7 +89,8 @@ function setup() {
   };
   const hist = path.join(dir, "bidhist.json"), hsmt = path.join(dir, "hsmt.json"), old = path.join(dir, "hsmt-cu.json");
   fs.writeFileSync(hist, JSON.stringify({ fetchedAt: "2026-12-16T00:00:00.000Z", docs }));
-  const store = { analysis: { N1: { result: { keyInfo: { generatorCapacity: "250 kVA, 500 kVA" } } } }, hsmt: { N3: { capacity: "45 kVA" } } };
+  // N2: có doc Phân tích nhưng không ghi công suất → theo tên; N3: không có doc Phân tích → lấy lại cỡ bidhist (hsmt.capacity không dùng).
+  const store = { analysis: { N1: { result: { keyInfo: { generatorCapacity: "250 kVA, 500 kVA" } } }, N2: { result: { keyInfo: {} } } }, hsmt: { N3: { capacity: "45 kVA" } } };
   fs.writeFileSync(hsmt, JSON.stringify({ fetchedAt: "2026-12-16T02:00:00.000Z", docs: store }));
   fs.writeFileSync(old, JSON.stringify({ fetchedAt: "2026-12-16T01:00:00.000Z", docs: { hsmt: {}, hsmttext: {}, notice: {}, configmatch: {} } }));
   return { dir, wt, cn, hist, hsmt, old, out: (n) => path.join(dir, n) };
@@ -100,11 +101,13 @@ const run = (s, out, extra) => {
 };
 const caps = (out) => Object.fromEntries(Object.entries(out).map(([k, v]) => [k, v.top[0].split("|")[3]]));
 
-test("do-gop --size bot (mặc định): cỡ từ Phân tích, không thì tên gói / hsmt.capacity; meta coMay", () => {
+test("do-gop --size bot (mặc định): cỡ từ Phân tích, không ghi thì tên gói; không có doc Phân tích thì cỡ bidhist; meta coMay", () => {
   const s = setup(), r = run(s, s.out("bot.json"), ["--hsmt", s.hsmt]);
   assert.equal(r.code, 0, r.err);
-  assert.deepEqual(caps(r.out), { "N1#0": "C250", "N1#1": "C500", "N2#0": "C60", "N3#0": "C45" });
-  assert.deepEqual(r.meta.coMay, { kieu: "bot", hsmtFetchedAt: "2026-12-16T02:00:00.000Z", phanTich: 1, theoTen: 2, goiTheoTen: ["N2", "N3"], khongCongSuat: ["N3"], nhieuLuot: ["N1"] });
+  assert.deepEqual(caps(r.out), { "N1#0": "C250", "N1#1": "C500", "N2#0": "C60", "N3#0": "C40" });
+  assert.deepEqual(r.meta.coMay, { kieu: "bot", hsmtFetchedAt: "2026-12-16T02:00:00.000Z", phanTich: 1, theoTen: 1, bidhistThay: 1, goiThay: ["N3"], goiTheoTen: ["N2"], khongCongSuat: [], nhieuLuot: ["N1"] });
+  // Gói không có doc Phân tích ra y kiểu cũ.
+  assert.deepEqual(run(s, s.out("cu2.json"), ["--size", "bidhist"]).out["N3#0"], r.out["N3#0"]);
   assert.equal(r.meta.chu, undefined);
   assert.deepEqual(run(s, s.out("md.json"), ["--hsmt", s.hsmt, "--size", "bot"]).out, r.out);
 });
