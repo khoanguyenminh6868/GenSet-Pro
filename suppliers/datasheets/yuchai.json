@@ -344,5 +344,105 @@
    "| 排放Technical Route | 电控单体泵 | 电控单体泵 | 电控单体泵 | 电控单体泵 | 电控单体泵 | 电控High pressure Common Rail",
    "| 外特性最低燃油耗g/kW·h | ≤196 | ≤196 | ≤196 | ≤196 | ≤196 | ≤196"
   ]
+ },
+ {
+  "n": 1025,
+  "url": "https://www.yc-europe.com/g-drive-engines/yc6a/",
+  "title": "YC6A - YC-Europe GmbH",
+  "from": "https://www.yc-europe.com/g-drive-engines/yc6a/",
+  "header": [
+   "| Model | YC6A200Z-D20 | YC6A200L-D20 | YC6A210L-D20 | YC6A230L-D20 | YC6A245L-D20",
+   "| Type | Vertical, in-line, water-cooled, four stroke | Vertical, in-line, water-cooled, four stroke | Vertical, in-line, water-cooled, four stroke | Vertical, in-line, water-cooled, four stroke | Vertical, in-line, water-cooled, four stroke",
+   "| Intake way | Turbo charging | Turbo charging and inter-cooled | Turbo charging and inter-cooled | Turbo charging and inter-cooled | Turbo charging and inter-cooled"
+  ],
+  "rows": [
+   "| No. of cylinders – Bore × Stroke (mm) | 6-108×132 | 6-108×132 | 6-108×132 | 6-108×132 | 6-108×132",
+   "| Displacement of piston (L) | 7.252 | 7.252 | 7.252 | 7.252 | 7.252",
+   "| Compression ratio | 17.5:1 | 17.5:1 | 17.5:1 | 17.5:1 | 17.5:1",
+   "| Prime power / Speed (kW/r/min) | 132/1800 | 132/1500 | 139/1500 | 155/1500 | 165/1800",
+   "| Standby power / Speed (kW/r/min) | 145/1800 | 145/1500 | 153/1500 | 170.5/1500 | 181.5/1800",
+   "| Lowest fuel consumption g/(kW·h) | ≤197 | ≤192 | ≤192 | ≤192 | ≤192",
+   "| Oil capacity (L) | 20-22 | 20-22 | 20-22 | 20-22 | 20-22",
+   "| Oil consumption g/(kW.h) | ≤1.2 | ≤1.2 | ≤1.2 | ≤1.2 | ≤1.2",
+   "| Starting way | Electrical starting | Electrical starting | Electrical starting | Electrical starting | Electrical starting",
+   "| Noise limit dB(A) | ≤102 | ≤102 | ≤102 | ≤102 | ≤102",
+   "| Emission | T2 | T2 | T2 | T2 | T2",
+   "| Applicable altitude (m) | ≤2500 | ≤2500 | ≤2500 | ≤2500 | ≤2500",
+   "| Overall dimension (length × width × height) (mm) | 1380×800×1120 | 1380×800×1120 | 1380×800×1120 | 1380×800×1120 | 1380×800×1120",
+   "| Net weight of engine (kg) | 725 | 725 | 725 | 725 | 725"
+  ]
+ },
+ {
+  "n": 1026,
+  "url": "https://www.yc-europe.com/g-drive-engines/yc6c/",
+  "title": "YC6C - YC-Europe GmbH",
+  "from": "https://www.yc-europe.com/g-drive-engines/yc6c/",
+  "header": [
+   "| Model | YC6C1020L-D20 | YC6C1070L-D20 | YC6C1220L-D20 | YC6C1320L-D20",
+   "| Type | Vertical, in-line, water-cooled, four stroke | Vertical, in-line, water-cooled, four stroke | Vertical, in-line, water-cooled, four stroke | Vertical, in-line, water-cooled, four stroke",
+   "| Intake way | Turbo charging and inter-cooled | Turbo charging and inter-cooled | Turbo charging and inter-cooled | Turbo charging and inter-cooled"
+  ],
+  "rows": [
+   "| No. of cylinders – Bore × Stroke (mm) | 6-200×210 | 6-200×210 | 6-200×210 | 6-200×210",
+   "| Displacement of piston (L) | 39.584 | 39.584 | 39.584 | 39.584",
+   "| Compression ratio | 15:01 | 15:01 | 15:01 | 15:01",
+   "| Prime power / Speed (kW/r/min) | 680/1500 | 715/1500 | 815/1500 | 880/1500",
+   "| Standby power / Speed (kW/r/min) | 748/1500 | 787/1500 | 897/1500 | 968/1500",
+   "| Lowest fuel consumption g/(kW·h) | ≤195 | ≤195 | ≤195 | ≤195",
+   "| Oil capacity (L) | 180 | 180 | 180 | 180",
+   "| Oil consumption g/(kW.h) | ≤1.5 | ≤1.5 | ≤1.5 | ≤1.5",
+   "| Starting way | Electrical starting / Air starting | Electrical starting / Air starting | Electrical starting / Air starting | Electrical starting / Air starting",
+   "| Noise limit dB(A) | ≤102 | ≤102 | ≤102 | ≤102",
+   "| Emission | T2 | T2 | T2 | T2",
+   "| Applicable altitude (m) | ≤2500 | ≤2500 | ≤2500 | ≤2500",
+   "| Overall dimension (length × width × height) (mm) | 3068×1340×2265 | 3080×1340×2265 | 3080×1340×2265 | 3080×1340×2265",
+   "| Net weight of engine (kg) | 4300 | 4300 | 4300 | 4300"
+  ]
+ },
+ {
+  "n": 1027,
+  "url": "https://www.yc-europe.com/g-drive-engines/yc6tdyc6t/",
+  "title": "YC6TD/YC6T - YC-Europe GmbH",
+  "from": "https://www.yc-europe.com/g-drive-engines/yc6tdyc6t/",
+  "header": [
+   "| Model | YC6T550L-D21 | YC6T600L-D22 | YC6T660L-D20 | YC6T660L-D21 | YC6T700L-D20 | YC6TD780L-D20 | YC6TD840L-D20",
+   "| Type | Vertical, in-line, water-cooled, four stroke",
+   "| Intake way | Turbo charging and inter-cooled"
+  ],
+  "rows": [
+   "| No. of cylinders – Bore × Stroke (mm) | 6-145×165 | 6-152×180",
+   "| Displacement of piston (L) | 16.35 | 19.598",
+   "| Prime power / Speed (kW/r/min) | 368/1500 | 401/1500 | 441/1500 | 441/1800 | 468/1500 | 520/1500 | 560/1500",
+   "| Standby power / Speed (kW/r/min) | 405/1500 | 441/1500 | 485/1500 | 485/1800 | 515/1500 | 572/1500 | 616/1500",
+   "| Overall dimension (length × width × height) (mm) | 2050×1060×1600 | 2050×1200×1600",
+   "| Net weight of engine (kg) | 1980 | 2200"
+  ]
+ },
+ {
+  "n": 1028,
+  "url": "https://www.yc-europe.com/g-drive-engines/yc6g/",
+  "title": "YC6G - YC-Europe GmbH",
+  "from": "https://www.yc-europe.com/g-drive-engines/yc6g/",
+  "header": [
+   "| Model | YC6G245L-D20"
+  ],
+  "rows": [
+   "| Type | Vertical, in-line, water-cooled, four stroke",
+   "| Intake way | Turbo charging and inter-cooled",
+   "| No. of cylinders – Bore × Stroke (mm) | 6-112×132",
+   "| Displacement of piston (L) | 7.8",
+   "| Compression ratio | 16.8：1",
+   "| Prime power / Speed (kW/r/min) | 165/1500",
+   "| Standby power / Speed (kW/r/min) | 181.5/1500",
+   "| Lowest fuel consumption g/(kW·h) | ≤195",
+   "| Oil capacity (L) | 22-25",
+   "| Oil consumption g/(kW.h) | ≤1.2",
+   "| Starting way | Electrical starting",
+   "| Noise limit dB(A) | ≤98",
+   "| Emission | T2",
+   "| Applicable altitude (m) | ≤2500",
+   "| Overall dimension (length × width × height) (mm) | 1480×850×1160",
+   "| Net weight of engine (kg) | 720"
+  ]
  }
 ]
