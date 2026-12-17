@@ -1,4 +1,4 @@
-- [ ] C1 | không chặn (#1829) | Nhận ô "ECM" làm lượt đọc theo tiêu đề đi tiếp, nên lộ ra 5 ô dung tích nguồn tự ghi lệch NCC khác.
+- [x] C1 (Khoa 17/12/2026: theo đề xuất) | không chặn (#1829) | Nhận ô "ECM" làm lượt đọc theo tiêu đề đi tiếp, nên lộ ra 5 ô dung tích nguồn tự ghi lệch NCC khác.
   - QSL9-G3 "8.8": legapower n104 (C275, C316), mecca n134 (MC275C, MC316C). Cummins QSL9 = 8,9 L; aosif ghi 8.9. Tiền lệ: điều phối từng duyệt `dropspec` 8800 cho tecnogen n2002.
   - mecca n134 MC2200C QSK60-G5 "50.3": 3 NCC ghi 60.2; 50.3 là dung tích QSK50.
   - Hệ quả hôm nay: QSL9G3 không có số đông (8.8 ×2 NCC, 8.9 ×1); QSK60G5 số đông 60.2 vẫn thắng.
