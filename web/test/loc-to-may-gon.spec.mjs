@@ -127,10 +127,23 @@ for (const w of [1280, 1440, 1920]) for (const theme of ["dark", "light"]) {
 }
 
 for (const w of [360, 390]) {
-  test(`điện thoại ${w} px: giữ lưới 2 cột cũ, ô Loại có mặt, không mất chữ @tm-that`, async ({ page }) => {
+  test(`điện thoại ${w} px: lưới (ô nửa dòng), Loại | Sắp xếp chung dòng, không mất chữ @tm-that`, async ({ page }) => {
     test.setTimeout(300000);
     await openReal(page, w);
-    expect(await page.locator(".tmfilt").evaluate((x) => [getComputedStyle(x).display, getComputedStyle(x).gridTemplateColumns.split(" ").length])).toEqual(["grid", 2]);
+    // Lưới 12 cột (ô thường 6 = nửa dòng như lưới 2 cột cũ; Loại 5, Sắp xếp 7: loai-cung-dong-sap-xep, Khoa 17/12/2026).
+    expect(await page.locator(".tmfilt").evaluate((x) => [getComputedStyle(x).display, getComputedStyle(x).gridTemplateColumns.split(" ").length])).toEqual(["grid", 12]);
+    const top = (sel) => page.locator(sel).evaluate((x) => Math.round(x.getBoundingClientRect().top));
+    expect(await top("#gsUse")).toBe(await top("#gsSort"));
+    // Mọi lựa chọn của ô Loại và Sắp xếp (lựa chọn đang chọn hiện chữ ngắn): không lựa chọn nào bị cắt.
+    for (const id of ["#gsUse", "#gsSort"]) {
+      const keep = await page.locator(id).inputValue();
+      for (const v of await page.locator(`${id} option`).evaluateAll((os) => os.map((o) => o.value))) {
+        await page.selectOption(id, v);
+        expect(await clipReport(page, "#catFilt"), `${id} = ${v}`).toEqual([]);
+        expect(await top("#gsUse")).toBe(await top("#gsSort"));
+      }
+      await page.selectOption(id, keep);
+    }
     expect(await page.locator("#gsUse").evaluate((s) => s.dataset.tmfit || "")).toBe("");
     expect(await clipReport(page, "#catFilt")).toEqual([]);
     if (SHOTS) await page.locator("#mdl").screenshot({ path: path.join(SHOTS, `to-may-loc-${w}-dark.png`) });

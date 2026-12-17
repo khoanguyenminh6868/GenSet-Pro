@@ -467,9 +467,10 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 @media (min-width:641px){.gsfilt.tmfilt{display:flex;flex-wrap:wrap}.gsfilt.tmfilt>*{flex:1 0 auto;max-width:100%}.gsfilt.tmfilt>:is(input,select){width:auto!important}
 .gsfilt.tmfilt>#gsQ{flex:2 0 280px}.gsfilt.tmfilt>select{padding:6px 4px 6px 8px}.tmfilt .gspow input[type=number]{flex:1 0 76px!important;width:76px!important}.tmfilt .gspow select{padding:0 4px 0 8px}
 .gsfilt.tmfilt>.gsinfo{flex:1 0 auto;min-height:36px}}
-/* Điện thoại: thêm ô Loại đẩy "Sắp xếp" sang ô nửa dòng một mình, chữ "Công suất tăng dần" không vừa nửa dòng 360 px → cả dòng.
-   Ô Điện áp (loc-dien-ap-nhien-lieu, Khoa 17/12/2026) chung dòng với Tần số; ô Loại cả dòng ("Máy phát điện chạy dầu (N)" không vừa nửa dòng). */
-@media (max-width:640px){.gsfilt.tmfilt>:is(#gsSort,#gsUse){grid-column:1/-1}}
+/* Điện thoại: Tần số | Điện áp chung dòng (loc-dien-ap-nhien-lieu, Khoa 17/12/2026); Loại | Sắp xếp chung một dòng (loai-cung-dong-sap-xep,
+   Khoa 17/12/2026). Lưới 12 cột: ô thường nửa dòng (6), ô Loại 5 cột (chữ đang chọn ngắn "Chạy xăng", tmLabels), Sắp xếp 7 cột ("Công suất
+   tăng dần" không vừa nửa dòng 360 px). Ô cả dòng (tìm, công suất, dòng đếm) vẫn 1/-1. */
+@media (max-width:640px){.filtrows>.gsfilt.tmfilt{grid-template-columns:repeat(12,minmax(0,1fr))}.gsfilt.tmfilt>*{grid-column:span 6}.gsfilt.tmfilt>:is(#gsQ,.gspow,.gsinfo){grid-column:1/-1}.gsfilt.tmfilt>#gsUse{grid-column:span 5}.gsfilt.tmfilt>#gsSort{grid-column:span 7}}
 @media (max-width:640px){.filtrows>.gsfilt{flex:1 1 100%;grid-template-columns:repeat(2,minmax(0,1fr))}.gsfilt>#gsQ,.gsfilt>#catQ,.gsfilt>.gspow{grid-column:1/-1}.gsfilt>input,.gsfilt>select,.gspow{height:40px}.gsfilt>select{padding:6px 8px}.gsfilt>.gspow{order:1}.gsinfo{grid-column:1/-1;order:2}.filttg+.filtrows .gsinfo:has(:is(#gsClear,#catClear)[hidden]){display:none}}
 /* Bộ lọc tab Động cơ (loc-dong-co, Khoa 14/12/2026): cùng lưới .gsfilt; ô tỉ số nén "từ – đến" + ô "chưa ghi" trong một khung .gspow. */
 .gsfilt>select[id^="cat"]{max-width:none!important}.lkcompr .lkdash{flex:none;color:var(--muted)}.lkcompr input[type=number]:disabled{opacity:.45}
