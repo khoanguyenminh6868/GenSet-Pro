@@ -87,6 +87,7 @@ test("ô Loại: số đúng (đếm độc lập), lọc đúng số động c�
     await expect(page.locator("#catUse option")).toHaveText(texts(k));
   }
   // Động cơ chỉ chạy xăng: không hiện khi lọc chạy dầu, hiện khi lọc chạy xăng.
+  await page.selectOption("#catUse", "gasoline");
   await page.fill("#catQ", c.gasolineModel);
   await expect(page.locator("#catList tr[data-catitem]", { hasText: c.gasolineModel }).first()).toBeVisible();
   await page.selectOption("#catUse", "diesel");
