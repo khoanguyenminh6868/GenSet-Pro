@@ -573,7 +573,13 @@
   // phát theo nhãn) vẫn chạy như cũ (`keepOn`): "| Battery Charging Alternator | 35A" của aosif vẫn là ô đầu phát của bản ghi như trước.
   const oldKeys = new Map();
   const keepOn = (sk, label) => { if (!NEW_KEYS.has(sk)) return false; const L = String(label || "").trim(); if (!oldKeys.has(L)) oldKeys.set(L, oldSpecKeyOf(L)); return oldKeys.get(L) == null; };
+  // Nhãn trang gõ sai (doc-nho-1712 PR A, Khoa duyệt 17/12/2026 câu C1 cau-hoi/soat-1817.md): danh sách TƯỜNG MINH nhãn NGUYÊN VĂN →
+  // khoá, không phải luật (không nới mẫu của khoá). "Veight(kg)" chỉ có ở wudong-wuxi n105 (hai bảng "型号 | 常用功率 | 备用功率 |
+  // 发动机 | 发电机 | 敞开式 | 静音型" trên "| | KVA | kW | KVA | kW | | | L*W*H(mm) | Veight(kg) | L*W*H(mm) | Veight(kg)"): cột khối
+  // lượng của kiểu hở và kiểu im lặng; test `doc-nho-1712-wudong.test.mjs` kiểm toàn cn/ không bảng nào khác có nhãn này.
+  const LABEL_TYPOS = new Map([["Veight(kg)", "weight"]]);
   function oldSpecKeyOf(L) {
+    if (LABEL_TYPOS.has(L)) return LABEL_TYPOS.get(L);
     if (!L || L.length > 70 || /brand|make|品牌|厂家/i.test(L) || (/\bmodel\b|型号/i.test(L) && !/\bavr\b|a\.v\.r|voltage\s*regulator|调压器|breaker|断路器/i.test(L))) return null;
     // Genset power is read on its own (powersIn); an engine's own output is kept here.
     // "Oil capacity" / "Coolant capacity" are volumes of the engine (keys oil / coolant), not a rating; a heater, cooler or pump
@@ -2513,6 +2519,12 @@
     try { two = readSupplier(s); } finally { encRead = false; }
     return encLayouts(s, encMerge(out, two));
   }
+  // Ô bản vỏ không phải số đúng (doc-nho-1712 PR A, 17/12/2026): wudong-wuxi n105 bảng WDE… ghi kích thước kiểu im lặng 静音型
+  // ">5035×1885×2450" (dấu ">" = lớn hơn) ở 7 dòng; spec-norm bỏ dấu ">" và đọc thành đúng 5035 × 1885 × 2450, nên ô đó KHÔNG vào
+  // `encSpecs` (khối lượng kiểu im lặng cùng dòng vẫn đọc). Danh sách TƯỜNG MINH: NCC + n + khoá + giá trị nguyên văn; nguồn đổi chữ
+  // thì tự hết hiệu lực. Câu hỏi đọc thành "≥" hay để ngoài: cau-hoi/doc-nho-1712.md (nhánh dieu-phoi).
+  const ENC_NOT_EXACT = [{ supplierId: "wudong-wuxi", n: 105, key: "dims", value: ">5035×1885×2450" }];
+  const encNotExact = (o, x) => ENC_NOT_EXACT.some((e) => e.supplierId === o.supplierId && e.n === +o.n && e.key === x.key && e.value === String(x.value).trim());
   // Records of the two readings paired by where they come from (table, row, kind, model, set, column, line); a record of the first
   // reading with no partner is kept as it is.
   function encMerge(out, two) {
@@ -2524,7 +2536,7 @@
     const partsSheet = (o) => isSheetNo(+o.n) && SHEET_FORMATS.some((f) => (f.parts || f.multi) && f.supplierId === o.supplierId && f.title.test(String(o.title || "").trim()) && (!f.owns || f.owns(o.lines)));
     return out.map((o) => {
       if (partsSheet(o)) return o;
-      const q = pool.get(idOf(o))?.shift(), enc = q ? encExtra(o.specs || [], q.specs || []) : [];
+      const q = pool.get(idOf(o))?.shift(), enc = (q ? encExtra(o.specs || [], q.specs || []) : []).filter((x) => !encNotExact(o, x));
       const span = enc.some((x) => x.key === "dims") ? [] : encSpan(o);
       return enc.length || span.length ? { ...o, encSpecs: [...enc, ...span] } : o;
     });
