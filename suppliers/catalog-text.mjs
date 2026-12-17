@@ -706,6 +706,57 @@ CATALOG_TEXT.genmac = [
       header: "| MODEL | PRP kW | PRP kVA | LTP kW | LTP kVA | ENGINE model | cylinders | cm3 | Kg", mark: ["| kW | kVA", "| PRP | PRP", "| LTP | LTP", "| cylinders | cm3"], legend: GM_LEGEND } },
 ];
 
+// bobig-power (bobig-2026, 16/12/2026; test `catalogue-bobig-2026.test.mjs`): "BOBIG 2026 Catalogue" — Khoa gave the PDF (14 pages,
+// every page a picture, no text layer). Pages 5–14 hold 25 tables, one per engine make (SDEC on two), each under its title line
+// ("CUMMINS DIESEL GENERATING SETS TECHNICAL DATA"). The text read is the Tesseract OCR of each half page checked cell by cell
+// against the page picture (genbid-work\bobig-2026: eye/*.tsv, xcheck.tsv), written as rows "| BC22 | 16 | 20 | 18 | 22 | …"
+// under the English words of the printed header (3 lines, as the web tables n111 / n113 of the same supplier). 11 cells:
+// model, prime kW / kVA, standby kW / kVA, engine (as printed: "403D-11G made in china", "JE493DB-04机械", "C87TE3*",
+// "WP6D167E200^"), engine power prime / standby kW (BC250 prints none / "0"), BOBIG alternator, open / soundproof size ("**":
+// none printed). Every row is kept, also those whose model and codes are on a web row (`known: false`): the catalogue gives
+// the engine standby power and other sizes / alternators, and a figure that differs from the web stays as both (nothing chosen).
+SHAPES.bbEng = (c) => /[A-Za-z]/.test(c) && /\d/.test(c);
+SHAPES.bbNum = (c) => c === "" || NUM.test(c);
+SHAPES.bbDims = (c) => c === "**" || SHAPES.dims(c);
+const BB_HEAD = [
+  "| Gensets | Technical Data of Diesel Engine(50hz/1500rpm) | Alternator(50hz/1500rpm) | Size",
+  "| Model | Gensets power(KW/KVA) | Enginemodel | Engine power/kw | BOBIG | Open type (MM) | sounproof type (MM)",
+  "| Prime | Standby | Prime | Standby",
+];
+const BB_SHAPE = ["model", "num", "num", "num", "num", "bbEng", "bbNum", "bbNum", "code", "dims", "bbDims"];
+// Rows that contradict themselves (standby not above prime: "| BK8 | 6 | 8 | 7 | 8", "| BYN6 | 4 | 5 | 4 | 6"), as printed (seen on
+// the page picture): left out, listed (as senci `above`); no figure is changed.
+const BB_SELF = (line) => ({ line, why: "dòng tự mâu thuẫn: standby không lớn hơn prime (kVA hoặc kW), đúng như ảnh trang" });
+const BB_DROP = {
+  "trang 8 phải — KUBOTA": [BB_SELF("| BK8 | 6 | 8 | 7 | 8 | D1105 | 8.4 | 9 | BW-164A | 1400*610*1130 | 1750*850*1030")],
+  "trang 8 phải — YANMAR": [
+    BB_SELF("| BYN6 | 4 | 5 | 4 | 6 | 3TNM68-GGE | 5.545454545 | 6 | BW-164A | 1400*610*1130 | 1750*850*1030"),
+    BB_SELF("| BYN8 | 6 | 8 | 7 | 8 | 3TNM72-GGE | 6.636363636 | 7 | BW-164A | 1400*610*1130 | 1750*850*1030"),
+  ],
+};
+const bb = (label, title, nth = 1) => ({ label, freq: 50, start: title, nth, head: [title, ...BB_HEAD], header: BB_HEAD, shape: BB_SHAPE, power: [1, 2, 3, 4], drop: BB_DROP[label] || [] });
+const BB_T = (make) => `${make} DIESEL GENERATING SETS TECHNICAL DATA`;
+CATALOG_TEXT["bobig-power"] = [{
+  file: "BOBIG-2026-Catalogue",
+  model: /^B[A-Z]*\d+$/,
+  known: false,
+  end: "Note: Parameters of 60Hz/1800rpm are available.",
+  via: "catalogue PDF do Khoa cung cấp 16/12/2026 (tệp BOBIG 2026 Catalogue.pdf, 14 trang ảnh, không có lớp chữ; URL là trang web in trên bìa catalogue, không phải địa chỉ tải tệp); chữ chép từ ảnh trang 150 dpi (trang 5–14, mỗi trang hai bảng), đối chiếu từng ô với OCR Tesseract 5 (eng, ảnh phóng 3 lần), ô OCR không xác nhận được soát lại trên ảnh phóng 1,6 lần; chỉ giữ dòng đủ ô đúng dạng cột (catalog-text.mjs)",
+  sections: [
+    bb("trang 5 trái — CUMMINS", BB_T("CUMMINS")), bb("trang 5 phải — PERKINS", BB_T("PERKINS")),
+    bb("trang 6 trái — YUCHAI", BB_T("YUCHAI")), bb("trang 6 phải — WEICHAI", BB_T("WEICHAI")),
+    bb("trang 7 trái — BAUDOUIN", BB_T("BAUDOUIN")), bb("trang 7 phải — FPT", BB_T("FPT")), bb("trang 7 phải — SCANIA", BB_T("SCANIA")),
+    bb("trang 8 trái — YANGDONG", BB_T("YANGDONG")), bb("trang 8 trái — YTO", BB_T("YTO")),
+    bb("trang 8 phải — KUBOTA", BB_T("KUBOTA")), bb("trang 8 phải — YANMAR", BB_T("YANMAR")), bb("trang 8 phải — ISUZU", BB_T("ISUZU")),
+    bb("trang 9 trái — DOOSAN", BB_T("DOOSAN")), bb("trang 9 trái — SME", BB_T("SME")), bb("trang 9 phải — HUACHAI DEUTZ", BB_T("HUACHAI DEUTZ")),
+    bb("trang 10 trái — DEUTZ", BB_T("DEUTZ")), bb("trang 10 phải — FAWDE", BB_T("FAWDE")),
+    bb("trang 11 trái — SDEC", BB_T("SDEC"), 1), bb("trang 11 phải — SDEC", BB_T("SDEC"), 2),
+    bb("trang 12 trái — QUANCHAI", BB_T("QUANCHAI")), bb("trang 12 phải — SHANGYAN", BB_T("SHANGYAN")),
+    bb("trang 13 trái — WOLING", BB_T("WOLING")), bb("trang 13 phải — YUNNEI", BB_T("YUNNEI")),
+    bb("trang 14 trái — RICARDO", BB_T("RICARDO")), bb("trang 14 phải — GOOGOL", BB_T("GOOGOL")),
+  ],
+}];
+
 // `pairs` (genmac): { tables, dropped, missing } as readCatalog.
 function readPairs(spec, text, base) {
   const p = spec.pairs, lines = text.split(/\r?\n/).map((l) => l.trim());
@@ -854,7 +905,7 @@ export function readCatalog(spec, text, base) {
       }
     }
     // `freq: null`: the section names no frequency (deman Deutz / Ricardo pages): none in the title either.
-    for (const g of groups) if (g.rows.length) tables.push({ title: `${base} — ${s.label}${g.freq ? ` (${g.freq}Hz)` : ""}`, header: [s.header], rows: g.rows, freq: g.freq, file: spec.file });
+    for (const g of groups) if (g.rows.length) tables.push({ title: `${base} — ${s.label}${g.freq ? ` (${g.freq}Hz)` : ""}`, header: Array.isArray(s.header) ? s.header : [s.header], rows: g.rows, freq: g.freq, file: spec.file });
   });
   return { tables, dropped, missing };
 }
@@ -918,7 +969,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     for (const o of old) fs.rmSync(path.join(ROOT, "sources", id, `${o}.md`), { force: true });
     if (!total) continue;
     fs.mkdirSync(path.join(ROOT, "sources", id), { recursive: true });
-    const body = [`URL: ${url}`, `Accessed: ${accessed}`, `Via: catalog PDF trên trang NCC; pdftotext -table (xpdf); chỉ giữ dòng đủ ô đúng dạng cột (catalog-text.mjs)`, "", base,
+    const body = [`URL: ${url}`, `Accessed: ${accessed}`, `Via: ${spec.via || "catalog PDF trên trang NCC; pdftotext -table (xpdf); chỉ giữ dòng đủ ô đúng dạng cột (catalog-text.mjs)"}`, "", base,
       ...kept.flatMap((t) => ["", t.title, ...t.header, ...t.rows]), "", "--- Toàn bộ chữ của PDF ---", text].join("\n");
     fs.writeFileSync(path.join(ROOT, "sources", id, `${n}.md`), body, "utf8");
     rec.sources.push({ n, url, accessedAt: accessed, tier: "A", quote: [kept[0].rows[0]], file: `sources/${id}/${n}.md` });
