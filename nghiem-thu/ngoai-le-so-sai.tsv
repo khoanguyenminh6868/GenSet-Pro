@@ -1,0 +1,23 @@
+phần	NCC	n	tổ máy	động cơ	khoá bỏ	số bỏ	căn cứ	dòng nguyên văn
+A	legapower	104	C275	QSL9-G3	disp	8.8	Cummins / aosif 8,9; 114×145×6 = 8,88 L	| C275 | 275 | 250 | 59 | QSL9-G3 | 6L | ECM | 8.8 |
+A	legapower	104 (2 bảng 60 Hz)	C316	QSL9-G3	disp	8.8	như trên	| C316 | 316 | 288 | 70 | QSL9-G3 | 6L | ECM | 8.8 |
+A	mecca-power	134	MC275C	QSL9-G3	disp	8.8	như trên	| MC275C | 275 | 220 | 250 | 200 | QSL9-G3 | US/UK | 59.0 | 6L | 8.8 | ECM | 1700*1270*1780 | 2068
+A	mecca-power	134	MC316C	QSL9-G3	disp	8.8	như trên	| MC316C | 316 | 253 | 287.5 | 230 | QSL9-G3 | US/UK | 70.0 | 6L | 8.8 | ECM | 1700*1270*1780 | 2068
+A	mecca-power	134	MC2200C	QSK60-G5	disp	50.3	3 NCC khác 60,2; 50,3 là QSK50	| MC2200C | 2200 | 1760 | 2000 | 1600 | QSK60-G5 | UK/IN | 402.0 | 16V | 50.3 | ECM | 5200*2120*2360 | 11613
+A	mecca-power	102	MC94C	QSB3.9-G3	cyl	6L	17 NCC ghi 4; mecca n101 MC88C 4L	| MC94C | 94 | 75 | 85 | 68 | QSB3.9-G3 | CN | 20.0 | 6L | 3.9 | ECM | 2280*800*1450 | 950
+A	lister-petter	1018	(LP322EVG1)	-	dòng bảng	Weight 130 kg	trùng y LP311EVG1 n1012; tệp nguồn giữ	| Weight | 130 kg
+
+phần B: fact modelFacts mất (main → nhánh fd3554ce; thêm 0)
+B	engine:QSB39G3	cyl	6L		mecca-power	102	| MC94C | 94 | 75 | 85 | 68 | QSB3.9-G3 | CN | 20.0 | 6L | 3.9 | ECM | 2280*800*1450 | 950
+B	engine:QSK60G5	disp	50.3		mecca-power	134	| MC2200C | 2200 | 1760 | 2000 | 1600 | QSK60-G5 | UK/IN | 402.0 | 16V | 50.3 | ECM | 5200*2120*2360 | 11613
+B	engine:QSL9G3	disp	8.8		legapower	104	| C275 | 275 | 250 | 59 | QSL9-G3 | 6L | ECM | 8.8 |
+B	engine:QSL9G3	disp	8.8		legapower	104	| C316 | 316 | 288 | 70 | QSL9-G3 | 6L | ECM | 8.8 |
+B	engine:QSL9G3	disp	8.8		mecca-power	134	| MC275C | 275 | 220 | 250 | 200 | QSL9-G3 | US/UK | 59.0 | 6L | 8.8 | ECM | 1700*1270*1780 | 2068
+B	engine:QSL9G3	disp	8.8		mecca-power	134	| MC316C | 316 | 253 | 287.5 | 230 | QSL9-G3 | US/UK | 70.0 | 6L | 8.8 | ECM | 1700*1270*1780 | 2068
+
+phần C: top 30 / all đổi (do-gop, 1.129 lượt)
+phần	lượt	loại	NCC	động cơ	đầu phát	điểm cũ	điểm mới	vị trí cũ	vị trí mới	khoá dòng
+C	IB2400325367#0	vào all	mecca-power	QSB39G3			303			mecca-power|QSB39G3|||MC94C|94|75|85|68|QSB39G3|CN|200|6L|39|ECM|2280*800*1450|950
+C	IB2400325367#0	dropped 1179 → 1178								
+C	IB2500187868#0	vào all	mecca-power	QSB39G3			200			mecca-power|QSB39G3|||MC94C|94|75|85|68|QSB39G3|CN|200|6L|39|ECM|2280*800*1450|950
+C	IB2500187868#0	dropped 594 → 593								

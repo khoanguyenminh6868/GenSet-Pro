@@ -1,0 +1,570 @@
+phần	n	mã	khoá	quyết định	lý do	NCC dùng mã	kWm 1500 PRP	1500 ESP	1800 PRP	1800 ESP	khoá fact bỏ sdec.vn → có	đổi điểm candidates	dòng nguyên văn
+A	1001	4Z2.3-G21	4Z23G21	NẠP MỚI	mã đúng khoá động cơ SDEC	18	16	18	21	23	13 → 14	0	| 15 | 17 | 20 | 23 | 4Z2.3-G21 | 16 | 18 | 21 | 23 | L4 | SAE4#7.5〞 | e-gov. | CN II
+A	1001	4Z2.3-G11	4Z23G11	NẠP MỚI	mã đúng khoá động cơ SDEC	20	16	18	/	/	12 → 14	0	| 15 | 17 | / | / | 4Z2.3-G11 | 16 | 18 | / | / | L4 | SAE4#7.5〞 | m-FIP | CN II
+A	1001	4Z2.3-G12	4Z23G12	đã có (#1830)	14 mã của #1830	14	/	/	21	23	13 → 14	0	| / | / | 20 | 23 | 4Z2.3-G12 | / | / | 21 | 23 | L4 | SAE4#7.5〞 | m-FIP | CN II
+A	1001	4Z2.7-G21	4Z27G21	NẠP MỚI	mã đúng khoá động cơ SDEC	20	22	24	26	29	13 → 14	0	| 20 | 23 | 25 | 28 | 4Z2.7-G21 | 22 | 24 | 26 | 29 | L4 | SAE4#7.5〞 | e-gov. | CN II
+A	1001	4Z2.7-G11	4Z27G11	NẠP MỚI	mã đúng khoá động cơ SDEC	19	22	24	/	/	12 → 14	0	| 20 | 23 | / | / | 4Z2.7-G11 | 22 | 24 | / | / | L4 | SAE4#7.5〞 | m-FIP | CN II
+A	1001	4Z2.7-G12	4Z27G12	đã có (#1830)	14 mã của #1830	13	/	/	26	29	13 → 14	0	| / | / | 25 | 28 | 4Z2.7-G12 | / | / | 26 | 29 | L4 | SAE4#7.5〞 | m-FIP | CN II
+A	1001	4Z3.0-G21	4Z30G21	NẠP MỚI	mã đúng khoá động cơ SDEC	18	27	30	30	33	13 → 14	0	| 25 | 28 | 30 | 33 | 4Z3.0-G21 | 27 | 30 | 30 | 33 | L4 | SAE4#7.5〞 | e-gov. | CN II
+A	1001	4Z3.0-G11	4Z30G11	NẠP MỚI	mã đúng khoá động cơ SDEC	19	27	30	/	/	12 → 14	0	| 25 | 28 | / | / | 4Z3.0-G11 | 27 | 30 | / | / | L4 | SAE4#7.5〞 | m-FIP | CN II
+A	1001	4Z3.0-G12	4Z30G12	đã có (#1830)	14 mã của #1830	13	/	/	30	33	13 → 14	0	| / | / | 30 | 33 | 4Z3.0-G12 | / | / | 30 | 33 | L4 | SAE4#7.5〞 | m-FIP | CN II
+A	1001	4Z3.2-G21	4Z32G21	NẠP MỚI	mã đúng khoá động cơ SDEC	18	32	35	38	42	13 → 14	0	| 31 | 34 | 40 | 44 | 4Z3.2-G21 | 32 | 35 | 38 | 42 | L4 | SAE4#7.5〞 | e-gov. | CN II
+A	1001	4Z3.2-G11	4Z32G11	đã có (#1830)	14 mã của #1830	17	32	35	/	/	12 → 14	0	| 31 | 34 | / | / | 4Z3.2-G11 | 32 | 35 | / | / | L4 | SAE4#7.5〞 | m-FIP | CN II
+A	1001	4Z3.2-G12	4Z32G12	NẠP MỚI	mã đúng khoá động cơ SDEC	11	/	/	38	42	13 → 14	0	| / | / | 40 | 44 | 4Z3.2-G12 | / | / | 38 | 42 | L4 | SAE4#7.5〞 | m-FIP | CN II
+A	1001	4ZT3.2-G21	4ZT32G21	NẠP MỚI	mã đúng khoá động cơ SDEC	18	39	44	42	46	13 → 14	0	| 40 | 44 | 44 | 48 | 4ZT3.2-G21 | 39 | 44 | 42 | 46 | L4 | SAE3#11.5〞 | e-gov. | CN II
+A	1001	4ZT3.2-G11	4ZT32G11	NẠP MỚI	mã đúng khoá động cơ SDEC	20	39	44	/	/	12 → 14	0	| 40 | 44 | / | / | 4ZT3.2-G11 | 39 | 44 | / | / | L4 | SAE3#11.5〞 | m-FIP | CN II
+A	1001	4ZT3.2-G12	4ZT32G12	NẠP MỚI	mã đúng khoá động cơ SDEC	11	/	/	42	46	13 → 14	0	| / | / | 44 | 48 | 4ZT3.2-G12 | / | / | 42 | 46 | L4 | SAE3#11.5〞 | m-FIP | CN II
+A	1001	4ZT3.5-G21	4ZT35G21	đã có (#1830)	14 mã của #1830	26	49	54	60	66	13 → 14	0	| 50 | 55 | 63 | 69 | 4ZT3.5-G21 | 49 | 54 | 60 | 66 | L4 | SAE3#11.5〞 | e-gov. | CN II
+A	1001	4ZT4.1-G21	4ZT41G21	NẠP MỚI	mã đúng khoá động cơ SDEC	25	60	66	70	77	12 → 14	0	| 63 | 69 | 75 | 83 | 4ZT4.1-G21 | 60 | 66 | 70 | 77 | L4 | SAE3#11.5〞 | e-gov. | CN II
+A	1001	4ZTAA4.1-G21	4ZTAA41G21	NẠP MỚI	mã đúng khoá động cơ SDEC	24	64	70	76	83	12 → 14	0	| 69 | 75 | 80 | 88 | 4ZTAA4.1-G21 | 64 | 70 | 76 | 83 | L4 | SAE3#11.5〞 | e-gov. | CN II
+A	1001	4ZTAA4.1-G22	4ZTAA41G22	NẠP MỚI	mã đúng khoá động cơ SDEC	8	74	81	80	88	8 → 10	0	| 75 | 83 | 81 | 89 | 4ZTAA4.1-G22 | 74 | 81 | 80 | 88 | L4 | SAE3#11.5〞 | e-gov. | CN II
+A	1001	3Z1.1-G41	3Z11G41	không nạp	dòng 3000 rpm	3	16.8（3000）	18.5（3000）	/	/			| 16 | 18 | / | / | 3Z1.1-G41 | 16.8（3000） | 18.5（3000） | / | / | L3 | SAE5#6.5" | ECU | CN Ⅳ
+A	1001	3ZT1.1-G41	3ZT11G41	không nạp	dòng 3000 rpm	1	25（3000）	27（3000）	/	/			| 25 | 28 | / | / | 3ZT1.1-G41 | 25（3000） | 27（3000） | / | / | L3 | SAE5#6.5" | ECU | CN Ⅳ
+A	1001	3Z1.1-G42	3Z11G42	NẠP MỚI	mã đúng khoá động cơ SDEC	11	10	11	12	13.2	8 → 10	0	| 10 | 11 | 12 | 13 | 3Z1.1-G42 | 10 | 11 | 12 | 13.2 | L3 | SAE5#6.5" | ECU | CN Ⅳ
+A	1001	3ZT1.1-G42	3ZT11G42	NẠP MỚI	mã đúng khoá động cơ SDEC	10	12.8	14.1	15.5	17	10 → 12	0	| 13 | 14 | 16 | 17 | 3ZT1.1-G42 | 12.8 | 14.1 | 15.5 | 17 | L3 | SAE5#6.5" | ECU | CN Ⅳ
+A	1001	4Z2.9-G43	4Z29G43	NẠP MỚI	mã đúng khoá động cơ SDEC	8	16	18	21	23	10 → 12	0	| 15 | 17 | 19 | 21 | 4Z2.9-G43 | 16 | 18 | 21 | 23 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+A	1001	4Z2.9-G42	4Z29G42	NẠP MỚI	mã đúng khoá động cơ SDEC	9	22	24	26	29	10 → 12	0	| 20 | 23 | 25 | 28 | 4Z2.9-G42 | 22 | 24 | 26 | 29 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+A	1001	4Z2.9-G41	4Z29G41	NẠP MỚI	mã đúng khoá động cơ SDEC	8	27	30	30	33	10 → 12	0	| 25 | 28 | 28 | 30 | 4Z2.9-G41 | 27 | 30 | 30 | 33 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+A	1001	4Z2.9-G430	4Z29G430	đã có (#1830)	14 mã của #1830	4	16	18	21	23	8 → 10	0	| 15 | 17 | 19 | 21 | 4Z2.9-G430 | 16 | 18 | 21 | 23 | L4 | SAE4#7.5" | VP | CN Ⅳ
+A	1001	4Z2.9-G420	4Z29G420	NẠP MỚI	mã đúng khoá động cơ SDEC	5	22	24	26	29	8 → 10	0	| 20 | 23 | 25 | 38 | 4Z2.9-G420 | 22 | 24 | 26 | 29 | L4 | SAE4#7.5" | VP | CN Ⅳ
+A	1001	4Z2.9-G410	4Z29G410	NẠP MỚI	mã đúng khoá động cơ SDEC	5	27	30	30	33	7 → 9	8	| 25 | 28 | 28 | 30 | 4Z2.9-G410 | 27 | 30 | 30 | 33 | L4 | SAE4#7.5" | VP | CN Ⅳ
+A	1001	4Z3.2-G42	4Z32G42	NẠP MỚI	mã đúng khoá động cơ SDEC	8	32	35	36	40	10 → 12	0	| 31 | 34 | 38 | 41 | 4Z3.2-G42 | 32 | 35 | 36 | 40 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+A	1001	4Z3.2-G41	4Z32G41	NẠP MỚI	mã đúng khoá động cơ SDEC	9	36	40	36.8	41	10 → 12	0	| 38 | 41 | 38 | 42 | 4Z3.2-G41 | 36 | 40 | 36.8 | 41 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+A	1001	4ZTAA3.2-G34	4ZTAA32G34	NẠP MỚI	mã đúng khoá động cơ SDEC	8	58	63.5	64	70.5	10 → 12	0	| 60 | 66 | 69 | 75 | 4ZTAA3.2-G34 | 58 | 63.5 | 64 | 70.5 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+A	1001	4ZTAA3.2-G33	4ZTAA32G33	NẠP MỚI	mã đúng khoá động cơ SDEC	8	39	44	49	54	10 → 12	0	| 40 | 44 | 50 | 55 | 4ZTAA3.2-G33 | 39 | 44 | 49 | 54 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+A	1001	4ZTAA3.2-G32	4ZTAA32G32	NẠP MỚI	mã đúng khoá động cơ SDEC	9	49	54	60	66	10 → 12	0	| 50 | 55 | 63 | 69 | 4ZTAA3.2-G32 | 49 | 54 | 60 | 66 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+A	1001	4ZTAA3.2-G31	4ZTAA32G31	NẠP MỚI	mã đúng khoá động cơ SDEC	8	64	70	70	77	10 → 12	0	| 69 | 75 | 75 | 83 | 4ZTAA3.2-G31 | 64 | 70 | 70 | 77 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+A	1001	4ZTAA3.5-G31	4ZTAA35G31	NẠP MỚI	mã đúng khoá động cơ SDEC	8	74	81	74	81	10 → 12	0	| 75 | 83 | 80 | 88 | 4ZTAA3.5-G31 | 74 | 81 | 74 | 81 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+A	1002	SC4H80D2	SC4H80D2	không nạp	mã chưa có trong danh mục	0	56	62	/	/			| 55 | 63 | / | / | SC4H80D2 | 56 | 62 | / | / | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+A	1002	SC4H95D2	SC4H95D2	NẠP MỚI	mã đúng khoá động cơ SDEC	58	62	68	/	/	11 → 13	0	| 63 | 70 | / | / | SC4H95D2 | 62 | 68 | / | / | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+A	1002	SC4H115D2	SC4H115D2	NẠP MỚI	mã đúng khoá động cơ SDEC	56	78	86	/	/	11 → 13	0	| 80 | 88 | / | / | SC4H115D2 | 78 | 86 | / | / | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+A	1002	SC4H160D2	SC4H160D2	NẠP MỚI	mã đúng khoá động cơ SDEC	59	105	116	/	/	11 → 13	0	| 113 | 125 | / | / | SC4H160D2 | 105 | 116 | / | / | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+A	1002	SC4H180D2	SC4H180D2	NẠP MỚI	mã đúng khoá động cơ SDEC	62	120	132	/	/	11 → 13	0	| 125 | 138 | / | / | SC4H180D2 | 120 | 132 | / | / | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+A	1002	4HT4.3-G22	4HT43G22	đã có (#1830)	14 mã của #1830	15	62	68	67	74	9 → 11	0	| 63 | 69 | 69 | 75 | 4HT4.3-G22 | 62 | 68 | 67 | 74 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+A	1002	4ZTAA4.1-G21	4ZTAA41G21	NẠP MỚI	mã đúng khoá động cơ SDEC	24	64	70	76	83	12 → 14	0	| 69 | 75 | 80 | 88 | 4ZTAA4.1-G21 | 64 | 70 | 76 | 83 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+A	1002	4HT4.3-G23	4HT43G23	NẠP MỚI	mã đúng khoá động cơ SDEC	20	78	86	86	95	11 → 13	0	| 80 | 88 | 90 | 100 | 4HT4.3-G23 | 78 | 86 | 86 | 95 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+A	1002	4HTAA4.3-G21	4HTAA43G21	đã có (#1830)	14 mã của #1830	24	95	105	105	116	11 → 13	0	| 100 | 113 | 113 | 125 | 4HTAA4.3-G21 | 95 | 105 | 105 | 116 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+A	1002	4HTAA4.3-G23	4HTAA43G23	NẠP MỚI	mã đúng khoá động cơ SDEC	21	105	116	120	132	11 → 13	0	| 113 | 125 | 125 | 138 | 4HTAA4.3-G23 | 105 | 116 | 120 | 132 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+A	1002	4HTAA4.3-G22	4HTAA43G22	NẠP MỚI	mã đúng khoá động cơ SDEC	20	120	132	120	132	11 → 13	0	| 125 | 138 | 125 | 138 | 4HTAA4.3-G22 | 120 | 132 | 120 | 132 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+A	1002	4HTAA4.3-G31	4HTAA43G31	NẠP MỚI	mã đúng khoá động cơ SDEC	17	51	56	62	68	9 → 11	0	| 50 | 55 | 63 | 68 | 4HTAA4.3-G31 | 51 | 56 | 62 | 68 | L4 | SAE 3#11.5# | ECR | CN III
+A	1002	4HTAA4.3-G32	4HTAA43G32	NẠP MỚI	mã đúng khoá động cơ SDEC	17	62	68	67	74	9 → 11	0	| 63 | 68 | 68 | 80 | 4HTAA4.3-G32 | 62 | 68 | 67 | 74 | L4 | SAE 3#11.5# | ECR | CN III
+A	1002	4HTAA4.3-G33	4HTAA43G33	NẠP MỚI	mã đúng khoá động cơ SDEC	19	78	86	86	95	9 → 11	0	| 80 | 90 | 90 | 100 | 4HTAA4.3-G33 | 78 | 86 | 86 | 95 | L4 | SAE 3#11.5# | ECR | CN III
+A	1002	4HTAA4.3-G34	4HTAA43G34	NẠP MỚI	mã đúng khoá động cơ SDEC	20	95	105	105	116	11 → 13	0	| 100 | 110 | 110 | 120 | 4HTAA4.3-G34 | 95 | 105 | 105 | 116 | L4 | SAE 3#11.5# | ECR | CN III
+A	1002	4HTAA4.3-G35	4HTAA43G35	NẠP MỚI	mã đúng khoá động cơ SDEC	18	106	117	120	132	11 → 13	0	| 113 | 125 | 125 | 140 | 4HTAA4.3-G35 | 106 | 117 | 120 | 132 | L4 | SAE 3#11.5# | ECR | CN III
+A	1002	4HTAA4.3-G36	4HTAA43G36	NẠP MỚI	mã đúng khoá động cơ SDEC	21	120	132	120	132	11 → 13	0	| 138 | 150 | 140 | 150 | 4HTAA4.3-G36 | 120 | 132 | 120 | 132 | L4 | SAE 3#11.5# | ECR | CN III
+A	1002	4HTAA4.5-G32	4HTAA45G32	không nạp	mã chưa có trong danh mục	0	125	140	/	/			| 138 | 150 | / | / | 4HTAA4.5-G32 | 125 | 140 | / | / | L4 | SAE 3#11.5# | ECR | CN III
+A	1002	4HTAA4.5-G31	4HTAA45G31	không nạp	mã chưa có trong danh mục	0	/	155	/	/			| / | 160 | / | / | 4HTAA4.5-G31 | / | 155 | / | / | L4 | SAE 3#11.5# | ECR | CN III
+A	1002	SC7H230D2	SC7H230D2	NẠP MỚI	mã đúng khoá động cơ SDEC	52	154	170	/	/	10 → 12	0	| 170 | 188 | / | / | SC7H230D2 | 154 | 170 | / | / | L6 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+A	1002	SC7H250D2	SC7H250D2	NẠP MỚI	mã đúng khoá động cơ SDEC	60	168	185	/	/	9 → 11	0	| 188 | 206 | / | / | SC7H250D2 | 168 | 185 | / | / | L6 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+A	1002	6HTAA6.5-G21	6HTAA65G21	NẠP MỚI	mã đúng khoá động cơ SDEC	21	128	141	136	150	11 → 13	0	| 138 | 150 | 150 | 165 | 6HTAA6.5-G21 | 128 | 141 | 136 | 150 | L6 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+A	1002	6HTAA6.5-G22	6HTAA65G22	đã có (#1830)	14 mã của #1830	23	140	155	150	165	11 → 13	0	| 150 | 165 | 160 | 175 | 6HTAA6.5-G22 | 140 | 155 | 150 | 165 | L6 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+A	1002	6HTAA6.5-G23	6HTAA65G23	NẠP MỚI	mã đúng khoá động cơ SDEC	22	168	185	180	198	11 → 13	0	| 188 | 206 | 206 | 225 | 6HTAA6.5-G23 | 168 | 185 | 180 | 198 | L6 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+A	1002	6HTAA6.5-G31	6HTAA65G31	đã có (#1830)	14 mã của #1830	14	128	141	136	150	9 → 11	0	| 138 | 150 | 150 | 160 | 6HTAA6.5-G31 | 128 | 141 | 136 | 150 | L6 | SAE 3#11.5# | ECR | CN III
+A	1002	6HTAA6.5-G32	6HTAA65G32	NẠP MỚI	mã đúng khoá động cơ SDEC	19	140	155	150	165	11 → 13	0	| 150 | 160 | 160 | 180 | 6HTAA6.5-G32 | 140 | 155 | 150 | 165 | L6 | SAE 3#11.5# | ECR | CN III
+A	1002	6HTAA6.5-G35	6HTAA65G35	NẠP MỚI	mã đúng khoá động cơ SDEC	15	155	170	170	187	9 → 11	0	| 169 | 185 | 185 | 200 | 6HTAA6.5-G35 | 155 | 170 | 170 | 187 | L6 | SAE 3#11.5# | ECR | CN III
+A	1002	6HTAA6.5-G33	6HTAA65G33	NẠP MỚI	mã đúng khoá động cơ SDEC	17	168	185	180	198	11 → 13	0	| 188 | 200 | 200 | 220 | 6HTAA6.5-G33 | 168 | 185 | 180 | 198 | L6 | SAE 3#11.5# | ECR | CN III
+A	1002	6HTAA7.2-G31	6HTAA72G31	không nạp	mã chưa có trong danh mục	0	/	250	/	/			| / | 275 | / | / | 6HTAA7.2-G31 | / | 250 | / | / | L6 | SAE 3#11.5# | ECR | CN III
+A	1002	6HTAA7.2-G32	6HTAA72G32	không nạp	mã chưa có trong danh mục	0	208	228	/	/			| 225 | 250 | / | / | 6HTAA7.2-G32 | 208 | 228 | / | / | L6 | SAE 3#11.5# | ECR | CN III
+A	1003	SC9D280D2	SC9D280D2	NẠP MỚI	mã đúng khoá động cơ SDEC	2	185	204	/	/	5 → 7	16	| 200 | 225 | / | / | SC9D280D2 | 185 | 204 | / | / | L6 | SAE 2#11.5# | m-FIP+e-gov. | CN II
+A	1003	SC9D310D2	SC9D310D2	NẠP MỚI	mã đúng khoá động cơ SDEC	56	208	228	/	/	11 → 13	0	| 225 | 250 | / | / | SC9D310D2 | 208 | 228 | / | / | L6 | SAE 2#11.5 | m-FIP+e-gov. | CN II
+A	1003	SC9D340D2	SC9D340D2	NẠP MỚI	mã đúng khoá động cơ SDEC	60	228	255	/	/	9 → 11	0	| 250 | 275 | / | / | SC9D340D2 | 228 | 255 | / | / | L6 | SAE 2#11.5# | m-FIP+e-gov. | CN II
+A	1003	6DTAA8.9-G21	6DTAA89G21	đã có (#1830)	14 mã của #1830	22	185	204	205	226	11 → 13	0	| 200 | 225 | 225 | 250 | 6DTAA8.9-G21 | 185 | 204 | 205 | 226 | L6 | SAE 2#11.5# | m-FIP+e-gov. | CN II
+A	1003	6DTAA8.9-G24	6DTAA89G24	NẠP MỚI	mã đúng khoá động cơ SDEC	22	208	228	228	250	11 → 13	0	| 225 | 250 | 250 | 275 | 6DTAA8.9-G24 | 208 | 228 | 228 | 250 | L6 | SAE 2#11.5# | m-FIP+e-gov. | CN II
+A	1003	6DTAA8.9-G23	6DTAA89G23	đã có (#1830)	14 mã của #1830	25	230	253	255	282	11 → 13	0	| 250 | 275 | 275 | 300 | 6DTAA8.9-G23 | 230 | 253 | 255 | 282 | L6 | SAE 2#11.5# | m-FIP+e-gov. | CN II
+A	1003	6DTAA8.9-G31	6DTAA89G31	đã có (#1830)	14 mã của #1830	14	185	204	205	226	9 → 11	0	| 200 | 225 | 225 | 250 | 6DTAA8.9-G31 | 185 | 204 | 205 | 226 | L6 | SAE 2#11.5# | ECR | CN III
+A	1003	6DTAA8.9-G32	6DTAA89G32	NẠP MỚI	mã đúng khoá động cơ SDEC	19	208	228	235	259	9 → 11	0	| 225 | 250 | 250 | 275 | 6DTAA8.9-G32 | 208 | 228 | 235 | 259 | L6 | SAE 2#11.5# | ECR | CN III
+A	1003	6DTAA8.9-G33	6DTAA89G33	đã có (#1830)	14 mã của #1830	21	230	253	255	282	11 → 13	0	| 250 | 275 | 275 | 320 | 6DTAA8.9-G33 | 230 | 253 | 255 | 282 | L6 | SAE 2#11.5# | ECR | CN III
+A	1003	6DTAA8.9-G34	6DTAA89G34	NẠP MỚI	mã đúng khoá động cơ SDEC	18	245	253	268	282	11 → 13	0	| 275 | 320 | 320 | 350 | 6DTAA8.9-G34 | 245 | 253 | 268 | 282 | L6 | SAE 2#11.5# | ECR | CN III
+
+phần B: fact modelFacts thêm (main 8a2db8e3 → nhánh f6b6fbff; mất 0)
+phần	khoá	key	kWm	rpm	NCC	n	dòng
+B	engine:3Z11G42	engPrime	10	1500	sdec	1001	| 10 | 11 | 12 | 13 | 3Z1.1-G42 | 10 | 11 | 12 | 13.2 | L3 | SAE5#6.5" | ECU | CN Ⅳ
+B	engine:3Z11G42	engPrime	12	1800	sdec	1001	| 10 | 11 | 12 | 13 | 3Z1.1-G42 | 10 | 11 | 12 | 13.2 | L3 | SAE5#6.5" | ECU | CN Ⅳ
+B	engine:3Z11G42	engStandby	11	1500	sdec	1001	| 10 | 11 | 12 | 13 | 3Z1.1-G42 | 10 | 11 | 12 | 13.2 | L3 | SAE5#6.5" | ECU | CN Ⅳ
+B	engine:3Z11G42	engStandby	13.2	1800	sdec	1001	| 10 | 11 | 12 | 13 | 3Z1.1-G42 | 10 | 11 | 12 | 13.2 | L3 | SAE5#6.5" | ECU | CN Ⅳ
+B	engine:3ZT11G42	engPrime	12.8	1500	sdec	1001	| 13 | 14 | 16 | 17 | 3ZT1.1-G42 | 12.8 | 14.1 | 15.5 | 17 | L3 | SAE5#6.5" | ECU | CN Ⅳ
+B	engine:3ZT11G42	engPrime	15.5	1800	sdec	1001	| 13 | 14 | 16 | 17 | 3ZT1.1-G42 | 12.8 | 14.1 | 15.5 | 17 | L3 | SAE5#6.5" | ECU | CN Ⅳ
+B	engine:3ZT11G42	engStandby	14.1	1500	sdec	1001	| 13 | 14 | 16 | 17 | 3ZT1.1-G42 | 12.8 | 14.1 | 15.5 | 17 | L3 | SAE5#6.5" | ECU | CN Ⅳ
+B	engine:3ZT11G42	engStandby	17	1800	sdec	1001	| 13 | 14 | 16 | 17 | 3ZT1.1-G42 | 12.8 | 14.1 | 15.5 | 17 | L3 | SAE5#6.5" | ECU | CN Ⅳ
+B	engine:4HT43G23	engPrime	78	1500	sdec	1002	| 80 | 88 | 90 | 100 | 4HT4.3-G23 | 78 | 86 | 86 | 95 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:4HT43G23	engPrime	86	1800	sdec	1002	| 80 | 88 | 90 | 100 | 4HT4.3-G23 | 78 | 86 | 86 | 95 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:4HT43G23	engStandby	86	1500	sdec	1002	| 80 | 88 | 90 | 100 | 4HT4.3-G23 | 78 | 86 | 86 | 95 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:4HT43G23	engStandby	95	1800	sdec	1002	| 80 | 88 | 90 | 100 | 4HT4.3-G23 | 78 | 86 | 86 | 95 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:4HTAA43G22	engPrime	120	1500	sdec	1002	| 125 | 138 | 125 | 138 | 4HTAA4.3-G22 | 120 | 132 | 120 | 132 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:4HTAA43G22	engPrime	120	1800	sdec	1002	| 125 | 138 | 125 | 138 | 4HTAA4.3-G22 | 120 | 132 | 120 | 132 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:4HTAA43G22	engStandby	132	1500	sdec	1002	| 125 | 138 | 125 | 138 | 4HTAA4.3-G22 | 120 | 132 | 120 | 132 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:4HTAA43G22	engStandby	132	1800	sdec	1002	| 125 | 138 | 125 | 138 | 4HTAA4.3-G22 | 120 | 132 | 120 | 132 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:4HTAA43G23	engPrime	105	1500	sdec	1002	| 113 | 125 | 125 | 138 | 4HTAA4.3-G23 | 105 | 116 | 120 | 132 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:4HTAA43G23	engPrime	120	1800	sdec	1002	| 113 | 125 | 125 | 138 | 4HTAA4.3-G23 | 105 | 116 | 120 | 132 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:4HTAA43G23	engStandby	116	1500	sdec	1002	| 113 | 125 | 125 | 138 | 4HTAA4.3-G23 | 105 | 116 | 120 | 132 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:4HTAA43G23	engStandby	132	1800	sdec	1002	| 113 | 125 | 125 | 138 | 4HTAA4.3-G23 | 105 | 116 | 120 | 132 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:4HTAA43G31	engPrime	51	1500	sdec	1002	| 50 | 55 | 63 | 68 | 4HTAA4.3-G31 | 51 | 56 | 62 | 68 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G31	engPrime	62	1800	sdec	1002	| 50 | 55 | 63 | 68 | 4HTAA4.3-G31 | 51 | 56 | 62 | 68 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G31	engStandby	56	1500	sdec	1002	| 50 | 55 | 63 | 68 | 4HTAA4.3-G31 | 51 | 56 | 62 | 68 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G31	engStandby	68	1800	sdec	1002	| 50 | 55 | 63 | 68 | 4HTAA4.3-G31 | 51 | 56 | 62 | 68 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G32	engPrime	62	1500	sdec	1002	| 63 | 68 | 68 | 80 | 4HTAA4.3-G32 | 62 | 68 | 67 | 74 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G32	engPrime	67	1800	sdec	1002	| 63 | 68 | 68 | 80 | 4HTAA4.3-G32 | 62 | 68 | 67 | 74 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G32	engStandby	68	1500	sdec	1002	| 63 | 68 | 68 | 80 | 4HTAA4.3-G32 | 62 | 68 | 67 | 74 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G32	engStandby	74	1800	sdec	1002	| 63 | 68 | 68 | 80 | 4HTAA4.3-G32 | 62 | 68 | 67 | 74 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G33	engPrime	78	1500	sdec	1002	| 80 | 90 | 90 | 100 | 4HTAA4.3-G33 | 78 | 86 | 86 | 95 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G33	engPrime	86	1800	sdec	1002	| 80 | 90 | 90 | 100 | 4HTAA4.3-G33 | 78 | 86 | 86 | 95 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G33	engStandby	86	1500	sdec	1002	| 80 | 90 | 90 | 100 | 4HTAA4.3-G33 | 78 | 86 | 86 | 95 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G33	engStandby	95	1800	sdec	1002	| 80 | 90 | 90 | 100 | 4HTAA4.3-G33 | 78 | 86 | 86 | 95 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G34	engPrime	105	1800	sdec	1002	| 100 | 110 | 110 | 120 | 4HTAA4.3-G34 | 95 | 105 | 105 | 116 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G34	engPrime	95	1500	sdec	1002	| 100 | 110 | 110 | 120 | 4HTAA4.3-G34 | 95 | 105 | 105 | 116 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G34	engStandby	105	1500	sdec	1002	| 100 | 110 | 110 | 120 | 4HTAA4.3-G34 | 95 | 105 | 105 | 116 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G34	engStandby	116	1800	sdec	1002	| 100 | 110 | 110 | 120 | 4HTAA4.3-G34 | 95 | 105 | 105 | 116 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G35	engPrime	106	1500	sdec	1002	| 113 | 125 | 125 | 140 | 4HTAA4.3-G35 | 106 | 117 | 120 | 132 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G35	engPrime	120	1800	sdec	1002	| 113 | 125 | 125 | 140 | 4HTAA4.3-G35 | 106 | 117 | 120 | 132 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G35	engStandby	117	1500	sdec	1002	| 113 | 125 | 125 | 140 | 4HTAA4.3-G35 | 106 | 117 | 120 | 132 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G35	engStandby	132	1800	sdec	1002	| 113 | 125 | 125 | 140 | 4HTAA4.3-G35 | 106 | 117 | 120 | 132 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G36	engPrime	120	1500	sdec	1002	| 138 | 150 | 140 | 150 | 4HTAA4.3-G36 | 120 | 132 | 120 | 132 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G36	engPrime	120	1800	sdec	1002	| 138 | 150 | 140 | 150 | 4HTAA4.3-G36 | 120 | 132 | 120 | 132 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G36	engStandby	132	1500	sdec	1002	| 138 | 150 | 140 | 150 | 4HTAA4.3-G36 | 120 | 132 | 120 | 132 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4HTAA43G36	engStandby	132	1800	sdec	1002	| 138 | 150 | 140 | 150 | 4HTAA4.3-G36 | 120 | 132 | 120 | 132 | L4 | SAE 3#11.5# | ECR | CN III
+B	engine:4Z23G11	engPrime	16	1500	sdec	1001	| 15 | 17 | / | / | 4Z2.3-G11 | 16 | 18 | / | / | L4 | SAE4#7.5〞 | m-FIP | CN II
+B	engine:4Z23G11	engStandby	18	1500	sdec	1001	| 15 | 17 | / | / | 4Z2.3-G11 | 16 | 18 | / | / | L4 | SAE4#7.5〞 | m-FIP | CN II
+B	engine:4Z23G21	engPrime	16	1500	sdec	1001	| 15 | 17 | 20 | 23 | 4Z2.3-G21 | 16 | 18 | 21 | 23 | L4 | SAE4#7.5〞 | e-gov. | CN II
+B	engine:4Z23G21	engPrime	21	1800	sdec	1001	| 15 | 17 | 20 | 23 | 4Z2.3-G21 | 16 | 18 | 21 | 23 | L4 | SAE4#7.5〞 | e-gov. | CN II
+B	engine:4Z23G21	engStandby	18	1500	sdec	1001	| 15 | 17 | 20 | 23 | 4Z2.3-G21 | 16 | 18 | 21 | 23 | L4 | SAE4#7.5〞 | e-gov. | CN II
+B	engine:4Z23G21	engStandby	23	1800	sdec	1001	| 15 | 17 | 20 | 23 | 4Z2.3-G21 | 16 | 18 | 21 | 23 | L4 | SAE4#7.5〞 | e-gov. | CN II
+B	engine:4Z27G11	engPrime	22	1500	sdec	1001	| 20 | 23 | / | / | 4Z2.7-G11 | 22 | 24 | / | / | L4 | SAE4#7.5〞 | m-FIP | CN II
+B	engine:4Z27G11	engStandby	24	1500	sdec	1001	| 20 | 23 | / | / | 4Z2.7-G11 | 22 | 24 | / | / | L4 | SAE4#7.5〞 | m-FIP | CN II
+B	engine:4Z27G21	engPrime	22	1500	sdec	1001	| 20 | 23 | 25 | 28 | 4Z2.7-G21 | 22 | 24 | 26 | 29 | L4 | SAE4#7.5〞 | e-gov. | CN II
+B	engine:4Z27G21	engPrime	26	1800	sdec	1001	| 20 | 23 | 25 | 28 | 4Z2.7-G21 | 22 | 24 | 26 | 29 | L4 | SAE4#7.5〞 | e-gov. | CN II
+B	engine:4Z27G21	engStandby	24	1500	sdec	1001	| 20 | 23 | 25 | 28 | 4Z2.7-G21 | 22 | 24 | 26 | 29 | L4 | SAE4#7.5〞 | e-gov. | CN II
+B	engine:4Z27G21	engStandby	29	1800	sdec	1001	| 20 | 23 | 25 | 28 | 4Z2.7-G21 | 22 | 24 | 26 | 29 | L4 | SAE4#7.5〞 | e-gov. | CN II
+B	engine:4Z29G41	engPrime	27	1500	sdec	1001	| 25 | 28 | 28 | 30 | 4Z2.9-G41 | 27 | 30 | 30 | 33 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z29G41	engPrime	30	1800	sdec	1001	| 25 | 28 | 28 | 30 | 4Z2.9-G41 | 27 | 30 | 30 | 33 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z29G41	engStandby	30	1500	sdec	1001	| 25 | 28 | 28 | 30 | 4Z2.9-G41 | 27 | 30 | 30 | 33 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z29G41	engStandby	33	1800	sdec	1001	| 25 | 28 | 28 | 30 | 4Z2.9-G41 | 27 | 30 | 30 | 33 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z29G410	engPrime	27	1500	sdec	1001	| 25 | 28 | 28 | 30 | 4Z2.9-G410 | 27 | 30 | 30 | 33 | L4 | SAE4#7.5" | VP | CN Ⅳ
+B	engine:4Z29G410	engPrime	30	1800	sdec	1001	| 25 | 28 | 28 | 30 | 4Z2.9-G410 | 27 | 30 | 30 | 33 | L4 | SAE4#7.5" | VP | CN Ⅳ
+B	engine:4Z29G410	engStandby	30	1500	sdec	1001	| 25 | 28 | 28 | 30 | 4Z2.9-G410 | 27 | 30 | 30 | 33 | L4 | SAE4#7.5" | VP | CN Ⅳ
+B	engine:4Z29G410	engStandby	33	1800	sdec	1001	| 25 | 28 | 28 | 30 | 4Z2.9-G410 | 27 | 30 | 30 | 33 | L4 | SAE4#7.5" | VP | CN Ⅳ
+B	engine:4Z29G42	engPrime	22	1500	sdec	1001	| 20 | 23 | 25 | 28 | 4Z2.9-G42 | 22 | 24 | 26 | 29 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z29G42	engPrime	26	1800	sdec	1001	| 20 | 23 | 25 | 28 | 4Z2.9-G42 | 22 | 24 | 26 | 29 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z29G42	engStandby	24	1500	sdec	1001	| 20 | 23 | 25 | 28 | 4Z2.9-G42 | 22 | 24 | 26 | 29 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z29G42	engStandby	29	1800	sdec	1001	| 20 | 23 | 25 | 28 | 4Z2.9-G42 | 22 | 24 | 26 | 29 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z29G420	engPrime	22	1500	sdec	1001	| 20 | 23 | 25 | 38 | 4Z2.9-G420 | 22 | 24 | 26 | 29 | L4 | SAE4#7.5" | VP | CN Ⅳ
+B	engine:4Z29G420	engPrime	26	1800	sdec	1001	| 20 | 23 | 25 | 38 | 4Z2.9-G420 | 22 | 24 | 26 | 29 | L4 | SAE4#7.5" | VP | CN Ⅳ
+B	engine:4Z29G420	engStandby	24	1500	sdec	1001	| 20 | 23 | 25 | 38 | 4Z2.9-G420 | 22 | 24 | 26 | 29 | L4 | SAE4#7.5" | VP | CN Ⅳ
+B	engine:4Z29G420	engStandby	29	1800	sdec	1001	| 20 | 23 | 25 | 38 | 4Z2.9-G420 | 22 | 24 | 26 | 29 | L4 | SAE4#7.5" | VP | CN Ⅳ
+B	engine:4Z29G43	engPrime	16	1500	sdec	1001	| 15 | 17 | 19 | 21 | 4Z2.9-G43 | 16 | 18 | 21 | 23 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z29G43	engPrime	21	1800	sdec	1001	| 15 | 17 | 19 | 21 | 4Z2.9-G43 | 16 | 18 | 21 | 23 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z29G43	engStandby	18	1500	sdec	1001	| 15 | 17 | 19 | 21 | 4Z2.9-G43 | 16 | 18 | 21 | 23 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z29G43	engStandby	23	1800	sdec	1001	| 15 | 17 | 19 | 21 | 4Z2.9-G43 | 16 | 18 | 21 | 23 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z30G11	engPrime	27	1500	sdec	1001	| 25 | 28 | / | / | 4Z3.0-G11 | 27 | 30 | / | / | L4 | SAE4#7.5〞 | m-FIP | CN II
+B	engine:4Z30G11	engStandby	30	1500	sdec	1001	| 25 | 28 | / | / | 4Z3.0-G11 | 27 | 30 | / | / | L4 | SAE4#7.5〞 | m-FIP | CN II
+B	engine:4Z30G21	engPrime	27	1500	sdec	1001	| 25 | 28 | 30 | 33 | 4Z3.0-G21 | 27 | 30 | 30 | 33 | L4 | SAE4#7.5〞 | e-gov. | CN II
+B	engine:4Z30G21	engPrime	30	1800	sdec	1001	| 25 | 28 | 30 | 33 | 4Z3.0-G21 | 27 | 30 | 30 | 33 | L4 | SAE4#7.5〞 | e-gov. | CN II
+B	engine:4Z30G21	engStandby	30	1500	sdec	1001	| 25 | 28 | 30 | 33 | 4Z3.0-G21 | 27 | 30 | 30 | 33 | L4 | SAE4#7.5〞 | e-gov. | CN II
+B	engine:4Z30G21	engStandby	33	1800	sdec	1001	| 25 | 28 | 30 | 33 | 4Z3.0-G21 | 27 | 30 | 30 | 33 | L4 | SAE4#7.5〞 | e-gov. | CN II
+B	engine:4Z32G12	engPrime	38	1800	sdec	1001	| / | / | 40 | 44 | 4Z3.2-G12 | / | / | 38 | 42 | L4 | SAE4#7.5〞 | m-FIP | CN II
+B	engine:4Z32G12	engStandby	42	1800	sdec	1001	| / | / | 40 | 44 | 4Z3.2-G12 | / | / | 38 | 42 | L4 | SAE4#7.5〞 | m-FIP | CN II
+B	engine:4Z32G21	engPrime	32	1500	sdec	1001	| 31 | 34 | 40 | 44 | 4Z3.2-G21 | 32 | 35 | 38 | 42 | L4 | SAE4#7.5〞 | e-gov. | CN II
+B	engine:4Z32G21	engPrime	38	1800	sdec	1001	| 31 | 34 | 40 | 44 | 4Z3.2-G21 | 32 | 35 | 38 | 42 | L4 | SAE4#7.5〞 | e-gov. | CN II
+B	engine:4Z32G21	engStandby	35	1500	sdec	1001	| 31 | 34 | 40 | 44 | 4Z3.2-G21 | 32 | 35 | 38 | 42 | L4 | SAE4#7.5〞 | e-gov. | CN II
+B	engine:4Z32G21	engStandby	42	1800	sdec	1001	| 31 | 34 | 40 | 44 | 4Z3.2-G21 | 32 | 35 | 38 | 42 | L4 | SAE4#7.5〞 | e-gov. | CN II
+B	engine:4Z32G41	engPrime	36	1500	sdec	1001	| 38 | 41 | 38 | 42 | 4Z3.2-G41 | 36 | 40 | 36.8 | 41 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z32G41	engPrime	36.8	1800	sdec	1001	| 38 | 41 | 38 | 42 | 4Z3.2-G41 | 36 | 40 | 36.8 | 41 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z32G41	engStandby	40	1500	sdec	1001	| 38 | 41 | 38 | 42 | 4Z3.2-G41 | 36 | 40 | 36.8 | 41 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z32G41	engStandby	41	1800	sdec	1001	| 38 | 41 | 38 | 42 | 4Z3.2-G41 | 36 | 40 | 36.8 | 41 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z32G42	engPrime	32	1500	sdec	1001	| 31 | 34 | 38 | 41 | 4Z3.2-G42 | 32 | 35 | 36 | 40 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z32G42	engPrime	36	1800	sdec	1001	| 31 | 34 | 38 | 41 | 4Z3.2-G42 | 32 | 35 | 36 | 40 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z32G42	engStandby	35	1500	sdec	1001	| 31 | 34 | 38 | 41 | 4Z3.2-G42 | 32 | 35 | 36 | 40 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4Z32G42	engStandby	40	1800	sdec	1001	| 31 | 34 | 38 | 41 | 4Z3.2-G42 | 32 | 35 | 36 | 40 | L4 | SAE4#7.5" | ECU | CN Ⅳ
+B	engine:4ZT32G11	engPrime	39	1500	sdec	1001	| 40 | 44 | / | / | 4ZT3.2-G11 | 39 | 44 | / | / | L4 | SAE3#11.5〞 | m-FIP | CN II
+B	engine:4ZT32G11	engStandby	44	1500	sdec	1001	| 40 | 44 | / | / | 4ZT3.2-G11 | 39 | 44 | / | / | L4 | SAE3#11.5〞 | m-FIP | CN II
+B	engine:4ZT32G12	engPrime	42	1800	sdec	1001	| / | / | 44 | 48 | 4ZT3.2-G12 | / | / | 42 | 46 | L4 | SAE3#11.5〞 | m-FIP | CN II
+B	engine:4ZT32G12	engStandby	46	1800	sdec	1001	| / | / | 44 | 48 | 4ZT3.2-G12 | / | / | 42 | 46 | L4 | SAE3#11.5〞 | m-FIP | CN II
+B	engine:4ZT32G21	engPrime	39	1500	sdec	1001	| 40 | 44 | 44 | 48 | 4ZT3.2-G21 | 39 | 44 | 42 | 46 | L4 | SAE3#11.5〞 | e-gov. | CN II
+B	engine:4ZT32G21	engPrime	42	1800	sdec	1001	| 40 | 44 | 44 | 48 | 4ZT3.2-G21 | 39 | 44 | 42 | 46 | L4 | SAE3#11.5〞 | e-gov. | CN II
+B	engine:4ZT32G21	engStandby	44	1500	sdec	1001	| 40 | 44 | 44 | 48 | 4ZT3.2-G21 | 39 | 44 | 42 | 46 | L4 | SAE3#11.5〞 | e-gov. | CN II
+B	engine:4ZT32G21	engStandby	46	1800	sdec	1001	| 40 | 44 | 44 | 48 | 4ZT3.2-G21 | 39 | 44 | 42 | 46 | L4 | SAE3#11.5〞 | e-gov. | CN II
+B	engine:4ZT41G21	engPrime	60	1500	sdec	1001	| 63 | 69 | 75 | 83 | 4ZT4.1-G21 | 60 | 66 | 70 | 77 | L4 | SAE3#11.5〞 | e-gov. | CN II
+B	engine:4ZT41G21	engPrime	70	1800	sdec	1001	| 63 | 69 | 75 | 83 | 4ZT4.1-G21 | 60 | 66 | 70 | 77 | L4 | SAE3#11.5〞 | e-gov. | CN II
+B	engine:4ZT41G21	engStandby	66	1500	sdec	1001	| 63 | 69 | 75 | 83 | 4ZT4.1-G21 | 60 | 66 | 70 | 77 | L4 | SAE3#11.5〞 | e-gov. | CN II
+B	engine:4ZT41G21	engStandby	77	1800	sdec	1001	| 63 | 69 | 75 | 83 | 4ZT4.1-G21 | 60 | 66 | 70 | 77 | L4 | SAE3#11.5〞 | e-gov. | CN II
+B	engine:4ZTAA32G31	engPrime	64	1500	sdec	1001	| 69 | 75 | 75 | 83 | 4ZTAA3.2-G31 | 64 | 70 | 70 | 77 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA32G31	engPrime	70	1800	sdec	1001	| 69 | 75 | 75 | 83 | 4ZTAA3.2-G31 | 64 | 70 | 70 | 77 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA32G31	engStandby	70	1500	sdec	1001	| 69 | 75 | 75 | 83 | 4ZTAA3.2-G31 | 64 | 70 | 70 | 77 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA32G31	engStandby	77	1800	sdec	1001	| 69 | 75 | 75 | 83 | 4ZTAA3.2-G31 | 64 | 70 | 70 | 77 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA32G32	engPrime	49	1500	sdec	1001	| 50 | 55 | 63 | 69 | 4ZTAA3.2-G32 | 49 | 54 | 60 | 66 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA32G32	engPrime	60	1800	sdec	1001	| 50 | 55 | 63 | 69 | 4ZTAA3.2-G32 | 49 | 54 | 60 | 66 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA32G32	engStandby	54	1500	sdec	1001	| 50 | 55 | 63 | 69 | 4ZTAA3.2-G32 | 49 | 54 | 60 | 66 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA32G32	engStandby	66	1800	sdec	1001	| 50 | 55 | 63 | 69 | 4ZTAA3.2-G32 | 49 | 54 | 60 | 66 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA32G33	engPrime	39	1500	sdec	1001	| 40 | 44 | 50 | 55 | 4ZTAA3.2-G33 | 39 | 44 | 49 | 54 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA32G33	engPrime	49	1800	sdec	1001	| 40 | 44 | 50 | 55 | 4ZTAA3.2-G33 | 39 | 44 | 49 | 54 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA32G33	engStandby	44	1500	sdec	1001	| 40 | 44 | 50 | 55 | 4ZTAA3.2-G33 | 39 | 44 | 49 | 54 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA32G33	engStandby	54	1800	sdec	1001	| 40 | 44 | 50 | 55 | 4ZTAA3.2-G33 | 39 | 44 | 49 | 54 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA32G34	engPrime	58	1500	sdec	1001	| 60 | 66 | 69 | 75 | 4ZTAA3.2-G34 | 58 | 63.5 | 64 | 70.5 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA32G34	engPrime	64	1800	sdec	1001	| 60 | 66 | 69 | 75 | 4ZTAA3.2-G34 | 58 | 63.5 | 64 | 70.5 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA32G34	engStandby	63.5	1500	sdec	1001	| 60 | 66 | 69 | 75 | 4ZTAA3.2-G34 | 58 | 63.5 | 64 | 70.5 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA32G34	engStandby	70.5	1800	sdec	1001	| 60 | 66 | 69 | 75 | 4ZTAA3.2-G34 | 58 | 63.5 | 64 | 70.5 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA35G31	engPrime	74	1500	sdec	1001	| 75 | 83 | 80 | 88 | 4ZTAA3.5-G31 | 74 | 81 | 74 | 81 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA35G31	engPrime	74	1800	sdec	1001	| 75 | 83 | 80 | 88 | 4ZTAA3.5-G31 | 74 | 81 | 74 | 81 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA35G31	engStandby	81	1500	sdec	1001	| 75 | 83 | 80 | 88 | 4ZTAA3.5-G31 | 74 | 81 | 74 | 81 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA35G31	engStandby	81	1800	sdec	1001	| 75 | 83 | 80 | 88 | 4ZTAA3.5-G31 | 74 | 81 | 74 | 81 | L4 | SAE3#11.5" | ECU | CN Ⅲ
+B	engine:4ZTAA41G21	engPrime	64	1500	sdec	1001	| 69 | 75 | 80 | 88 | 4ZTAA4.1-G21 | 64 | 70 | 76 | 83 | L4 | SAE3#11.5〞 | e-gov. | CN II
+B	engine:4ZTAA41G21	engPrime	64	1500	sdec	1002	| 69 | 75 | 80 | 88 | 4ZTAA4.1-G21 | 64 | 70 | 76 | 83 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:4ZTAA41G21	engPrime	76	1800	sdec	1001	| 69 | 75 | 80 | 88 | 4ZTAA4.1-G21 | 64 | 70 | 76 | 83 | L4 | SAE3#11.5〞 | e-gov. | CN II
+B	engine:4ZTAA41G21	engPrime	76	1800	sdec	1002	| 69 | 75 | 80 | 88 | 4ZTAA4.1-G21 | 64 | 70 | 76 | 83 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:4ZTAA41G21	engStandby	70	1500	sdec	1001	| 69 | 75 | 80 | 88 | 4ZTAA4.1-G21 | 64 | 70 | 76 | 83 | L4 | SAE3#11.5〞 | e-gov. | CN II
+B	engine:4ZTAA41G21	engStandby	70	1500	sdec	1002	| 69 | 75 | 80 | 88 | 4ZTAA4.1-G21 | 64 | 70 | 76 | 83 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:4ZTAA41G21	engStandby	83	1800	sdec	1001	| 69 | 75 | 80 | 88 | 4ZTAA4.1-G21 | 64 | 70 | 76 | 83 | L4 | SAE3#11.5〞 | e-gov. | CN II
+B	engine:4ZTAA41G21	engStandby	83	1800	sdec	1002	| 69 | 75 | 80 | 88 | 4ZTAA4.1-G21 | 64 | 70 | 76 | 83 | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:4ZTAA41G22	engPrime	74	1500	sdec	1001	| 75 | 83 | 81 | 89 | 4ZTAA4.1-G22 | 74 | 81 | 80 | 88 | L4 | SAE3#11.5〞 | e-gov. | CN II
+B	engine:4ZTAA41G22	engPrime	80	1800	sdec	1001	| 75 | 83 | 81 | 89 | 4ZTAA4.1-G22 | 74 | 81 | 80 | 88 | L4 | SAE3#11.5〞 | e-gov. | CN II
+B	engine:4ZTAA41G22	engStandby	81	1500	sdec	1001	| 75 | 83 | 81 | 89 | 4ZTAA4.1-G22 | 74 | 81 | 80 | 88 | L4 | SAE3#11.5〞 | e-gov. | CN II
+B	engine:4ZTAA41G22	engStandby	88	1800	sdec	1001	| 75 | 83 | 81 | 89 | 4ZTAA4.1-G22 | 74 | 81 | 80 | 88 | L4 | SAE3#11.5〞 | e-gov. | CN II
+B	engine:6DTAA89G24	engPrime	208	1500	sdec	1003	| 225 | 250 | 250 | 275 | 6DTAA8.9-G24 | 208 | 228 | 228 | 250 | L6 | SAE 2#11.5# | m-FIP+e-gov. | CN II
+B	engine:6DTAA89G24	engPrime	228	1800	sdec	1003	| 225 | 250 | 250 | 275 | 6DTAA8.9-G24 | 208 | 228 | 228 | 250 | L6 | SAE 2#11.5# | m-FIP+e-gov. | CN II
+B	engine:6DTAA89G24	engStandby	228	1500	sdec	1003	| 225 | 250 | 250 | 275 | 6DTAA8.9-G24 | 208 | 228 | 228 | 250 | L6 | SAE 2#11.5# | m-FIP+e-gov. | CN II
+B	engine:6DTAA89G24	engStandby	250	1800	sdec	1003	| 225 | 250 | 250 | 275 | 6DTAA8.9-G24 | 208 | 228 | 228 | 250 | L6 | SAE 2#11.5# | m-FIP+e-gov. | CN II
+B	engine:6DTAA89G32	engPrime	208	1500	sdec	1003	| 225 | 250 | 250 | 275 | 6DTAA8.9-G32 | 208 | 228 | 235 | 259 | L6 | SAE 2#11.5# | ECR | CN III
+B	engine:6DTAA89G32	engPrime	235	1800	sdec	1003	| 225 | 250 | 250 | 275 | 6DTAA8.9-G32 | 208 | 228 | 235 | 259 | L6 | SAE 2#11.5# | ECR | CN III
+B	engine:6DTAA89G32	engStandby	228	1500	sdec	1003	| 225 | 250 | 250 | 275 | 6DTAA8.9-G32 | 208 | 228 | 235 | 259 | L6 | SAE 2#11.5# | ECR | CN III
+B	engine:6DTAA89G32	engStandby	259	1800	sdec	1003	| 225 | 250 | 250 | 275 | 6DTAA8.9-G32 | 208 | 228 | 235 | 259 | L6 | SAE 2#11.5# | ECR | CN III
+B	engine:6DTAA89G34	engPrime	245	1500	sdec	1003	| 275 | 320 | 320 | 350 | 6DTAA8.9-G34 | 245 | 253 | 268 | 282 | L6 | SAE 2#11.5# | ECR | CN III
+B	engine:6DTAA89G34	engPrime	268	1800	sdec	1003	| 275 | 320 | 320 | 350 | 6DTAA8.9-G34 | 245 | 253 | 268 | 282 | L6 | SAE 2#11.5# | ECR | CN III
+B	engine:6DTAA89G34	engStandby	253	1500	sdec	1003	| 275 | 320 | 320 | 350 | 6DTAA8.9-G34 | 245 | 253 | 268 | 282 | L6 | SAE 2#11.5# | ECR | CN III
+B	engine:6DTAA89G34	engStandby	282	1800	sdec	1003	| 275 | 320 | 320 | 350 | 6DTAA8.9-G34 | 245 | 253 | 268 | 282 | L6 | SAE 2#11.5# | ECR | CN III
+B	engine:6HTAA65G21	engPrime	128	1500	sdec	1002	| 138 | 150 | 150 | 165 | 6HTAA6.5-G21 | 128 | 141 | 136 | 150 | L6 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:6HTAA65G21	engPrime	136	1800	sdec	1002	| 138 | 150 | 150 | 165 | 6HTAA6.5-G21 | 128 | 141 | 136 | 150 | L6 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:6HTAA65G21	engStandby	141	1500	sdec	1002	| 138 | 150 | 150 | 165 | 6HTAA6.5-G21 | 128 | 141 | 136 | 150 | L6 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:6HTAA65G21	engStandby	150	1800	sdec	1002	| 138 | 150 | 150 | 165 | 6HTAA6.5-G21 | 128 | 141 | 136 | 150 | L6 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:6HTAA65G23	engPrime	168	1500	sdec	1002	| 188 | 206 | 206 | 225 | 6HTAA6.5-G23 | 168 | 185 | 180 | 198 | L6 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:6HTAA65G23	engPrime	180	1800	sdec	1002	| 188 | 206 | 206 | 225 | 6HTAA6.5-G23 | 168 | 185 | 180 | 198 | L6 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:6HTAA65G23	engStandby	185	1500	sdec	1002	| 188 | 206 | 206 | 225 | 6HTAA6.5-G23 | 168 | 185 | 180 | 198 | L6 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:6HTAA65G23	engStandby	198	1800	sdec	1002	| 188 | 206 | 206 | 225 | 6HTAA6.5-G23 | 168 | 185 | 180 | 198 | L6 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:6HTAA65G32	engPrime	140	1500	sdec	1002	| 150 | 160 | 160 | 180 | 6HTAA6.5-G32 | 140 | 155 | 150 | 165 | L6 | SAE 3#11.5# | ECR | CN III
+B	engine:6HTAA65G32	engPrime	150	1800	sdec	1002	| 150 | 160 | 160 | 180 | 6HTAA6.5-G32 | 140 | 155 | 150 | 165 | L6 | SAE 3#11.5# | ECR | CN III
+B	engine:6HTAA65G32	engStandby	155	1500	sdec	1002	| 150 | 160 | 160 | 180 | 6HTAA6.5-G32 | 140 | 155 | 150 | 165 | L6 | SAE 3#11.5# | ECR | CN III
+B	engine:6HTAA65G32	engStandby	165	1800	sdec	1002	| 150 | 160 | 160 | 180 | 6HTAA6.5-G32 | 140 | 155 | 150 | 165 | L6 | SAE 3#11.5# | ECR | CN III
+B	engine:6HTAA65G33	engPrime	168	1500	sdec	1002	| 188 | 200 | 200 | 220 | 6HTAA6.5-G33 | 168 | 185 | 180 | 198 | L6 | SAE 3#11.5# | ECR | CN III
+B	engine:6HTAA65G33	engPrime	180	1800	sdec	1002	| 188 | 200 | 200 | 220 | 6HTAA6.5-G33 | 168 | 185 | 180 | 198 | L6 | SAE 3#11.5# | ECR | CN III
+B	engine:6HTAA65G33	engStandby	185	1500	sdec	1002	| 188 | 200 | 200 | 220 | 6HTAA6.5-G33 | 168 | 185 | 180 | 198 | L6 | SAE 3#11.5# | ECR | CN III
+B	engine:6HTAA65G33	engStandby	198	1800	sdec	1002	| 188 | 200 | 200 | 220 | 6HTAA6.5-G33 | 168 | 185 | 180 | 198 | L6 | SAE 3#11.5# | ECR | CN III
+B	engine:6HTAA65G35	engPrime	155	1500	sdec	1002	| 169 | 185 | 185 | 200 | 6HTAA6.5-G35 | 155 | 170 | 170 | 187 | L6 | SAE 3#11.5# | ECR | CN III
+B	engine:6HTAA65G35	engPrime	170	1800	sdec	1002	| 169 | 185 | 185 | 200 | 6HTAA6.5-G35 | 155 | 170 | 170 | 187 | L6 | SAE 3#11.5# | ECR | CN III
+B	engine:6HTAA65G35	engStandby	170	1500	sdec	1002	| 169 | 185 | 185 | 200 | 6HTAA6.5-G35 | 155 | 170 | 170 | 187 | L6 | SAE 3#11.5# | ECR | CN III
+B	engine:6HTAA65G35	engStandby	187	1800	sdec	1002	| 169 | 185 | 185 | 200 | 6HTAA6.5-G35 | 155 | 170 | 170 | 187 | L6 | SAE 3#11.5# | ECR | CN III
+B	engine:SC4H115D2	engPrime	78	1500	sdec	1002	| 80 | 88 | / | / | SC4H115D2 | 78 | 86 | / | / | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:SC4H115D2	engStandby	86	1500	sdec	1002	| 80 | 88 | / | / | SC4H115D2 | 78 | 86 | / | / | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:SC4H160D2	engPrime	105	1500	sdec	1002	| 113 | 125 | / | / | SC4H160D2 | 105 | 116 | / | / | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:SC4H160D2	engStandby	116	1500	sdec	1002	| 113 | 125 | / | / | SC4H160D2 | 105 | 116 | / | / | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:SC4H180D2	engPrime	120	1500	sdec	1002	| 125 | 138 | / | / | SC4H180D2 | 120 | 132 | / | / | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:SC4H180D2	engStandby	132	1500	sdec	1002	| 125 | 138 | / | / | SC4H180D2 | 120 | 132 | / | / | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:SC4H95D2	engPrime	62	1500	sdec	1002	| 63 | 70 | / | / | SC4H95D2 | 62 | 68 | / | / | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:SC4H95D2	engStandby	68	1500	sdec	1002	| 63 | 70 | / | / | SC4H95D2 | 62 | 68 | / | / | L4 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:SC7H230D2	engPrime	154	1500	sdec	1002	| 170 | 188 | / | / | SC7H230D2 | 154 | 170 | / | / | L6 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:SC7H230D2	engStandby	170	1500	sdec	1002	| 170 | 188 | / | / | SC7H230D2 | 154 | 170 | / | / | L6 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:SC7H250D2	engPrime	168	1500	sdec	1002	| 188 | 206 | / | / | SC7H250D2 | 168 | 185 | / | / | L6 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:SC7H250D2	engStandby	185	1500	sdec	1002	| 188 | 206 | / | / | SC7H250D2 | 168 | 185 | / | / | L6 | SAE 3#11.5# | m-FIP+e-gov. | CN II
+B	engine:SC9D280D2	engPrime	185	1500	sdec	1003	| 200 | 225 | / | / | SC9D280D2 | 185 | 204 | / | / | L6 | SAE 2#11.5# | m-FIP+e-gov. | CN II
+B	engine:SC9D280D2	engStandby	204	1500	sdec	1003	| 200 | 225 | / | / | SC9D280D2 | 185 | 204 | / | / | L6 | SAE 2#11.5# | m-FIP+e-gov. | CN II
+B	engine:SC9D310D2	engPrime	208	1500	sdec	1003	| 225 | 250 | / | / | SC9D310D2 | 208 | 228 | / | / | L6 | SAE 2#11.5 | m-FIP+e-gov. | CN II
+B	engine:SC9D310D2	engStandby	228	1500	sdec	1003	| 225 | 250 | / | / | SC9D310D2 | 208 | 228 | / | / | L6 | SAE 2#11.5 | m-FIP+e-gov. | CN II
+B	engine:SC9D340D2	engPrime	228	1500	sdec	1003	| 250 | 275 | / | / | SC9D340D2 | 228 | 255 | / | / | L6 | SAE 2#11.5# | m-FIP+e-gov. | CN II
+B	engine:SC9D340D2	engStandby	255	1500	sdec	1003	| 250 | 275 | / | / | SC9D340D2 | 228 | 255 | / | / | L6 | SAE 2#11.5# | m-FIP+e-gov. | CN II
+
+phần C: top 30 / all đổi (do-gop, 1.129 lượt)
+phần	lượt	loại	NCC	động cơ	đầu phát	điểm cũ	điểm mới	vị trí cũ	vị trí mới	khoá dòng
+C	IB2200011710#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		181	189			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2200015953#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		142	158			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2200023019#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2200023806#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2200026268#1	điểm (ngoài top)	fengfa-taizhou	4Z29G410		181	189			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2200029929#1	điểm (ngoài top)	pauway-tianjin	4Z29G410		102	110			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2200029929#1	điểm (ngoài top)	app-power-anpu	4Z29G410		102	110			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2200029975#0	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2200029975#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	162	170			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2200029975#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2200029975#0	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2200034488#2	điểm (ngoài top)	fengfa-taizhou	4Z29G410		177	185			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2200035894#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2200043616#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2200062073#1	điểm (ngoài top)	fengfa-taizhou	4Z29G410		-59	-51			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2200067367#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2200068759#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2200070865#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2200084263#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2200092179#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		142	158			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2200097596#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2200107622#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300002060#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300032459#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300051402#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300076217#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		98	106			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300076217#0	điểm (ngoài top)	app-power-anpu	4Z29G410		98	106			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300078874#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300083662#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2300088957#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		155	171			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300100562#1	điểm (ngoài top)	taihai-taizhou	SC9D280D2		109	125			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2300100562#1	điểm (ngoài top)	taihai-taizhou	SC9D280D2		98	114			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300100562#2	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300108940#1	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2300108940#1	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300108940#1	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300111875#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		92	100			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300111875#0	điểm (ngoài top)	app-power-anpu	4Z29G410		92	100			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300115832#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	171	179			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2300115832#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		113	121			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300115832#0	điểm (ngoài top)	app-power-anpu	4Z29G410		113	121			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300119789#0	điểm (ngoài top)	elitech-power	4Z29G410		211	219			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2300119789#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	187	195			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2300119789#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		161	169			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2300119789#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		131	139			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300119789#0	điểm (ngoài top)	app-power-anpu	4Z29G410		131	139			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300123990#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		181	189			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2300134568#0	điểm (ngoài top)	elitech-power	4Z29G410		196	204			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2300134568#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		145	153			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2300134568#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		117	125			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300134568#0	điểm (ngoài top)	app-power-anpu	4Z29G410		117	125			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300135189#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		181	189			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2300135650#0	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2300135650#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	182	190			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2300135650#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300135650#0	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300139360#0	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2300139360#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	162	170			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2300139360#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300139360#0	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300139580#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		181	189			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2300139646#0	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2300139646#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300139646#0	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300147913#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2300154003#2	điểm (ngoài top)	fengfa-taizhou	4Z29G410		167	175			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2300163186#1	điểm (ngoài top)	fengfa-taizhou	4Z29G410		-119	-111			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2300163844#1	điểm (ngoài top)	fengfa-taizhou	4Z29G410		241	249			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2300165519#0	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2300165519#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	162	170			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2300165519#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300165519#0	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300177056#0	điểm (ngoài top)	elitech-power	4Z29G410		211	219			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2300177056#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	187	195			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2300177056#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		161	169			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2300177056#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		131	139			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300177056#0	điểm (ngoài top)	app-power-anpu	4Z29G410		131	139			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300189076#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		181	189			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2300191244#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300204857#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2300215868#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300217161#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300220302#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2300225452#0	điểm (ngoài top)	elitech-power	4Z29G410		411	419			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2300225452#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	207	215			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2300225452#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		161	169			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2300225452#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		131	139			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300225452#0	điểm (ngoài top)	app-power-anpu	4Z29G410		131	139			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300229145#0	điểm (ngoài top)	elitech-power	4Z29G410		211	219			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2300229145#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	192	200			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2300229145#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		161	169			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2300229145#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		131	139			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300229145#0	điểm (ngoài top)	app-power-anpu	4Z29G410		131	139			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300230878#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300232850#1	điểm (ngoài top)	elitech-power	4Z29G410		219	227			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2300232850#1	điểm (ngoài top)	fengfa-taizhou	4Z29G410		170	178			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2300238745#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300243920#0	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2300243920#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	162	170			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2300243920#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300243920#0	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300244692#0	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2300244692#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	162	170			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2300244692#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300244692#0	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300263757#0	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2300263757#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	162	170			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2300263757#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300263757#0	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300263757#1	điểm (ngoài top)	fengfa-taizhou	4Z29G410		181	189			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2300268623#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		176	184			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2300273061#2	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300274793#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300275509#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300275764#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300280138#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300285436#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2300288051#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300293753#2	điểm (ngoài top)	taihai-taizhou	SC9D280D2		142	158			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2300296794#0	điểm (ngoài top)	elitech-power	4Z29G410		403	411			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2300296794#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	202	210			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2300296794#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		126	134			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300296794#0	điểm (ngoài top)	app-power-anpu	4Z29G410		126	134			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300307198#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300321444#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300322971#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300329118#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2300335255#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2300343943#0	điểm (ngoài top)	elitech-power	4Z29G410		206	214			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2300343943#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	203	211			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2300343943#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		156	164			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2300346506#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300347693#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		155	171			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2300349583#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		-148	-140			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300349583#0	điểm (ngoài top)	app-power-anpu	4Z29G410		-148	-140			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300364488#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2300372629#0	điểm (ngoài top)	elitech-power	4Z29G410		-117	-109			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2300372629#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		-194	-186			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300372629#0	điểm (ngoài top)	app-power-anpu	4Z29G410		-194	-186			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2300383652#1	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2300383652#1	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	162	170			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2300383652#1	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2300383652#1	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2400023840#0	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2400023840#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	162	170			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2400023840#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2400023840#0	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2400023840#1	điểm (ngoài top)	elitech-power	4Z29G410		211	219			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2400023840#1	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	187	195			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2400023840#1	điểm (ngoài top)	fengfa-taizhou	4Z29G410		161	169			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2400023840#1	điểm (ngoài top)	pauway-tianjin	4Z29G410		131	139			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2400023840#1	điểm (ngoài top)	app-power-anpu	4Z29G410		131	139			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2400024056#0	điểm (ngoài top)	elitech-power	4Z29G410		215	223			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2400024056#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		166	174			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2400030643#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		155	171			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2400031785#0	điểm (ngoài top)	elitech-power	4Z29G410		201	209			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2400031785#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	178	186			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2400031785#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		151	159			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2400031785#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		122	130			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2400031785#0	điểm (ngoài top)	app-power-anpu	4Z29G410		122	130			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2400032948#1	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2400061965#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		181	189			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2400064139#0	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2400064139#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2400064139#0	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2400067035#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2400101681#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		155	171			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2400122312#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2400141856#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		113	129			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2400141856#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		101	117			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2400167992#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2400218348#1	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2400232266#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		98	106			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2400232266#0	điểm (ngoài top)	app-power-anpu	4Z29G410		98	106			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2400249622#1	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2400255232#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		181	189			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2400258597#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2400268013#0	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2400268013#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2400268013#0	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2400285076#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		142	158			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2400311290#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		181	189			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2400316516#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2400342554#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2400344105#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2400365763#0	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2400365763#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	182	190			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2400365763#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2400365763#0	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2400367398#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2400432065#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2400440994#0	điểm (ngoài top)	elitech-power	4Z29G410		216	224			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2400440994#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		165	173			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2400440994#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		137	145			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2400440994#0	điểm (ngoài top)	app-power-anpu	4Z29G410		137	145			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2400474549#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	178	186			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2400474549#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		148	156			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2400474549#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		120	128			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2400474549#0	điểm (ngoài top)	app-power-anpu	4Z29G410		120	128			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2400479497#0	điểm (ngoài top)	elitech-power	4Z29G410		211	219			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2400479497#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	192	200			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2400479497#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		161	169			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2400479497#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		131	139			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2400479497#0	điểm (ngoài top)	app-power-anpu	4Z29G410		131	139			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2400491226#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		142	158			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2400495696#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		-119	-111			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2400495696#2	điểm (ngoài top)	taihai-taizhou	SC9D280D2		142	158			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2400497000#1	điểm (ngoài top)	elitech-power	4Z29G410		203	211			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2400497000#1	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	202	210			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2400497000#1	điểm (ngoài top)	pauway-tianjin	4Z29G410		126	134			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2400497000#1	điểm (ngoài top)	app-power-anpu	4Z29G410		126	134			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2400533348#0	điểm (ngoài top)	elitech-power	4Z29G410		216	224			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2400533348#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		165	173			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2400533348#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		137	145			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2400533348#0	điểm (ngoài top)	app-power-anpu	4Z29G410		137	145			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2400536400#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2400559944#0	điểm (ngoài top)	elitech-power	4Z29G410		201	209			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2400559944#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	178	186			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2400559944#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		151	159			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2400559944#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		122	130			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2400559944#0	điểm (ngoài top)	app-power-anpu	4Z29G410		122	130			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2400577020#1	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2400607862#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		381	389			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2400614433#1	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2500007745#2	điểm (ngoài top)	fengfa-taizhou	4Z29G410		181	189			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2500007745#3	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2500031588#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	-58	-50			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2500031588#0	điểm (ngoài top)	elitech-power	4Z29G410		-89	-81			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2500031588#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		-139	-131			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2500031588#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		-169	-161			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2500031588#0	điểm (ngoài top)	app-power-anpu	4Z29G410		-169	-161			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2500058119#0	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2500058119#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	162	170			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2500058119#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2500058119#0	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2500062950#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		181	189			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2500075505#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2500089757#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		-119	-111			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2500089757#2	điểm (ngoài top)	taihai-taizhou	SC9D280D2		142	158			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2500114642#2	điểm (ngoài top)	taihai-taizhou	SC9D280D2		155	171			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2500129189#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2500140108#2	điểm (ngoài top)	elitech-power	4Z29G410		206	214			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2500140108#2	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	183	191			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2500140108#2	điểm (ngoài top)	fengfa-taizhou	4Z29G410		156	164			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2500140108#2	điểm (ngoài top)	pauway-tianjin	4Z29G410		127	135			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2500140108#2	điểm (ngoài top)	app-power-anpu	4Z29G410		127	135			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2500140108#3	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2500167533#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		102	118			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2500172970#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2500198948#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2500206907#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		155	171			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2500219677#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		155	171			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2500235727#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		113	129			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2500235727#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		101	117			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2500271735#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		142	158			taihai-taizhou|SC9D280D2|||TH180GF|180|225|324|SC9D280D2|6|114*144|88|19|198|2800*900*1800|2400
+C	IB2500279384#0	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2500279384#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	182	190			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2500279384#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2500279384#0	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2500287209#1	điểm (ngoài top)	elitech-power	4Z29G410		-29	-21			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2500287209#1	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	-33	-25			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2500287209#1	điểm (ngoài top)	fengfa-taizhou	4Z29G410		-79	-71			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2500287209#1	điểm (ngoài top)	pauway-tianjin	4Z29G410		-109	-101			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2500287209#1	điểm (ngoài top)	app-power-anpu	4Z29G410		-109	-101			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2500312373#0	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2500312373#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2500312373#0	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2500331496#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2500337345#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		155	171			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2500337925#1	điểm (ngoài top)	fengfa-taizhou	4Z29G410		181	189			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2500363751#2	điểm (ngoài top)	pauway-tianjin	4Z29G410		98	106			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2500363751#2	điểm (ngoài top)	app-power-anpu	4Z29G410		98	106			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2500385135#1	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2500385135#1	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	182	190			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2500385135#1	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2500385135#1	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2500386288#1	điểm (ngoài top)	sdec	SC9D280D2		97	113			sdec|SC9D280D2|||SDSC200|160|176|SC9D280D2|185|ELECTRONICSPEEDCONTROLLER|289|1500|2515×980×1500|1520
+C	IB2500410852#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		155	171			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2500430242#0	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2500430242#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	162	170			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2500430242#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2500430242#0	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2500474495#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		155	171			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2500569560#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2600064877#0	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2600064877#0	điểm (ngoài top)	pauway-tianjin	4Z29G410	PA184FS	182	190			pauway-tianjin|4Z29G410|PA184FS||型号:PWSC28F|400V丨50HZ丨1500RPM
+C	IB2600064877#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2600064877#0	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2600064877#1	điểm (ngoài top)	fengfa-taizhou	4Z29G410		181	189			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2600072892#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		115	131			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
+C	IB2600118095#0	điểm (ngoài top)	elitech-power	4Z29G410		183	191			elitech-power|4Z29G410||MODEL:EPS275SDA3SA|275KVA|3PHASE|50HZ|POWER(KVA)|275|ENGINEMODEL|4Z29G410|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+C	IB2600118095#0	điểm (ngoài top)	pauway-tianjin	4Z29G410		106	114			pauway-tianjin|4Z29G410|||PWSC28F|20/25|22/28|4Z29G410|VIEWPDF
+C	IB2600118095#0	điểm (ngoài top)	app-power-anpu	4Z29G410		106	114			app-power-anpu|4Z29G410|||APP27GF|20|25|22|28|4Z29G410|
+C	IB2600245437#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		181	189			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2600248328#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		201	209			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2600341462#0	điểm (ngoài top)	fengfa-taizhou	4Z29G410		181	189			fengfa-taizhou|4Z29G410|||FFDL33GFS|30|24|33|27|4Z29G410|1600*630*1100|600
+C	IB2600470479#0	điểm (ngoài top)	taihai-taizhou	SC9D280D2		155	171			taihai-taizhou|SC9D280D2|||TH200GF|200|250|360|SC9D280D2|6|114*144|88|19|198|2900*1200*1800|2600
