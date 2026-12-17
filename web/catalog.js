@@ -2932,7 +2932,7 @@
             return false;
           });
           if (c.engine && isCode(c.engine.replace(/^[a-z]+\s+(?=\S*\d)/i, (m) => (brandIn(m, ENGINE_BRANDS).length ? "" : m))))
-            out.push({ ...base, kind: "engine", model: engineCode(c.engine.replace(/^(cummins|perkins|weichai|yuchai|deutz|volvo|baudouin|mtu|doosan|mitsubishi|sdec|kubota|yanmar|isuzu|ricardo|lovol|fawde)\s+/i, "")), makes: makesFor("engine", c.engine + " " + (c.engineBrand || ""), c.engineBrand, "", relatedBlock(block)), genset: c.genset || null, power, freq: tFreq || freqIn(block.join(" "), true), other: c.alternator || null, specs: ownPartSpecs(s, block, c.engine, c.specs || []), lines: { header: t.header || [], rows: t.rows } });
+            out.push({ ...base, kind: "engine", model: engineCode(c.engine.replace(/^(cummins|perkins|weichai|yuchai|deutz|volvo|baudouin|mtu|doosan|mitsubishi|sdec|kubota|yanmar|isuzu|ricardo|lovol|fawde)\s+/i, "")), makes: makesFor("engine", c.engine + " " + (c.engineBrand || ""), c.engineBrand, "", relatedBlock(block)), genset: c.genset || null, power, freq: tFreq || freqIn(block.join(" "), true) || bothLabelFreq(block), other: c.alternator || null, specs: ownPartSpecs(s, block, c.engine, c.specs || []), lines: { header: t.header || [], rows: t.rows } });
           // A cell that offers two alternators, each with its own make ("Stamford UCI274H / Leroy-Somer TAL-A44-M"): one record per
           // model, each with the make written next to it (a make is never guessed from a code, the two are not merged).
           const altSplit = splitAltCell(c.alternator);
@@ -2944,7 +2944,7 @@
           const oneAlt = (x) => { const m = ALT_PREFIX.test(x) && x.match(FREQ_TAIL); return m ? { cell: x.replace(FREQ_TAIL, ""), freq: Number(m[1]) } : { cell: x, freq: null }; };
           for (const { cell: ac, freq: af } of altSplit || (c.alternator ? [oneAlt(c.alternator)] : []))
           if (isCode(ac.replace(/^[a-z-]+\s+(?=\S*\d)/i, "")) || ((altSplit || FG_PREFIX.test(ac)) && isCode(ac.replace(ALT_PREFIX, ""))) || spaced(ac))
-            out.push({ ...base, kind: "alternator", model: ac.replace(ALT_PREFIX, ""), makes: altSplit ? makesFor("alternator", ac, null, ac, relatedBlock(block)) : makesFor("alternator", ac + " " + (c.altBrand || ""), c.altBrand, ac, relatedBlock(block)), genset: c.genset || null, power, freq: af || tFreq || freqIn(block.join(" "), true), other: c.engine || null, specs: ownPartSpecs(s, block, ac, c.specs || []), lines: { header: t.header || [], rows: t.rows } });
+            out.push({ ...base, kind: "alternator", model: ac.replace(ALT_PREFIX, ""), makes: altSplit ? makesFor("alternator", ac, null, ac, relatedBlock(block)) : makesFor("alternator", ac + " " + (c.altBrand || ""), c.altBrand, ac, relatedBlock(block)), genset: c.genset || null, power, freq: af || tFreq || freqIn(block.join(" "), true) || bothLabelFreq(block), other: c.engine || null, specs: ownPartSpecs(s, block, ac, c.specs || []), lines: { header: t.header || [], rows: t.rows } });
         }
         return;
       }
@@ -10697,6 +10697,18 @@
       }
     }
     return got;
+  }
+  // Ô nhãn đôi của bảng nhãn (doc-nho-1712 PR B, Khoa duyệt 17/12/2026 câu C1 cau-hoi/soat-1825-1826.md): `freqIn(…, true)` của
+  // fromLabelTable chỉ đọc số đứng NGAY sau nhãn tần số, nên "| Frequency/Speed | 50Hz/1500rpm" (aosif: tờ n1109 SP344CC từ #1826 đi
+  // đường này, cùng 133 tờ aosif khác; jiuan-power) không cho tần số. Ở đây đọc RIÊNG các dòng nhãn đôi (`V_BOTH_LABEL`, cách của
+  // vFreqLines: hai phần cùng một tần số, "50Hz/1500rpm" → 50, "60Hz/1800rpm" → 60), chỉ khi khối không có nhãn tần số nào khác cho số
+  // (`freqHits(…, true)` trống) và mọi dòng nhãn đôi cùng một tần số. "50Hz/1500rpm, 60Hz/1800rpm", "50Hz / 1500rpm (60Hz / 1800rpm
+  // optional)", "50hz/1500 rpm | 60hz/1800rpm" (hai tần số hay hơn hai phần): không cho tần số.
+  function bothLabelFreq(block) {
+    const { f50, f60 } = freqHits(block.join(" "), true);
+    if (f50 || f60) return null;
+    const got = vFreqLines(block.map(verticalCells).filter((c) => V_BOTH_LABEL.test(c[0])));
+    return got.size === 1 ? [...got][0] : null;
   }
   function verticalSheet(s, t, ti, lines, say, col = null) {
     const out = [];
