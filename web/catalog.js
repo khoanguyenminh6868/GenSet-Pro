@@ -13383,8 +13383,9 @@
     // only. The indicated PRP Power is for reference only" → chỉ standby.
     // agy-nap-lo5-tiep (Khoa 16/12/2026, C4): cùng bố cục Fiche cho 6M21 (n1024) và 12M26 (n1025, mã "12M26G825/5": hai chữ số trước "M").
     // Không thêm mục thứ hai cùng `head`: `makerList` lấy mục ĐẦU khớp dòng tiêu đề nên mục sau không bao giờ chạy; mục này nhận 1–2 chữ số.
+    // cong-suat-c1-tiep (Khoa 17/12/2026, C4): Fiche 4M11 (n1026, mã "4M11G70/5", "4M11G83/6": hai chữ số sau "G") đọc bằng chính mục này.
     baudouin: [{ head: /^\| Diesel Engine \| Speed \| Prime Power PRP \| Standby Power ESP \|/, read(t, put) {
-      const models = t.rows.map(cellsOf).filter((c) => c.length === 10 && /^\d{1,2}M\d{2}G\d{3,4}\/[56]\^?$/.test(c[0]) && RUN_OF[c[1]]), list = [];
+      const models = t.rows.map(cellsOf).filter((c) => c.length === 10 && /^\d{1,2}M\d{2}G\d{2,4}\/[56]\^?$/.test(c[0]) && RUN_OF[c[1]]), list = [];
       for (const c of models) {
         const line = t.rows.find((l) => cellsOf(l).join("|") === c.join("|"));
         if (!/^\d+$/.test(c[2]) || !/^\d+$/.test(c[3]) || Number(c[3]) < Number(c[2])) continue;
