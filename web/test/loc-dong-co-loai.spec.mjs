@@ -1,4 +1,5 @@
-// Ô "Loại" của tab Động cơ (may-tau-phan-loai C6, điều phối duyệt 15/12/2026): lọc Máy phát điện / Tàu như tab Tổ máy (mặc định tất cả),
+// Ô "Loại" của tab Động cơ (may-tau-phan-loai C6, điều phối duyệt 15/12/2026; Khoa 17/12/2026 "giống với bên Tổ máy"): lọc máy phát chạy dầu /
+// xăng / khí và Tàu như tab Tổ máy (mặc định tất cả; nguồn không ghi nhiên liệu tính chạy dầu, "dual" tính xăng + khí),
 // nhãn "Tàu" ở dòng danh sách / chi tiết. DỮ LIỆU THẬT (mọi NCC của suppliers/cn): số trong ô và số động cơ khi lọc phải bằng số tự đếm
 // ở đây từ danh mục dựng bằng catalog.js (dòng nguồn `use: "marine"`: mọi dòng tàu → tàu, không dòng tàu → máy phát điện, lẫn → cả hai).
 // Khối lọc máy tính giữ 3 dòng, không ô nào mất chữ (khong-cat-chu.mjs) ở 1280 / 1440 / 1920 sáng / tối, cả khi đang lọc Tàu; điện thoại
@@ -25,11 +26,17 @@ async function countOf() {
   if (counted) return counted;
   for (const f of ["conversions.js", "catalog.js"]) await import(pathToFileURL(path.join(HERE, "..", f)).href);
   const b = globalThis.GenbidCatalog.build(SUPS.filter((s) => s && s.status !== "incomplete"));
-  const out = { all: b.engines.length, marine: 0, generator: 0, mix: 0, onlyMarine: null, mixed: null };
+  const out = { all: b.engines.length, marine: 0, generator: 0, diesel: 0, gasoline: 0, gas: 0, mix: 0, onlyMarine: null, mixed: null, gasolineModel: null };
   for (const e of b.engines) {
     const m = e.uses.filter((u) => u.use === "marine").length;
     if (m) out.marine++;
-    if (m < e.uses.length) out.generator++;
+    if (m < e.uses.length) {
+      out.generator++;
+      const fuels = new Set(e.uses.filter((u) => u.use !== "marine" && u.fuel).flatMap((u) => (u.fuel === "dual" ? ["gasoline", "gas"] : [u.fuel])));
+      if (!fuels.size) fuels.add("diesel");
+      for (const f of fuels) out[f]++;
+      if (fuels.has("gasoline") && fuels.size === 1 && !m) out.gasolineModel ||= e.model;
+    }
     if (m && m < e.uses.length) { out.mix++; out.mixed ||= { model: e.model, m, n: e.uses.length }; }
     if (m && m === e.uses.length) out.onlyMarine ||= e.model;
   }
@@ -57,12 +64,16 @@ test("ô Loại: số đúng (đếm độc lập), lọc đúng số động c�
   const c = await countOf();
   expect(c.marine).toBeGreaterThan(500); // 15/12/2026: 583 động cơ có dòng tàu (547 chỉ tàu + 36 lẫn)
   await openReal(page, 1440, "dark");
-  await expect(page.locator("#catUse option")).toHaveText(["Loại", `Máy phát điện (${c.generator})`, `Tàu (${c.marine})`]);
+  const full = { diesel: `Máy phát điện chạy dầu (${c.diesel})`, gasoline: `Máy phát điện chạy xăng (${c.gasoline})`, gas: `Máy phát điện chạy khí (${c.gas})`, marine: `Tàu (${c.marine})` };
+  const short = { diesel: "Chạy dầu", gasoline: "Chạy xăng", gas: "Chạy khí", marine: "Tàu" };
+  const texts = (k) => ["Loại", ...Object.keys(full).map((x) => (x === k ? short[x] : full[x]))];
+  expect(c.gasoline).toBeGreaterThan(0); // 17/12/2026: dầu 6254 (5680 không ghi nhiên liệu), khí 619, xăng 41, tàu 583
+  await expect(page.locator("#catUse option")).toHaveText(texts(""));
   await expect(page.locator("#catUse")).toHaveValue(""); // mặc định tất cả
   expect(await countShown(page)).toBe(c.all);
   await page.selectOption("#catUse", "marine");
   // Lựa chọn đang chọn: chữ ngắn không số (khối lọc giữ 3 dòng); các lựa chọn khác giữ số.
-  await expect(page.locator("#catUse option")).toHaveText(["Loại", `Máy phát điện (${c.generator})`, "Tàu"]);
+  await expect(page.locator("#catUse option")).toHaveText(texts("marine"));
   await expect(page.locator("#catUse")).toHaveClass(/\bon\b/);
   await expect(page.locator("#catClear")).toBeVisible();
   expect(await countShown(page)).toBe(c.marine);
@@ -70,9 +81,18 @@ test("ô Loại: số đúng (đếm độc lập), lọc đúng số động c�
   const tags = await page.locator("#catList tr[data-catitem]").evaluateAll((rs) => rs.map((r) => r.querySelector("td .chip")?.textContent || ""));
   expect(tags.length).toBeGreaterThan(0);
   expect(tags.every((t) => t === "Tàu" || t === "Tàu + máy phát điện")).toBe(true);
-  await page.selectOption("#catUse", "generator");
-  expect(await countShown(page)).toBe(c.generator);
-  await expect(page.locator("#catUse option")).toHaveText(["Loại", "Máy phát điện", `Tàu (${c.marine})`]);
+  for (const k of ["diesel", "gasoline", "gas"]) {
+    await page.selectOption("#catUse", k);
+    expect(await countShown(page), k).toBe(c[k]);
+    await expect(page.locator("#catUse option")).toHaveText(texts(k));
+  }
+  // Động cơ chỉ chạy xăng: không hiện khi lọc chạy dầu, hiện khi lọc chạy xăng.
+  await page.selectOption("#catUse", "gasoline");
+  await page.fill("#catQ", c.gasolineModel);
+  await expect(page.locator("#catList tr[data-catitem]", { hasText: c.gasolineModel }).first()).toBeVisible();
+  await page.selectOption("#catUse", "diesel");
+  await expect(page.locator("#catList tr[data-catitem]", { hasText: c.gasolineModel })).toHaveCount(0);
+  await page.fill("#catQ", "");
   await page.click("#catClear");
   await expect(page.locator("#catUse")).toHaveValue("");
   expect(await countShown(page)).toBe(c.all);
@@ -94,7 +114,7 @@ for (const w of [1280, 1440, 1920]) for (const theme of ["dark", "light"]) {
     expect(await lineCount(page)).toBe(3);
     expect(await clipReport(page, "#catFilt")).toEqual([]);
     // MỌI lựa chọn của ô Loại (soát #1792: "Máy phát điện (6763)" từng đẩy "Khởi động" xuống dòng 4), rồi chọn lại "Loại" (tất cả).
-    for (const v of ["generator", "marine", ""]) {
+    for (const v of ["diesel", "gasoline", "gas", "marine", ""]) {
       await page.selectOption("#catUse", v);
       await expect(page.locator("#catClear")).toBeVisible({ visible: !!v });
       expect(await lineCount(page), `Loại = "${v}"`).toBe(3);
@@ -120,7 +140,7 @@ test("3 dòng 1280 px phông DejaVu Sans: mọi lựa chọn ô Loại @dc-that"
   const fam = await page.locator("#catUse").evaluate((el) => getComputedStyle(el).fontFamily);
   expect(fam).toContain("DejaVu");
   test.skip(!(await page.evaluate(() => document.fonts.check('14px "DejaVu Sans"'))), "máy không có phông DejaVu Sans");
-  for (const v of ["", "generator", "marine", ""]) {
+  for (const v of ["", "diesel", "gasoline", "gas", "marine", ""]) {
     await page.selectOption("#catUse", v);
     expect(await lineCount(page), `Loại = "${v}"`).toBe(3);
     expect(await clipReport(page, "#catFilt")).toEqual([]);
@@ -132,6 +152,18 @@ for (const w of [360, 390]) {
     test.setTimeout(240000);
     await openReal(page, w, "dark");
     expect(await clipReport(page, "#catFilt")).toEqual([]);
-    for (const v of ["generator", "marine"]) { await page.selectOption("#catUse", v); expect(await clipReport(page, "#catFilt")).toEqual([]); }
+    // Ô Loại chung dòng với "Sắp xếp" (Khoa 17/12/2026, như tab Tổ máy), ở mọi lựa chọn của cả hai ô.
+    const sameRow = async (why) => {
+      const [u, s] = await Promise.all(["#catUse", "#catSort"].map((x) => page.locator(x).boundingBox()));
+      expect(Math.abs(u.y - s.y), why).toBeLessThan(4);
+      expect(u.x, why).toBeLessThan(s.x);
+      expect(await clipReport(page, "#catFilt"), why).toEqual([]);
+    };
+    await sameRow("mặc định");
+    for (const v of ["diesel", "gasoline", "gas", "marine", ""]) for (const so of ["sup", "power", "model"]) {
+      await page.selectOption("#catUse", v);
+      await page.selectOption("#catSort", so);
+      await sameRow(`Loại = "${v}", Sắp xếp = ${so}`);
+    }
   });
 }

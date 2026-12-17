@@ -143,7 +143,8 @@ for (const w of [360, 1366]) {
       for (const p of ps) { const l = lines.find((l) => p.top < l.bot && p.bot > l.top); if (l) { l.items.push(p); l.bot = Math.max(l.bot, p.bot); } else lines.push({ top: p.top, bot: p.bot, items: [p] }); }
       return lines.flatMap((l) => l.items.sort((a, b) => a.x - b.x).map((p) => p.id));
     }, LK_ORDER);
-    expect(shown).toEqual(w > 640 ? LK_SHOWN_DESK : LK_ORDER);
+    // Điện thoại (Khoa 17/12/2026): ô Loại xuống cuối, chung dòng và bên trái "Sắp xếp".
+    expect(shown).toEqual(w > 640 ? LK_SHOWN_DESK : [...LK_ORDER.filter((id) => id !== "catUse" && id !== "catSort"), "catUse", "catSort"]);
   });
 }
 

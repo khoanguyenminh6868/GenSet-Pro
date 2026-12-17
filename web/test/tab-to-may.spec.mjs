@@ -226,8 +226,8 @@ for (const [name, width] of [["máy tính", 1272], ["điện thoại", 375]]) te
   const [q, sup, make, alt, ctl, freq, volt, use, pow, sort] = [await box("#gsQ"), await box("#gsSup"), await box("#gsMake"), await box("#gsAlt"), await box("#gsCtl"), await box("#gsFreq"), await box("#gsVolt"), await box("#gsUse"), await box(".gspow"), await box("#gsSort")];
   expect(new Set([q, sup, make, alt, ctl, freq, volt, use, pow, sort].map((b) => b.h)).size).toBe(1);
   if (width > 640) { expect(new Set([q, sup, make, alt, ctl, freq, volt, use, pow, sort].map((b) => b.t)).size).toBeLessThanOrEqual(2); expect(q.l).toBe(Math.min(sup.l, make.l, alt.l, pow.l, ctl.l, freq.l, volt.l, use.l, sort.l)); }
-  // Điện thoại (loc-dien-ap-nhien-lieu): Tần số | Điện áp chung dòng, Loại cả dòng.
-  else { expect([pow.l, pow.r]).toEqual([q.l, q.r]); expect([sup.l, make.r]).toEqual([q.l, q.r]); expect([alt.l, ctl.r]).toEqual([q.l, q.r]); expect(ctl.t).toBe(alt.t); expect([freq.l, volt.r]).toEqual([q.l, q.r]); expect(volt.t).toBe(freq.t); expect([use.l, use.r]).toEqual([q.l, q.r]); expect([sort.l, sort.r]).toEqual([q.l, q.r]); }
+  // Điện thoại: Tần số | Điện áp chung dòng (loc-dien-ap-nhien-lieu), Loại | Sắp xếp chung dòng, Sắp xếp rộng hơn (loai-cung-dong-sap-xep).
+  else { expect([pow.l, pow.r]).toEqual([q.l, q.r]); expect([sup.l, make.r]).toEqual([q.l, q.r]); expect([alt.l, ctl.r]).toEqual([q.l, q.r]); expect(ctl.t).toBe(alt.t); expect([freq.l, volt.r]).toEqual([q.l, q.r]); expect(volt.t).toBe(freq.t); expect([use.l, sort.r]).toEqual([q.l, q.r]); expect(sort.t).toBe(use.t); expect(sort.r - sort.l).toBeGreaterThan(use.r - use.l); }
   await expect(page.locator("#gsClear")).toBeHidden();
   await page.locator("#gsSup").selectOption("awt-aiweite");
   await page.locator("#gsPower").fill("500");
