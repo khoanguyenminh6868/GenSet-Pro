@@ -491,7 +491,9 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
    dòng 2 / 3 thừa 23–66 px (Inter), phông DejaVu của CI còn thừa hơn. */
 @media (min-width:641px){.gsfilt.lkfilt>#catQ{flex:1 0 236px;width:auto!important}
 .gsfilt.lkfilt>select,.lkfilt .gspow select{padding:6px 4px 6px 8px}.gsfilt.lkfilt>.gsinfo{order:1;flex:1 1 150px}
-.gsfilt.lkfilt>:is(#catPowBox,#catFreq,#catSpeed,#catCyl,#catLay,#catSort){order:2}.gsfilt.lkfilt>:is(#catUse,#catComprBox,#catEmis,#catGov,#catCool,#catAsp,#catStart){order:3}}
+.gsfilt.lkfilt>:is(#catPowBox,#catFreq,#catSpeed,#catCyl,#catLay,#catSort){order:2}.gsfilt.lkfilt>:is(#catUse,#catComprBox,#catEmis,#catGov,#catCool,#catAsp,#catStart){order:3}
+/* Ngắt dòng trước nhóm 3 (loc-dong-co-dt-gon, 19/12/2026): bỏ ô "đến" làm dòng 2 dư chỗ, ô Loại từng nhảy lên cuối dòng 2. Khung lọc điện thoại cao tối đa 76dvh (trước 62dvh: 360 px cần ~500 px, thanh lọc cuộn 41 px). */
+.gsfilt.lkfilt::before{content:"";order:3;flex:1 0 100%;height:0}}
 /* Ô "Loại" (may-tau-phan-loai C6): máy tính đầu DÒNG 3 — đo 1280 px (Inter, ô ở chữ mặc định): dòng 1 thêm ô thì cả dòng đếm / "Xoá lọc"
    rơi xuống kéo khối thành 4 dòng; dòng 2 dư ~40 px; dòng 3 dư ~176 px. Điện thoại: xuống cuối, chung dòng với "Sắp xếp" (bên dưới). */
 /* Điện thoại (Khoa 17/12/2026, như tab Tổ máy): ô Loại xuống cuối, chung một dòng với "Sắp xếp" (::before cả dòng, cao 0, ngắt dòng trước
@@ -504,7 +506,7 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 .lkfilt .lkcompr{flex-wrap:wrap;height:auto;min-height:36px}.lkfilt .lkcompr>label{padding:0 2px 0 8px;line-height:34px}.lkfilt .lkcompr>:is(input,select){height:34px}
 .gsfilt.lkfilt{gap:6px}.gsfilt.lkfilt>:is(input,select),.lkfilt>.gspow:not(.lkcompr){height:36px}.lkfilt>#catPowerBox>label{padding-left:8px}
 .lkfilt #catCount{display:none}.gsfilt.lkfilt>.gsinfo{flex:0 1 auto;min-height:36px}/* số model đã có ở thanh "Tìm kiếm / lọc": dòng đếm chỉ còn nút "Xoá lọc", đứng cạnh "Sắp xếp" */
-.gsfilt.lkfilt>select{padding:6px 2px 6px 6px}.filtrows.open:has(>.lkfilt){max-height:62dvh;overflow-y:auto;overscroll-behavior:contain;padding:2px}#ov:has(.cattabs){padding-left:8px;padding-right:8px}#mdl:has(.cattabs){padding-left:10px;padding-right:10px}}
+.gsfilt.lkfilt>select{padding:6px 2px 6px 6px}.filtrows.open:has(>.lkfilt){max-height:76dvh;overflow-y:auto;overscroll-behavior:contain;padding:2px}#ov:has(.cattabs){padding-left:8px;padding-right:8px}#mdl:has(.cattabs){padding-left:10px;padding-right:10px}}
 /* Tờ riêng của một tổ máy trong chi tiết Tổ máy (ba-viec-man-hinh, Khoa 12/12/2026): nhãn | giá trị nguyên văn, tờ dài gập phần sau. */
 .tmsheetkv{display:grid;grid-template-columns:minmax(90px,38%) minmax(0,1fr);gap:2px 10px;margin:4px 0}.tmsheetkv dt{color:var(--dim);overflow-wrap:anywhere}.tmsheetkv dd{margin:0;overflow-wrap:anywhere}.tmsheetkv .tmsheetfull{grid-column:1/-1}.tmsheetkv .tmsheethead{font-weight:600}
 :is(.tmsheetmore,.tmempty)>summary{cursor:pointer;color:var(--violet);min-height:28px;display:flex;align-items:center}
