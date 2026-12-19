@@ -495,14 +495,18 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 /* Ngắt dòng trước nhóm 3 (loc-dong-co-dt-gon, 19/12/2026): bỏ ô "đến" làm dòng 2 dư chỗ, ô Loại từng nhảy lên cuối dòng 2. Khung lọc điện thoại cao tối đa 84dvh (trước 62dvh: ở 360 × 740 px khung cần ~575 px, 62 / 76dvh còn cuộn 41 / 11 px; khung .modal.pane vẫn co khung lọc để chừa chỗ cho danh sách, không ép flex-shrink:0: chọn chữ dài nhất mọi ô thì ô tìm bị đẩy ra ngoài màn). */
 .gsfilt.lkfilt::before{content:"";order:3;flex:1 0 100%;height:0}}
 /* Ô "Loại" (may-tau-phan-loai C6): máy tính đầu DÒNG 3 — đo 1280 px (Inter, ô ở chữ mặc định): dòng 1 thêm ô thì cả dòng đếm / "Xoá lọc"
-   rơi xuống kéo khối thành 4 dòng; dòng 2 dư ~40 px; dòng 3 dư ~176 px. Điện thoại: xuống cuối, chung dòng với "Sắp xếp" (bên dưới). */
-/* Điện thoại (Khoa 17/12/2026, như tab Tổ máy): ô Loại xuống cuối, chung một dòng với "Sắp xếp" (::before cả dòng, cao 0, ngắt dòng trước
-   hai ô); fitSel đo "Sắp xếp" với phần dòng còn lại sau ô Loại (bớt cỡ chữ nếu cần) để hai ô luôn vừa một dòng. */
-@media (max-width:640px){.gsfilt.lkfilt::before{content:"";order:1;flex:1 0 100%;height:0}.gsfilt.lkfilt>:is(#catUse,#catSort){order:1}}
+   rơi xuống kéo khối thành 4 dòng; dòng 2 dư ~40 px; dòng 3 dư ~176 px. Điện thoại: chung dòng với Tỉ số nén (bên dưới). */
+/* Điện thoại, thứ tự hiện (Khoa 19/12/2026, thay "Loại chung dòng Sắp xếp" của 17/12: "Loại mang lên gần Tỉ số nén, Xi lanh mang xuống gần
+   Bố trí xi lanh"): tìm → hãng, thương hiệu, nơi SX → tổ máy cần, công suất động cơ, tần số, tốc độ → [ngắt] xi lanh + bố trí → [ngắt]
+   Loại + tỉ số nén → khí thải … khởi động, sắp xếp, "Xoá lọc". ::before / ::after là hai chỗ ngắt dòng (cả dòng, cao 0). DOM giữ LK_ORDER. */
+@media (max-width:640px){.gsfilt.lkfilt>*{order:3}.gsfilt.lkfilt>#catQ{order:0}.gsfilt.lkfilt>:is(#catMake,#catBrand,#catMade){order:1}
+.gsfilt.lkfilt>:is(#catPowerBox,#catPowBox,#catFreq,#catSpeed){order:2}.gsfilt.lkfilt>:is(#catCyl,#catLay){order:4}.gsfilt.lkfilt>:is(#catUse,#catComprBox){order:6}
+.gsfilt.lkfilt>:is(#catEmis,#catGov,#catCool,#catAsp,#catStart,#catSort){order:7}.gsfilt.lkfilt>.gsinfo{order:8}
+.gsfilt.lkfilt::before,.gsfilt.lkfilt::after{content:"";flex:1 0 100%;height:0}.gsfilt.lkfilt::before{order:3}.gsfilt.lkfilt::after{order:5}}
 /* Điện thoại (loc-dong-co-dt-gon, Khoa 19/12/2026: "toàn bộ các filter hiện đủ trên 1 trang, không cần phải cuộn xuống"; test
    web/test/loc-dong-co-dt-gon.spec.mjs ở 360 / 390 px): khung Tỉ số nén / Công suất động cơ chỉ còn ô "từ", nhãn CÙNG dòng với ô số và
    lựa chọn (chỉ xuống dòng khi chữ đang chọn quá dài); ô cao 34 px, cách dòng 4 px (36 / 6 px: 11 dòng ở 360 px còn cuộn 11 px); "Tổ máy cần" không còn chiếm cả dòng. */
-@media (max-width:640px){.gsfilt.lkfilt>.gspow{order:0}.gsfilt.lkfilt>#catQ{flex:1 1 100%}.gsfilt.lkfilt>select{flex:1 0 auto}.lkfilt .gspow input[type=number]{min-width:52px}
+@media (max-width:640px){.gsfilt.lkfilt>#catQ{flex:1 1 100%}.gsfilt.lkfilt>select{flex:1 0 auto}.lkfilt .gspow input[type=number]{min-width:52px}
 .lkfilt .lkcompr{flex-wrap:wrap;height:auto;min-height:34px}.lkfilt .lkcompr>label{padding:0 2px 0 8px;line-height:32px}.lkfilt .lkcompr>:is(input,select){height:32px}
 .gsfilt.lkfilt{gap:4px 6px}.gsfilt.lkfilt>:is(input,select),.lkfilt>.gspow:not(.lkcompr){height:34px}.lkfilt>#catPowerBox>label{padding-left:8px}
 .lkfilt #catCount{display:none}.gsfilt.lkfilt>.gsinfo{flex:0 1 auto;min-height:34px}/* số model đã có ở thanh "Tìm kiếm / lọc": dòng đếm chỉ còn nút "Xoá lọc", đứng cạnh "Sắp xếp" */
@@ -3900,13 +3904,11 @@ function fitSel(sel) {
   const need = (px) => { probe.style.fontSize = px + "px"; return Math.ceil(probe.getBoundingClientRect().width) + 1; };
   // Trong khung .gspow: khung rộng theo chính ô này nên so với cả hàng lọc, không với khung.
   let avail = (inBox ? sel.closest(".lkfilt") : sel.parentElement)?.clientWidth || Infinity;
-  const base = parseFloat(c2.fontSize), phone = matchMedia("(max-width:640px)").matches, mate = phone && sel.id === "catSort" && document.getElementById("catUse");
-  if (mate) avail -= Math.ceil(parseFloat(mate.style.width) || mate.getBoundingClientRect().width) + 8; // điện thoại: "Sắp xếp" chung dòng với ô Loại (CSS order ở trên)
+  const base = parseFloat(c2.fontSize), phone = matchMedia("(max-width:640px)").matches;
   let px = base, w = need(px);
   while (w > avail && px > 11) { px -= 1; w = need(px); }
   if (px !== base) sel.style.fontSize = px + "px";
   sel.style.setProperty("width", w + "px", "important");
-  if (phone && sel.id === "catUse" && document.getElementById("catSort")) fitSel(document.getElementById("catSort"));
 }
 // Ô tìm tab Động cơ trên máy tính (dong-co-loc-gon, Khoa 15/12/2026): nền = bề rộng chữ gợi ý (hay chữ đang gõ nếu dài hơn: không mất chữ)
 // theo phông thật + lề (đo bằng canvas, +4 px bù sai số), giãn thêm khi dòng còn chỗ; gọi lại mỗi lần gõ. Lề tính hai lần: Chromium trả clientWidth của ô nhập không gồm lề, bộ đo khong-cat-chu trừ lề lần

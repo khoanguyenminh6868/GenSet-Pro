@@ -130,6 +130,8 @@ const LK_ORDER = ["catQ", "catMake", "catBrand", "catMade", "catUse", "catPowerB
 // Ô "Loại" (may-tau-phan-loai C6): DOM sau "Nơi sản xuất", máy tính hiện ở đầu dòng 3 (dòng 1 / 2 hết chỗ).
 const LK_ROW12 = LK_ORDER.slice(0, LK_ORDER.indexOf("catComprBox")).filter((id) => id !== "catUse");
 const LK_SHOWN_DESK = [...LK_ROW12, "catSort", "catUse", ...LK_ORDER.slice(LK_ORDER.indexOf("catComprBox"), -1)];
+const LK_SHOWN_PHONE = ["catQ", "catMake", "catBrand", "catMade", "catPowerBox", "catPowBox", "catFreq", "catSpeed", "catCyl", "catLay", "catUse", "catComprBox",
+  "catEmis", "catGov", "catCool", "catAsp", "catStart", "catSort"];
 for (const w of [360, 1366]) {
   test(`thứ tự ô lọc theo nhóm ${w} px: DOM và vị trí hiện`, async ({ page }) => {
     test.setTimeout(120000);
@@ -146,8 +148,8 @@ for (const w of [360, 1366]) {
       for (const p of ps) { const l = lines.find((l) => p.top < l.bot && p.bot > l.top); if (l) { l.items.push(p); l.bot = Math.max(l.bot, p.bot); } else lines.push({ top: p.top, bot: p.bot, items: [p] }); }
       return lines.flatMap((l) => l.items.sort((a, b) => a.x - b.x).map((p) => p.id));
     }, LK_ORDER);
-    // Điện thoại (Khoa 17/12/2026): ô Loại xuống cuối, chung dòng và bên trái "Sắp xếp".
-    expect(shown).toEqual(w > 640 ? LK_SHOWN_DESK : [...LK_ORDER.filter((id) => id !== "catUse" && id !== "catSort"), "catUse", "catSort"]);
+    // Điện thoại (Khoa 19/12/2026): xi lanh cạnh bố trí xi lanh, ô Loại bên trái tỉ số nén (thay "Loại chung dòng Sắp xếp" của 17/12).
+    expect(shown).toEqual(w > 640 ? LK_SHOWN_DESK : LK_SHOWN_PHONE);
   });
 }
 
