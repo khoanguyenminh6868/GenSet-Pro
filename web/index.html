@@ -5072,7 +5072,7 @@ function renderCatalog() {
   if (!lk) return;
   const setLk = (k, v) => { catView = { ...catView, lk: { ...catView.lk, [k]: v }, limit: 60 }; renderCatList(); };
   $("#catComprFrom").oninput = (e) => setLk("comprFrom", e.target.value);
-  $("#catComprNone").onchange = (e) => { $("#catComprFrom").disabled = !!e.target.value; setLk("comprNone", e.target.value); };
+  $("#catComprNone").onchange = (e) => { $("#catComprFrom").disabled = !!e.target.value; if ($("#catUse")) fitSel($("#catUse")); setLk("comprNone", e.target.value); }; // ô Loại chung dòng (fitSel đo theo khung)
   $("#catPowFrom").oninput = (e) => setLk("powFrom", e.target.value);
   $("#catPowUnit").onchange = (e) => {
     const none = e.target.value === "none";
