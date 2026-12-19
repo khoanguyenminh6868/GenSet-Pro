@@ -12330,6 +12330,18 @@
       // Gas sets by column: header[1] "| 发电机组型号 | | LY1200AGL/M/H-T | …", header[0] "| 应用领域 | 单位 | 天然气应用 50Hz | …"
       // (the column's frequency), row "| 发电功率 3} ±5% | kW | 1200 | …" (no level: `rated`).
       { supplierId: "liyu-power", n: [101, 102, 103, 104], first: /^\| 应用领域 \| 单位 \| /, columns: { model: 1, freq: 0, from: 2, power: /^发电功率\s*3\} ±5%$/, unit: "kW" } },
+      // Page "YC16VC3600-D31-玉柴2500KW柴油发电机-…" (hang-model việc 2, Khoa 19/12/2026 "Cả hai"): the source file writes
+      // "型号：YC16VC3600-D31" under the set's heading; the set is named by its engine code, no other set model on the page. The
+      // title's "2500KW" is not read (S16R-PTAA2-C writes 1500KW in the title, 1600 under 常用功率): only the lines.
+      { supplierId: "zhongdong-jiangsu", n: [101, 102, 103, 104, 105, 106, 107, 108, 109], first: /^常用功率（KW）：\d+$/, checked: "19/12/2026",
+        title: /^[A-Z0-9.]+(?:-[A-Z0-9]+)+-(?:玉柴|上海菱重)\d+KW柴油发电机-/,
+        model: { title: /^([A-Z0-9.]+(?:-[A-Z0-9]+)+)-(?:玉柴|上海菱重)\d+KW柴油发电机-/ }, levels: [{ label: /^常用功率（KW）$/, level: "prime", kW: 0 }, { label: /^备用功率（KW）$/, level: "standby", kW: 0 }], freq: /^频率$/ },
+      // Atlas Copco QES 50 Hz (hang-model việc 2): the saved table lost its model line "| | | QES9 | … | QES 640" (line 169 of
+      // sources/atlas-copco-power/101.md), so it is written here as the source has it (`cols`). The brochure tables (n1001) put
+      // two columns of the PDF side by side (8 models over 12 power cells): not read.
+      { supplierId: "atlas-copco-power", n: [101], first: /^\| Rated frequency \| Hz \| 50 \| /, checked: "19/12/2026",
+        cols: { models: "| | | QES9 | QES14 | QES20 | QES 30 | QES 40 | QES 60 | QES 80 | QES 100 | QES 125 | QES 180 | QES 250 | QES 380 | QES 450 | QES 500 | QES 640", from: 2, freq: /^Rated frequency$/,
+          levels: [{ label: /^Prime power \(PRP\)$/, level: "prime" }, { label: /^Rated standby power \(ESP\)$/, level: "standby" }] } },
     ].map((x) => ({ checked: "13/12/2026", ...x }));
   })();
   const NONE_FIG = /^(?:|[-–—/]+|tba|n\/a|0)$/i;
@@ -12510,6 +12522,34 @@
         if (f) { o.fuel = f.fuel; o.fuelFrom = f.from; o.fuelWhy = f.why; }
         return o;
       };
+      // Sets by column whose model line the crawl lost (`cols`, atlas-copco-power n101): the line is written here word for word as
+      // the source file has it (test: on a line of sources/<id>/<n>.md); a row is read only when it has exactly as many cells as that
+      // line, label in cell 0, unit in cell 1 ("kVA / kW": the "a/b" order of each cell).
+      if (x.cols) {
+        const c = x.cols, models = cellsOf(c.models);
+        const rowOf = (re) => (t.rows || []).find((l) => re.test(String(cellsOf(l)[0] || "").trim()));
+        const hzRow = c.freq ? rowOf(c.freq) : null, hz = hzRow ? cellsOf(hzRow) : [];
+        const lv = c.levels.map((y) => ({ ...y, line: rowOf(y.label) })).map((y) => ({ ...y, cells: y.line ? cellsOf(y.line) : [] }));
+        for (const y of lv) if (y.line && y.cells.length !== models.length) { n1("dòng công suất của bảng tổ máy theo cột lệch số ô: không đọc", y.line); y.cells = []; }
+        for (let j = c.from; j < models.length; j++) {
+          const model = String(models[j] || "").trim();
+          if (!/\d/.test(model) || keyOf(model).length < 3) { n1("cột bảng tổ máy không có model", model); continue; }
+          const power = {};
+          for (const y of lv) {
+            if (!y.cells.length) continue;
+            const units = String(y.cells[1] || "").split(/\s*\/\s*/).map((u) => (/^kva$/i.test(u) ? "kVA" : /^kw$/i.test(u) ? "kW" : null));
+            const parts = String(y.cells[j] || "").trim().split(/\s*\/\s*/);
+            if (units.length !== 2 || units.some((u) => !u) || units[0] === units[1] || parts.length !== 2) { n1(`công suất ${y.level} không đọc được: để trống`, y.cells[j] ?? null); continue; }
+            const p = {};
+            parts.forEach((v, i) => { const f = sheetFig(v, units[i], false); if (f != null) p[units[i]] = f; });
+            if (Object.keys(p).length === 2) power[y.level] = p; else n1(`công suất ${y.level} không đọc được: để trống`, y.cells[j]);
+          }
+          sheetPowerChecks(power, n1);
+          const m = String(hz[j] || "").match(/^(50|60)$/), freq = hzRow && hz.length === models.length && m ? Number(m[1]) : null;
+          out.push(rec(model, Object.keys(power).length ? power : null, freq, { column: j - c.from }));
+        }
+        return;
+      }
       if (x.columns) {
         const c = x.columns, models = cellsOf((t.header || [])[c.model] || ""), hz = cellsOf((t.header || [])[c.freq] || "");
         const pl = (t.rows || []).find((l) => c.power.test(cellsOf(l)[0] || "")), pc = pl ? cellsOf(pl) : [];
