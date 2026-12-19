@@ -3825,13 +3825,30 @@ function supLinesFor(s, f = supFilter) {
     && (!f.fuel || p.fuel === f.fuel)
     && (!(v > 0) || (p.power && p.power.unit === f.unit && p.power.min <= v && v <= p.power.max)));
 }
-// "N model" in the list: the rows of the supplier's model tables (Có model filter, Khoa 2026-11-18).
-const supModelN = (s) => (s.specTables || []).reduce((a, x) => a + (x.rows?.length || 0), 0);
+// "N model" in the list and the Có model filter (Khoa 2026-11-18): the models the supplier's page shows (supModelsHtml:
+// động cơ + đầu phát + bộ điều khiển + tổ máy, each counted as its summary counts it), NOT the rows of its raw tables
+// (Khoa 19/12/2026: 39 NCC showed "N model" from table rows and an empty page, e.g. Stamford, Cummins, Generac). Null while the
+// catalog is not built: the list shows no number then and draws again once it is (catWarm).
+let supModelMemo = { cat: null, n: null };
+function supModelCounts() {
+  if (!catReady()) return null;
+  const cat = catalog();
+  if (supModelMemo.cat !== cat) {
+    const n = new Map(), add = (id, k) => n.set(id, (n.get(id) || 0) + k);
+    for (const K of ["engine", "alternator", "controller"]) for (const e of cat[CAT_KIND[K].list]) for (const id of new Set(e.suppliers)) add(id, 1);
+    const by = new Map();
+    for (const r of gsIndex()) { if (!by.has(r.sid)) by.set(r.sid, []); by.get(r.sid).push(r); }
+    for (const [id, ms] of by) add(id, window.GenbidToMay.countsOf(ms).models);
+    supModelMemo = { cat, n };
+  }
+  return supModelMemo.n;
+}
+const supModelN = (s) => { const n = supModelCounts(); return n ? n.get(s.id) || 0 : null; };
 function supMatches(s) {
   const f = supFilter, q = f.q.trim().toLowerCase();
   if (f.excl ? !supExcl(s.id) : false) return false;
   if (f.fav && !supFav(s.id)) return false;
-  if (f.model && (f.model === "yes") !== supModelN(s) > 0) return false;
+  if (f.model && (f.model === "yes") !== (supModelN(s) || 0) > 0) return false;
   if (f.won && !supWonN(s.id)) return false;
   if (f.role && s.role !== f.role) return false;
   if (f.conf && s.confidence !== f.conf) return false;
@@ -3964,6 +3981,8 @@ function renderSuppliers() {
 }
 function renderSupList() {
   if (supFilter.won && !state.bidhist) { if ($("#supCount")) $("#supCount").textContent = ""; $("#supList").innerHTML = progress("Đang tải lịch sử thầu..."); return; }
+  // Có / Không có model needs the catalog (supModelN); catWarm draws the list again once it is built.
+  if (supFilter.model && !catReady()) { if ($("#supCount")) $("#supCount").textContent = ""; $("#supList").innerHTML = progress("Đang dựng danh mục động cơ, đầu phát..."); catWarm(); return; }
   const list = supAll().filter(supMatches), filtered = supLineFiltered();
   if (supSort.k) {
     const v = SUP_SORT[supSort.k];
@@ -3975,7 +3994,7 @@ function renderSupList() {
     const lines = filtered ? supLinesFor(s) : s.productLines || [];
     const conf = SUP_CONF[s.confidence] || ["", "mut"];
     return h`<tr data-supopen="${s.id}" class="${supExcl(s.id) ? "supexcl" : ""}"><td>${raw(favStar(s))}<b class="hlname">${supName(s)}</b>${raw(supExcl(s.id) ? ' <span class="chip bad">Đã loại trừ</span>' : "")}${raw(rowFlagChip(s))}${raw(s.names?.zh ? h`<div class="muted small">${s.names.zh}</div>` : "")}${raw([s.hq?.city, s.hq?.province].some(Boolean) ? h`<div class="muted small">${[s.hq?.city, s.hq?.province].filter(Boolean).join(", ")}</div>` : "")}${raw(supContactsBrief(s.contacts))}${raw(supWonChip(s, "wonm"))}</td>
-      <td data-l="Vai trò">${SUP_ROLE[s.role] || s.role}${raw(s.specTables?.length ? h`<div class="muted small">${s.specTables.reduce((a, x) => a + x.rows.length, 0)} model</div>` : "")}${raw(s.status === "partial" ? '<div><span class="chip mut">Thiếu dữ liệu</span></div>' : "")}${raw(supWonChip(s, "wond"))}${raw(supQuoteChip(s))}</td>
+      <td data-l="Vai trò">${SUP_ROLE[s.role] || s.role}${raw(supModelN(s) ? h`<div class="muted small">${supModelN(s)} model</div>` : "")}${raw(s.status === "partial" ? '<div><span class="chip mut">Thiếu dữ liệu</span></div>' : "")}${raw(supWonChip(s, "wond"))}${raw(supQuoteChip(s))}</td>
       <td data-l="Quốc gia">${supCountryName(s) || "—"}</td>
       <td data-l="Năm thành lập">${s.founded || "—"}</td>
       <td data-l="Dòng máy">${raw(supLinesBrief(s, lines))}</td>
@@ -4397,7 +4416,7 @@ async function catEnsure(onBuild) {
 let catWarming = null;
 function catWarm() {
   if (!window.GenbidCatalog?.builder || !supLoaded() || catReady() || catWarming) return;
-  catWarming = catEnsure().then(() => { catWarming = null; partsFill(); });
+  catWarming = catEnsure().then(() => { catWarming = null; partsFill(); if ($("#supList")) renderSupList(); });
 }
 // The current catalog. Screens wait for catEnsure() first: a build here holds the page for many seconds.
 function catalog() {
