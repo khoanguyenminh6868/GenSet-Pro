@@ -13104,9 +13104,12 @@
   // DCP không đọc. Ô "/" (không có) bỏ.
   // Trả [{ model, key, label, value, line, col, rating?, kW?, rpm? }]: `line` là hàng nguồn nguyên văn chứa số, `col` là cột model (0 = cột
   // model đầu), `model` là tên như nguồn ghi. Hàm thuần; `modelFacts` (suppliers/config-bot.mjs) gắn vào khoá động cơ của danh mục.
-  const ACROSS_CYL_BORE = /^cylinder\s+quantity\s*-\s*bore\s*\/\s*stroke\s*\(mm\)$/i;
-  const ACROSS_DISP = /^(?:displacement\s*\(L\)|排量\s*[(（]L[)）])$/i;
+  // yc-europe.com (YC-Europe GmbH, tổ chức bán hàng châu Âu của Yuchai; Khoa 17/12/2026 cho dùng làm trang hãng Yuchai, cong-suat-c1-tiep):
+  // "| No. of cylinders – Bore × Stroke (mm) | 6-108×132", "| Displacement of piston (L) | 7.252", "| Prime power / Speed (kW/r/min) | 132/1500".
+  const ACROSS_CYL_BORE = /^(?:cylinder\s+quantity\s*-\s*bore\s*\/\s*stroke\s*\(mm\)|No\.\s*of\s+cylinders\s*–\s*Bore\s*×\s*Stroke\s*\(mm\))$/i;
+  const ACROSS_DISP = /^(?:displacement\s*\(L\)|displacement\s+of\s+piston\s*\(L\)|排量\s*[(（]L[)）])$/i;
   const ACROSS_RATED = [
+    [/^Prime\s+power\s*\/\s*Speed\s*\(kW\s*\/\s*r\/min\)$/i, "prime"], [/^Standby\s+power\s*\/\s*Speed\s*\(kW\s*\/\s*r\/min\)$/i, "standby"],
     [/^PRP\s*\/\s*Speed\s*\(kW\s*\/\s*rpm\)$/i, "prime"], [/^ESP\s*\/\s*Speed\s*\(kW\s*\/\s*rpm\)$/i, "standby"],
     [/^Prime\s+Power\s*\/\s*Speed\s*\(kWm\s*\/\s*rpm\)$/i, "prime"], [/^Standby\s+Power\s*\/\s*Speed\s*\(kWm\s*\/\s*rpm\)$/i, "standby"],
     [/^常用功率\s*\/\s*转速\s*[(（]kWm\s*\/\s*rpm[)）]$/i, "prime"], [/^备用功率\s*\/\s*转速\s*[(（]kWm\s*\/\s*rpm[)）]$/i, "standby"],
