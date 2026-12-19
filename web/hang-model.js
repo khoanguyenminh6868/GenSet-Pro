@@ -15,6 +15,9 @@
   // Chữ loại đứng trước mã ("ALTERNATOR PRO18L"): bỏ, mã giữ nguyên.
   const LEAD = /^(?:ALTERNATORS?|GENERATORS?|ENGINES?)\s+/i;
   const MODEL_HEAD = /^(model|models|type|型\s*号|产品型号|机型)$/i;
+  // NCC không phải hãng mà bảng lưu là tờ của chính hãng đó (doc-7-ncc, Khoa 19/12/2026 "Làm cả 7 cái"): honda-power (vai genset_oem)
+  // chỉ có tờ động cơ xăng "Datasheet: GX630" / "Datasheet: GX390" của Honda → đọc như tờ hãng động cơ. Danh sách tường minh.
+  const ROLE_OF = { "honda-power": "engine_maker" };
 
   function titleModel(C, title) {
     const m = /^Datasheet:\s*(.+)$/.exec(String(title || "").replace(/&nbsp;/g, " ").trim());
@@ -29,7 +32,7 @@
 
   // Mọi model trong tờ của hãng `s`: [{ key, model, tables }] (tables = số bảng ghi model), theo thứ tự gặp. [] khi không phải hãng.
   function modelsOf(C, s) {
-    const kind = KIND[s?.role];
+    const kind = KIND[ROLE_OF[s?.id] || s?.role];
     if (!kind || !C) return [];
     const out = new Map();
     const add = (model, ti) => {
@@ -61,5 +64,5 @@
     return [...out.values()].map((x) => ({ ...x, tables: x.tables.size }));
   }
 
-  root.GenbidHangModel = { modelsOf, titleModel, KIND };
+  root.GenbidHangModel = { modelsOf, titleModel, KIND, ROLE_OF };
 })(typeof globalThis !== "undefined" ? globalThis : this);
