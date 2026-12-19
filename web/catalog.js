@@ -1897,6 +1897,7 @@
     { supplierId: "mwm", ns: [1007, 1008], from: "D", fuel: "gas", header: "", why: 'datasheet hãng MWM "TCG 3016 V16" ghi "Natural gas applications 50 Hz" và "a minimum methane number of MN 80 for natural gas" (n1008: "天然气应用 50 Hz"; From: mwm.net/en/gas-engines-gensets/gas-engine-tcg-3016/, tệp nguồn lưu 1007.md / 1008.md)' },
     { supplierId: "zc-power", ns: [109], part: "genset", fuel: "gasoline", why: 'tên trang "Gasoline Generators | Factory-Direct Prices | ZC Power"' },
     // doc-7-ncc (Khoa 19/12/2026): the page titles of the GENSET_SHEETS sets added then.
+    { supplierId: "generac", ns: [1001, 1002, 1003, 1004, 1005], part: "genset", fuel: "diesel", why: 'tờ thông số ghi "INDUSTRIAL DIESEL GENERATOR SET" (bản chữ Firecrawl in liền "INDUSTRIALDIESELGENERATORSET")' },
     { supplierId: "generac", ns: [113], part: "genset", fuel: "diesel", why: 'tên trang "Diesel Powered Home & Small Business Standby Generators | Generac"' },
     { supplierId: "generac", ns: [114, 115, 116, 117], part: "genset", fuel: "gas", why: 'tên trang "Gas Powered Whole House & Home Standby Generators | Generac"' },
     { supplierId: "kerui-gas", ns: [101], part: "genset", fuel: "gas", why: 'tên trang "沼气发电机组 - 科瑞油气" (tổ máy khí sinh học)' },
@@ -12399,7 +12400,12 @@
       ...[101, 102, 103, 104].map((n) => ({ supplierId: "itc-power", n: [n], first: /^\| \| Model \| D[SPG]\d/, checked: "19/12/2026",
         grid: { model: /^Model$/, freq: /^Fre(?:q|c)uency$/, levels: [{ label: /^Power$/, range: true }] } })),
       // generac home standby pages (re-crawl 19/12/2026, doc-7-ncc): "Standby Generator, 26kW | Cellular" over "Model Number: G0073270" (`list`).
-      // The industrial pages (n102–n111) are not listed: each writes the same "Prime Power Range: 540 kW Prime" for its 500 / 600 / 750 kW sets.
+      // The industrial pages (n102–n111) are not listed: each writes the same "Prime Power Range: 540 kW Prime" for its 500 / 600 / 750 kW sets,
+      // and "kW/kVA Prime: 750/938" where the spec sheet says that is the STANDBY rating. Read instead from the spec sheets of those pages
+      // (n1001–1005, `rating`); not read: the Tier 4 Final sheet (names "SD500 & MD500" again with other figures, pages MD500-T4 / SD500-T4,
+      // and the MD600 page links it too) and the MD500-only sheet (same figures as n1004).
+      { supplierId: "generac", n: [1001, 1002, 1003, 1004, 1005], first: /^## (?:SD|MD)\d+ & (?:SD|MD)\d+(?: \|)?$/, checked: "19/12/2026",
+        rating: { title: /^Datasheet: ((?:SD|MD)\d+ & (?:SD|MD)\d+)$/, levels: [["standby", /^\*\*Standby Power Rating\*\*$/], ["prime", /^\*\*Prime Power Rating\*?\*\*$/]] } },
       { supplierId: "generac", n: [101, 113, 114, 115, 116, 117, 121, 122], first: /^Standby Generator, \d+ ?kW\b/, checked: "19/12/2026",
         list: { head: /^Standby Generator, (\d+(?:\.\d+)?) ?(kW|kVA)\b/i, model: /^Model Number: ([A-Z0-9]+)$/ } },
       // kerui-gas n101: biogas sets (page "沼气发电机组"), "额定功率（ kW ）" is no prime / standby: `rated`; the engine part ("| 发动机参数",
@@ -12634,6 +12640,24 @@
       // then "Model Number: G0072570". A model line is read only when the line right above it is a `head` line (G0073290 under the
       // model line of G0072820 names another variant of an unknown rating: left out, noted). head group 1 = figure, 2 = kW / kVA, the
       // level the word "Standby" of the line says; a "50Hz" / "60Hz" cell of the head is the frequency.
+      // A spec sheet of two set names (`rating`, generac n1001–1005 "Datasheet: SD750 & MD750", doc-7-ncc Khoa 19/12/2026): each level's line
+      // right after its label line ("**Standby Power Rating**" then "750 kW, 938 kVA, 60 Hz"); every set of the title gets the same figures.
+      if (x.rating) {
+        const rows = (t.rows || []).map((l) => String(l).trim()), names = String((title.match(x.rating.title) || [])[1] || "").split(/\s*&\s*/).filter(Boolean);
+        if (!names.length) { n1("tờ tổ máy không có model", title); return; }
+        const power = {};
+        let freq = null;
+        for (const [lv, re] of x.rating.levels) {
+          const k = rows.findIndex((l) => re.test(l)), m = k >= 0 ? String(rows[k + 1] || "").match(/^(\d[\d,]*) kW, (\d[\d,]*) kVA, (50|60) Hz$/) : null;
+          if (k < 0) continue;
+          if (!m) { n1(`công suất ${lv} không đọc được: để trống`, rows[k + 1] ?? null); continue; }
+          if (freq != null && freq !== +m[3]) { n1("hai mức ghi hai tần số: để trống", rows[k + 1]); continue; }
+          freq = +m[3]; power[lv] = { kW: +m[1].replace(/,/g, ""), kVA: +m[2].replace(/,/g, "") };
+        }
+        const p = sheetPowerChecks(power, n1);
+        for (const name of names) out.push(rec(name, p ? JSON.parse(JSON.stringify(p)) : null, freq));
+        return;
+      }
       if (x.list) {
         const rows = t.rows || [];
         rows.forEach((l, i) => {

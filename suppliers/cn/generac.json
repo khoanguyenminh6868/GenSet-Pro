@@ -278,6 +278,56 @@
         "Standby Generator, 30kW | Diesel | 1800rpm | Extended Tank"
       ],
       "file": "sources/generac/122.md"
+    },
+    {
+      "n": 1001,
+      "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=4932e773-7e42-4d09-85be-d64753378326",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "750 kW, 938 kVA, 60 Hz"
+      ],
+      "file": "sources/generac/1001.md"
+    },
+    {
+      "n": 1002,
+      "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=f7c809c6-8360-4311-9f7f-3c9c51966284",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "900 kW, 1,125 kVA, 60 Hz"
+      ],
+      "file": "sources/generac/1002.md"
+    },
+    {
+      "n": 1003,
+      "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=3ed0bdd8-7b2b-4ef7-b1ca-15e41e0816d1",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "1,000 kW, 1,250 kVA, 60 Hz"
+      ],
+      "file": "sources/generac/1003.md"
+    },
+    {
+      "n": 1004,
+      "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=50061994-dd01-41fc-8bae-be3a10f75a71",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "500 kW, 625 kVA, 60 Hz"
+      ],
+      "file": "sources/generac/1004.md"
+    },
+    {
+      "n": 1005,
+      "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=07122222-5451-44d7-b36b-d3412b3fdd48",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "600 kW, 750 kVA, 60 Hz"
+      ],
+      "file": "sources/generac/1005.md"
     }
   ],
   "confidence": "medium",
@@ -607,6 +657,64 @@
         "Standby Generator, 48kW | Diesel | 1800rpm | Single Phase Only",
         "Model Number: RD04833",
         "Model Number: RD04833S"
+      ]
+    },
+    {
+      "n": 1001,
+      "title": "Datasheet: SD750 & MD750",
+      "header": [],
+      "rows": [
+        "## SD750 & MD750 |",
+        "**Standby Power Rating**",
+        "750 kW, 938 kVA, 60 Hz",
+        "**Prime Power Rating**",
+        "675 kW, 844 kVA, 60 Hz"
+      ]
+    },
+    {
+      "n": 1002,
+      "title": "Datasheet: SD900 & MD900",
+      "header": [],
+      "rows": [
+        "## SD900 & MD900",
+        "**Standby Power Rating**",
+        "900 kW, 1,125 kVA, 60 Hz"
+      ]
+    },
+    {
+      "n": 1003,
+      "title": "Datasheet: SD1000 & MD1000",
+      "header": [],
+      "rows": [
+        "## SD1000 & MD1000",
+        "**Standby Power Rating**",
+        "1,000 kW, 1,250 kVA, 60 Hz",
+        "**Prime Power Rating***",
+        "900 kW, 1,125 kVA, 60 Hz"
+      ]
+    },
+    {
+      "n": 1004,
+      "title": "Datasheet: SD500 & MD500",
+      "header": [],
+      "rows": [
+        "## SD500 & MD500",
+        "**Standby Power Rating**",
+        "500 kW, 625 kVA, 60 Hz",
+        "**Prime Power Rating***",
+        "450 kW, 563 kVA, 60 Hz"
+      ]
+    },
+    {
+      "n": 1005,
+      "title": "Datasheet: MD600 & SD600",
+      "header": [],
+      "rows": [
+        "## MD600 & SD600 |",
+        "**Standby Power Rating**",
+        "600 kW, 750 kVA, 60 Hz",
+        "**Prime Power Rating**",
+        "540 kW, 675 kVA, 60 Hz"
       ]
     }
   ]
