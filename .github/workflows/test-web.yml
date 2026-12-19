@@ -89,7 +89,7 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       # + ô Loại tab Động cơ (may-tau-phan-loai C6, loc-dong-co-loai.spec.mjs, thẻ @dc-that, dữ liệu thật).
-      - run: npx playwright test loc-to-may-gon.spec.mjs loc-dong-co-loai.spec.mjs
+      - run: npx playwright test loc-to-may-gon.spec.mjs loc-dong-co-loai.spec.mjs loc-dong-co-dt-gon.spec.mjs
       - if: failure()
         uses: actions/upload-artifact@v4
         with:
