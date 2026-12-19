@@ -105,7 +105,7 @@
     },
     {
       "n": 101,
-      "url": "https://www.calsionpower.com/search/2.html",
+      "url": "https://www.calsionpower.com/product/all.html",
       "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
@@ -114,14 +114,14 @@
       "file": "sources/calsion-hefei/101.md"
     },
     {
-      "n": 102,
+      "n": 111,
       "url": "https://www.calsionpower.com/search/2.html?id=2&page=2",
       "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
         "Power Range: 588-2500 kVA"
       ],
-      "file": "sources/calsion-hefei/102.md"
+      "file": "sources/calsion-hefei/111.md"
     }
   ],
   "confidence": "medium",
@@ -130,7 +130,7 @@
   "specTables": [
     {
       "n": 101,
-      "title": "康尔信",
+      "title": "Product Center | Diesel/Gas/Methanol Generators | Calsion Power",
       "header": [],
       "rows": [
         "Power Range: 600-3500 kVA",
@@ -145,7 +145,7 @@
       ]
     },
     {
-      "n": 102,
+      "n": 111,
       "title": "康尔信",
       "header": [],
       "rows": [
