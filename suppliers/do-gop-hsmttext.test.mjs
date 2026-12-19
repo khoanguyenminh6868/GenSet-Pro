@@ -107,7 +107,8 @@ function setup() {
   return { dir, wt, cn, hist, hsmt, out: (n) => path.join(dir, n) };
 }
 const run = (s, out, extra) => {
-  const r = spawnSync(process.execPath, [path.join(HERE, "do-gop.mjs"), s.wt, s.cn, out, "--bidhist", s.hist, ...extra], { encoding: "utf8" });
+  // Cỡ máy kiểu cũ (`--size bidhist`): test này chỉ đo chữ HSMT; cỡ máy kiểu bot ở do-gop-co-may.test.mjs.
+  const r = spawnSync(process.execPath, [path.join(HERE, "do-gop.mjs"), s.wt, s.cn, out, "--bidhist", s.hist, "--size", "bidhist", ...extra], { encoding: "utf8" });
   return { code: r.status, err: r.stderr, out: fs.existsSync(out) ? JSON.parse(fs.readFileSync(out, "utf8")) : null, meta: fs.existsSync(out + ".meta.json") ? JSON.parse(fs.readFileSync(out + ".meta.json", "utf8")) : null };
 };
 
@@ -137,7 +138,7 @@ test("do-gop chạy tiếp: đổi kho chữ HSMT hay kiểu chữ thì bỏ t�
   // Tệp phần giả của một lần chạy kiểu bot trên kho khác: phải bị bỏ.
   const first = run(s, o, ["--hsmt", s.hsmt]);
   assert.equal(first.code, 0, first.err);
-  const head = (extra) => { const r = spawnSync(process.execPath, [path.join(HERE, "do-gop.mjs"), s.wt, s.cn, o, "--bidhist", s.hist, ...extra], { encoding: "utf8", env: { ...process.env } }); return r; };
+  const head = (extra) => { const r = spawnSync(process.execPath, [path.join(HERE, "do-gop.mjs"), s.wt, s.cn, o, "--bidhist", s.hist, "--size", "bidhist", ...extra], { encoding: "utf8", env: { ...process.env } }); return r; };
   fs.writeFileSync(o + ".part.jsonl", JSON.stringify({ fp: { v: 1, text: "bot", hsmt: "khác" } }) + "\n");
   assert.match(head(["--hsmt", s.hsmt]).stderr, /bỏ tệp phần .*kho chữ HSMT/);
   fs.writeFileSync(o + ".part.jsonl", JSON.stringify({ fp: { v: 1, text: "bot", hsmt: "khác" } }) + "\n");
