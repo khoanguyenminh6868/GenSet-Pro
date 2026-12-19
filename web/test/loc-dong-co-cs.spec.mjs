@@ -40,19 +40,22 @@ test.describe("công suất động cơ + khí thải tờ hãng", () => {
     await expect(page.locator("#catPowerBox label")).toHaveText("Tổ máy cần");
     await expect(page.locator("#catPowUnit option")).toHaveText(["kWm", "HP", /^chưa có số \(\d+\)$/]);
     // Bản chuẩn đã về (ô lọc theo số hãng của 4BTA3.9-G2).
-    await page.fill("#catPowFrom", "74"); await page.fill("#catPowTo", "76");
+    await expect(page.locator("#catPowTo")).toHaveCount(0); // chỉ ô "từ" (loc-dong-co-dt-gon, Khoa 19/12/2026)
+    await page.fill("#catPowFrom", "74");
     await expect.poll(async () => { const ks = await shownKeys(page); return ["4BT39G2", "4BTA39G2"].every((k) => ks.includes(k)); }, { timeout: 30000 }).toBe(true); // 74,57 kW (100 hp) và 75 kWm của hãng
     await expect(page.locator("#catPowBox")).toHaveClass(/\bon\b/);
     // Số hiển thị không đổi: chi tiết vẫn ghi 100 HP, không ghi kW quy đổi.
-    await page.fill("#catPowFrom", "89"); await page.fill("#catPowTo", "91");
+    await page.fill("#catPowFrom", "89");
     expect(await shownKeys(page)).not.toContain("4BTA39G2"); // 90 kW là số NCC, không phải số hãng
-    await page.fill("#catPowFrom", "103"); await page.fill("#catPowTo", "103");
+    await page.fill("#catPowFrom", "103");
     expect(await shownKeys(page)).toContain("1104C44TAG2");
     await page.selectOption("#catPowUnit", "HP");
-    await page.fill("#catPowFrom", "100"); await page.fill("#catPowTo", "100");
+    await page.fill("#catPowFrom", "100");
     expect(await shownKeys(page)).toContain("4BT39G2"); // cùng đơn vị: so thẳng
-    expect(await shownKeys(page)).not.toContain("4BTA39G2"); // 75 kWm = 100,58 hp
-    await page.fill("#catPowFrom", "138"); await page.fill("#catPowTo", "139"); // 103 kW = 138,1 hp
+    await page.fill("#catPowFrom", "100.5");
+    expect(await shownKeys(page)).not.toContain("4BT39G2"); // 100 hp < 100,5
+    expect(await shownKeys(page)).toContain("4BTA39G2"); // 75 kWm = 100,58 hp
+    await page.fill("#catPowFrom", "138"); // 103 kW = 138,1 hp
     expect(await shownKeys(page)).toContain("1104C44TAG2");
     // Động cơ không có số: câu nói rõ số máy (cả trên điện thoại), bấm "chưa có số" thì hiện đúng chừng ấy máy.
     await expect(page.locator("#catPowMiss")).toBeVisible();
@@ -76,7 +79,7 @@ test.describe("công suất động cơ + khí thải tờ hãng", () => {
     await page.goto("/#dong-co");
     await ready(page);
     await openFilter(page);
-    const opt = page.locator("#catEmis option", { hasText: /^Khí thải: Stage IIIA \(không rõ thang\) \(\d+\)$/ });
+    const opt = page.locator("#catEmis option", { hasText: /^Stage IIIA \(không rõ thang\) \(\d+\)$/ });
     await expect(opt).toHaveCount(1, { timeout: 30000 });
     await page.selectOption("#catEmis", "?stage|3A");
     expect(await shownKeys(page)).toContain("6BTA59G2");
@@ -184,12 +187,12 @@ for (const w of [360, 390, 768, 1024, 1366, 1920]) for (const theme of ["dark", 
     });
     for (const [id, v] of Object.entries(longest)) if (!["catPowUnit", "catComprNone"].includes(id)) await page.selectOption("#" + id, v);
     await page.selectOption("#catPowUnit", "HP");
-    for (const [id, v] of [["catQ", "Wuxi Huayuan Kama Engine Co., Ltd."], ["catPower", "2500"], ["catComprFrom", "17.25"], ["catComprTo", "18.5"], ["catPowFrom", "1500.5"], ["catPowTo", "20000"]]) await page.fill("#" + id, v);
+    for (const [id, v] of [["catQ", "Wuxi Huayuan Kama Engine Co., Ltd."], ["catPower", "2500"], ["catComprFrom", "17.25"], ["catPowFrom", "1500.5"]]) await page.fill("#" + id, v);
     expect(await clipReport(page, "#catFilt")).toEqual([]);
     // (4) Câu "N động cơ … chưa có số" (dài nhất của dòng đếm) cũng không bị cắt.
     for (const id of Object.keys(longest)) if (!["catPowUnit", "catComprNone"].includes(id) && await page.locator(`#${id} option[value=""]`).count()) await page.selectOption("#" + id, "");
-    await page.fill("#catQ", ""); await page.fill("#catPower", ""); await page.fill("#catComprFrom", ""); await page.fill("#catComprTo", "");
-    await page.fill("#catPowFrom", "1"); await page.fill("#catPowTo", "");
+    await page.fill("#catQ", ""); await page.fill("#catPower", ""); await page.fill("#catComprFrom", "");
+    await page.fill("#catPowFrom", "1");
     await expect(page.locator("#catPowMiss")).toBeVisible();
     expect(await clipReport(page, "#catFilt")).toEqual([]);
   });

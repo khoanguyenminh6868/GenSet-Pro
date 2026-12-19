@@ -110,7 +110,7 @@ test.describe("bản chuẩn có hai model", () => {
     await page.goto("/#dong-co");
     await ready(page);
     // Bản chuẩn đã về: 4BT3.9G2 có 6 xi lanh của bản chuẩn.
-    await expect(page.locator("#catCyl option", { hasText: /^Xi lanh: 6 \(/ })).toHaveCount(1);
+    await expect(page.locator("#catCyl option", { hasText: /^6 \(/ })).toHaveCount(1);
     const want = await expectOf(page), total = await count(page);
     expect(total).toBe(Object.keys(want).length);
     let tried = 0;
@@ -153,27 +153,22 @@ test.describe("bản chuẩn có hai model", () => {
     await page.fill("#catQ", "");
   });
 
-  test("tỉ số nén từ – đến, chưa ghi; kết hợp bằng VÀ; Xoá lọc xoá cả ô mới; số bộ lọc ở thanh Tìm kiếm / lọc", async ({ page }) => {
+  test("tỉ số nén từ (không còn ô đến), chưa ghi; kết hợp bằng VÀ; Xoá lọc xoá cả ô mới; số bộ lọc ở thanh Tìm kiếm / lọc", async ({ page }) => {
     test.setTimeout(180000);
     await page.goto("/#dong-co");
     await ready(page);
-    await expect(page.locator("#catCyl option", { hasText: /^Xi lanh: 6 \(/ })).toHaveCount(1);
+    await expect(page.locator("#catCyl option", { hasText: /^6 \(/ })).toHaveCount(1);
     const want = await expectOf(page), total = await count(page);
     const inRange = (lo, hi) => sortKeys(want, (k) => (k.compr || []).some((n) => typeof n === "number" && (lo == null || n >= lo) && (hi == null || n <= hi)));
+    await expect(page.locator("#catComprTo")).toHaveCount(0); // chỉ ô "từ" (loc-dong-co-dt-gon, Khoa 19/12/2026)
     await page.fill("#catComprFrom", "17");
-    await page.fill("#catComprTo", "17.5");
-    expect(await shownKeys(page)).toEqual(inRange(17, 17.5));
+    expect(await shownKeys(page)).toEqual(inRange(17, null));
     expect(await shownKeys(page)).toContain("4BT39G2"); // 17,3 của bản chuẩn
     expect(await shownKeys(page)).toContain("4BTA39G2"); // giá trị chính 17,3
-    await page.fill("#catComprFrom", "16");
-    await page.fill("#catComprTo", "16.9");
-    expect(await shownKeys(page)).not.toContain("4BTA39G2"); // 16,5 chỉ 3 NCC: không phải giá trị chính
-    expect(await shownKeys(page)).toEqual(inRange(16, 16.9));
-    await page.fill("#catComprFrom", "17");
-    await page.fill("#catComprTo", "17.5");
     await expect(page.locator("#catComprBox")).toHaveClass(/\bon\b/);
-    await page.fill("#catComprTo", "");
-    expect(await shownKeys(page)).toEqual(inRange(17, null));
+    await page.fill("#catComprFrom", "17.4");
+    expect(await shownKeys(page)).not.toContain("4BTA39G2"); // giá trị chính 17,3 < 17,4
+    expect(await shownKeys(page)).toEqual(inRange(17.4, null));
     await page.fill("#catComprFrom", "");
     await expect(page.locator("#catComprBox")).not.toHaveClass(/\bon\b/);
     await page.selectOption("#catComprNone", "1");

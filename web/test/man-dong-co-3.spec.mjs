@@ -12,9 +12,9 @@ const HERE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.join(HERE
 const HANG = "tecgen-fujian";
 const doc = (key, model, make, fields, extra = {}) => ({ id: `engine:${key}`, key, hash: "h", model, make, fields, ...extra });
 const ENG = [
-  // Tỉ số nén: hãng 16,2; một NCC 16,0 (bằng phiếu: giá trị chính cũ là cả hai).
+  // Tỉ số nén: hãng 16,2; một NCC 16,5 (bằng phiếu: giá trị chính cũ là cả hai; NCC cao hơn hãng để ô "từ" thử được số NCC bị bỏ).
   doc("1104C44TAG2", "1104C-44TAG2", "Perkins", { cylinders: [{ value: 4, suppliers: 2, ids: [HANG, "hosem-power"], maker: true }],
-    compression: [{ value: 16.2, suppliers: 1, ids: [HANG], maker: true }, { value: 16.0, suppliers: 1, ids: ["kaichen-jiangsu"] }] }, { makers: [HANG], makerKeys: ["compr", "cyl"] }),
+    compression: [{ value: 16.2, suppliers: 1, ids: [HANG], maker: true }, { value: 16.5, suppliers: 1, ids: ["kaichen-jiangsu"] }] }, { makers: [HANG], makerKeys: ["compr", "cyl"] }),
   // Tờ hãng ghi điện áp hệ thống (nhóm đường cũ "Điện áp", chưa chuyển sang bản chuẩn).
   doc("1106A70TAG4", "1106A-70TAG4", "Perkins", { cylinders: [{ value: 6, suppliers: 1, ids: ["hosem-power"] }] }, { makers: [HANG], makerKeys: ["elecv"] }),
 ];
@@ -27,20 +27,18 @@ const dd = (page, label) => page.locator("#catBody dt", { hasText: label }).firs
 
 test.describe("Danh mục động cơ", () => {
   test.use({ patch: { specstd: { engine: ENG }, specstdPart: PART } });
-  test("ô lọc tỉ số nén theo số hãng: 16,2 (hãng) ra model, 16,0 (chỉ NCC) không; chi tiết in đậm đúng số đó", async ({ page }) => {
+  test("ô lọc tỉ số nén (chỉ ô "từ") theo số hãng: từ 16,2 (hãng) ra model, từ 16,3 (chỉ NCC 16,5 đạt) không; chi tiết in đậm đúng số đó", async ({ page }) => {
     test.setTimeout(120000);
     await page.goto("/#dong-co");
     await ready(page);
     await loaded(page);
     await openFilter(page);
+    await expect(page.locator("#catComprTo")).toHaveCount(0); // bỏ ô "đến" (loc-dong-co-dt-gon, Khoa 19/12/2026)
     await page.fill("#catComprFrom", "16.2");
-    await page.fill("#catComprTo", "16.2");
     await expect.poll(() => shown(page)).toContain("1104C44TAG2");
-    await page.fill("#catComprFrom", "15.9");
-    await page.fill("#catComprTo", "16.1");
+    await page.fill("#catComprFrom", "16.3");
     await expect.poll(() => shown(page)).not.toContain("1104C44TAG2");
     await page.fill("#catComprFrom", "");
-    await page.fill("#catComprTo", "");
     await page.locator('#catBody tr[data-catitem="1104C44TAG2"]').click();
     await expect(dd(page, "Tỉ số nén").locator(".mkval b")).toHaveText(["16,2 : 1"]);
   });

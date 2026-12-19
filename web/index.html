@@ -472,8 +472,12 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
    tăng dần" không vừa nửa dòng 360 px). Ô cả dòng (tìm, công suất, dòng đếm) vẫn 1/-1. */
 @media (max-width:640px){.filtrows>.gsfilt.tmfilt{grid-template-columns:repeat(12,minmax(0,1fr))}.gsfilt.tmfilt>*{grid-column:span 6}.gsfilt.tmfilt>:is(#gsQ,.gspow,.gsinfo){grid-column:1/-1}.gsfilt.tmfilt>#gsUse{grid-column:span 5}.gsfilt.tmfilt>#gsSort{grid-column:span 7}}
 @media (max-width:640px){.filtrows>.gsfilt{flex:1 1 100%;grid-template-columns:repeat(2,minmax(0,1fr))}.gsfilt>#gsQ,.gsfilt>#catQ,.gsfilt>.gspow{grid-column:1/-1}.gsfilt>input,.gsfilt>select,.gspow{height:40px}.gsfilt>select{padding:6px 8px}.gsfilt>.gspow{order:1}.gsinfo{grid-column:1/-1;order:2}.filttg+.filtrows .gsinfo:has(:is(#gsClear,#catClear)[hidden]){display:none}}
-/* Bộ lọc tab Động cơ (loc-dong-co, Khoa 14/12/2026): cùng lưới .gsfilt; ô tỉ số nén "từ – đến" + ô "chưa ghi" trong một khung .gspow. */
-.gsfilt>select[id^="cat"]{max-width:none!important}.lkcompr .lkdash{flex:none;color:var(--muted)}.lkcompr input[type=number]:disabled{opacity:.45}
+/* Bộ lọc tab Động cơ (loc-dong-co, Khoa 14/12/2026): cùng lưới .gsfilt; ô tỉ số nén "từ" (19/12/2026: bỏ ô "đến") + ô "chưa ghi" trong một khung .gspow. */
+.gsfilt>select[id^="cat"]{max-width:none!important}.lkcompr input[type=number]:disabled{opacity:.45}
+/* Viền khi chạm / Tab vào ô (loc-dong-co-dt-gon, Khoa 19/12/2026, ảnh Android: viền bị đôi và tràn ra ngoài): vòng tiêu điểm vẽ ĐÈ lên viền
+   của chính ô (offset âm), không thành vòng thứ hai ngoài viền tím "đang lọc" và không lấn ra mép vùng cuộn (khung lọc điện thoại cắt phần
+   tràn). Áp cho mọi .gsfilt (tab Tổ máy dùng chung lưới này). */
+.gsfilt>:is(input,select):focus-visible,.gsfilt>.gspow:has(:focus-visible){outline:2px solid var(--violet);outline-offset:-2px}
 /* Không mất chữ (loc-dong-co-cs, Khoa 15/12/2026, thay lưới 8 cột "3 dòng" của 14/12): lưới cột bằng nhau cắt chữ của 115–185 lựa chọn mỗi bề rộng (đo trên dữ liệu thật: "Hãng: Chongqing Camel Power Machinery Co., Ltd" cần 353 px, cột 122 px). Nay hàng ô TỰ XUỐNG DÒNG: mỗi ô rộng đúng chữ đang có (ô chọn: fitSel theo lựa chọn đang chọn; khung .gspow: tổng các phần; ô số: tối thiểu đủ 6 ký tự như "1500.5" / "vd. 500" (field-sizing chỉ nới thêm ở trình duyệt hỗ trợ)), giãn cho kín dòng, không co nhỏ hơn chữ; không ô nào rộng quá dòng. Test: web/test/loc-dong-co-cs.spec.mjs (khong-cat-chu.mjs) ở 360 / 390 / 768 / 1024 / 1366 / 1920 px, sáng + tối. */
 .gsfilt.lkfilt{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.gsfilt.lkfilt>*{flex:1 0 auto;min-width:0;max-width:100%}.gsfilt.lkfilt>select{max-width:100%!important}.gsfilt.lkfilt>#catQ{flex:2 0 300px}.gsfilt.lkfilt>.gsinfo{flex:1 1 auto;flex-wrap:wrap}#catPowMiss{flex:1 1 240px;margin:0;padding:4px 8px;overflow-wrap:anywhere}
 .lkfilt .gspow input[type=number]{flex:1 0 auto!important;width:auto!important;min-width:66px;field-sizing:content}@media (min-width:641px){.lkfilt .gspow input[type=number]{flex:1 0 calc(3.9em + 16px)!important;width:calc(3.9em + 16px)!important;min-width:0;padding:0 4px;field-sizing:fixed}}
@@ -489,15 +493,17 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 .gsfilt.lkfilt>select,.lkfilt .gspow select{padding:6px 4px 6px 8px}.gsfilt.lkfilt>.gsinfo{order:1;flex:1 1 150px}
 .gsfilt.lkfilt>:is(#catPowBox,#catFreq,#catSpeed,#catCyl,#catLay,#catSort){order:2}.gsfilt.lkfilt>:is(#catUse,#catComprBox,#catEmis,#catGov,#catCool,#catAsp,#catStart){order:3}}
 /* Ô "Loại" (may-tau-phan-loai C6): máy tính đầu DÒNG 3 — đo 1280 px (Inter, ô ở chữ mặc định): dòng 1 thêm ô thì cả dòng đếm / "Xoá lọc"
-   rơi xuống kéo khối thành 4 dòng; dòng 2 dư ~40 px; dòng 3 dư ~176 px. Điện thoại giữ sau "Nơi sản xuất" (LK_ORDER); "Tổ máy cần" cả dòng
-   (ở 360 px chung dòng với ô Loại thì chữ "vd. 500" bị cắt). */
-@media (max-width:640px){.gsfilt.lkfilt>#catPowerBox{flex:1 1 100%}}
+   rơi xuống kéo khối thành 4 dòng; dòng 2 dư ~40 px; dòng 3 dư ~176 px. Điện thoại: xuống cuối, chung dòng với "Sắp xếp" (bên dưới). */
 /* Điện thoại (Khoa 17/12/2026, như tab Tổ máy): ô Loại xuống cuối, chung một dòng với "Sắp xếp" (::before cả dòng, cao 0, ngắt dòng trước
    hai ô); fitSel đo "Sắp xếp" với phần dòng còn lại sau ô Loại (bớt cỡ chữ nếu cần) để hai ô luôn vừa một dòng. */
 @media (max-width:640px){.gsfilt.lkfilt::before{content:"";order:1;flex:1 0 100%;height:0}.gsfilt.lkfilt>:is(#catUse,#catSort){order:1}}
-/* Điện thoại: khung từ – đến (Tỉ số nén, Công suất động cơ) rộng hơn dòng → nhãn một dòng riêng, ô số + lựa chọn ở dòng dưới (xuống dòng tiếp nếu vẫn chưa vừa). */
+/* Điện thoại (loc-dong-co-dt-gon, Khoa 19/12/2026: "toàn bộ các filter hiện đủ trên 1 trang, không cần phải cuộn xuống"; test
+   web/test/loc-dong-co-dt-gon.spec.mjs ở 360 / 390 px): khung Tỉ số nén / Công suất động cơ chỉ còn ô "từ", nhãn CÙNG dòng với ô số và
+   lựa chọn (chỉ xuống dòng khi chữ đang chọn quá dài); ô cao 36 px, cách 6 px; "Tổ máy cần" không còn chiếm cả dòng. */
 @media (max-width:640px){.gsfilt.lkfilt>.gspow{order:0}.gsfilt.lkfilt>#catQ{flex:1 1 100%}.gsfilt.lkfilt>select{flex:1 0 auto}.lkfilt .gspow input[type=number]{min-width:52px}
-.lkfilt .lkcompr{flex-wrap:wrap;height:auto;min-height:40px}.lkfilt .lkcompr>label{flex:1 0 100%!important;padding:6px 10px 0}.lkfilt .lkcompr>:is(input,select){height:34px}
+.lkfilt .lkcompr{flex-wrap:wrap;height:auto;min-height:36px}.lkfilt .lkcompr>label{padding:0 2px 0 8px;line-height:34px}.lkfilt .lkcompr>:is(input,select){height:34px}
+.gsfilt.lkfilt{gap:6px}.gsfilt.lkfilt>:is(input,select),.lkfilt>.gspow:not(.lkcompr){height:36px}.lkfilt>#catPowerBox>label{padding-left:8px}
+.lkfilt #catCount{display:none}.gsfilt.lkfilt>.gsinfo{flex:0 1 auto;min-height:36px}/* số model đã có ở thanh "Tìm kiếm / lọc": dòng đếm chỉ còn nút "Xoá lọc", đứng cạnh "Sắp xếp" */
 .gsfilt.lkfilt>select{padding:6px 2px 6px 6px}.filtrows.open:has(>.lkfilt){max-height:62dvh;overflow-y:auto;overscroll-behavior:contain;padding:2px}#ov:has(.cattabs){padding-left:8px;padding-right:8px}#mdl:has(.cattabs){padding-left:10px;padding-right:10px}}
 /* Tờ riêng của một tổ máy trong chi tiết Tổ máy (ba-viec-man-hinh, Khoa 12/12/2026): nhãn | giá trị nguyên văn, tờ dài gập phần sau. */
 .tmsheetkv{display:grid;grid-template-columns:minmax(90px,38%) minmax(0,1fr);gap:2px 10px;margin:4px 0}.tmsheetkv dt{color:var(--dim);overflow-wrap:anywhere}.tmsheetkv dd{margin:0;overflow-wrap:anywhere}.tmsheetkv .tmsheetfull{grid-column:1/-1}.tmsheetkv .tmsheethead{font-weight:600}
@@ -4839,8 +4845,10 @@ function catLkOf(e) {
 const LK_SEL = [["catCyl", "cyl", "Xi lanh"], ["catLay", "lay", "Bố trí xi lanh", "Bố trí"], ["catEmis", "emis", "Khí thải"], ["catSpeed", "speed", "Tốc độ quay", "Tốc độ"],
   ["catGov", "gov", "Điều tốc"], ["catCool", "cool", "Làm mát"], ["catStart", "start", "Khởi động"], ["catAsp", "asp", "Hệ thống nạp khí", "Nạp khí"]];
 // Ô chọn: mỗi giá trị có ở ≥ 1 model kèm số model, "chưa ghi" cuối; giá trị đang chọn mà không còn model nào vẫn giữ (0).
+// Không kèm nhãn ô (loc-dong-co-dt-gon, Khoa 19/12/2026: "chỉ cần Thẳng hàng, không cần Bố trí: Thẳng hàng"): nhãn ô là lựa chọn đầu;
+// ô đang chọn hiện giá trị không kèm số model (catLkShort), danh sách thả xuống giữ "(N)".
 function catLkSelHtml(s, title, short, fc) {
-  const L = window.GenbidLocDongCo, cur = String(catView.lk[s] || ""), pre = (short || title) + ": ";
+  const L = window.GenbidLocDongCo, cur = String(catView.lk[s] || ""), pre = "";
   const opt = (v, l) => h`<option value="${v}" ${String(v) === cur ? "selected" : ""}>${l}</option>`;
   const list = fc[s].map(([id, n]) => [String(id), n]);
   if (cur && cur !== L.NONE && !list.some(([id]) => id === cur)) list.push([cur, 0]);
@@ -4853,10 +4861,10 @@ function catLkParts(all) {
   const fc = catLkFacets(all), f = catView.lk, none = !!f.comprNone;
   const out = { catPowBox: catLkPowHtml(fc) };
   for (const [id, s, t, sh] of LK_SEL) out[id] = h`<select id="${id}" aria-label="${t}">${raw(catLkSelHtml(s, t, sh, fc))}</select>`;
-  out.catComprBox = h`<div class="gspow lkcompr" id="catComprBox" role="group" aria-label="Tỉ số nén" title="Tỉ số nén từ – đến (vd. 16 – 18): model có ít nhất một giá trị trong khoảng; ${fc.compr} model có số">
+  // Chỉ ô "từ" (loc-dong-co-dt-gon, Khoa 19/12/2026: "chỉ cần filter từ, không cần filter đến"): model có ít nhất một giá trị ≥ số gõ.
+  out.catComprBox = h`<div class="gspow lkcompr" id="catComprBox" role="group" aria-label="Tỉ số nén" title="Tỉ số nén từ (vd. 16): model có ít nhất một giá trị từ số này trở lên; ${fc.compr} model có số">
       <label for="catComprFrom">Tỉ số nén</label>
-      <input type="number" id="catComprFrom" min="0" step="any" value="${f.comprFrom}" placeholder="từ" aria-label="Tỉ số nén từ" ${none ? "disabled" : ""}><span class="lkdash">–</span>
-      <input type="number" id="catComprTo" min="0" step="any" value="${f.comprTo}" placeholder="đến" aria-label="Tỉ số nén đến" ${none ? "disabled" : ""}>
+      <input type="number" id="catComprFrom" min="0" step="any" value="${f.comprFrom}" placeholder="từ" aria-label="Tỉ số nén từ" ${none ? "disabled" : ""}>
       <select id="catComprNone" aria-label="Tỉ số nén chưa ghi">${raw(h`<option value="" ${none ? "" : "selected"}>có ghi</option><option value="1" ${none ? "selected" : ""}>chưa ghi (${fc.comprNone})</option>`)}</select>
     </div>`;
   return out;
@@ -4876,10 +4884,9 @@ const catLkPowSel = (fc) => {
 };
 function catLkPowHtml(fc) {
   const f = catView.lk, none = !!f.powNone;
-  return h`<div class="gspow lkcompr lkpow" id="catPowBox" role="group" aria-label="Công suất động cơ (kWm / HP)" title="Công suất của ĐỘNG CƠ (số của hãng khi có, không thì số nhà cung cấp ghi cho động cơ; không phải kVA / kW của tổ máy), từ – đến: model có ít nhất một số trong khoảng. kWm và HP so với nhau bằng công thức quy đổi có sẵn (1 hp = 0,7457 kW). ${fc.pow} động cơ có số, ${fc.powNone} chưa có số">
+  return h`<div class="gspow lkcompr lkpow" id="catPowBox" role="group" aria-label="Công suất động cơ (kWm / HP)" title="Công suất của ĐỘNG CƠ (số của hãng khi có, không thì số nhà cung cấp ghi cho động cơ; không phải kVA / kW của tổ máy), từ: model có ít nhất một số từ số gõ trở lên. kWm và HP so với nhau bằng công thức quy đổi có sẵn (1 hp = 0,7457 kW). ${fc.pow} động cơ có số, ${fc.powNone} chưa có số">
       <label for="catPowFrom">Công suất động cơ</label>
-      <input type="number" id="catPowFrom" min="0" step="any" value="${f.powFrom}" placeholder="từ" aria-label="Công suất động cơ từ" ${none ? "disabled" : ""}><span class="lkdash">–</span>
-      <input type="number" id="catPowTo" min="0" step="any" value="${f.powTo}" placeholder="đến" aria-label="Công suất động cơ đến" ${none ? "disabled" : ""}>
+      <input type="number" id="catPowFrom" min="0" step="any" value="${f.powFrom}" placeholder="từ" aria-label="Công suất động cơ từ" ${none ? "disabled" : ""}>
       <select id="catPowUnit" aria-label="Đơn vị công suất động cơ">${raw(catLkPowSel(fc))}</select>
     </div>`;
 }
@@ -4887,11 +4894,11 @@ function catLkPowHtml(fc) {
 function catLkSelsRedraw(all) {
   if (!$("#catCyl") || !catLkOn()) return;
   const fc = catLkFacets(all);
-  for (const [id, s, t, sh] of LK_SEL) { const el = $("#" + id); el.innerHTML = catLkSelHtml(s, t, sh, fc); fitSel(el); }
+  for (const [id, s, t, sh] of LK_SEL) { const el = $("#" + id); el.innerHTML = catLkSelHtml(s, t, sh, fc); catLkShort(el); fitSel(el); }
   const n = $("#catComprNone");
-  if (n) { n.options[1].textContent = `chưa ghi (${fc.comprNone})`; fitSel(n); }
+  if (n) { const o = n.options[1]; o.dataset.full = `chưa ghi (${fc.comprNone})`; delete o.dataset.short; catLkShort(n); fitSel(n); }
   const pu = $("#catPowUnit");
-  if (pu) { pu.innerHTML = catLkPowSel(fc); fitSel(pu); $("#catPowBox").title = $("#catPowBox").title.replace(/\d+ động cơ có số, \d+ chưa có số$/, `${fc.pow} động cơ có số, ${fc.powNone} chưa có số`); }
+  if (pu) { pu.innerHTML = catLkPowSel(fc); catLkShort(pu); fitSel(pu); $("#catPowBox").title = $("#catPowBox").title.replace(/\d+ động cơ có số, \d+ chưa có số$/, `${fc.pow} động cơ có số, ${fc.powNone} chưa có số`); }
 }
 // Viền ô đang lọc + nút "Xoá lọc" của tab Động cơ; trả số bộ lọc đang bật (cả ô cũ).
 function catFiltMarks() {
@@ -4926,6 +4933,16 @@ function catUseChip(e) {
 // Ô Loại: lựa chọn đang chọn mang chữ ngắn (data-short), các lựa chọn khác chữ đủ kèm số (data-full); gọi trước fitSel.
 function catUseLabels(sel) {
   for (const o of sel.options) o.textContent = o.selected ? o.dataset.short : o.dataset.full;
+}
+// Ô chọn của khối lọc tab Động cơ (loc-dong-co-dt-gon, Khoa 19/12/2026, gọn trên điện thoại): lựa chọn đang chọn hiện giá trị không kèm
+// "(N)" ("Thẳng hàng" thay "Thẳng hàng (1277)"), danh sách thả xuống giữ số. Chữ đầy đủ giữ ở data-full (đặt lần đầu, hay khi ô vẽ lại).
+function catLkShort(sel) {
+  if (!sel) return;
+  for (const o of sel.options) {
+    if (o.dataset.full == null) o.dataset.full = o.textContent;
+    if (o.dataset.short == null) o.dataset.short = o.dataset.full.replace(/\s\(\d+\)$/, "");
+  }
+  catUseLabels(sel);
 }
 // Chi tiết: "Động cơ · tàu" / "Động cơ · máy phát điện" / lẫn thì số dòng mỗi loại (dòng nguồn có nhãn "Tàu" ở bảng bên dưới).
 function catUseDetail(e) {
@@ -4984,8 +5001,10 @@ function renderCatalog() {
   // Thông số cấu hình (Khoa, 2026-11-04): động cơ, bộ điều khiển, đầu phát là 3 tab, không chọn trong dropdown.
   const tabs = catTabsHtml(cat);
   const selMake = h`<select id="catMake" aria-label="Hãng">${raw(opt("", "Hãng", f.make) + makes.map(([m, n]) => opt(m, m === "—" ? `Nguồn không ghi hãng (${n})` : `${m} (${n})`, f.make)).join(""))}</select>`;
-  const selBrand = h`<select id="catBrand" aria-label="Thương hiệu" title="Thương hiệu (TH): nước của hãng">${raw(opt("", "Thương hiệu", f.brand) + brandOpts.map(([c, n]) => opt(c, c === "?" ? `TH: không ghi (${n})` : `TH: ${catCountry(c)} (${n})`, f.brand)).join(""))}</select>`;
-  const selMade = h`<select id="catMade" aria-label="Nơi sản xuất" title="Nơi sản xuất (SX): Trung Quốc khi hãng Trung Quốc hoặc dòng nguồn ghi nhà máy ở Trung Quốc của hãng ngoại (DCEC, CCEC, Stamford Vô Tích...)">${raw(opt("", "Nơi sản xuất", f.made) + madeOpts.map(([c, n]) => opt(c, c === "?" ? `SX: không ghi (${n})` : `SX: ${catCountry(c)} (${n})`, f.made)).join(""))}</select>`;
+  // Tab Động cơ (loc-dong-co-dt-gon, Khoa 19/12/2026): giá trị không kèm nhãn ô ("Trung Quốc" thay "TH: Trung Quốc"); tab khác giữ.
+  const lkNoPre = catView.kind === "engine" && catLkOn(), thPre = lkNoPre ? "" : "TH: ", sxPre = lkNoPre ? "" : "SX: ";
+  const selBrand = h`<select id="catBrand" aria-label="Thương hiệu" title="Thương hiệu (TH): nước của hãng">${raw(opt("", "Thương hiệu", f.brand) + brandOpts.map(([c, n]) => opt(c, c === "?" ? `${thPre}không ghi (${n})` : `${thPre}${catCountry(c)} (${n})`, f.brand)).join(""))}</select>`;
+  const selMade = h`<select id="catMade" aria-label="Nơi sản xuất" title="Nơi sản xuất (SX): Trung Quốc khi hãng Trung Quốc hoặc dòng nguồn ghi nhà máy ở Trung Quốc của hãng ngoại (DCEC, CCEC, Stamford Vô Tích...)">${raw(opt("", "Nơi sản xuất", f.made) + madeOpts.map(([c, n]) => opt(c, c === "?" ? `${sxPre}không ghi (${n})` : `${sxPre}${catCountry(c)} (${n})`, f.made)).join(""))}</select>`;
   // Loại (may-tau-phan-loai C6, Khoa 15/12/2026): như ô "Loại" của tab Tổ máy; số = số động cơ, đếm trên mọi động cơ (không theo ô khác).
   const useN = catView.kind === "engine" ? catUseFacets(all) : null;
   // Lựa chọn ĐANG CHỌN hiện chữ ngắn không kèm số ("Máy phát điện", "Tàu"; catUseLabels), danh sách thả xuống giữ "(N)": "Máy phát điện (6763)"
@@ -5023,6 +5042,8 @@ function renderCatalog() {
     <div class="mscroll">${raw(miss ? h`<div class="note warn">Danh mục chưa có <b>${miss.name}</b>: model này không có trong bảng chào của nhà cung cấp nào trong hệ thống.</div>` : "")}<div id="catList"></div>
     <div class="muted small" style="margin-top:10px">Rút từ bảng thông số trên website của các nhà cung cấp (mỗi dòng giữ nguyên văn, có link nguồn). Công suất là của tổ máy dùng model đó, không phải công suất trục của động cơ. Hãng chỉ ghi khi nguồn ghi rõ. Thông số khác (xi lanh, tiêu hao nhiên liệu, độ ồn...) chép nguyên văn theo nhãn cột của nguồn; tiêu hao nhiên liệu, độ ồn, kích thước, khối lượng là của tổ máy.</div></div>`;
   renderCatList();
+  // Gắn trước bindFilt: chữ ngắn phải có trước khi fitSel đo (bindFilt gắn fitSel vào change trước các onchange bên dưới).
+  if (lk) $("#catFilt").querySelectorAll("select").forEach((s) => { catLkShort(s); s.addEventListener("change", () => catLkShort(s)); });
   bindFilt("catFilt");
   if (lk) fitQ($("#catQ"));
   const set = (k, v) => { catView = { ...catView, [k]: v, limit: 60 }; renderCatList(); };
@@ -5040,13 +5061,11 @@ function renderCatalog() {
   if (!lk) return;
   const setLk = (k, v) => { catView = { ...catView, lk: { ...catView.lk, [k]: v }, limit: 60 }; renderCatList(); };
   $("#catComprFrom").oninput = (e) => setLk("comprFrom", e.target.value);
-  $("#catComprTo").oninput = (e) => setLk("comprTo", e.target.value);
-  $("#catComprNone").onchange = (e) => { for (const id of ["catComprFrom", "catComprTo"]) $("#" + id).disabled = !!e.target.value; setLk("comprNone", e.target.value); };
+  $("#catComprNone").onchange = (e) => { $("#catComprFrom").disabled = !!e.target.value; setLk("comprNone", e.target.value); };
   $("#catPowFrom").oninput = (e) => setLk("powFrom", e.target.value);
-  $("#catPowTo").oninput = (e) => setLk("powTo", e.target.value);
   $("#catPowUnit").onchange = (e) => {
     const none = e.target.value === "none";
-    for (const id of ["catPowFrom", "catPowTo"]) $("#" + id).disabled = none;
+    $("#catPowFrom").disabled = none;
     catView = { ...catView, lk: { ...catView.lk, powNone: none ? "1" : "", ...(none ? {} : { powUnit: e.target.value }) }, limit: 60 };
     renderCatList();
   };
