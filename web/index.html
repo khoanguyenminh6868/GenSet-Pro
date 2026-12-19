@@ -509,7 +509,7 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 /* Điện thoại (loc-dong-co-dt-gon, Khoa 19/12/2026: "toàn bộ các filter hiện đủ trên 1 trang, không cần phải cuộn xuống"; test
    web/test/loc-dong-co-dt-gon.spec.mjs ở 360 / 390 px): khung Tỉ số nén / Công suất động cơ chỉ còn ô "từ", nhãn CÙNG dòng với ô số và
    lựa chọn (chỉ xuống dòng khi chữ đang chọn quá dài); ô cao 34 px, cách dòng 4 px (36 / 6 px: 11 dòng ở 360 px còn cuộn 11 px); "Tổ máy cần" không còn chiếm cả dòng. */
-@media (max-width:640px){.gsfilt.lkfilt>#catQ{flex:1 1 100%}.gsfilt.lkfilt>select{flex:1 0 auto}.lkfilt .gspow input[type=number]{min-width:52px}
+@media (max-width:640px){.gsfilt.lkfilt>#catQ{flex:1 1 100%}.gsfilt.lkfilt>select{flex:1 0 auto}.lkfilt .gspow input[type=number]{min-width:44px}
 .lkfilt .lkcompr{flex-wrap:wrap;height:auto;min-height:34px}.lkfilt .lkcompr>label{padding:0 2px 0 8px;line-height:32px}.lkfilt .lkcompr>:is(input,select){height:32px}
 .gsfilt.lkfilt{gap:3px 6px}.gsfilt.lkfilt>:is(input,select),.lkfilt>.gspow:not(.lkcompr){height:34px}.lkfilt>#catPowerBox>label{padding-left:8px}
 .lkfilt #catCount{display:none}.gsfilt.lkfilt>.gsinfo{flex:0 1 auto;min-height:34px}/* số model đã có ở thanh "Tìm kiếm / lọc": dòng đếm chỉ còn nút "Xoá lọc", đứng cạnh "Sắp xếp" */
@@ -3887,16 +3887,14 @@ const filtToggle = (id) => h`<button type="button" class="btn sm filttg" id="${i
 const fitCtx = document.createElement("canvas").getContext("2d");
 // Bộ lọc tab Động cơ (.lkfilt, loc-dong-co-cs, Khoa 15/12/2026 "tránh các ô bị mất chữ"): ở MỌI bề rộng, ô chọn rộng đúng chữ đang chọn
 // (inline !important thắng width:100%!important của lưới .gsfilt), hàng ô tự xuống dòng; ô trong khung .gspow: trên máy tính cũng rộng đúng
-// chữ đang chọn (dong-co-loc-gon, Khoa 15/12/2026: "kWm" không chiếm chỗ của "chưa có số (N)"), điện thoại giữ rộng tự nhiên.
+// chữ đang chọn (dong-co-loc-gon, Khoa 15/12/2026: "kWm" không chiếm chỗ của "chưa có số (N)"); điện thoại cũng vậy từ 19/12/2026 (rộng tự nhiên = theo lựa chọn DÀI NHẤT: "có ghi" rộng như "chưa ghi (5577)", khung tỉ số nén không vừa cạnh ô Loại).
 function fitSel(sel) {
-  const inBox = !!sel.closest(".gspow"), lk = !!sel.closest(".lkfilt") && (!inBox || !matchMedia("(max-width:640px)").matches);
+  const inBox = !!sel.closest(".gspow"), lk = !!sel.closest(".lkfilt"); // điện thoại: ô trong khung cũng đo đúng chữ đang chọn (loc-dong-co-dt-thu-tu, 19/12/2026)
   if (!lk && !matchMedia("(max-width:640px)").matches) { sel.style.width = ""; return; }
   const cs = getComputedStyle(sel);
   fitCtx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
   const text = sel.selectedOptions[0]?.text || "", pad = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight) + 28;
-  // Ô chọn trong khung .gspow của tab Động cơ trên điện thoại: phải !important (luật .gspow select{width:auto!important} giữ bề rộng theo
-  // lựa chọn DÀI NHẤT: "có ghi" rộng như "chưa ghi (5577)", 133 px, khung tỉ số nén không vừa cạnh ô Loại; loc-dong-co-dt-thu-tu).
-  if (!lk) { const px = Math.ceil(fitCtx.measureText(text).width + pad) + "px"; if (inBox && sel.closest(".lkfilt")) sel.style.setProperty("width", px, "important"); else sel.style.width = px; return; }
+  if (!lk) { sel.style.width = Math.ceil(fitCtx.measureText(text).width + pad) + "px"; return; }
   // .lkfilt: đo ĐÚNG bề rộng trình duyệt cần (ô chọn ẩn cùng phông / lề, rộng tự nhiên, chỉ lựa chọn đang chọn) — ước bằng canvas hụt 2 px
   // với phông của máy CI ("Briggs & Stratton (1)"). Chữ dài hơn cả dòng (điện thoại: "Chongqing Camel Power Machinery Co., Ltd (1)"):
   // bớt cỡ chữ từng nấc tới 11 px cho vừa, không cắt.
