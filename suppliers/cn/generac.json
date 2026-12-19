@@ -102,7 +102,7 @@
     {
       "n": 101,
       "url": "https://www.generac.com/residential-products/standby-generators/",
-      "accessedAt": "2026-11-09",
+      "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
         "Standby Generator, 10kW | Cellular"
@@ -111,103 +111,333 @@
     },
     {
       "n": 102,
-      "url": "https://www.generac.com/industrial-products/stationary-generators/750kw-industrial-generator-18-1l-sd750/",
-      "accessedAt": "2026-11-09",
+      "url": "https://www.generac.com/industrial-products/stationary-generators/industrial-generator-750kw-md750-18-1/",
+      "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
-        "Model #: SD750"
+        "Model #: MD750-18-1"
       ],
       "file": "sources/generac/102.md"
     },
     {
       "n": 103,
-      "url": "https://www.generac.com/industrial-products/stationary-generators/industrial-generator-600kw-md600/",
-      "accessedAt": "2026-11-09",
+      "url": "https://www.generac.com/industrial-products/stationary-generators/900kw-industrial-generator-37-1l-sd900/",
+      "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
-        "Model #: MD600"
+        "Model #: SDMD900"
       ],
       "file": "sources/generac/103.md"
     },
     {
       "n": 104,
-      "url": "https://www.generac.com/industrial-products/stationary-generators/industrial-generator-600kw-sd600/",
-      "accessedAt": "2026-11-09",
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/24kw-standby-generator-wifi-enabled-7209/",
+      "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
-        "Model #: SD600"
+        "Standby Generator, 24kW | WiFi Enabled"
       ],
       "file": "sources/generac/104.md"
     },
     {
       "n": 105,
-      "url": "https://www.generac.com/industrial-products/stationary-generators/industrial-generator-sd500kw-t4/",
-      "accessedAt": "2026-11-09",
+      "url": "https://www.generac.com/industrial-products/stationary-generators/1000kw-industrial-generator-30-6l-sd1000/",
+      "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
-        "Model #: SD500-T4"
+        "Model #: SDMD1000"
       ],
       "file": "sources/generac/105.md"
     },
     {
       "n": 106,
-      "url": "https://www.generac.com/industrial-products/stationary-generators/industrial-generator-tier-4-final-500kw/",
-      "accessedAt": "2026-11-09",
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/26kw-standby-generator-with-whole-house-switch-wifi-enabled-7291/",
+      "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
-        "Model #: MD500-T4"
+        "Standby Generator, 26kW | With Whole House Switch | WiFi Enabled"
       ],
       "file": "sources/generac/106.md"
     },
     {
       "n": 107,
-      "url": "https://www.generac.com/industrial-products/stationary-generators/industrial-generator-500kw-md500/",
-      "accessedAt": "2026-11-09",
+      "url": "https://www.generac.com/industrial-products/stationary-generators/500kw-industrial-generator-15-2l-sd500/",
+      "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
-        "Model #: MD500"
+        "Model #: SD500"
       ],
       "file": "sources/generac/107.md"
     },
     {
       "n": 108,
-      "url": "https://www.generac.com/industrial-products/stationary-generators/500kw-industrial-generator-15-2l-sd500/",
-      "accessedAt": "2026-11-09",
+      "url": "https://www.generac.com/industrial-products/stationary-generators/industrial-generator-500kw-md500/",
+      "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
-        "Model #: SD500"
+        "Model #: MD500"
       ],
       "file": "sources/generac/108.md"
     },
     {
       "n": 109,
-      "url": "https://www.generac.com/industrial-products/stationary-generators/1000kw-industrial-generator-30-6l-sd1000/",
-      "accessedAt": "2026-11-09",
+      "url": "https://www.generac.com/industrial-products/stationary-generators/industrial-generator-tier-4-final-500kw/",
+      "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
-        "Model #: SDMD1000"
+        "Model #: MD500-T4"
       ],
       "file": "sources/generac/109.md"
     },
     {
       "n": 110,
-      "url": "https://www.generac.com/industrial-products/stationary-generators/900kw-industrial-generator-37-1l-sd900/",
-      "accessedAt": "2026-11-09",
+      "url": "https://www.generac.com/industrial-products/stationary-generators/industrial-generator-sd500kw-t4/",
+      "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
-        "Model #: SDMD900"
+        "Model #: SD500-T4"
       ],
       "file": "sources/generac/110.md"
     },
     {
       "n": 111,
-      "url": "https://www.generac.com/industrial-products/stationary-generators/industrial-generator-750kw-md750-18-1/",
-      "accessedAt": "2026-11-09",
+      "url": "https://www.generac.com/industrial-products/stationary-generators/industrial-generator-600kw-sd600/",
+      "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
-        "Model #: MD750-18-1"
+        "Model #: SD600"
       ],
       "file": "sources/generac/111.md"
+    },
+    {
+      "n": 112,
+      "url": "https://www.generac.com/industrial-products/stationary-generators/industrial-generator-600kw-md600/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Model #: MD600"
+      ],
+      "file": "sources/generac/112.md"
+    },
+    {
+      "n": 113,
+      "url": "https://www.generac.com/industrial-products/stationary-generators/750kw-industrial-generator-18-1l-sd750/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Model #: SD750"
+      ],
+      "file": "sources/generac/113.md"
+    },
+    {
+      "n": 115,
+      "url": "https://www.generac.com/residential-products/standby-generators/diesel/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 30kW | Diesel | 1800rpm"
+      ],
+      "file": "sources/generac/115.md"
+    },
+    {
+      "n": 116,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/?page=2",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 26kW | Cellular"
+      ],
+      "file": "sources/generac/116.md"
+    },
+    {
+      "n": 117,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/standby-generator-10kw-wifi-enabled-7171/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 10kW | WiFi Enabled"
+      ],
+      "file": "sources/generac/117.md"
+    },
+    {
+      "n": 118,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/10kw-standby-generator-with-16-circuit-switch-wifi-enabled-7172/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 10kW | With 16-Circuit Transfer Switch | WiFi Enabled"
+      ],
+      "file": "sources/generac/118.md"
+    },
+    {
+      "n": 119,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/14kw-standby-generator-wifi-enabled-7223/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 14kW | WiFi Enabled, Guardian Series"
+      ],
+      "file": "sources/generac/119.md"
+    },
+    {
+      "n": 120,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/14kw-standby-generator-with-16-circuit-switch-wifi-enabled-7224/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 14kW | With 16-Circuit Transfer Switch | WiFi Enabled, Guardian Series"
+      ],
+      "file": "sources/generac/120.md"
+    },
+    {
+      "n": 121,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/14kW-standby-generator-with-whole-house-switch-wifi-enabled-7225/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 14kW | With Whole House Switch | WiFi Enabled, Guardian Series"
+      ],
+      "file": "sources/generac/121.md"
+    },
+    {
+      "n": 122,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/18kw-standby-generator-wifi-enabled-7226/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 18kW | WiFi Enabled, Guardian Series"
+      ],
+      "file": "sources/generac/122.md"
+    },
+    {
+      "n": 123,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/?page=3",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 18kW | With Whole House Switch | WiFi Enabled, Guardian Series"
+      ],
+      "file": "sources/generac/123.md"
+    },
+    {
+      "n": 124,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/18kw-standby-generator-with-whole-house-switch-wifi-enabled-7228/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 18kW | With Whole House Switch | WiFi Enabled, Guardian Series"
+      ],
+      "file": "sources/generac/124.md"
+    },
+    {
+      "n": 125,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/24kw-standby-generator-with-whole-house-switch-wifi-enabled-7210/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 24kW | With Whole House Switch | WiFi Enabled"
+      ],
+      "file": "sources/generac/125.md"
+    },
+    {
+      "n": 126,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/26kW-Standby-Generator-WiFi-Enabled-7290/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 26kW | WiFi Enabled"
+      ],
+      "file": "sources/generac/126.md"
+    },
+    {
+      "n": 127,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/?page=4",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 30 kW | 120/240 V 1-Phase | CA-MA Emissions"
+      ],
+      "file": "sources/generac/127.md"
+    },
+    {
+      "n": 128,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/?page=5",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 60 kW | 208/240/480 V 3-Phase"
+      ],
+      "file": "sources/generac/128.md"
+    },
+    {
+      "n": 132,
+      "url": "https://www.generac.com/residential-products/standby-generators/?page=5",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 60 kW | 208/240/480 V 3-Phase"
+      ],
+      "file": "sources/generac/132.md"
+    },
+    {
+      "n": 133,
+      "url": "https://www.generac.com/residential-products/standby-generators/?page=6",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 30kW | Diesel | 1800rpm | Extended Tank"
+      ],
+      "file": "sources/generac/133.md"
+    },
+    {
+      "n": 1001,
+      "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=4932e773-7e42-4d09-85be-d64753378326",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "750 kW, 938 kVA, 60 Hz"
+      ],
+      "file": "sources/generac/1001.md"
+    },
+    {
+      "n": 1002,
+      "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=f7c809c6-8360-4311-9f7f-3c9c51966284",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "900 kW, 1,125 kVA, 60 Hz"
+      ],
+      "file": "sources/generac/1002.md"
+    },
+    {
+      "n": 1003,
+      "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=3ed0bdd8-7b2b-4ef7-b1ca-15e41e0816d1",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "1,000 kW, 1,250 kVA, 60 Hz"
+      ],
+      "file": "sources/generac/1003.md"
+    },
+    {
+      "n": 1004,
+      "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=50061994-dd01-41fc-8bae-be3a10f75a71",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "500 kW, 625 kVA, 60 Hz"
+      ],
+      "file": "sources/generac/1004.md"
+    },
+    {
+      "n": 1005,
+      "url": "https://legacy.genconnect.generac.com/Media/vwDoc.axd?d=07122222-5451-44d7-b36b-d3412b3fdd48",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "600 kW, 750 kVA, 60 Hz"
+      ],
+      "file": "sources/generac/1005.md"
     }
   ],
   "confidence": "medium",
@@ -246,10 +476,10 @@
     },
     {
       "n": 102,
-      "title": "750kW Diesel Generator 18.1L| Industrial Power | SDMD750 | Generac",
+      "title": "750kW Diesel Generator 18.1L | Industrial Power | SD750 | Generac",
       "header": [],
       "rows": [
-        "Model #: SD750",
+        "Model #: MD750-18-1",
         "POWERZONE® Pro Sync Controller: Advanced 7-inch color touchscreen controller with Modbus® RTU/TCP, Ethernet, and BMS integration—offering comprehensive system monitoring, diagnostics, and control.",
         "Prime Power Range: 540 kW Prime",
         "Cooling System: Closed-Loop Pressurized with 50/50 Ethylene Glycol for reliability in all climates and reduced maintenance.",
@@ -258,66 +488,51 @@
     },
     {
       "n": 103,
-      "title": "600kW Diesel Generator | Industrial Power | MD600 | Generac",
+      "title": "Industrial Stationary Diesel Generator | 900 kW | Generac",
       "header": [],
       "rows": [
-        "Model #: MD600",
-        "POWERZONE® Pro Sync Controller: Advanced 7-inch color touchscreen controller with Modbus® RTU/TCP, Ethernet, and BMS integration—offering comprehensive system monitoring, diagnostics, and control.",
-        "Prime Power Range: 540 kW Prime",
+        "Model #: SDMD900",
+        "Prime Power: 810 kW",
         "Cooling System: Closed-Loop Pressurized with 50/50 Ethylene Glycol for reliability in all climates and reduced maintenance.",
-        "Power Nodes: 500 kW | 600 kW | 750 kW"
+        "Power Nodes: 900 kW | 1000 kW"
       ]
     },
     {
       "n": 104,
-      "title": "600kW Diesel Generator | Industrial Power | SD600 | Generac",
+      "title": "24kW Guardian Series Home Generator - 7209 | Generac",
       "header": [],
       "rows": [
-        "Model #: SD600",
-        "POWERZONE® Pro Sync Controller: Advanced 7-inch color touchscreen controller with Modbus® RTU/TCP, Ethernet, and BMS integration—offering comprehensive system monitoring, diagnostics, and control.",
-        "Prime Power Range: 540 kW Prime",
-        "Cooling System: Closed-Loop Pressurized with 50/50 Ethylene Glycol for reliability in all climates and reduced maintenance.",
-        "Power Nodes: 500 kW | 600 kW | 750 kW"
+        "Standby Generator, 24kW | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) EN | 10000044454 | English",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) ES-MEX | 10000046045 | Spanish",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) FR-CAN | 10000046056 | French"
       ]
     },
     {
       "n": 105,
-      "title": "500kW Diesel Generator | Industrial Power | SD500-T4 | Generac",
+      "title": "Stationary Diesel Generator | 1000 kW - 30.6 L | Generac",
       "header": [],
       "rows": [
-        "Model #: SD500-T4",
-        "POWERZONE® Pro Sync Controller: Advanced 7-inch color touchscreen controller with Modbus® RTU/TCP, Ethernet, and BMS integration—offering comprehensive system monitoring, diagnostics, and control.",
-        "Prime Power Range: 540 kW Prime",
+        "Model #: SDMD1000",
+        "Prime Power: 810 kW",
         "Cooling System: Closed-Loop Pressurized with 50/50 Ethylene Glycol for reliability in all climates and reduced maintenance.",
-        "Power Nodes: 500 kW | 600 kW | 750 kW"
+        "Power Nodes: 900 kW | 1000 kW"
       ]
     },
     {
       "n": 106,
-      "title": "500kW Diesel Generator | Industrial Power | MD500-T4 | Generac",
+      "title": "26kW Guardian Series Home Generator | 7291 | Generac",
       "header": [],
       "rows": [
-        "Model #: MD500-T4",
-        "POWERZONE® Pro Sync Controller: Advanced 7-inch color touchscreen controller with Modbus® RTU/TCP, Ethernet, and BMS integration—offering comprehensive system monitoring, diagnostics, and control.",
-        "Prime Power Range: 540 kW Prime",
-        "Cooling System: Closed-Loop Pressurized with 50/50 Ethylene Glycol for reliability in all climates and reduced maintenance.",
-        "Power Nodes: 500 kW | 600 kW | 750 kW"
+        "Standby Generator, 26kW | With Whole House Switch | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR HSB | A0006652600 | English",
+        "| Emissions Warranty Statement | EWAR HSB ES-MX | A0007528060 | Spanish",
+        "| Emissions Warranty Statement | EWAR HSB FR-CA | A0007528063 | French",
+        "| Emissions Warranty Statement | EWAR SSI (E P3) EN | 10000046247 | English"
       ]
     },
     {
       "n": 107,
-      "title": "500kW Diesel Generator | Industrial Power | MD500 | Generac",
-      "header": [],
-      "rows": [
-        "Model #: MD500",
-        "POWERZONE® Pro Sync Controller: Advanced 7-inch color touchscreen controller with Modbus® RTU/TCP, Ethernet, and BMS integration—offering comprehensive system monitoring, diagnostics, and control.",
-        "Prime Power Range: 540 kW Prime",
-        "Cooling System: Closed-Loop Pressurized with 50/50 Ethylene Glycol for reliability in all climates and reduced maintenance.",
-        "Power Nodes: 500 kW | 600 kW | 750 kW"
-      ]
-    },
-    {
-      "n": 108,
       "title": "500kW Diesel Generator | Industrial Power | SD500 | Generac",
       "header": [],
       "rows": [
@@ -329,37 +544,417 @@
       ]
     },
     {
-      "n": 109,
-      "title": "1000kW Diesel Generator 30.6L | Industrial Power | SDMD1000 | Generac",
+      "n": 108,
+      "title": "500kW Diesel Generator | Industrial Power | MD500 | Generac",
       "header": [],
       "rows": [
-        "Model #: SDMD1000",
-        "Prime Power: 810 kW",
-        "Cooling System: Closed-Loop Pressurized with 50/50 Ethylene Glycol for reliability in all climates and reduced maintenance.",
-        "Power Nodes: 900 kW | 1000 kW"
-      ]
-    },
-    {
-      "n": 110,
-      "title": "Generac Industrial Power - 900kW Diesel Generator 30.6L | Generac Industrial Power | SDMD900",
-      "header": [],
-      "rows": [
-        "Model #: SDMD900",
-        "Prime Power: 810 kW",
-        "Cooling System: Closed-Loop Pressurized with 50/50 Ethylene Glycol for reliability in all climates and reduced maintenance.",
-        "Power Nodes: 900 kW | 1000 kW"
-      ]
-    },
-    {
-      "n": 111,
-      "title": "750kW Diesel Generator 18.1L | Industrial Power | SD750 | Generac",
-      "header": [],
-      "rows": [
-        "Model #: MD750-18-1",
+        "Model #: MD500",
         "POWERZONE® Pro Sync Controller: Advanced 7-inch color touchscreen controller with Modbus® RTU/TCP, Ethernet, and BMS integration—offering comprehensive system monitoring, diagnostics, and control.",
         "Prime Power Range: 540 kW Prime",
         "Cooling System: Closed-Loop Pressurized with 50/50 Ethylene Glycol for reliability in all climates and reduced maintenance.",
         "Power Nodes: 500 kW | 600 kW | 750 kW"
+      ]
+    },
+    {
+      "n": 109,
+      "title": "500kW Diesel Generator | Industrial Power | MD500-T4 | Generac",
+      "header": [],
+      "rows": [
+        "Model #: MD500-T4",
+        "POWERZONE® Pro Sync Controller: Advanced 7-inch color touchscreen controller with Modbus® RTU/TCP, Ethernet, and BMS integration—offering comprehensive system monitoring, diagnostics, and control.",
+        "Prime Power Range: 540 kW Prime",
+        "Cooling System: Closed-Loop Pressurized with 50/50 Ethylene Glycol for reliability in all climates and reduced maintenance.",
+        "Power Nodes: 500 kW | 600 kW | 750 kW"
+      ]
+    },
+    {
+      "n": 110,
+      "title": "500kW Diesel Generator | Industrial Power | SD500-T4 | Generac",
+      "header": [],
+      "rows": [
+        "Model #: SD500-T4",
+        "POWERZONE® Pro Sync Controller: Advanced 7-inch color touchscreen controller with Modbus® RTU/TCP, Ethernet, and BMS integration—offering comprehensive system monitoring, diagnostics, and control.",
+        "Prime Power Range: 540 kW Prime",
+        "Cooling System: Closed-Loop Pressurized with 50/50 Ethylene Glycol for reliability in all climates and reduced maintenance.",
+        "Power Nodes: 500 kW | 600 kW | 750 kW"
+      ]
+    },
+    {
+      "n": 111,
+      "title": "600kW Diesel Generator | Industrial Power | SD600 | Generac",
+      "header": [],
+      "rows": [
+        "Model #: SD600",
+        "POWERZONE® Pro Sync Controller: Advanced 7-inch color touchscreen controller with Modbus® RTU/TCP, Ethernet, and BMS integration—offering comprehensive system monitoring, diagnostics, and control.",
+        "Prime Power Range: 540 kW Prime",
+        "Cooling System: Closed-Loop Pressurized with 50/50 Ethylene Glycol for reliability in all climates and reduced maintenance.",
+        "Power Nodes: 500 kW | 600 kW | 750 kW"
+      ]
+    },
+    {
+      "n": 112,
+      "title": "600kW Diesel Generator | Industrial Power | MD600 | Generac",
+      "header": [],
+      "rows": [
+        "Model #: MD600",
+        "POWERZONE® Pro Sync Controller: Advanced 7-inch color touchscreen controller with Modbus® RTU/TCP, Ethernet, and BMS integration—offering comprehensive system monitoring, diagnostics, and control.",
+        "Prime Power Range: 540 kW Prime",
+        "Cooling System: Closed-Loop Pressurized with 50/50 Ethylene Glycol for reliability in all climates and reduced maintenance.",
+        "Power Nodes: 500 kW | 600 kW | 750 kW"
+      ]
+    },
+    {
+      "n": 113,
+      "title": "Stationary Industrial Diesel Generator | 750 kW | Generac",
+      "header": [],
+      "rows": [
+        "Model #: SD750",
+        "POWERZONE® Pro Sync Controller: Advanced 7-inch color touchscreen controller with Modbus® RTU/TCP, Ethernet, and BMS integration—offering comprehensive system monitoring, diagnostics, and control.",
+        "Prime Power Range: 540 kW Prime",
+        "Cooling System: Closed-Loop Pressurized with 50/50 Ethylene Glycol for reliability in all climates and reduced maintenance.",
+        "Power Nodes: 500 kW | 600 kW | 750 kW"
+      ]
+    },
+    {
+      "n": 115,
+      "title": "Diesel Powered Home & Small Business Standby Generators | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 30kW | Diesel | 1800rpm",
+        "Model Number: RA03022S",
+        "Standby Generator, 30kW | Diesel | 1800rpm | Extended Tank",
+        "Model Number: RA03022L",
+        "Standby Generator, 48kW | Diesel | 1800rpm | Single Phase Only",
+        "Model Number: RD04833",
+        "Model Number: RD04833S"
+      ]
+    },
+    {
+      "n": 116,
+      "title": "Gas Powered Whole House & Home Standby Generators | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 26kW | Cellular",
+        "Model Number: G0073270",
+        "Standby Generator, 28kW | Cellular",
+        "Model Number: G0072820",
+        "Model Number: G0073290",
+        "Standby Generator, 10kVA | 50Hz | WiFi Enabled",
+        "Model Number: G0071450",
+        "Standby Generator, 10kW | WiFi Enabled",
+        "Model Number: G0071710",
+        "Standby Generator, 10kW | With 16-Circuit Transfer Switch | WiFi Enabled",
+        "Model Number: G0071720",
+        "Standby Generator, 13kVA | 50Hz | WiFi Enabled",
+        "Model Number: G0071460",
+        "Standby Generator, 14kW | WiFi Enabled, Guardian Series",
+        "Model Number: G0072230",
+        "Standby Generator, 14kW | With 16-Circuit Transfer Switch | WiFi Enabled, Guardian Series",
+        "Model Number: G0072240",
+        "Standby Generator, 14kW | With Whole House Switch | WiFi Enabled, Guardian Series",
+        "Model Number: G0072250",
+        "Model Number: G0071630",
+        "Standby Generator, 18kW | WiFi Enabled, Guardian Series",
+        "Model Number: G0072260"
+      ]
+    },
+    {
+      "n": 117,
+      "title": "10kW Guardian Series Home Generator | 7171 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 10kW | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR HSB | A0006652600 | English",
+        "| Emissions Warranty Statement | EWAR HSB ES-MX | A0007528060 | Spanish",
+        "| Emissions Warranty Statement | EWAR HSB FR-CA | A0007528063 | French",
+        "| Emissions Warranty Statement | EWAR SSI (E P3) EN | 10000046247 | English"
+      ]
+    },
+    {
+      "n": 118,
+      "title": "10kW Guardian Series Home Generator with Transfer Switch | 7172 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 10kW | With 16-Circuit Transfer Switch | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR HSB | A0006652600 | English",
+        "| Emissions Warranty Statement | EWAR HSB ES-MX | A0007528060 | Spanish",
+        "| Emissions Warranty Statement | EWAR HSB FR-CA | A0007528063 | French",
+        "| Emissions Warranty Statement | EWAR SSI (E P3) EN | 10000046247 | English"
+      ]
+    },
+    {
+      "n": 119,
+      "title": "14kW Guardian Series Home Generator | 7223 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 14kW | WiFi Enabled, Guardian Series",
+        "Standby Generator, 14kW | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) EN | 10000044454 | English",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) ES-MEX | 10000046045 | Spanish",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) FR-CAN | 10000046056 | French"
+      ]
+    },
+    {
+      "n": 120,
+      "title": "14kW Guardian Series Home Generator with Transfer Switch | 7224 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 14kW | With 16-Circuit Transfer Switch | WiFi Enabled, Guardian Series",
+        "Standby Generator, 14kW | With 16-Circuit Transfer Switch | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) EN | 10000044454 | English",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) ES-MEX | 10000046045 | Spanish",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) FR-CAN | 10000046056 | French"
+      ]
+    },
+    {
+      "n": 121,
+      "title": "14kW Guardian Series Home Generator with Transfer Switch | 7225 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 14kW | With Whole House Switch | WiFi Enabled, Guardian Series",
+        "Standby Generator, 14kW | With Whole House Switch | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) EN | 10000044454 | English",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) ES-MEX | 10000046045 | Spanish",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) FR-CAN | 10000046056 | French"
+      ]
+    },
+    {
+      "n": 122,
+      "title": "18kW Guardian Series Home Generator | 7226 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 18kW | WiFi Enabled, Guardian Series",
+        "Standby Generator, 18kW | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) EN | 10000044454 | English",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) ES-MEX | 10000046045 | Spanish",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) FR-CAN | 10000046056 | French"
+      ]
+    },
+    {
+      "n": 123,
+      "title": "Gas Powered Whole House & Home Standby Generators | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 18kW | With Whole House Switch | WiFi Enabled, Guardian Series",
+        "Model Number: G0072280",
+        "Standby Generator, 20kW | 3-Phase | WiFi Enabled",
+        "Model Number: G0070770",
+        "Standby Generator, 22kW | WiFi Enabled",
+        "Model Number: G0070420",
+        "Standby Generator, 22kW | With Whole House Switch | WiFi Enabled",
+        "Model Number: G0070430",
+        "Standby Generator, 24kW | WiFi Enabled",
+        "Model Number: G0072090",
+        "Standby Generator, 24kW | With Whole House Switch | WiFi Enabled",
+        "Model Number: G0072101",
+        "Standby Generator, 25 kW | 3600 RPM",
+        "Model Number: RG02515A",
+        "Standby Generator, 25 kW | 208/240/480 V 3-Phase | CA-MA Emissions",
+        "Model Number: XG02525CUAX",
+        "Standby Generator, 25 kW | 120/240 V 1-Phase | CA-MA Emissions",
+        "Model Number: XG02525AUAX",
+        "Standby Generator, 26kW | WiFi Enabled",
+        "Model Number: G0072900",
+        "Standby Generator, 26kW | With Whole House Switch | WiFi Enabled",
+        "Model Number: G0072910",
+        "Standby Generator, 30 kW | 3600 RPM",
+        "Model Number: RG03015A"
+      ]
+    },
+    {
+      "n": 124,
+      "title": "18kW Guardian Series Home Generator with Transfer Switch | 7228 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 18kW | With Whole House Switch | WiFi Enabled, Guardian Series",
+        "Standby Generator, 18kW | With Whole House Switch | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) EN | 10000044454 | English",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) ES-MEX | 10000046045 | Spanish",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) FR-CAN | 10000046056 | French"
+      ]
+    },
+    {
+      "n": 125,
+      "title": "24kW Guardian Series Home Generator | 7210 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 24kW | With Whole House Switch | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) EN | 10000044454 | English",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) ES-MEX | 10000046045 | Spanish",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) FR-CAN | 10000046056 | French"
+      ]
+    },
+    {
+      "n": 126,
+      "title": "26kW Guardian Series Home Generator | 7290 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 26kW | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR HSB | A0006652600 | English",
+        "| Emissions Warranty Statement | EWAR HSB ES-MX | A0007528060 | Spanish",
+        "| Emissions Warranty Statement | EWAR HSB FR-CA | A0007528063 | French",
+        "| Emissions Warranty Statement | EWAR SSI (E P3) EN | 10000046247 | English"
+      ]
+    },
+    {
+      "n": 127,
+      "title": "Gas Powered Whole House & Home Standby Generators | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 30 kW | 120/240 V 1-Phase | CA-MA Emissions",
+        "Model Number: XG03025AUAX",
+        "Standby Generator, 30 kW | 208/240/480 V 3-Phase | CA-MA Emissions",
+        "Model Number: XG03025CUAX",
+        "Standby Generator, 32 kW | 120/240 V 1-Phase",
+        "Model Number: XG03245ANAX",
+        "Standby Generator, 32 kW | 208/240/480 V 3-Phase",
+        "Model Number: XG03245CNAX",
+        "Standby Generator, 40 kW | 120/240 V 1-Phase",
+        "Model Number: XG04045ANAX",
+        "Standby Generator, 40 kW | 208/240/480 V 3-Phase",
+        "Model Number: XG04045CNAX",
+        "Standby Generator, 40 kW | 120/240 V 1-Phase | CA-MA Emissions",
+        "Model Number: XG04045ANAC",
+        "Standby Generator, 40 kW | 208/240/480 V 3-Phase | CA-MA Emissions",
+        "Model Number: XG04045CNAC",
+        "Standby Generator, 48kW | With ecobee by Generac Smart Thermostat | 120/240 V 1-Phase",
+        "Model Number: XG04845ANAX",
+        "Standby Generator, 48 kW | 208/240/480 V 3-Phase",
+        "Model Number: XG04845CNAX",
+        "Standby Generator, 48kW | With ecobee by Generac Smart Thermostat | 120/240 V 1-Phase | CA-MA Emissions",
+        "Model Number: XG04845ANAC",
+        "Standby Generator, 48 kW | 208/240/480 V 3-Phase | CA-MA Emissions",
+        "Model Number: XG04845CNAC"
+      ]
+    },
+    {
+      "n": 128,
+      "title": "Gas Powered Whole House & Home Standby Generators | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 60 kW | 208/240/480 V 3-Phase",
+        "Model Number: XG06045CNAX",
+        "Standby Generator, 60 kW | 208/240/480 V 3-Phase | CA-MA Emissions",
+        "Model Number: XG06045CNAC",
+        "Standby Generator, 60 kW | 120/240 V 1-Phase",
+        "Model Number: XG06045ANAX",
+        "Standby Generator, 60 kW | 120/240 V 1-Phase | CA-MA Emissions",
+        "Model Number: XG06045ANAC",
+        "Standby Generator, 80 kW | 120/240 V 1-Phase | CA-MA Emissions",
+        "Model Number: XG08045ANAC",
+        "Standby Generator, 80 kW | 120/240 V 1-Phase",
+        "Model Number: XG08045ANAX",
+        "Standby Generator, 80 kW | 208/240/480 V 3-Phase",
+        "Model Number: XG08045CNAX",
+        "Standby Generator, 80 kW | 208/240/480 V 3-Phase | CA-MA Emissions",
+        "Model Number: XG08045CNAC",
+        "Standby Generator, 100 kW | CA-MA Emissions",
+        "Model Number: RG10090C",
+        "Standby Generator, 130 kW | CA-MA Emissions",
+        "Model Number: RG13090C",
+        "Standby Generator, 150 kW | CA-MA Emissions",
+        "Model Number: RG15090C"
+      ]
+    },
+    {
+      "n": 132,
+      "title": "Whole House Generators & Home Standby Generators | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 60 kW | 208/240/480 V 3-Phase",
+        "Model Number: XG06045CNAX",
+        "Standby Generator, 60 kW | 208/240/480 V 3-Phase | CA-MA Emissions",
+        "Model Number: XG06045CNAC",
+        "Standby Generator, 60 kW | 120/240 V 1-Phase",
+        "Model Number: XG06045ANAX",
+        "Standby Generator, 60 kW | 120/240 V 1-Phase | CA-MA Emissions",
+        "Model Number: XG06045ANAC",
+        "Standby Generator, 80 kW | 120/240 V 1-Phase | CA-MA Emissions",
+        "Model Number: XG08045ANAC",
+        "Standby Generator, 80 kW | 120/240 V 1-Phase",
+        "Model Number: XG08045ANAX",
+        "Standby Generator, 80 kW | 208/240/480 V 3-Phase",
+        "Model Number: XG08045CNAX",
+        "Standby Generator, 80 kW | 208/240/480 V 3-Phase | CA-MA Emissions",
+        "Model Number: XG08045CNAC",
+        "Standby Generator, 100 kW | CA-MA Emissions",
+        "Model Number: RG10090C",
+        "Standby Generator, 130 kW | CA-MA Emissions",
+        "Model Number: RG13090C",
+        "Standby Generator, 150 kW | CA-MA Emissions",
+        "Model Number: RG15090C",
+        "Standby Generator, 30kW | Diesel | 1800rpm",
+        "Model Number: RA03022S"
+      ]
+    },
+    {
+      "n": 133,
+      "title": "Whole House Generators & Home Standby Generators | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 30kW | Diesel | 1800rpm | Extended Tank",
+        "Model Number: RA03022L",
+        "Standby Generator, 48kW | Diesel | 1800rpm | Single Phase Only",
+        "Model Number: RD04833",
+        "Model Number: RD04833S"
+      ]
+    },
+    {
+      "n": 1001,
+      "title": "Datasheet: SD750 & MD750",
+      "header": [],
+      "rows": [
+        "## SD750 & MD750 |",
+        "**Standby Power Rating**",
+        "750 kW, 938 kVA, 60 Hz",
+        "**Prime Power Rating**",
+        "675 kW, 844 kVA, 60 Hz"
+      ]
+    },
+    {
+      "n": 1002,
+      "title": "Datasheet: SD900 & MD900",
+      "header": [],
+      "rows": [
+        "## SD900 & MD900",
+        "**Standby Power Rating**",
+        "900 kW, 1,125 kVA, 60 Hz"
+      ]
+    },
+    {
+      "n": 1003,
+      "title": "Datasheet: SD1000 & MD1000",
+      "header": [],
+      "rows": [
+        "## SD1000 & MD1000",
+        "**Standby Power Rating**",
+        "1,000 kW, 1,250 kVA, 60 Hz",
+        "**Prime Power Rating***",
+        "900 kW, 1,125 kVA, 60 Hz"
+      ]
+    },
+    {
+      "n": 1004,
+      "title": "Datasheet: SD500 & MD500",
+      "header": [],
+      "rows": [
+        "## SD500 & MD500",
+        "**Standby Power Rating**",
+        "500 kW, 625 kVA, 60 Hz",
+        "**Prime Power Rating***",
+        "450 kW, 563 kVA, 60 Hz"
+      ]
+    },
+    {
+      "n": 1005,
+      "title": "Datasheet: MD600 & SD600",
+      "header": [],
+      "rows": [
+        "## MD600 & SD600 |",
+        "**Standby Power Rating**",
+        "600 kW, 750 kVA, 60 Hz",
+        "**Prime Power Rating**",
+        "540 kW, 675 kVA, 60 Hz"
       ]
     }
   ]

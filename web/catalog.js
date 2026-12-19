@@ -1897,6 +1897,11 @@
     { supplierId: "mwm", ns: [1007, 1008], from: "D", fuel: "gas", header: "", why: 'datasheet hãng MWM "TCG 3016 V16" ghi "Natural gas applications 50 Hz" và "a minimum methane number of MN 80 for natural gas" (n1008: "天然气应用 50 Hz"; From: mwm.net/en/gas-engines-gensets/gas-engine-tcg-3016/, tệp nguồn lưu 1007.md / 1008.md)' },
     { supplierId: "zc-power", ns: [109], part: "genset", fuel: "gasoline", why: 'tên trang "Gasoline Generators | Factory-Direct Prices | ZC Power"' },
     // doc-7-ncc (Khoa 19/12/2026): the page titles of the GENSET_SHEETS sets added then.
+    { supplierId: "calsion-hefei", ns: [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010], part: "genset", fuel: "diesel", why: 'trang ghi "Fuel Type Diesel" (tên dòng "… Diesel Generator Sets with … Engines")' },
+    { supplierId: "generac", ns: [1001, 1002, 1003, 1004, 1005], part: "genset", fuel: "diesel", why: 'tờ thông số ghi "INDUSTRIAL DIESEL GENERATOR SET" (bản chữ Firecrawl in liền "INDUSTRIALDIESELGENERATORSET")' },
+    // generac crawl pages by title (their numbers move from one crawl to the next).
+    { supplierId: "generac", ns: Array.from({ length: 99 }, (_, i) => 101 + i), part: "genset", fuel: "diesel", title: "Diesel Powered Home & Small Business Standby Generators | Generac", why: 'tên trang "Diesel Powered Home & Small Business Standby Generators | Generac"' },
+    { supplierId: "generac", ns: Array.from({ length: 99 }, (_, i) => 101 + i), part: "genset", fuel: "gas", title: "Gas Powered Whole House & Home Standby Generators | Generac", why: 'tên trang "Gas Powered Whole House & Home Standby Generators | Generac"' },
     { supplierId: "kerui-gas", ns: [101], part: "genset", fuel: "gas", why: 'tên trang "沼气发电机组 - 科瑞油气" (tổ máy khí sinh học)' },
     { supplierId: "itc-power", ns: [101], part: "genset", fuel: "diesel", why: 'tên trang "Reliable Diesel Inverter Generator for Businesses | ITC Power"' },
     { supplierId: "itc-power", ns: [102, 103], part: "genset", fuel: "diesel", why: 'tên trang "Silent Diesel Generator | Generator Manufacturer | CE certificate"' },
@@ -8970,6 +8975,13 @@
   ].map(([n, line, why]) => ({ supplierId: "genmac", n, genset: line.split("|")[1].trim(), line, act: "dropspec", keys: ["cyl"], khoa: "Khoa 16/12/2026", why }));
   const ROW_EXCEPTIONS = [
     ...GENMAC_CYL_DROP,
+    // molong-power n101 (re-crawl 19/12/2026, doc-7-ncc): the label | value lines of the MLC250 page read as engine rows: "Speed: 1500rpm/min,
+    // 1800rpm/min" as an engine of "set" "50HZ, 60HZ", and "Engine: Cummins Diesel NT855-GA" with the label cell as its set and no power. The set
+    // is read by GENSET_SHEETS (MLC250); these two give no record.
+    { supplierId: "molong-power", n: 101, genset: "50HZ, 60HZ", line: "| Frequency: | 50HZ, 60HZ | Speed: | 1500rpm/min, 1800rpm/min", act: "drop", khoa: "Khoa 19/12/2026 (doc-7-ncc)",
+      why: "dòng nhãn | giá trị (tần số, tốc độ) đọc nhầm thành dòng động cơ: không bản ghi" },
+    { supplierId: "molong-power", n: 101, genset: "Cummins Diesel NT855-GA", line: "| Engine: | Cummins Diesel NT855-GA | Cummins Diesel NT855-GA | Cummins Diesel NT855-GA", act: "drop", khoa: "Khoa 19/12/2026 (doc-7-ncc)",
+      why: "dòng nhãn | giá trị của trang một tổ máy (MLC250, đọc ở GENSET_SHEETS): ô nhãn đọc nhầm thành tên tổ máy, không công suất: không bản ghi" },
     // genmac-tiep-2 C2 (Khoa 16/12/2026): PYREX G141BS in 4M10G4D0/S với 150 / 140 kVA và "6 | 6750" (xi lanh / cm3 của 6M11), tờ
     // Baudouin [baudouin 1008] ghi 4M10G4D0/S 4 xi lanh, tối đa 88 kVA ESP: nghi in nhầm động cơ, bỏ cả dòng (không đoán 6M11)
     { supplierId: "genmac", n: 5001, genset: "PYREX G141BS", line: "| PYREX G141BS | 150 | 140 | 4M10G4D0/S | 1500 | 6 | 6750 | 2190", act: "drop", khoa: "Khoa 16/12/2026",
@@ -12389,6 +12401,21 @@
       // no frequency. The "Engine" line (D500Ei…, the maker's own codes) is not read: no engine record.
       ...[101, 102, 103, 104].map((n) => ({ supplierId: "itc-power", n: [n], first: /^\| \| Model \| D[SPG]\d/, checked: "19/12/2026",
         grid: { model: /^Model$/, freq: /^Fre(?:q|c)uency$/, levels: [{ label: /^Power$/, range: true }] } })),
+      // calsion-hefei product pages (doc-7-ncc, read with Firecrawl 19/12/2026: the site builds its list with JavaScript): 9 sets a page as the
+      // page shows them (the page writes a wider "Prime Range"; only the sets listed are read). "Frequency 50 Hz / 60 Hz" of the page: none.
+      { supplierId: "calsion-hefei", n: [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010], first: /^Model$/, checked: "19/12/2026",
+        title: /^(?:Silent )?Diesel Generator Sets with [A-Za-z]+ Engines$/, blocks: { start: "File download", size: 10, end: "Download", model: /^C\d+[A-Z]*$/, alias: /^CE\d+[A-Z]*$/ } },
+      // generac home standby pages (re-crawl 19/12/2026, doc-7-ncc): "Standby Generator, 26kW | Cellular" over "Model Number: G0073270" (`list`).
+      // Any crawl page n (the numbers move from one crawl to the next): the first line tells the layout; a one-set page with no "Model
+      // Number:" line gives nothing.
+      // The industrial pages (n102–n111) are not listed: each writes the same "Prime Power Range: 540 kW Prime" for its 500 / 600 / 750 kW sets,
+      // and "kW/kVA Prime: 750/938" where the spec sheet says that is the STANDBY rating. Read instead from the spec sheets of those pages
+      // (n1001–1005, `rating`); not read: the Tier 4 Final sheet (names "SD500 & MD500" again with other figures, pages MD500-T4 / SD500-T4,
+      // and the MD600 page links it too) and the MD500-only sheet (same figures as n1004).
+      { supplierId: "generac", n: [1001, 1002, 1003, 1004, 1005], first: /^## (?:SD|MD)\d+ & (?:SD|MD)\d+(?: \|)?$/, checked: "19/12/2026",
+        rating: { title: /^Datasheet: ((?:SD|MD)\d+ & (?:SD|MD)\d+)$/, levels: [["standby", /^\*\*Standby Power Rating\*\*$/], ["prime", /^\*\*Prime Power Rating\*?\*\*$/]] } },
+      { supplierId: "generac", n: Array.from({ length: 99 }, (_, i) => 101 + i), anyN: true, first: /^Standby Generator, \d+ ?kW\b/, checked: "19/12/2026",
+        list: { head: /^Standby Generator, (\d+(?:\.\d+)?) ?(kW|kVA)\b/i, model: /^Model Number: ([A-Z0-9]+)$/ } },
       // kerui-gas n101: biogas sets (page "沼气发电机组"), "额定功率（ kW ）" is no prime / standby: `rated`; the engine part ("| 发动机参数",
       // its own 额定功率 = the engine's kW) is not read. The 600GF-N and 1500GF-Z blocks of the same page are left out of the saved table
       // (two-cell lines): written here word for word as sources/kerui-gas/101.md has them.
@@ -12396,10 +12423,11 @@
         grid: { model: /^机组型号$/, freq: /^机组频率（ Hz ）$/, stop: /^发动机参数$/, levels: [{ label: /^额定功率（ kW ）$/, level: "rated", unit: "kW" }],
           extra: [["| 机组型号 | 600GF-N", "| 额定功率（ kW ） | 500", "| 额定电压（ V ） | 400", "| 机组频率（ Hz ） | 50", "| 外形尺寸（ mm×mm×mm ） | 4760×2040×2752"],
             ["| 机组型号 | 1500GF-Z", "| 额定功率（ kW ） | 1500", "| 额定电压（ V ） | 10500V", "| 机组频率（ Hz ） | 50", "| 外形尺寸（ mm×mm×mm ） | 9100×3000×2786"]] } },
-      // molong-power n101 MLC250: label | value | label | value; "Rated Power: 200KW/ 250kVA" is no prime word: `rated` (as fromSupplier);
-      // the second "Standby Power:" (254KW, beside "Primary Power: 231KW") is the engine's, past the first match. "50HZ, 60HZ": no frequency.
-      { supplierId: "molong-power", n: [101], first: /^\| Rated Power: \| 200KW\/ 250kVA \| Standby Power: \| 220KW\/ 275kVA$/, checked: "19/12/2026", pairs: true,
-        model: { src: "| Cummins diesel generator Set Model: | MLC250 Diesel Generator", cell: 1, re: /^(MLC\d+) Diesel Generator$/ },
+      // molong-power n101 MLC250 (re-crawl 19/12/2026: the model line is the header): label | value | label | value; "Rated Power: 200KW/ 250kVA"
+      // is no prime word: `rated` (as fromSupplier); the second "Standby Power:" (254KW, beside "Primary Power: 231KW") is the engine's, past the
+      // first match. "50HZ, 60HZ": no frequency.
+      { supplierId: "molong-power", n: [101], first: /^\| Cummins Diesel Generator Set Model: \| MLC\d+ diesel generator \| /, checked: "19/12/2026", pairs: true,
+        model: { label: /^Cummins Diesel Generator Set Model:$/, re: /^(MLC\d+) diesel generator$/i },
         levels: [{ label: /^Rated Power:$/, level: "rated", pair: 0 }, { label: /^Standby Power:$/, level: "standby", pair: 0 }] },
     ].map((x) => ({ checked: "13/12/2026", ...x }));
   })();
@@ -12561,7 +12589,8 @@
   function gensetSheets(s, sheets, note) {
     const out = [], tables = s.specTables || [];
     const matches = (x, t) => x.n.includes(t.n) && x.first.test(firstLineOf(t)) && (!x.title || x.title.test(String(t.title || "")));
-    for (const x of sheets) for (const n of x.n) if (!tables.some((t) => t.n === n && matches(x, t))) {
+    // `anyN` (generac): the entry names every crawl number, so a number with no such table is no lapse.
+    for (const x of sheets) if (!x.anyN) for (const n of x.n) if (!tables.some((t) => t.n === n && matches(x, t))) {
       const ti = tables.findIndex((t) => t.n === n);
       note(ti >= 0 ? tables[ti] : { n, title: "" }, ti >= 0 ? ti : null, null, "bảng trong danh sách tổ máy đổi tiêu đề: không đọc", ti >= 0 ? firstLineOf(tables[ti]) : "không còn bảng nào của nguồn này");
     }
@@ -12616,6 +12645,60 @@
       // tables, which tablesOf never keeps), written here word for word (test: each on a line of sources/<id>/<n>.md).
       //   levels: [{ label, level, unit }] = the FIRST line whose label matches (before `stop`); `range: true` (itc, Khoa 19/12/2026):
       //     "6-6.5 KW" = prime 6, standby 6.5 (the page writes no level; Khoa accepted that reading), one "kW / kVA" part each.
+      // A product list of two lines a set (`list`, generac home standby pages, doc-7-ncc Khoa 19/12/2026): "Standby Generator, 10kW | Cellular"
+      // then "Model Number: G0072570". A model line is read only when the line right above it is a `head` line (G0073290 under the
+      // model line of G0072820 names another variant of an unknown rating: left out, noted). head group 1 = figure, 2 = kW / kVA, the
+      // level the word "Standby" of the line says; a "50Hz" / "60Hz" cell of the head is the frequency.
+      // A spec sheet of two set names (`rating`, generac n1001–1005 "Datasheet: SD750 & MD750", doc-7-ncc Khoa 19/12/2026): each level's line
+      // right after its label line ("**Standby Power Rating**" then "750 kW, 938 kVA, 60 Hz"); every set of the title gets the same figures.
+      if (x.rating) {
+        const rows = (t.rows || []).map((l) => String(l).trim()), names = String((title.match(x.rating.title) || [])[1] || "").split(/\s*&\s*/).filter(Boolean);
+        if (!names.length) { n1("tờ tổ máy không có model", title); return; }
+        const power = {};
+        let freq = null;
+        for (const [lv, re] of x.rating.levels) {
+          const k = rows.findIndex((l) => re.test(l)), m = k >= 0 ? String(rows[k + 1] || "").match(/^(\d[\d,]*) kW, (\d[\d,]*) kVA, (50|60) Hz$/) : null;
+          if (k < 0) continue;
+          if (!m) { n1(`công suất ${lv} không đọc được: để trống`, rows[k + 1] ?? null); continue; }
+          if (freq != null && freq !== +m[3]) { n1("hai mức ghi hai tần số: để trống", rows[k + 1]); continue; }
+          freq = +m[3]; power[lv] = { kW: +m[1].replace(/,/g, ""), kVA: +m[2].replace(/,/g, "") };
+        }
+        const p = sheetPowerChecks(power, n1);
+        for (const name of names) out.push(rec(name, p ? JSON.parse(JSON.stringify(p)) : null, freq));
+        return;
+      }
+      // A list built from divs, one cell a line (`blocks`, calsion-hefei n2001–2010, doc-7-ncc Khoa 19/12/2026): after the line `start` every
+      // set is `size` lines ending with `end`: prime name | standby name | "prime kVA kW" | "standby kVA kW" | engine | governor | open size |
+      // silent size | trailer | "Download". A block of another shape stops the reading of the table (noted). The set is named by its prime name
+      // (C9PS; CE10PS is the same set by its standby rating). The engine cell is not read (no engine record).
+      if (x.blocks) {
+        const b = x.blocks, rows = (t.rows || []).map((l) => String(l).trim()), from = rows.indexOf(b.start);
+        if (from < 0) { n1("bảng tổ máy dạng khối không có dòng mở đầu", b.start); return; }
+        for (let i = from + 1; i < rows.length; i += b.size) {
+          const c = rows.slice(i, i + b.size);
+          if (c.length < b.size || c[b.size - 1] !== b.end || !b.model.test(c[0]) || !b.alias.test(c[1])) { n1("khối tổ máy lệch bố cục: dừng đọc bảng", c.join(" / ")); break; }
+          const power = {};
+          for (const [lv, k] of [["prime", 2], ["standby", 3]]) {
+            const m = c[k].match(/^(\d+(?:\.\d+)?) (\d+(?:\.\d+)?)$/);
+            if (!m) { n1(`công suất ${lv} không đọc được: để trống`, c[k]); continue; }
+            power[lv] = { kVA: +m[1], kW: +m[2] };
+          }
+          out.push(rec(c[0], sheetPowerChecks(power, n1), null, { row: i, line: c[0] }));
+        }
+        return;
+      }
+      if (x.list) {
+        const rows = t.rows || [];
+        rows.forEach((l, i) => {
+          const m = String(l).trim().match(x.list.model);
+          if (!m) return;
+          const h = String(rows[i - 1] ?? "").trim().match(x.list.head);
+          if (!h) { n1("dòng model không có dòng công suất ngay trên: không đọc", l); return; }
+          const u = /kva/i.test(h[2]) ? "kVA" : "kW", f = String(rows[i - 1]).match(/\|\s*(50|60)\s*Hz\b/i);
+          out.push(rec(m[1], { standby: { [u]: +h[1] } }, f ? Number(f[1]) : null, { row: i, line: l }));
+        });
+        return;
+      }
       if (x.grid) {
         const g = x.grid, lab = (l) => { const c = cellsOf(l); while (c.length && !String(c[0]).trim()) c.shift(); return c.map((v) => String(v).trim()); };
         [lines, ...(g.extra || [])].forEach((ls, block) => {
@@ -12674,9 +12757,6 @@
       const power = {}, used = new Set();
       if (x.model.title) model = (title.match(x.model.title) || [])[1] || null;
       if (x.model.line) { const l = lines.find((y) => y === x.model.line); model = l ? cellsOf(l)[x.model.cell] || null : null; }
-      // `src`: the model line the crawl left out of the table (molong-power n101 "| Cummins diesel generator Set Model: | MLC250
-      // Diesel Generator"), written here word for word (test: on a line of sources/<id>/<n>.md); `re` group 1 = the model.
-      if (x.model.src) model = (String(cellsOf(x.model.src)[x.model.cell] || "").trim().match(x.model.re) || [])[1] || null;
       const put = (lv, u, v) => {
         const p = (power[lv] ||= {});
         if (p[u] != null && p[u] !== v) { n1(`công suất ${lv} ghi hai số khác nhau: để trống`, `${p[u]} / ${v}`); p.bad = true; }
@@ -12692,7 +12772,8 @@
         }
         for (const [label, vals] of gsSheetLabels(line, x.pairs)) {
           if (x.stop && x.stop.test(label)) { stopped = true; break; }
-          if (x.model.label && model == null && x.model.label.test(label)) model = String(vals[0] || "").trim() || null;
+          // `re` (molong): group 1 of the value is the model ("MLC250 diesel generator").
+          if (x.model.label && model == null && x.model.label.test(label)) model = (x.model.re ? (String(vals[0] || "").trim().match(x.model.re) || [])[1] : String(vals[0] || "").trim()) || null;
           if (x.freq && freq == null && x.freq.test(label)) { const m = String(vals[0] || "").trim().match(/^(50|60)\s*(?:hz)?$/i); freq = m ? Number(m[1]) : 0; }
           x.levels.forEach((lv, li) => {
             if (!lv.label || used.has(li) || !lv.label.test(label)) return;

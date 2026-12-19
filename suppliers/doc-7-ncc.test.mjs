@@ -41,14 +41,7 @@ test("kerui-gas: 4 tổ máy khí sinh học, 600GF-N và 1500GF-Z từ dòng ng
   assert.equal(CAT.fromSupplier(s, []).length, 0);
 });
 
-test("molong-power: MLC250, dòng model là dòng nguyên văn của tệp nguồn; standby thứ hai (254KW) là của động cơ", () => {
-  const s = sup("molong-power"), notes = [], gs = CAT.gensetsOf(s, notes);
-  assert.equal(gs.length, 1);
-  assert.deepEqual(notes, []);
-  assert.deepEqual([gs[0].model, gs[0].power, gs[0].freq, gs[0].fuel], ["MLC250", { rated: { kW: 200, kVA: 250 }, standby: { kW: 220, kVA: 275 } }, null, "diesel"]);
-  assert.ok(srcLines(s.id, 101).includes("| Cummins diesel generator Set Model: | MLC250 Diesel Generator"));
-  assert.equal(CAT.fromSupplier(s, []).length, 0);
-});
+// molong-power: xem doc-7-ncc-2.test.mjs (trang MLC250 cào lại 19/12/2026, dòng model là tiêu đề bảng).
 
 test("genpower-turkey: đầu phát GNP theo cột, 50 và 60 Hz; ô '10/8 -' và 543/344 (không khớp hệ số công suất) bỏ", () => {
   const s = sup("genpower-turkey"), notes = [], r = CAT.fromSupplier(s, notes);
