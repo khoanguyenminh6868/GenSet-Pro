@@ -1896,6 +1896,12 @@
     // engine maker's own datasheet. `header: ""`: the saved tables have no header line (điều phối 21/11/2026, nhien-lieu-tieu-de-1.md).
     { supplierId: "mwm", ns: [1007, 1008], from: "D", fuel: "gas", header: "", why: 'datasheet hãng MWM "TCG 3016 V16" ghi "Natural gas applications 50 Hz" và "a minimum methane number of MN 80 for natural gas" (n1008: "天然气应用 50 Hz"; From: mwm.net/en/gas-engines-gensets/gas-engine-tcg-3016/, tệp nguồn lưu 1007.md / 1008.md)' },
     { supplierId: "zc-power", ns: [109], part: "genset", fuel: "gasoline", why: 'tên trang "Gasoline Generators | Factory-Direct Prices | ZC Power"' },
+    // doc-7-ncc (Khoa 19/12/2026): the page titles of the GENSET_SHEETS sets added then.
+    { supplierId: "kerui-gas", ns: [101], part: "genset", fuel: "gas", why: 'tên trang "沼气发电机组 - 科瑞油气" (tổ máy khí sinh học)' },
+    { supplierId: "itc-power", ns: [101], part: "genset", fuel: "diesel", why: 'tên trang "Reliable Diesel Inverter Generator for Businesses | ITC Power"' },
+    { supplierId: "itc-power", ns: [102, 103], part: "genset", fuel: "diesel", why: 'tên trang "Silent Diesel Generator | Generator Manufacturer | CE certificate"' },
+    { supplierId: "itc-power", ns: [104], part: "genset", fuel: "diesel", why: 'tên trang "Open Type Diesel Generator | Generator Manufacturer"' },
+    { supplierId: "molong-power", ns: [101], part: "genset", fuel: "diesel", why: 'tên trang "200kW/250kVA Cummins Diesel Generator China Manufacturers Suppliers Factory Exporter"' },
     // kingway-power n117 KGD250B (quyet-13-12-ncc, Khoa duyệt 13/12/2026 câu 5; replaces the 20–22/11 decision "để trống"): the page's own
     // "| Engine Specifications" block of the set (SC9D340D2) writes "| Fuel | Biogas" (sources/kingway-power/117.md line 83); the saved
     // table does not carry that line, the URL is under ".../gas-generagtor-set/biogas-generator-set/". Level B: the page's own table.
@@ -2774,7 +2780,7 @@
     const note = notes ? (t, ti, row, reason, detail) => notes.push({ supplierId: s.id, n: t.n, table: ti, title: String(t.title || ""), row, reason, detail: detail == null ? null : String(detail).slice(0, 200) }) : () => {};
     const ownBrand = (list) => brandIn([s.names?.en, ...(s.names?.brands || [])].join(" "), list);
     // A LOOSE_TABLES entry whose page has no table with its header any more (re-crawled, header changed): read nothing, say so.
-    for (const x of LOOSE_TABLES) if (x.supplierId === s.id && !(s.specTables || []).some((t) => +t.n === x.n && String(t.header?.[0] ?? "").trim() === x.header)) {
+    for (const x of LOOSE_TABLES) if (x.supplierId === s.id && !(s.specTables || []).some((t) => +t.n === x.n && looseHead(x, t))) {
       const ti = (s.specTables || []).findIndex((t) => +t.n === x.n);
       note(ti >= 0 ? s.specTables[ti] : { n: x.n, title: "" }, ti >= 0 ? ti : null, null, "bảng đầu phát / động cơ rời trong danh sách đổi tiêu đề: không đọc", ti >= 0 ? (s.specTables[ti].header || [])[0] : "không còn bảng nào của nguồn này");
     }
@@ -2797,7 +2803,7 @@
       const tEng = brandIn(titleHead, ENGINE_BRANDS), tAlt = brandIn(titleHead, ALT_BRANDS);
       const base = { supplierId: s.id, n: t.n, table: ti, title };
       // A loose alternator / engine table on the list (LOOSE_TABLES, bang-roi-29): read by its entry only, then done.
-      const looseT = LOOSE_TABLES.find((x) => x.supplierId === s.id && x.n === +t0.n && String(t0.header?.[0] ?? "").trim() === x.header);
+      const looseT = LOOSE_TABLES.find((x) => x.supplierId === s.id && x.n === +t0.n && looseHead(x, t0));
       if (looseT) { out.push(...looseRows(s, looseT, t0, ti, (row, reason, detail) => note(t0, ti, row, reason, detail))); return; }
       // A one-genset datasheet on the SHEET_FORMATS list (gp-cgm-datasheet): read by its format only, then done.
       // A maker sheet whose MAKER_LISTS reader is the only reading (`catalog: false`, agy-nap-bc): nothing here.
@@ -3737,9 +3743,16 @@
       { supplierId: "yingtai-jiangsu", n: 116, kind: "alternator", scope: "supplier", header: "| 型号 | 容量KVA | 功率KW | 电压V | 电流A | 相数 | 频率HZ | 防护等级IP | 绝缘等级 | 调压率%", cells: [10], code: /^YTW\d+(\.\d+)?$/, out: [{ level: "rated", kW: 2, kVA: 1, freqCell: 6 }] },
       KJ(101), KJ(102), PL(116), PL(119), PL(120),
       { supplierId: "rise-power", n: 131, kind: "engine", header: "| Model | Standby Power(kW) | Cylinders | Displacement (L) | Fuel Consumption(L/h) | Oil Consumption(g/kWh) | Lube Capacity(L) | Coolant Capacity(L) | Dimensions", cells: [10], specs: [["engPower", 1, "Standby Power(kW)"]] },
+      // doc-7-ncc (Khoa 19/12/2026 "Làm cả 7 cái"): Genpower's own alternators, by column; "GNP …" is the supplier's own code, keyed
+      // per supplier all the same (no other supplier writes it; a genset maker's range, not an alternator maker's sheet). The
+      // "Serial Star 400/231 (kVA-kW)" line: no prime / standby word, `rated`.
+      { supplierId: "genpower-turkey", n: 101, kind: "alternator", scope: "supplier", checked: "19/12/2026", header: /^\| Model \| GNP 160 S \(50Hz\) \| GNP 160 M \(50Hz\) \| /,
+        columns: { code: /^(GNP \d{3} [A-Z0-9]+) \((50|60) ?Hz\)$/, freq: /^Frequency \(Hz\)$/, power: /^Serial Star 400\/231 \(kVA-kW\)$/, level: "rated" } },
       { supplierId: "zhengdian-zhengzhou", n: 103, kind: "engine", header: "| 产品型号 | 规格 | 功率 KW | 转速 r/min", cells: [4], code: /^Z[SL]\d{3,4}[A-Z\d]*$/, specs: [["engPower", 2, "功率 KW"], ["speed", 3, "转速 r/min"]] },
     ].map((x) => ({ checked: "21/11/2026", ...x }));
   })();
+  // The first header line of a LOOSE_TABLES table: word for word, or a RegExp (genpower-turkey: a line of 103 cells, its start tested).
+  const looseHead = (x, t) => { const h = String(t.header?.[0] ?? "").trim(); return x.header instanceof RegExp ? x.header.test(h) : h === x.header; };
   // The records of one LOOSE_TABLES table (raw rows of the stored table, as ENGINE_TABLES).
   function looseRows(s, x, t, ti, note) {
     const out = [], title = String(t.title || ""), rows = t.rows || [];
@@ -3747,6 +3760,33 @@
     const tEng = brandIn(title.split(/\s[|–-]\s|\|/)[0], ENGINE_BRANDS);
     const cellsAt = (line) => { const c = cellsOf(line); if (x.lead && x.lead.test(c[0] || "")) c.shift(); return c; };
     const fig = (c) => { const v = String(c ?? "").trim(); return /^\d+(\.\d+)?$/.test(v) && +v > 0 ? +v : null; };
+    // An alternator range by column (`columns`, genpower-turkey n101, doc-7-ncc Khoa 19/12/2026): the models are the cells of the first
+    // header line ("GNP 160 S (50Hz)": `code` group 1 = model, group 2 = the column's frequency, which the "Frequency (Hz)" line must
+    // repeat); `power` = the label of the line whose cells are "kVA/kW" ("10/8 -", "543/344" that makes no set: left out, noted).
+    // A record's `line` is that power line, `column` its column (0 = first model). The AVR line (101 cells under 102 models) is not read.
+    if (x.columns) {
+      const c = x.columns, ms = cellsOf((t.header || [])[0] || "").slice(1);
+      const lineOf = (re) => rows.findIndex((l) => re.test(String(cellsOf(l)[0] || "").trim()));
+      const pi = lineOf(c.power), fi = lineOf(c.freq), pc = pi >= 0 ? cellsOf(rows[pi]).slice(1) : [], fc = fi >= 0 ? cellsOf(rows[fi]).slice(1) : [];
+      if (pc.length !== ms.length || fc.length !== ms.length) { note(null, "bảng đầu phát theo cột lệch số ô: không đọc", pi >= 0 ? rows[pi] : null); return out; }
+      const recs = ms.map((m, j) => {
+        const mm = String(m).trim().match(c.code);
+        if (!mm) return { j, bad: "cột không có model đọc được", detail: m };
+        if (String(fc[j]).trim() !== mm[2]) return { j, bad: "tần số của cột khác tên cột", detail: `${m} / ${fc[j]}` };
+        const p = String(pc[j]).trim().split("/"), kVA = fig(String(p[0] ?? "").replace(",", ".")), kW = fig(String(p[1] ?? "").replace(",", "."));
+        if (p.length !== 2 || kVA == null || kW == null || kW > kVA || !fitPair(kVA, kW)) return { j, bad: "công suất đầu phát không đọc được", detail: `${m}: ${pc[j]}` };
+        return { j, model: mm[1], freq: +mm[2], power: { [c.level]: { kW, kVA } } };
+      });
+      const seen = new Map();
+      for (const r of recs) if (!r.bad) { const k = `${keyOf(r.model)}|${r.freq}`; seen.set(k, (seen.get(k) || 0) + 1); }
+      const keyScope = x.scope === "supplier" ? { keyScope: "supplier" } : {};
+      for (const r of recs) {
+        if (r.bad) { note(pi, r.bad, r.detail); continue; }
+        if (seen.get(`${keyOf(r.model)}|${r.freq}`) > 1) { note(pi, "model ghi hai lần cùng tần số: không đọc", r.model); continue; }
+        out.push({ ...base, ...keyScope, row: pi, column: r.j, line: rows[pi], kind: "alternator", model: r.model, power: r.power, freq: r.freq, specs: [], makes: [], own: true });
+      }
+      return out;
+    }
     const read = (line) => {
       const cells = cellsAt(line), model = String(cells[0] ?? "").trim();
       if (x.cells && !x.cells.includes(cells.length)) return { bad: "dòng không đúng bố cục cột của bảng" };
@@ -12301,7 +12341,8 @@
   //     check as the rows (fitPair, kW ≤ kVA, prime / rated ≤ standby) applies, a failed level is left out with a note.
   //   pairs: every line is label | value | label | value (haut); stop: a label that opens the engine / alternator part.
   //   freq: label of the frequency line (one value 50 / 60, else none). No figure is ever taken from the page title.
-  // Not listed, with the reason in the .tsv: itc-power (powers are ranges "6-6.5 KW / 7.5-8.1 KVA", no level), generac (every
+  // Not listed, with the reason in the .tsv: itc-power (powers are ranges "6-6.5 KW / 7.5-8.1 KVA", no level; listed since doc-7-ncc,
+  // Khoa 19/12/2026, prime = the lower figure), generac (every
   // page writes the same "Prime Power Range: 540 kW Prime"), wagna-power (pages mix two to four products; n101 prime 250 kW
   // above standby 220 kW), grupel n108 / n111 / n114 / n117 (no model name on the page), sevenpower pages other than n106
   // (the "model" line is the alternator's), stemac n101 tables 1–2 (no model), dianbida n126 / n150 (title not "DD-…").
@@ -12342,6 +12383,24 @@
       { supplierId: "atlas-copco-power", n: [101], first: /^\| Rated frequency \| Hz \| 50 \| /, checked: "19/12/2026",
         cols: { models: "| | | QES9 | QES14 | QES20 | QES 30 | QES 40 | QES 60 | QES 80 | QES 100 | QES 125 | QES 180 | QES 250 | QES 380 | QES 450 | QES 500 | QES 640", from: 2, freq: /^Rated frequency$/,
           levels: [{ label: /^Prime power \(PRP\)$/, level: "prime" }, { label: /^Rated standby power \(ESP\)$/, level: "standby" }] } },
+      // doc-7-ncc (Khoa 19/12/2026 "Làm cả 7 cái"; replaces "itc-power: not listed" above). itc-power n101–104: small sets by column,
+      // the FIRST "Power" line is the set's ("6-6.5 KW / 7.5-8.1 KVA"; n101's second "Power | 7 KW" line is the alternator's), read as
+      // prime = the lower figure, standby = the higher (`range`, the page writes no level: Khoa accepted that reading). "50 / 60" gives
+      // no frequency. The "Engine" line (D500Ei…, the maker's own codes) is not read: no engine record.
+      ...[101, 102, 103, 104].map((n) => ({ supplierId: "itc-power", n: [n], first: /^\| \| Model \| D[SPG]\d/, checked: "19/12/2026",
+        grid: { model: /^Model$/, freq: /^Fre(?:q|c)uency$/, levels: [{ label: /^Power$/, range: true }] } })),
+      // kerui-gas n101: biogas sets (page "沼气发电机组"), "额定功率（ kW ）" is no prime / standby: `rated`; the engine part ("| 发动机参数",
+      // its own 额定功率 = the engine's kW) is not read. The 600GF-N and 1500GF-Z blocks of the same page are left out of the saved table
+      // (two-cell lines): written here word for word as sources/kerui-gas/101.md has them.
+      { supplierId: "kerui-gas", n: [101], first: /^\| 机组型号 \| 1000GF-Z \| 1000GF9-Z$/, checked: "19/12/2026",
+        grid: { model: /^机组型号$/, freq: /^机组频率（ Hz ）$/, stop: /^发动机参数$/, levels: [{ label: /^额定功率（ kW ）$/, level: "rated", unit: "kW" }],
+          extra: [["| 机组型号 | 600GF-N", "| 额定功率（ kW ） | 500", "| 额定电压（ V ） | 400", "| 机组频率（ Hz ） | 50", "| 外形尺寸（ mm×mm×mm ） | 4760×2040×2752"],
+            ["| 机组型号 | 1500GF-Z", "| 额定功率（ kW ） | 1500", "| 额定电压（ V ） | 10500V", "| 机组频率（ Hz ） | 50", "| 外形尺寸（ mm×mm×mm ） | 9100×3000×2786"]] } },
+      // molong-power n101 MLC250: label | value | label | value; "Rated Power: 200KW/ 250kVA" is no prime word: `rated` (as fromSupplier);
+      // the second "Standby Power:" (254KW, beside "Primary Power: 231KW") is the engine's, past the first match. "50HZ, 60HZ": no frequency.
+      { supplierId: "molong-power", n: [101], first: /^\| Rated Power: \| 200KW\/ 250kVA \| Standby Power: \| 220KW\/ 275kVA$/, checked: "19/12/2026", pairs: true,
+        model: { src: "| Cummins diesel generator Set Model: | MLC250 Diesel Generator", cell: 1, re: /^(MLC\d+) Diesel Generator$/ },
+        levels: [{ label: /^Rated Power:$/, level: "rated", pair: 0 }, { label: /^Standby Power:$/, level: "standby", pair: 0 }] },
     ].map((x) => ({ checked: "13/12/2026", ...x }));
   })();
   const NONE_FIG = /^(?:|[-–—/]+|tba|n\/a|0)$/i;
@@ -12550,6 +12609,53 @@
         }
         return;
       }
+      // Sets by column with the label in the first non-empty cell of every line (`grid`, doc-7-ncc, Khoa 19/12/2026 "Làm cả 7 cái"):
+      // itc-power "| | Model | DS9000SEi | …" over "| Power | 6-6.5 KW / 7.5-8.1 KVA | …"; kerui-gas "| 机组型号 | 1000GF-Z | 1000GF9-Z"
+      // over "| 额定功率（ kW ） | 1000 | 1000". The model line and every value line must have as many cells. `extra`: blocks of lines
+      // of the SAME source file that the crawl left out of the table (kerui n101: the 600GF-N and 1500GF-Z sets are two-cell
+      // tables, which tablesOf never keeps), written here word for word (test: each on a line of sources/<id>/<n>.md).
+      //   levels: [{ label, level, unit }] = the FIRST line whose label matches (before `stop`); `range: true` (itc, Khoa 19/12/2026):
+      //     "6-6.5 KW" = prime 6, standby 6.5 (the page writes no level; Khoa accepted that reading), one "kW / kVA" part each.
+      if (x.grid) {
+        const g = x.grid, lab = (l) => { const c = cellsOf(l); while (c.length && !String(c[0]).trim()) c.shift(); return c.map((v) => String(v).trim()); };
+        [lines, ...(g.extra || [])].forEach((ls, block) => {
+          const before = [];
+          for (const l of ls) { if (g.stop && g.stop.test(lab(l)[0] || "")) break; before.push(lab(l)); }
+          const models = (before.find((c) => g.model.test(c[0] || "")) || []).slice(1);
+          if (!models.length) { n1("bảng tổ máy theo cột không có dòng model", ls[0] ?? null); return; }
+          const lineOf = (re) => before.find((c) => re.test(c[0] || ""));
+          const fit = (c, what) => { if (c && c.length - 1 !== models.length) { n1(`dòng ${what} của bảng tổ máy theo cột lệch số ô: không đọc`, c.join(" | ")); return null; } return c ? c.slice(1) : null; };
+          const hz = g.freq ? fit(lineOf(g.freq), "tần số") : null;
+          const lv = g.levels.map((y) => ({ ...y, vals: fit(lineOf(y.label), "công suất") }));
+          models.forEach((model, j) => {
+            if (!/\d/.test(model) || keyOf(model).length < 3) { n1("cột bảng tổ máy không có model", model); return; }
+            const power = {};
+            for (const y of lv) {
+              if (!y.vals) continue;
+              const v = y.vals[j];
+              if (y.range) {
+                const p = {}, ok = String(v).split(/\s*\/\s*/).every((part) => {
+                  const m = part.match(/^(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\s*(kw|kva)$/i);
+                  if (!m || +m[1] > +m[2]) return false;
+                  const u = /kva/i.test(m[3]) ? "kVA" : "kW";
+                  if ((p.prime ||= {})[u] != null) return false;
+                  p.prime[u] = +m[1]; (p.standby ||= {})[u] = +m[2];
+                  return true;
+                });
+                if (!ok || !p.prime) { n1("công suất dải không đọc được: để trống", v); continue; }
+                Object.assign(power, p);
+              } else {
+                const f = sheetFig(v, y.unit, x.decComma);
+                if (f == null) { n1(`công suất ${y.level} không đọc được: để trống`, v); continue; }
+                power[y.level] = { [y.unit]: f };
+              }
+            }
+            const m = String(hz?.[j] || "").match(/^(50|60)\s*(?:hz)?$/i);
+            out.push(rec(model, sheetPowerChecks(power, n1), m ? Number(m[1]) : null, { column: j, ...(block ? { block } : {}) }));
+          });
+        });
+        return;
+      }
       if (x.columns) {
         const c = x.columns, models = cellsOf((t.header || [])[c.model] || ""), hz = cellsOf((t.header || [])[c.freq] || "");
         const pl = (t.rows || []).find((l) => c.power.test(cellsOf(l)[0] || "")), pc = pl ? cellsOf(pl) : [];
@@ -12568,6 +12674,9 @@
       const power = {}, used = new Set();
       if (x.model.title) model = (title.match(x.model.title) || [])[1] || null;
       if (x.model.line) { const l = lines.find((y) => y === x.model.line); model = l ? cellsOf(l)[x.model.cell] || null : null; }
+      // `src`: the model line the crawl left out of the table (molong-power n101 "| Cummins diesel generator Set Model: | MLC250
+      // Diesel Generator"), written here word for word (test: on a line of sources/<id>/<n>.md); `re` group 1 = the model.
+      if (x.model.src) model = (String(cellsOf(x.model.src)[x.model.cell] || "").trim().match(x.model.re) || [])[1] || null;
       const put = (lv, u, v) => {
         const p = (power[lv] ||= {});
         if (p[u] != null && p[u] !== v) { n1(`công suất ${lv} ghi hai số khác nhau: để trống`, `${p[u]} / ${v}`); p.bad = true; }
@@ -12588,6 +12697,14 @@
           x.levels.forEach((lv, li) => {
             if (!lv.label || used.has(li) || !lv.label.test(label)) return;
             used.add(li);
+            // One cell "200KW/ 250kVA" (molong `pair`): each part carries its unit.
+            if (lv.pair != null) {
+              const parts = String(vals[lv.pair] || "").trim().split(/\s*[\/／]\s*/), us = parts.map((y) => (/kva/i.test(y) ? "kVA" : /kw/i.test(y) ? "kW" : null));
+              const vs = parts.map((y, i) => (us[i] ? sheetFig(y, us[i], x.decComma) : null));
+              if (parts.length !== 2 || us[0] === us[1] || vs.some((y) => y == null)) n1(`công suất ${lv.level} không đọc được: để trống`, `${label} | ${vals.join(" | ")}`);
+              else us.forEach((u, i) => put(lv.level, u, vs[i]));
+              return;
+            }
             for (const u of ["kW", "kVA"]) {
               if (lv[u] == null) continue;
               const cell = vals[lv[u]], v = sheetFig(cell, u, x.decComma);
