@@ -1,7 +1,8 @@
 // loc-dong-co-dt-gon (Khoa 19/12/2026, ảnh màn Động cơ trên Android): (1) viền ô lọc không bị đôi / tràn ra ngoài khi chạm vào ô;
 // (2) ô đang chọn chỉ hiện giá trị ("Thẳng hàng", không "Bố trí: Thẳng hàng (1277)"); (3) Tỉ số nén và Công suất động cơ chỉ còn ô "từ";
 // (4) mọi ô lọc hiện đủ trên một màn hình điện thoại, không phải cuộn (khung lọc không cuộn, ô cuối nằm trong màn hình).
-// Dữ liệu thật (mọi NCC của suppliers/cn) như loc-dong-co-cs.spec.mjs: chữ dài nhất là của dữ liệu thật.
+// Dữ liệu thật (mọi NCC của suppliers/cn) như loc-dong-co-cs.spec.mjs: chữ dài nhất là của dữ liệu thật. Nhãn @dc-that: chạy ở job
+// to-may-loc của test-web.yml (job web có hạn 15 phút, đã gần đầy).
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -29,7 +30,7 @@ const ok = (m) => m.scroll <= 1 && m.bottom <= m.screen;
 
 // 360 / 390 px rộng; cao 740 px = phần trang thấy được của Chrome Android trên máy 390 × 844 (thanh địa chỉ + thanh trạng thái).
 for (const w of [360, 390]) {
-  test(`điện thoại ${w} px: mọi ô lọc tab Động cơ vừa một màn hình, chỉ ô "từ", giá trị không kèm nhãn, viền tiêu điểm không tràn`, async ({ page }) => {
+  test(`điện thoại ${w} px: mọi ô lọc tab Động cơ vừa một màn hình, chỉ ô "từ", giá trị không kèm nhãn, viền tiêu điểm không tràn @dc-that`, async ({ page }) => {
     test.setTimeout(240000);
     await page.route("**/__test/seed.json", (r) => r.fulfill({ status: 200, contentType: "application/json", body: seedOf() }));
     await page.setViewportSize({ width: w, height: 740 });
