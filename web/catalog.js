@@ -1899,8 +1899,9 @@
     // doc-7-ncc (Khoa 19/12/2026): the page titles of the GENSET_SHEETS sets added then.
     { supplierId: "calsion-hefei", ns: [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010], part: "genset", fuel: "diesel", why: 'trang ghi "Fuel Type Diesel" (tên dòng "… Diesel Generator Sets with … Engines")' },
     { supplierId: "generac", ns: [1001, 1002, 1003, 1004, 1005], part: "genset", fuel: "diesel", why: 'tờ thông số ghi "INDUSTRIAL DIESEL GENERATOR SET" (bản chữ Firecrawl in liền "INDUSTRIALDIESELGENERATORSET")' },
-    { supplierId: "generac", ns: [113], part: "genset", fuel: "diesel", why: 'tên trang "Diesel Powered Home & Small Business Standby Generators | Generac"' },
-    { supplierId: "generac", ns: [114, 115, 116, 117], part: "genset", fuel: "gas", why: 'tên trang "Gas Powered Whole House & Home Standby Generators | Generac"' },
+    // generac crawl pages by title (their numbers move from one crawl to the next).
+    { supplierId: "generac", ns: Array.from({ length: 99 }, (_, i) => 101 + i), part: "genset", fuel: "diesel", title: "Diesel Powered Home & Small Business Standby Generators | Generac", why: 'tên trang "Diesel Powered Home & Small Business Standby Generators | Generac"' },
+    { supplierId: "generac", ns: Array.from({ length: 99 }, (_, i) => 101 + i), part: "genset", fuel: "gas", title: "Gas Powered Whole House & Home Standby Generators | Generac", why: 'tên trang "Gas Powered Whole House & Home Standby Generators | Generac"' },
     { supplierId: "kerui-gas", ns: [101], part: "genset", fuel: "gas", why: 'tên trang "沼气发电机组 - 科瑞油气" (tổ máy khí sinh học)' },
     { supplierId: "itc-power", ns: [101], part: "genset", fuel: "diesel", why: 'tên trang "Reliable Diesel Inverter Generator for Businesses | ITC Power"' },
     { supplierId: "itc-power", ns: [102, 103], part: "genset", fuel: "diesel", why: 'tên trang "Silent Diesel Generator | Generator Manufacturer | CE certificate"' },
@@ -12405,13 +12406,15 @@
       { supplierId: "calsion-hefei", n: [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010], first: /^Model$/, checked: "19/12/2026",
         title: /^(?:Silent )?Diesel Generator Sets with [A-Za-z]+ Engines$/, blocks: { start: "File download", size: 10, end: "Download", model: /^C\d+[A-Z]*$/, alias: /^CE\d+[A-Z]*$/ } },
       // generac home standby pages (re-crawl 19/12/2026, doc-7-ncc): "Standby Generator, 26kW | Cellular" over "Model Number: G0073270" (`list`).
+      // Any crawl page n (the numbers move from one crawl to the next): the first line tells the layout; a one-set page with no "Model
+      // Number:" line gives nothing.
       // The industrial pages (n102–n111) are not listed: each writes the same "Prime Power Range: 540 kW Prime" for its 500 / 600 / 750 kW sets,
       // and "kW/kVA Prime: 750/938" where the spec sheet says that is the STANDBY rating. Read instead from the spec sheets of those pages
       // (n1001–1005, `rating`); not read: the Tier 4 Final sheet (names "SD500 & MD500" again with other figures, pages MD500-T4 / SD500-T4,
       // and the MD600 page links it too) and the MD500-only sheet (same figures as n1004).
       { supplierId: "generac", n: [1001, 1002, 1003, 1004, 1005], first: /^## (?:SD|MD)\d+ & (?:SD|MD)\d+(?: \|)?$/, checked: "19/12/2026",
         rating: { title: /^Datasheet: ((?:SD|MD)\d+ & (?:SD|MD)\d+)$/, levels: [["standby", /^\*\*Standby Power Rating\*\*$/], ["prime", /^\*\*Prime Power Rating\*?\*\*$/]] } },
-      { supplierId: "generac", n: [101, 113, 114, 115, 116, 117, 121, 122], first: /^Standby Generator, \d+ ?kW\b/, checked: "19/12/2026",
+      { supplierId: "generac", n: Array.from({ length: 99 }, (_, i) => 101 + i), anyN: true, first: /^Standby Generator, \d+ ?kW\b/, checked: "19/12/2026",
         list: { head: /^Standby Generator, (\d+(?:\.\d+)?) ?(kW|kVA)\b/i, model: /^Model Number: ([A-Z0-9]+)$/ } },
       // kerui-gas n101: biogas sets (page "沼气发电机组"), "额定功率（ kW ）" is no prime / standby: `rated`; the engine part ("| 发动机参数",
       // its own 额定功率 = the engine's kW) is not read. The 600GF-N and 1500GF-Z blocks of the same page are left out of the saved table
@@ -12586,7 +12589,8 @@
   function gensetSheets(s, sheets, note) {
     const out = [], tables = s.specTables || [];
     const matches = (x, t) => x.n.includes(t.n) && x.first.test(firstLineOf(t)) && (!x.title || x.title.test(String(t.title || "")));
-    for (const x of sheets) for (const n of x.n) if (!tables.some((t) => t.n === n && matches(x, t))) {
+    // `anyN` (generac): the entry names every crawl number, so a number with no such table is no lapse.
+    for (const x of sheets) if (!x.anyN) for (const n of x.n) if (!tables.some((t) => t.n === n && matches(x, t))) {
       const ti = tables.findIndex((t) => t.n === n);
       note(ti >= 0 ? tables[ti] : { n, title: "" }, ti >= 0 ? ti : null, null, "bảng trong danh sách tổ máy đổi tiêu đề: không đọc", ti >= 0 ? firstLineOf(tables[ti]) : "không còn bảng nào của nguồn này");
     }

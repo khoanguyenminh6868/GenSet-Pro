@@ -131,153 +131,263 @@
     },
     {
       "n": 104,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/24kw-standby-generator-wifi-enabled-7209/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 24kW | WiFi Enabled"
+      ],
+      "file": "sources/generac/104.md"
+    },
+    {
+      "n": 105,
       "url": "https://www.generac.com/industrial-products/stationary-generators/1000kw-industrial-generator-30-6l-sd1000/",
       "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
         "Model #: SDMD1000"
       ],
-      "file": "sources/generac/104.md"
+      "file": "sources/generac/105.md"
     },
     {
-      "n": 105,
+      "n": 106,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/26kw-standby-generator-with-whole-house-switch-wifi-enabled-7291/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 26kW | With Whole House Switch | WiFi Enabled"
+      ],
+      "file": "sources/generac/106.md"
+    },
+    {
+      "n": 107,
       "url": "https://www.generac.com/industrial-products/stationary-generators/500kw-industrial-generator-15-2l-sd500/",
       "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
         "Model #: SD500"
       ],
-      "file": "sources/generac/105.md"
+      "file": "sources/generac/107.md"
     },
     {
-      "n": 106,
+      "n": 108,
       "url": "https://www.generac.com/industrial-products/stationary-generators/industrial-generator-500kw-md500/",
       "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
         "Model #: MD500"
       ],
-      "file": "sources/generac/106.md"
+      "file": "sources/generac/108.md"
     },
     {
-      "n": 107,
+      "n": 109,
       "url": "https://www.generac.com/industrial-products/stationary-generators/industrial-generator-tier-4-final-500kw/",
       "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
         "Model #: MD500-T4"
       ],
-      "file": "sources/generac/107.md"
+      "file": "sources/generac/109.md"
     },
     {
-      "n": 108,
+      "n": 110,
       "url": "https://www.generac.com/industrial-products/stationary-generators/industrial-generator-sd500kw-t4/",
       "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
         "Model #: SD500-T4"
       ],
-      "file": "sources/generac/108.md"
+      "file": "sources/generac/110.md"
     },
     {
-      "n": 109,
+      "n": 111,
       "url": "https://www.generac.com/industrial-products/stationary-generators/industrial-generator-600kw-sd600/",
       "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
         "Model #: SD600"
       ],
-      "file": "sources/generac/109.md"
+      "file": "sources/generac/111.md"
     },
     {
-      "n": 110,
+      "n": 112,
       "url": "https://www.generac.com/industrial-products/stationary-generators/industrial-generator-600kw-md600/",
       "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
         "Model #: MD600"
       ],
-      "file": "sources/generac/110.md"
+      "file": "sources/generac/112.md"
     },
     {
-      "n": 111,
+      "n": 113,
       "url": "https://www.generac.com/industrial-products/stationary-generators/750kw-industrial-generator-18-1l-sd750/",
       "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
         "Model #: SD750"
       ],
-      "file": "sources/generac/111.md"
+      "file": "sources/generac/113.md"
     },
     {
-      "n": 113,
+      "n": 115,
       "url": "https://www.generac.com/residential-products/standby-generators/diesel/",
       "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
         "Standby Generator, 30kW | Diesel | 1800rpm"
       ],
-      "file": "sources/generac/113.md"
+      "file": "sources/generac/115.md"
     },
     {
-      "n": 114,
+      "n": 116,
       "url": "https://www.generac.com/residential-products/standby-generators/gaseous/?page=2",
       "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
         "Standby Generator, 26kW | Cellular"
       ],
-      "file": "sources/generac/114.md"
+      "file": "sources/generac/116.md"
     },
     {
-      "n": 115,
+      "n": 117,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/standby-generator-10kw-wifi-enabled-7171/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 10kW | WiFi Enabled"
+      ],
+      "file": "sources/generac/117.md"
+    },
+    {
+      "n": 118,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/10kw-standby-generator-with-16-circuit-switch-wifi-enabled-7172/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 10kW | With 16-Circuit Transfer Switch | WiFi Enabled"
+      ],
+      "file": "sources/generac/118.md"
+    },
+    {
+      "n": 119,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/14kw-standby-generator-wifi-enabled-7223/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 14kW | WiFi Enabled, Guardian Series"
+      ],
+      "file": "sources/generac/119.md"
+    },
+    {
+      "n": 120,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/14kw-standby-generator-with-16-circuit-switch-wifi-enabled-7224/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 14kW | With 16-Circuit Transfer Switch | WiFi Enabled, Guardian Series"
+      ],
+      "file": "sources/generac/120.md"
+    },
+    {
+      "n": 121,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/14kW-standby-generator-with-whole-house-switch-wifi-enabled-7225/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 14kW | With Whole House Switch | WiFi Enabled, Guardian Series"
+      ],
+      "file": "sources/generac/121.md"
+    },
+    {
+      "n": 122,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/18kw-standby-generator-wifi-enabled-7226/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 18kW | WiFi Enabled, Guardian Series"
+      ],
+      "file": "sources/generac/122.md"
+    },
+    {
+      "n": 123,
       "url": "https://www.generac.com/residential-products/standby-generators/gaseous/?page=3",
       "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
         "Standby Generator, 18kW | With Whole House Switch | WiFi Enabled, Guardian Series"
       ],
-      "file": "sources/generac/115.md"
+      "file": "sources/generac/123.md"
     },
     {
-      "n": 116,
+      "n": 124,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/18kw-standby-generator-with-whole-house-switch-wifi-enabled-7228/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 18kW | With Whole House Switch | WiFi Enabled, Guardian Series"
+      ],
+      "file": "sources/generac/124.md"
+    },
+    {
+      "n": 125,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/24kw-standby-generator-with-whole-house-switch-wifi-enabled-7210/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 24kW | With Whole House Switch | WiFi Enabled"
+      ],
+      "file": "sources/generac/125.md"
+    },
+    {
+      "n": 126,
+      "url": "https://www.generac.com/residential-products/standby-generators/gaseous/26kW-Standby-Generator-WiFi-Enabled-7290/",
+      "accessedAt": "2026-12-19",
+      "tier": "A",
+      "quote": [
+        "Standby Generator, 26kW | WiFi Enabled"
+      ],
+      "file": "sources/generac/126.md"
+    },
+    {
+      "n": 127,
       "url": "https://www.generac.com/residential-products/standby-generators/gaseous/?page=4",
       "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
         "Standby Generator, 30 kW | 120/240 V 1-Phase | CA-MA Emissions"
       ],
-      "file": "sources/generac/116.md"
+      "file": "sources/generac/127.md"
     },
     {
-      "n": 117,
+      "n": 128,
       "url": "https://www.generac.com/residential-products/standby-generators/gaseous/?page=5",
       "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
         "Standby Generator, 60 kW | 208/240/480 V 3-Phase"
       ],
-      "file": "sources/generac/117.md"
+      "file": "sources/generac/128.md"
     },
     {
-      "n": 121,
+      "n": 132,
       "url": "https://www.generac.com/residential-products/standby-generators/?page=5",
       "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
         "Standby Generator, 60 kW | 208/240/480 V 3-Phase"
       ],
-      "file": "sources/generac/121.md"
+      "file": "sources/generac/132.md"
     },
     {
-      "n": 122,
+      "n": 133,
       "url": "https://www.generac.com/residential-products/standby-generators/?page=6",
       "accessedAt": "2026-12-19",
       "tier": "A",
       "quote": [
         "Standby Generator, 30kW | Diesel | 1800rpm | Extended Tank"
       ],
-      "file": "sources/generac/122.md"
+      "file": "sources/generac/133.md"
     },
     {
       "n": 1001,
@@ -389,6 +499,17 @@
     },
     {
       "n": 104,
+      "title": "24kW Guardian Series Home Generator - 7209 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 24kW | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) EN | 10000044454 | English",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) ES-MEX | 10000046045 | Spanish",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) FR-CAN | 10000046056 | French"
+      ]
+    },
+    {
+      "n": 105,
       "title": "Stationary Diesel Generator | 1000 kW - 30.6 L | Generac",
       "header": [],
       "rows": [
@@ -399,7 +520,19 @@
       ]
     },
     {
-      "n": 105,
+      "n": 106,
+      "title": "26kW Guardian Series Home Generator | 7291 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 26kW | With Whole House Switch | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR HSB | A0006652600 | English",
+        "| Emissions Warranty Statement | EWAR HSB ES-MX | A0007528060 | Spanish",
+        "| Emissions Warranty Statement | EWAR HSB FR-CA | A0007528063 | French",
+        "| Emissions Warranty Statement | EWAR SSI (E P3) EN | 10000046247 | English"
+      ]
+    },
+    {
+      "n": 107,
       "title": "500kW Diesel Generator | Industrial Power | SD500 | Generac",
       "header": [],
       "rows": [
@@ -411,7 +544,7 @@
       ]
     },
     {
-      "n": 106,
+      "n": 108,
       "title": "500kW Diesel Generator | Industrial Power | MD500 | Generac",
       "header": [],
       "rows": [
@@ -423,7 +556,7 @@
       ]
     },
     {
-      "n": 107,
+      "n": 109,
       "title": "500kW Diesel Generator | Industrial Power | MD500-T4 | Generac",
       "header": [],
       "rows": [
@@ -435,7 +568,7 @@
       ]
     },
     {
-      "n": 108,
+      "n": 110,
       "title": "500kW Diesel Generator | Industrial Power | SD500-T4 | Generac",
       "header": [],
       "rows": [
@@ -447,7 +580,7 @@
       ]
     },
     {
-      "n": 109,
+      "n": 111,
       "title": "600kW Diesel Generator | Industrial Power | SD600 | Generac",
       "header": [],
       "rows": [
@@ -459,7 +592,7 @@
       ]
     },
     {
-      "n": 110,
+      "n": 112,
       "title": "600kW Diesel Generator | Industrial Power | MD600 | Generac",
       "header": [],
       "rows": [
@@ -471,7 +604,7 @@
       ]
     },
     {
-      "n": 111,
+      "n": 113,
       "title": "Stationary Industrial Diesel Generator | 750 kW | Generac",
       "header": [],
       "rows": [
@@ -483,7 +616,7 @@
       ]
     },
     {
-      "n": 113,
+      "n": 115,
       "title": "Diesel Powered Home & Small Business Standby Generators | Generac",
       "header": [],
       "rows": [
@@ -497,7 +630,7 @@
       ]
     },
     {
-      "n": 114,
+      "n": 116,
       "title": "Gas Powered Whole House & Home Standby Generators | Generac",
       "header": [],
       "rows": [
@@ -526,7 +659,79 @@
       ]
     },
     {
-      "n": 115,
+      "n": 117,
+      "title": "10kW Guardian Series Home Generator | 7171 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 10kW | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR HSB | A0006652600 | English",
+        "| Emissions Warranty Statement | EWAR HSB ES-MX | A0007528060 | Spanish",
+        "| Emissions Warranty Statement | EWAR HSB FR-CA | A0007528063 | French",
+        "| Emissions Warranty Statement | EWAR SSI (E P3) EN | 10000046247 | English"
+      ]
+    },
+    {
+      "n": 118,
+      "title": "10kW Guardian Series Home Generator with Transfer Switch | 7172 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 10kW | With 16-Circuit Transfer Switch | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR HSB | A0006652600 | English",
+        "| Emissions Warranty Statement | EWAR HSB ES-MX | A0007528060 | Spanish",
+        "| Emissions Warranty Statement | EWAR HSB FR-CA | A0007528063 | French",
+        "| Emissions Warranty Statement | EWAR SSI (E P3) EN | 10000046247 | English"
+      ]
+    },
+    {
+      "n": 119,
+      "title": "14kW Guardian Series Home Generator | 7223 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 14kW | WiFi Enabled, Guardian Series",
+        "Standby Generator, 14kW | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) EN | 10000044454 | English",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) ES-MEX | 10000046045 | Spanish",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) FR-CAN | 10000046056 | French"
+      ]
+    },
+    {
+      "n": 120,
+      "title": "14kW Guardian Series Home Generator with Transfer Switch | 7224 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 14kW | With 16-Circuit Transfer Switch | WiFi Enabled, Guardian Series",
+        "Standby Generator, 14kW | With 16-Circuit Transfer Switch | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) EN | 10000044454 | English",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) ES-MEX | 10000046045 | Spanish",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) FR-CAN | 10000046056 | French"
+      ]
+    },
+    {
+      "n": 121,
+      "title": "14kW Guardian Series Home Generator with Transfer Switch | 7225 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 14kW | With Whole House Switch | WiFi Enabled, Guardian Series",
+        "Standby Generator, 14kW | With Whole House Switch | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) EN | 10000044454 | English",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) ES-MEX | 10000046045 | Spanish",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) FR-CAN | 10000046056 | French"
+      ]
+    },
+    {
+      "n": 122,
+      "title": "18kW Guardian Series Home Generator | 7226 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 18kW | WiFi Enabled, Guardian Series",
+        "Standby Generator, 18kW | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) EN | 10000044454 | English",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) ES-MEX | 10000046045 | Spanish",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) FR-CAN | 10000046056 | French"
+      ]
+    },
+    {
+      "n": 123,
       "title": "Gas Powered Whole House & Home Standby Generators | Generac",
       "header": [],
       "rows": [
@@ -557,7 +762,42 @@
       ]
     },
     {
-      "n": 116,
+      "n": 124,
+      "title": "18kW Guardian Series Home Generator with Transfer Switch | 7228 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 18kW | With Whole House Switch | WiFi Enabled, Guardian Series",
+        "Standby Generator, 18kW | With Whole House Switch | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) EN | 10000044454 | English",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) ES-MEX | 10000046045 | Spanish",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) FR-CAN | 10000046056 | French"
+      ]
+    },
+    {
+      "n": 125,
+      "title": "24kW Guardian Series Home Generator | 7210 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 24kW | With Whole House Switch | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) EN | 10000044454 | English",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) ES-MEX | 10000046045 | Spanish",
+        "| Emissions Warranty Statement | EWAR SEGSI (ESE1) FR-CAN | 10000046056 | French"
+      ]
+    },
+    {
+      "n": 126,
+      "title": "26kW Guardian Series Home Generator | 7290 | Generac",
+      "header": [],
+      "rows": [
+        "Standby Generator, 26kW | WiFi Enabled",
+        "| Emissions Warranty Statement | EWAR HSB | A0006652600 | English",
+        "| Emissions Warranty Statement | EWAR HSB ES-MX | A0007528060 | Spanish",
+        "| Emissions Warranty Statement | EWAR HSB FR-CA | A0007528063 | French",
+        "| Emissions Warranty Statement | EWAR SSI (E P3) EN | 10000046247 | English"
+      ]
+    },
+    {
+      "n": 127,
       "title": "Gas Powered Whole House & Home Standby Generators | Generac",
       "header": [],
       "rows": [
@@ -588,7 +828,7 @@
       ]
     },
     {
-      "n": 117,
+      "n": 128,
       "title": "Gas Powered Whole House & Home Standby Generators | Generac",
       "header": [],
       "rows": [
@@ -617,7 +857,7 @@
       ]
     },
     {
-      "n": 121,
+      "n": 132,
       "title": "Whole House Generators & Home Standby Generators | Generac",
       "header": [],
       "rows": [
@@ -648,7 +888,7 @@
       ]
     },
     {
-      "n": 122,
+      "n": 133,
       "title": "Whole House Generators & Home Standby Generators | Generac",
       "header": [],
       "rows": [
