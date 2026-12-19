@@ -18,6 +18,15 @@ import { htmlToText, tablesOf, isSheetNo, nextSheetNo } from "./crawl-specs.mjs"
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 await import(pathToFileURL(path.join(ROOT, "..", "web", "catalog.js")).href);
 const C = globalThis.GenbidCatalog;
+// cong-suat-c1-tiep (Khoa duyệt 17/12/2026, C5): trang máy khí Weichai (12M26NG, 12M55 khí, WP13NG, WP6NG) chỉ có bảng HAI dòng model
+// (50 / 60 Hz) với đúng tiêu đề này. Trang --html dưới 3 dòng bảng vẫn bị bỏ, TRỪ khi mọi bảng của trang mang đúng tiêu đề này
+// (ngoại lệ theo bố cục, không hạ ngưỡng chung). Ô "单缸气门数" (xu páp / xi lanh) không có khoá.
+export const WEICHAI_GAS_HEAD = "| 机型 | 排量(L) | 单缸气门数 | 常用功率/转速(kWm/rpm) | 备用功率/转速(kWm/rpm) | 建议机组常用功率(kWe) | 建议机组备用功率（kWe） | 燃料";
+// Đủ dòng bảng để nạp trang --html: ≥ 3 dòng, hoặc mọi bảng là bảng máy khí Weichai (WEICHAI_GAS_HEAD) có dòng.
+export function enoughRows(sheets) {
+  if (sheets.reduce((a, t) => a + t.rows.length, 0) >= 3) return true;
+  return sheets.length > 0 && sheets.every((t) => t.rows.length && t.header.length === 1 && t.header[0] === WEICHAI_GAS_HEAD);
+}
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36";
 
 // A controller's datasheet (role controller_maker, Khoa 2026-11-02) is a list of functions, not "label | value" lines:
@@ -200,7 +209,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     let d; try { d = await pageOf(url, file); } catch (e) { console.log("x", url, e.message); continue; }
     const { title, table, sheets } = pageSheets(d.text);
     const rows = sheets.reduce((a, t) => a + t.rows.length, 0);
-    if (rows < 3) { console.log("x", url, `chỉ ${rows} dòng bảng`); continue; }
+    if (!enoughRows(sheets)) { console.log("x", url, `chỉ ${rows} dòng bảng`); continue; }
     fs.writeFileSync(path.join(dir, `${n}.md`), `URL: ${d.url}\nAccessed: ${d.accessed}\n\n# ${title}\n\n${table.join("\n")}\n`, "utf8");
     for (const t of sheets) found.push({ n, url: d.url, title: t.title, from: url, header: t.header, rows: t.rows });
     console.log("+", n, title, sheets.length, "bảng", rows, "dòng");
