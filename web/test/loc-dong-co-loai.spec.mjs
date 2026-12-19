@@ -158,7 +158,9 @@ for (const w of [360, 390]) {
       const [c, l] = await Promise.all(["#catCyl", "#catLay"].map((x) => page.locator(x).boundingBox()));
       expect(Math.abs(c.y - l.y), why).toBeLessThan(4);
       const [u, s] = await Promise.all(["#catUse", "#catComprBox"].map((x) => page.locator(x).boundingBox()));
-      expect(Math.abs(u.y - s.y), why).toBeLessThan(4);
+      const parts = await page.evaluate(() => [...document.querySelectorAll("#catUse, #catComprBox, #catComprBox > *, .lkfilt")].map((x) => `${x.id || x.tagName}:${Math.round(x.getBoundingClientRect().width)}x${Math.round(x.getBoundingClientRect().height)}`).join(" "));
+      expect(Math.abs(u.y + u.height / 2 - (s.y + s.height / 2)), `${why} ${parts}`).toBeLessThan(4); // cùng dòng (so tâm dọc)
+      expect(s.height, `${why}: khung tỉ số nén một dòng ${parts}`).toBeLessThan(44);
       expect(u.x, why).toBeLessThan(s.x);
       expect(await clipReport(page, "#catFilt"), why).toEqual([]);
     };
