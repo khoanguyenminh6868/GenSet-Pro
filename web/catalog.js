@@ -1897,6 +1897,7 @@
     { supplierId: "mwm", ns: [1007, 1008], from: "D", fuel: "gas", header: "", why: 'datasheet hãng MWM "TCG 3016 V16" ghi "Natural gas applications 50 Hz" và "a minimum methane number of MN 80 for natural gas" (n1008: "天然气应用 50 Hz"; From: mwm.net/en/gas-engines-gensets/gas-engine-tcg-3016/, tệp nguồn lưu 1007.md / 1008.md)' },
     { supplierId: "zc-power", ns: [109], part: "genset", fuel: "gasoline", why: 'tên trang "Gasoline Generators | Factory-Direct Prices | ZC Power"' },
     // doc-7-ncc (Khoa 19/12/2026): the page titles of the GENSET_SHEETS sets added then.
+    { supplierId: "calsion-hefei", ns: [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010], part: "genset", fuel: "diesel", why: 'trang ghi "Fuel Type Diesel" (tên dòng "… Diesel Generator Sets with … Engines")' },
     { supplierId: "generac", ns: [1001, 1002, 1003, 1004, 1005], part: "genset", fuel: "diesel", why: 'tờ thông số ghi "INDUSTRIAL DIESEL GENERATOR SET" (bản chữ Firecrawl in liền "INDUSTRIALDIESELGENERATORSET")' },
     { supplierId: "generac", ns: [113], part: "genset", fuel: "diesel", why: 'tên trang "Diesel Powered Home & Small Business Standby Generators | Generac"' },
     { supplierId: "generac", ns: [114, 115, 116, 117], part: "genset", fuel: "gas", why: 'tên trang "Gas Powered Whole House & Home Standby Generators | Generac"' },
@@ -12399,6 +12400,10 @@
       // no frequency. The "Engine" line (D500Ei…, the maker's own codes) is not read: no engine record.
       ...[101, 102, 103, 104].map((n) => ({ supplierId: "itc-power", n: [n], first: /^\| \| Model \| D[SPG]\d/, checked: "19/12/2026",
         grid: { model: /^Model$/, freq: /^Fre(?:q|c)uency$/, levels: [{ label: /^Power$/, range: true }] } })),
+      // calsion-hefei product pages (doc-7-ncc, read with Firecrawl 19/12/2026: the site builds its list with JavaScript): 9 sets a page as the
+      // page shows them (the page writes a wider "Prime Range"; only the sets listed are read). "Frequency 50 Hz / 60 Hz" of the page: none.
+      { supplierId: "calsion-hefei", n: [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010], first: /^Model$/, checked: "19/12/2026",
+        title: /^(?:Silent )?Diesel Generator Sets with [A-Za-z]+ Engines$/, blocks: { start: "File download", size: 10, end: "Download", model: /^C\d+[A-Z]*$/, alias: /^CE\d+[A-Z]*$/ } },
       // generac home standby pages (re-crawl 19/12/2026, doc-7-ncc): "Standby Generator, 26kW | Cellular" over "Model Number: G0073270" (`list`).
       // The industrial pages (n102–n111) are not listed: each writes the same "Prime Power Range: 540 kW Prime" for its 500 / 600 / 750 kW sets,
       // and "kW/kVA Prime: 750/938" where the spec sheet says that is the STANDBY rating. Read instead from the spec sheets of those pages
@@ -12656,6 +12661,26 @@
         }
         const p = sheetPowerChecks(power, n1);
         for (const name of names) out.push(rec(name, p ? JSON.parse(JSON.stringify(p)) : null, freq));
+        return;
+      }
+      // A list built from divs, one cell a line (`blocks`, calsion-hefei n2001–2010, doc-7-ncc Khoa 19/12/2026): after the line `start` every
+      // set is `size` lines ending with `end`: prime name | standby name | "prime kVA kW" | "standby kVA kW" | engine | governor | open size |
+      // silent size | trailer | "Download". A block of another shape stops the reading of the table (noted). The set is named by its prime name
+      // (C9PS; CE10PS is the same set by its standby rating). The engine cell is not read (no engine record).
+      if (x.blocks) {
+        const b = x.blocks, rows = (t.rows || []).map((l) => String(l).trim()), from = rows.indexOf(b.start);
+        if (from < 0) { n1("bảng tổ máy dạng khối không có dòng mở đầu", b.start); return; }
+        for (let i = from + 1; i < rows.length; i += b.size) {
+          const c = rows.slice(i, i + b.size);
+          if (c.length < b.size || c[b.size - 1] !== b.end || !b.model.test(c[0]) || !b.alias.test(c[1])) { n1("khối tổ máy lệch bố cục: dừng đọc bảng", c.join(" / ")); break; }
+          const power = {};
+          for (const [lv, k] of [["prime", 2], ["standby", 3]]) {
+            const m = c[k].match(/^(\d+(?:\.\d+)?) (\d+(?:\.\d+)?)$/);
+            if (!m) { n1(`công suất ${lv} không đọc được: để trống`, c[k]); continue; }
+            power[lv] = { kVA: +m[1], kW: +m[2] };
+          }
+          out.push(rec(c[0], sheetPowerChecks(power, n1), null, { row: i, line: c[0] }));
+        }
         return;
       }
       if (x.list) {
