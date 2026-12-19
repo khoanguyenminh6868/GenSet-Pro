@@ -893,6 +893,9 @@ const cfgNumOf = (v) => Number(v).toLocaleString("vi-VN", { maximumFractionDigit
 export const sizeText = (s) => `${s.qty ? `${s.qty} x ` : ""}${s.label}`;
 // Two parts of one size (partSizesOf) are two runs.
 const sameSize = (a, b) => a?.cap && b?.cap && a.cap.unit === b.cap.unit && Math.abs(a.cap.value - b.cap.value) < 1e-6 && (a.part || "") === (b.part || "");
+// The power of a run of a tender of one size (prep): the name, the analysis' generatorCapacity, the HSMT doc's capacity, the
+// analysis' power lines. `a` = analysis.result, `hsmt` = the hsmt doc. do-gop.mjs (`--size bot`) calls it too.
+export const prepCapOf = (bidName, a, hsmt) => capacity([bidName, a?.keyInfo?.generatorCapacity, hsmt?.capacity, ...(a?.technicalSpecs || []).filter((s) => /công suất|capacity|power/i.test(s.item || "")).map((s) => s.requirement)]);
 // The sizes of a tender: from its analysis, else its name.
 // read: doc (tests pass a fake).
 export async function sizesFor(key, bidName, read = doc) {
@@ -5037,7 +5040,7 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   const [analysis, { hsmt, parts, text, notice }, suppliers] = await Promise.all([read("analysis", key), hsmtTextOf(key, read), local ? localSuppliers() : given ? given.map((data) => ({ data })) : readAll("supplier")]);
   fs.writeFileSync(path.join(dir, "hsmt.txt"), text, "utf8");
   const a = analysis?.result;
-  const cap = multi ? multi.size.cap : capacity([reqData.bidName, a?.keyInfo?.generatorCapacity, hsmt?.capacity, ...(a?.technicalSpecs || []).filter((s) => /công suất|capacity|power/i.test(s.item || "")).map((s) => s.requirement)]);
+  const cap = multi ? multi.size.cap : prepCapOf(reqData.bidName, a, hsmt);
   let all = suppliers.map((d) => d.data);
   const hints = hintsOf(text, extraOf(reqData), multi && { size: multi.size, sizes: multi.sizes }, reqData?.bidName || "");
   // Bản chuẩn cho 3 nhóm số động cơ (cờ GENBID_STD_ENGINE, MẶC ĐỊNH BẬT từ 07/12/2026, "0" = tắt; bước 5): chờ dấu phiên bản (tối đa 20 phút), không

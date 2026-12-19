@@ -49,7 +49,7 @@ function setup() {
 }
 function run(s, out, extra = [], env = {}) {
   // Kiểu chữ cũ (bidhist config.text): mã giả không có hsmtTextOf; kiểu bot thử ở do-gop-hsmttext.test.mjs.
-  const r = spawnSync(process.execPath, [SCRIPT, s.wt, s.cn, out, "--bidhist", s.hist, "--text", "bidhist", ...extra], { encoding: "utf8", env: { ...process.env, ...env } });
+  const r = spawnSync(process.execPath, [SCRIPT, s.wt, s.cn, out, "--bidhist", s.hist, "--text", "bidhist", "--size", "bidhist", ...extra], { encoding: "utf8", env: { ...process.env, ...env } });
   return { code: r.status, err: r.stderr, out: fs.existsSync(out) ? fs.readFileSync(out, "utf8") : null, meta: fs.existsSync(out + ".meta.json") ? JSON.parse(fs.readFileSync(out + ".meta.json", "utf8")) : null,
     resume: fs.existsSync(out + ".resume.json") ? JSON.parse(fs.readFileSync(out + ".resume.json", "utf8")) : null };
 }
