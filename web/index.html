@@ -3908,6 +3908,10 @@ function fitSel(sel) {
   // Trong khung .gspow: khung rộng theo chính ô này nên so với cả hàng lọc, không với khung.
   let avail = (inBox ? sel.closest(".lkfilt") : sel.parentElement)?.clientWidth || Infinity;
   const base = parseFloat(c2.fontSize), phone = matchMedia("(max-width:640px)").matches;
+  // Điện thoại: ô Loại chung dòng với khung Tỉ số nén (CSS order, Khoa 19/12/2026): đo ô Loại với phần dòng còn lại sau khung (bớt cỡ chữ
+  // nếu cần) để hai ô luôn vừa một dòng ("Chạy xăng" ở 360 px).
+  const mate = phone && sel.id === "catUse" && document.getElementById("catComprBox");
+  if (mate) avail -= Math.ceil(mate.getBoundingClientRect().width) + 6;
   let px = base, w = need(px);
   while (w > avail && px > 11) { px -= 1; w = need(px); }
   if (px !== base) sel.style.fontSize = px + "px";
