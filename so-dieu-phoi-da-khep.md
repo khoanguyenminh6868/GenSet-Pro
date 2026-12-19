@@ -492,3 +492,5 @@ Phiên đang chạy khác:
 - 12/12/2026: #1494 OCR Keypower chốt kiểm C1 / C2 / G1b, MERGED fae41787 (nghiem-thu/soat-1494-lan-3.md).
 - 12/12/2026: #1501 thông tin đơn vị chủ đầu tư (muasamcong), MERGED daf090a0 (nghiem-thu/soat-1501-1497-lan-3.md).
 - 2026-12-12 #1526 / #1531 / #1528 / #1530 tab Tổ máy: hết lỗi ẩn thông số chuẩn, tờ riêng, tách theo động cơ, thông số bộ phận (nghiem-thu/to-may-tach-dong-co.md, ba-viec-man-hinh.md, soat-tab-to-may-2.md)
+- 17/12/2026: #1846 nút Xóa NCC trên điện thoại (4e66b284), #1847 Tổ máy lọc điện áp + dầu / xăng / khí (a5be9b25), #1848 ô Loại chung dòng + Động cơ tách nhiên liệu (8ff1c650); production.
+- 19/12/2026: #1849 số model NCC (b716a2d2), #1850 hồ sơ hãng hiện model tờ hãng (a6f95ea8), #1851 Zhongdong + Atlas Copco QES (176998ef), #1852 bot động cơ tờ hãng cho cấu hình ghép (ec839caf), #1853 ITC / Kerui / Molong / Genpower / Honda (17c7acbf), #1854 Calsion / Generac / Molong (02c76531); production. Bot chờ cập nhật repo mini PC.

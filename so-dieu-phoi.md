@@ -11,6 +11,18 @@ Luật ghi sổ:
 
 Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
+## CẬP NHẬT 19/12/2026 16:40 VN (phiên cloud kênh genbid-pro; bảng 16/12 bên dưới CHƯA dò lại)
+
+**Merged 17/12 (production bidding.247power.store):** #1846 NCC trên điện thoại nút Xóa không rớt dòng (4e66b284), #1847 Tổ máy lọc điện áp + tách dầu / xăng / khí, không ghi nhiên liệu tính dầu (a5be9b25), #1848 ô Loại chung dòng Sắp xếp trên điện thoại + tab Động cơ tách dầu / xăng / khí / tàu (8ff1c650).
+
+**Merged 19/12 (production bidding.247power.store, Vercel READY sau #1854):** #1849 số model NCC ở danh sách khớp hồ sơ (b716a2d2), #1852 bot lấy động cơ tờ hãng cho cấu hình ghép CHỈ khi không động cơ NCC nào đạt (tối đa 8 cấu hình, động cơ có mục không đạt thì bỏ, không xếp sau; cờ GENBID_MAKER_ENGINE mặc định bật) (ec839caf), #1851 bộ đọc Zhongdong + Atlas Copco QES, nâng mốc quality (176998ef), #1850 hồ sơ hãng hiện model trong tờ thông số của hãng (a6f95ea8), #1853 ITC 29 / Kerui 4 / Molong MLC250 / Genpower 51 đầu phát / Honda GX630, GX390 (17c7acbf), #1854 Calsion 90 tổ máy + Generac 73 dân dụng và 10 công nghiệp từ tờ PDF (02c76531). Không đọc được: Bertoli (tờ phải xin qua form), MHI China (tuabin khí), ~40 trang Molong không bảng, tờ Generac Tier 4, trang khí Calsion.
+
+**Còn mở sau 19/12:**
+- #1851 / #1852 đổi catalog.js / config-bot: Khoa cập nhật repo trên mini PC (`bot\Update-GenBidBot.ps1`) thì bot mới dùng luật động cơ hãng và dữ liệu mới.
+- Cảnh báo "Dòng điện định mức" gói IB2600626251: báo nhầm, missingCodes (suppliers/reqcodes.mjs) bắt dòng "≥ 100 A" ở mục F tủ ATS của HSMT. Đề xuất bỏ qua dòng trong mục ATS / tủ điện / CB / cáp + test; CHỜ Khoa chọn có sửa không.
+- Khoa giao "mục 16 đến 23 trong danh sách việc chưa làm bên Claude Code" (19/12): phiên cloud chưa tìm thấy danh sách đánh số đó (sổ, CAU-HOI-CHO-KHOA.md, phiên điều phối cloud dừng 17/12 vì hết hạn mức tuần). Chờ Khoa chỉ chỗ.
+- Bảng PR 16/12 và #1836 / #1838 / #1839 / #1840 (chưa soát, phiên điều phối dừng 17/12): chưa dò lại.
+
 ## TRẠNG THÁI HIỆN TẠI (16/12/2026 09:30 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
 
 **Merged 16/12 (giờ VN):** #1794 tide trang 1–2 (da8dbcce), #1797 easYgen n1004 2 dòng ghép (b311c144), #1795 senci 2025 (544a2873), #1793 saonon 2019 (d60e529e), #1792 màn Động cơ lọc Loại (da844ea1), #1788 NCC khác cùng mã (b56bf40e), #1787 7 tờ modelFacts (7df4f40f), #1789 tide selector (7eaa0b35, điều phối gộp tay fec6c961), #1785 genmac (75c95d54), #1791 weichai-hm Rating / Hz (fd733488), #1786 Valves per Cylinder (13531230), #1784 easYgen bẫy (f0cdf673), #1790 lớp G còn sót (b44f5d41), #1780 màn Tổ máy lọc Loại (9d567566), #1779 máy tàu dữ liệu (b998b331), #1782 test Windows fileURLToPath (bc74022d), #1781 bộ nhớ (d42f129f).
