@@ -27,7 +27,7 @@ const dd = (page, label) => page.locator("#catBody dt", { hasText: label }).firs
 
 test.describe("Danh mục động cơ", () => {
   test.use({ patch: { specstd: { engine: ENG }, specstdPart: PART } });
-  test("ô lọc tỉ số nén (chỉ ô "từ") theo số hãng: từ 16,2 (hãng) ra model, từ 16,3 (chỉ NCC 16,5 đạt) không; chi tiết in đậm đúng số đó", async ({ page }) => {
+  test("ô lọc tỉ số nén (chỉ ô 'từ') theo số hãng: từ 16,2 (hãng) ra model, từ 16,3 (chỉ NCC 16,5 đạt) không; chi tiết in đậm đúng số đó", async ({ page }) => {
     test.setTimeout(120000);
     await page.goto("/#dong-co");
     await ready(page);
