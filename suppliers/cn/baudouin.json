@@ -720,6 +720,16 @@
         "8M33G900/5                      800            730                        720       900            640        800       1500  T/A-A              ELEC"
       ],
       "file": "sources/baudouin/7010.md"
+    },
+    {
+      "n": 1026,
+      "url": "https://baudouin.com/wp-content/uploads/2021/04/Fiche-A4-4M11-2020.pdf",
+      "accessedAt": "2026-12-16",
+      "tier": "A",
+      "quote": [
+        "| 4M11G70/5 | 1500 | 60 | 66 | 52 | 65 | 57 | 72 | T | Elec¹"
+      ],
+      "file": "sources/baudouin/1026.md"
     }
   ],
   "confidence": "medium",
@@ -2534,6 +2544,29 @@
         "| 12M26G1000/6^ | 1800 | 1014 | 1115 | 910 | 1138 | 1000 | 1250 | T/A-A | Elec",
         "| Aspiration : T/A-A = Turbocharged & Air-to-Air Aftercooled",
         "| ^ These engines are designed for emergency standby power (ESP) applications only. The indicated PRP Power is for reference only."
+      ]
+    },
+    {
+      "n": 1026,
+      "title": "PowerKit Engine 4M11 Series (Fiche A4 2020)",
+      "header": [
+        "| Diesel Engine | Speed | Prime Power PRP | Standby Power ESP | Prime Power PRP | Standby Power ESP | Asp. | Gov.",
+        "| | Rpm | kWm | kWm | kWe | kVA | kWe | kVA"
+      ],
+      "rows": [
+        "| Bore x Stroke | 105 x 130 mm",
+        "| Displacement | 4.5 L",
+        "| N° of Cylinders | 4",
+        "| Cylinders Arrangement | In line",
+        "| Fuel System | Mechanical Pump",
+        "| Governor (Gov.) | Electronic",
+        "| Aspiration (Asp.) | T / T/A-A",
+        "| 4M11G70/5 | 1500 | 60 | 66 | 52 | 65 | 57 | 72 | T | Elec¹",
+        "| 4M11G90/5 | 1500 | 74 | 81 | 66 | 82 | 72 | 90 | T | Elec¹",
+        "| 4M11G120/5 | 1500 | 98 | 108 | 88 | 110 | 96 | 120 | T/A-A | Elec",
+        "| 4M11G83/6 | 1800 | 85 | 93 | 75 | 94 | 83 | 103 | T | Elec¹",
+        "| 4M11G106/6 | 1800 | 108 | 118 | 96 | 120 | 106 | 132 | T/A-A | Elec",
+        "| Aspiration : T = Turbocharged, T/A-A = Turbocharged & Air-to-Air Aftercooled"
       ]
     }
   ]

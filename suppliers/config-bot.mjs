@@ -7315,6 +7315,10 @@ export function altKvaOf(suppliers, built) {
 // alternator ratings by model key, and the maker's engine outputs as rated facts (engPrime / engStandby, net kWm at the
 // sheet's speed; maker when the supplier is of the engine's family — the Cummins sheet of cummins-inc). Read once a run.
 let RT_CACHE = null;
+// Danh sách TƯỜNG MINH "NCC:n" có tệp chữ `pdftotext -table` cạnh tệp nguồn (`sources/<id>/<n>-brochure.md`), đọc bằng brochureRatings
+// (cong-suat-c1-tiep, Khoa 17/12/2026, C3): baudouin n1011 = tờ 6M21 PK.S.308 (bảng ESP/PRP + COP, mới so brochure 7006 chỉ 6M21G8D0/S).
+// `pdfText` của n1011 tách bảng thành ô rời nên đường thường không ra số. Thêm tờ: thêm mục + tệp cạnh, không thêm nguồn thứ hai cùng URL.
+const BROCHURE_TEXT = new Set(["baudouin:1011"]);
 // "HCI534D/544D" là hai model; "PRO18L G/4" (Linz, "/4" = số cực) là MỘT model: chỉ tách khi mọi phần sau "/" dài ≥ 2 ký tự
 // (buoc-3-dau-phat-dinh-muc: tách "/4" từng tạo khoá rác "PRO4" gom mọi tờ Linz).
 const keysOfModel = (m) => { if (String(m).split("/").slice(1).some((p) => p.trim().length < 2)) return [CAT.keyOf(m)]; const parts = String(m).split("/"), pre = (parts[0].match(/^[A-Za-z]+/) || [""])[0]; return parts.map((p, i) => CAT.keyOf(i && /^\d/.test(p) ? pre + p : p)); };
@@ -7382,6 +7386,15 @@ export function sourceRatings(suppliers, dir = path.join(ROOT, "sources")) {
       const file = path.join(dir, String(s.id), `${src.n}.md`);
       if (!fs.existsSync(file)) continue;
       const text = fs.readFileSync(file, "utf8");
+      // Tờ hãng một nguồn mà chữ `pdfText` mất cột của bảng ESP / PRP (`BROCHURE_TEXT`): đọc thêm chữ `pdftotext -table` của CHÍNH PDF đó ở
+      // tệp cạnh `<n>-brochure.md` bằng `brochureRatings`, gắn số nguồn n (không thêm nguồn thứ hai cùng URL).
+      if (BROCHURE_TEXT.has(`${s.id}:${src.n}`)) {
+        const side = path.join(dir, String(s.id), `${src.n}-brochure.md`);
+        if (fs.existsSync(side)) for (const r of brochureRatings(fs.readFileSync(side, "utf8"), { isModel: CAT.isCode }).ratings) add(eng, CAT.keyOf(r.model), {
+          key: RATED_KEY[r.rating], kW: r.kW, rpm: r.rpm, hz: r.hz, maker: s.role === "engine_maker", brochure: true, side: true,
+          label: `${r.gross === true ? "Gross" : r.gross === false ? "Net" : ""} engine output ${r.col} kWm (${r.rpm ? `${r.rpm} rpm, ` : ""}${r.hz} Hz)`.trim(),
+          value: `${r.kW}`, line: r.line, lines: r.lines, supplierId: s.id, n: src.n });
+      }
       // Brochure / rating card nhiều model của chính hãng (nguồn 7001–7999, `maker-datasheets.mjs --brochure`, brochure-nhieu-model
       // 09/12/2026): CHỈ đọc bằng `brochureRatings` (mỗi hàng một model, số gắn cột theo tiêu đề của chính bảng), không qua các
       // bộ đọc tờ một model bên dưới (chúng lấy model đầu tiên của tờ). Chỉ NCC hãng động cơ (role engine_maker) cho cờ `maker`.
@@ -7436,6 +7449,12 @@ export function sourceRatings(suppliers, dir = path.join(ROOT, "sources")) {
           label: `Net engine output ${r.rating === "prime" ? "Prime" : "Standby"} kWm (${r.rpm} rpm, ${r.hz} Hz)`, value: `${r.net}`, line: r.lines[r.lines.length - 1], lines: r.lines, supplierId: s.id, n: src.n });
       }
     }
+  }
+  // Số của tệp cạnh (`side`) mà brochure 7001–7999 của cùng NCC đã ghi y hệt (mức, kW, tốc độ, tần số) thì bỏ: một số, một nguồn.
+  for (const [k, list] of eng) {
+    const same = (a, b) => a.supplierId === b.supplierId && a.key === b.key && a.kW === b.kW && a.rpm === b.rpm && a.hz === b.hz;
+    const kept = list.filter((x) => !x.side || !list.some((y) => y.brochure && !y.side && same(x, y)));
+    if (kept.length !== list.length) eng.set(k, kept);
   }
   RT_CACHE = { ids, dir, alt, eng, attr };
   return RT_CACHE;
