@@ -1,4 +1,4 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/favicon.svg"><meta name="theme-color" content="#14171c"><script src="/busy.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous"></script><script src="/shim.js"></script><script src="/catalog.js"></script><script src="/spec-std.js"></script><script src="/to-may.js"></script><script src="/loc-dong-co.js"></script><script src="/conversions.js"></script><script src="/bidprice.js"></script><script src="/investor.js"></script></head><body><title>GenBid Pro</title>
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/favicon.svg"><meta name="theme-color" content="#14171c"><script src="/busy.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous"></script><script src="/shim.js"></script><script src="/catalog.js"></script><script src="/spec-std.js"></script><script src="/to-may.js"></script><script src="/loc-dong-co.js"></script><script src="/hang-model.js"></script><script src="/conversions.js"></script><script src="/bidprice.js"></script><script src="/investor.js"></script></head><body><title>GenBid Pro</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -3826,7 +3826,7 @@ function supLinesFor(s, f = supFilter) {
     && (!(v > 0) || (p.power && p.power.unit === f.unit && p.power.min <= v && v <= p.power.max)));
 }
 // "N model" in the list and the Có model filter (Khoa 2026-11-18): the models the supplier's page shows (supModelsHtml:
-// động cơ + đầu phát + bộ điều khiển + tổ máy, each counted as its summary counts it), NOT the rows of its raw tables
+// động cơ + đầu phát + bộ điều khiển + tổ máy + model trong tờ thông số của hãng, each counted as its summary counts it), NOT the rows of its raw tables
 // (Khoa 19/12/2026: 39 NCC showed "N model" from table rows and an empty page, e.g. Stamford, Cummins, Generac). Null while the
 // catalog is not built: the list shows no number then and draws again once it is (catWarm).
 let supModelMemo = { cat: null, n: null };
@@ -3839,6 +3839,8 @@ function supModelCounts() {
     const by = new Map();
     for (const r of gsIndex()) { if (!by.has(r.sid)) by.set(r.sid, []); by.get(r.sid).push(r); }
     for (const [id, ms] of by) add(id, window.GenbidToMay.countsOf(ms).models);
+    // Mục "Model trong tờ thông số của hãng" (supMakerPart) cũng là model hồ sơ hiện.
+    for (const s of supAll()) { const k = supMakerModels(s).length; if (k) add(s.id, k); }
     supModelMemo = { cat, n };
   }
   return supModelMemo.n;
@@ -4091,7 +4093,7 @@ function supModelsHtml(s) {
     if (lazy) supLazy[lazy.slice(1) - 1] = table;
     return h`<details class="supspec" ${open ? "open" : ""} data-lazy="${lazy}"><summary>${raw(summary)}</summary>${raw(open ? table : "")}</details>`;
   };
-  const body = part("engine") + part("alternator") + part("controller") + supGensetsPart(cat, s);
+  const body = part("engine") + part("alternator") + part("controller") + supGensetsPart(cat, s) + supMakerPart(cat, s);
   return h`<div id="supModels">${raw(body || '<div class="muted small">Chưa có: bảng thông số của nhà cung cấp này không ghi model động cơ hay đầu phát.</div>')}</div>`;
 }
 // Tổ máy của bảng không ghi mã động cơ (catalog.js gensetsOf / build().gensets; việc C PR 2, Khoa 20/11/2026 "PA1 trước"): Gợi ý
@@ -4111,6 +4113,29 @@ function supGensetsPart(cat, s) {
   // "N model" đếm model (NCC + model), không đếm cấu hình; model nhiều động cơ thêm số cấu hình (to-may-tach-dong-co).
   const cn = window.GenbidToMay.countsOf(ms);
   return h`<details class="supspec" ${open ? "open" : ""} data-lazy="${lazy}"><summary><b>Tổ máy</b> · ${cn.models} model${cn.configs !== cn.models ? ` · ${cn.configs} cấu hình theo động cơ` : ""}${nc ? ` · ${nc} bảng không ghi mã động cơ` : ""}</summary>${raw(open ? table : "")}</details>`;
+}
+// Model trong tờ thông số của CHÍNH hãng (hang-model, Khoa 19/12/2026; web/hang-model.js): chỉ hồ sơ hãng sản xuất. Danh mục không có các
+// model này dưới tên hãng (tờ hãng chỉ bổ sung thông số), nên đây là mục hiển thị riêng; Gợi ý cấu hình không đọc nó. Cột "Nhà cung cấp
+// chào" là số NCC có model này trong danh mục; bấm mở model ở Danh mục. Không câu trích / link nguồn (SHOW_SRC).
+const supMakerMemo = new WeakMap();
+const supMakerModels = (s) => {
+  if (!window.GenbidHangModel || !window.GenbidCatalog || !s) return [];
+  if (!supMakerMemo.has(s)) supMakerMemo.set(s, window.GenbidHangModel.modelsOf(window.GenbidCatalog, s));
+  return supMakerMemo.get(s);
+};
+function supMakerPart(cat, s) {
+  const ms = supMakerModels(s);
+  if (!ms.length) return "";
+  const K = CAT_KIND[ms[0].kind], idx = new Map(cat[K.list].map((e) => [e.key, e]));
+  const offered = ms.filter((m) => idx.get(m.key)?.suppliers?.length).length;
+  const open = ms.length <= 15, lazy = open ? "" : "m" + supLazy.push("");
+  const table = h`<div class="muted small">Model ghi trong tờ thông số của chính hãng. Cột Nhà cung cấp chào là số nhà cung cấp có tổ máy dùng model này; bấm một model có nhà cung cấp chào để xem ở Danh mục.</div><div class="tablewrap"><table class="suptable supcards"><thead><tr><th>Model</th><th>Nhà cung cấp chào</th><th>Số bảng</th></tr></thead><tbody>${raw(ms.map((m) => {
+    const e = idx.get(m.key), n = e?.suppliers?.length || 0;
+    return n ? h`<tr data-catitem="${e.key}" data-catopen="${ms[0].kind}" data-catkey="${e.key}"><td><b class="hlname">${m.model}</b></td><td data-l="Nhà cung cấp chào" class="small">${n} nhà cung cấp</td><td data-l="Số bảng" class="small">${m.tables}</td></tr>`
+      : h`<tr><td><b class="hlname">${m.model}</b></td><td data-l="Nhà cung cấp chào" class="small muted">chưa nhà cung cấp nào chào</td><td data-l="Số bảng" class="small">${m.tables}</td></tr>`;
+  }).join(""))}</tbody></table></div>`;
+  if (lazy) supLazy[lazy.slice(1) - 1] = table;
+  return h`<details class="supspec" ${open ? "open" : ""} data-lazy="${lazy}"><summary><b>Model trong tờ thông số của hãng</b> · ${ms.length} model · <span class="muted">${offered} có nhà cung cấp chào</span></summary>${raw(open ? table : "")}</details>`;
 }
 function supModelsLater() {
   const el = $("#supModels[data-id]");
