@@ -152,18 +152,23 @@ for (const w of [360, 390]) {
     test.setTimeout(240000);
     await openReal(page, w, "dark");
     expect(await clipReport(page, "#catFilt")).toEqual([]);
-    // Ô Loại chung dòng với "Sắp xếp" (Khoa 17/12/2026, như tab Tổ máy), ở mọi lựa chọn của cả hai ô.
+    // Ô Loại chung dòng, bên trái ô Tỉ số nén (Khoa 19/12/2026 "Loại mang lên gần Tỉ số nén"; trước: chung dòng "Sắp xếp"), ở mọi lựa
+    // chọn của ô Loại và của ô "chưa ghi" tỉ số nén; xi lanh chung dòng với bố trí xi lanh.
     const sameRow = async (why) => {
-      const [u, s] = await Promise.all(["#catUse", "#catSort"].map((x) => page.locator(x).boundingBox()));
-      expect(Math.abs(u.y - s.y), why).toBeLessThan(4);
+      const [c, l] = await Promise.all(["#catCyl", "#catLay"].map((x) => page.locator(x).boundingBox()));
+      expect(Math.abs(c.y - l.y), why).toBeLessThan(4);
+      const [u, s] = await Promise.all(["#catUse", "#catComprBox"].map((x) => page.locator(x).boundingBox()));
+      const parts = await page.evaluate(() => [...document.querySelectorAll("#catUse, #catComprBox, #catComprBox > *, .lkfilt")].map((x) => `${x.id || x.tagName}:${Math.round(x.getBoundingClientRect().width)}x${Math.round(x.getBoundingClientRect().height)}`).join(" "));
+      expect(Math.abs(u.y + u.height / 2 - (s.y + s.height / 2)), `${why} ${parts}`).toBeLessThan(4); // cùng dòng (so tâm dọc)
+      expect(s.height, `${why}: khung tỉ số nén một dòng ${parts}`).toBeLessThan(44);
       expect(u.x, why).toBeLessThan(s.x);
       expect(await clipReport(page, "#catFilt"), why).toEqual([]);
     };
     await sameRow("mặc định");
-    for (const v of ["diesel", "gasoline", "gas", "marine", ""]) for (const so of ["sup", "power", "model"]) {
+    for (const v of ["diesel", "gasoline", "gas", "marine", ""]) for (const n of ["1", ""]) {
       await page.selectOption("#catUse", v);
-      await page.selectOption("#catSort", so);
-      await sameRow(`Loại = "${v}", Sắp xếp = ${so}`);
+      await page.selectOption("#catComprNone", n);
+      await sameRow(`Loại = "${v}", tỉ số nén chưa ghi = "${n}"`);
     }
   });
 }
