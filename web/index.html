@@ -502,13 +502,16 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 @media (max-width:640px){.gsfilt.lkfilt>*{order:3}.gsfilt.lkfilt>#catQ{order:0}.gsfilt.lkfilt>:is(#catMake,#catBrand,#catMade){order:1}
 .gsfilt.lkfilt>:is(#catPowerBox,#catPowBox,#catFreq,#catSpeed){order:2}.gsfilt.lkfilt>:is(#catCyl,#catLay){order:4}.gsfilt.lkfilt>:is(#catUse,#catComprBox){order:6}
 .gsfilt.lkfilt>:is(#catEmis,#catGov,#catCool,#catAsp,#catStart,#catSort){order:7}.gsfilt.lkfilt>.gsinfo{order:8}
-.gsfilt.lkfilt::before,.gsfilt.lkfilt::after{content:"";flex:1 0 100%;height:0}.gsfilt.lkfilt::before{order:3}.gsfilt.lkfilt::after{order:5}}
+.gsfilt.lkfilt::before,.gsfilt.lkfilt::after{content:"";flex:1 0 100%;height:0}.gsfilt.lkfilt::before{order:3}.gsfilt.lkfilt::after{order:5}
+/* Tỉ số nén lấy phần dòng còn lại sau ô Loại (nền 0, không nhỏ hơn phần chữ lớn nhất của khung: chật thì ô "chưa ghi" xuống dòng TRONG khung),
+   để hai ô luôn cùng dòng; hai chỗ ngắt dòng thêm hai khoảng cách dòng nên cách dòng 3 px (4 px: 360 px còn cuộn 7 px). */
+.gsfilt.lkfilt>#catComprBox{flex:1 1 0;min-width:min-content}}
 /* Điện thoại (loc-dong-co-dt-gon, Khoa 19/12/2026: "toàn bộ các filter hiện đủ trên 1 trang, không cần phải cuộn xuống"; test
    web/test/loc-dong-co-dt-gon.spec.mjs ở 360 / 390 px): khung Tỉ số nén / Công suất động cơ chỉ còn ô "từ", nhãn CÙNG dòng với ô số và
    lựa chọn (chỉ xuống dòng khi chữ đang chọn quá dài); ô cao 34 px, cách dòng 4 px (36 / 6 px: 11 dòng ở 360 px còn cuộn 11 px); "Tổ máy cần" không còn chiếm cả dòng. */
 @media (max-width:640px){.gsfilt.lkfilt>#catQ{flex:1 1 100%}.gsfilt.lkfilt>select{flex:1 0 auto}.lkfilt .gspow input[type=number]{min-width:52px}
 .lkfilt .lkcompr{flex-wrap:wrap;height:auto;min-height:34px}.lkfilt .lkcompr>label{padding:0 2px 0 8px;line-height:32px}.lkfilt .lkcompr>:is(input,select){height:32px}
-.gsfilt.lkfilt{gap:4px 6px}.gsfilt.lkfilt>:is(input,select),.lkfilt>.gspow:not(.lkcompr){height:34px}.lkfilt>#catPowerBox>label{padding-left:8px}
+.gsfilt.lkfilt{gap:3px 6px}.gsfilt.lkfilt>:is(input,select),.lkfilt>.gspow:not(.lkcompr){height:34px}.lkfilt>#catPowerBox>label{padding-left:8px}
 .lkfilt #catCount{display:none}.gsfilt.lkfilt>.gsinfo{flex:0 1 auto;min-height:34px}/* số model đã có ở thanh "Tìm kiếm / lọc": dòng đếm chỉ còn nút "Xoá lọc", đứng cạnh "Sắp xếp" */
 .gsfilt.lkfilt>select{padding:6px 2px 6px 6px}.filtrows.open:has(>.lkfilt){max-height:84dvh;overflow-y:auto;overscroll-behavior:contain;padding:2px}#ov:has(.cattabs){padding-left:8px;padding-right:8px}#mdl:has(.cattabs){padding-left:10px;padding-right:10px}}
 /* Tờ riêng của một tổ máy trong chi tiết Tổ máy (ba-viec-man-hinh, Khoa 12/12/2026): nhãn | giá trị nguyên văn, tờ dài gập phần sau. */
